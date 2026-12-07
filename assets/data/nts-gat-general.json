@@ -1,0 +1,610 @@
+{
+ "slug": "nts-gat-general",
+ "title": "NTS GAT General Mock Test",
+ "minutes": 45,
+ "negative": 0,
+ "intro": "Fifty MCQs in the three sections of the NTS GAT General — verbal reasoning, quantitative reasoning and analytical reasoning — the test HEC requires for MS/MPhil admissions and scholarships. Analytical sets are given exactly as the GAT gives them: one arrangement, several questions, only one order that fits every clue. There is no negative marking. Every question is original to Test Arena, with the reasoning explained after you finish.",
+ "intro_ur": "یہ موک ٹیسٹ NTS GAT جنرل کی طرز پر ہے: زبانی استدلال (verbal)، حسابی استدلال (quantitative) اور تجزیاتی استدلال (analytical)۔ منفی مارکنگ نہیں ہے۔ تجزیاتی سوالات میں دی گئی شرائط کو ملا کر ایک ہی ترتیب ممکن بنتی ہے — اسی کو تلاش کرنا ہے۔",
+ "questions": [
+  {
+   "q": "Choose the word closest in meaning to DILIGENT:",
+   "options": [
+    "Lazy",
+    "Hardworking",
+    "Careless",
+    "Intelligent"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "Diligent means showing steady, earnest effort — hardworking."
+  },
+  {
+   "q": "Choose the word closest in meaning to RAPID:",
+   "options": [
+    "Swift",
+    "Slow",
+    "Weak",
+    "Late"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "Rapid and swift both mean very quick."
+  },
+  {
+   "q": "Choose the word closest in meaning to AFFLUENT:",
+   "options": [
+    "Poor",
+    "Famous",
+    "Generous",
+    "Wealthy"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "Affluent means having a great deal of money — wealthy."
+  },
+  {
+   "q": "Choose the word closest in meaning to EVIDENT:",
+   "options": [
+    "Hidden",
+    "Doubtful",
+    "Obvious",
+    "Rare"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "Evident means plainly seen or understood — obvious."
+  },
+  {
+   "q": "Choose the word opposite in meaning to ACCEPT:",
+   "options": [
+    "Receive",
+    "Reject",
+    "Admit",
+    "Allow"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "To accept is to take something offered; to reject is to refuse it."
+  },
+  {
+   "q": "Choose the word opposite in meaning to BRAVE:",
+   "options": [
+    "Cowardly",
+    "Bold",
+    "Fearless",
+    "Strong"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "Bravery is facing danger; cowardice is shrinking from it — the opposite quality."
+  },
+  {
+   "q": "Choose the word opposite in meaning to CRUEL:",
+   "options": [
+    "Strict",
+    "Rude",
+    "Proud",
+    "Kind"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "Cruel means deliberately causing suffering; kind is its opposite."
+  },
+  {
+   "q": "Bird is to Fly as Fish is to:",
+   "options": [
+    "Water",
+    "Gill",
+    "Swim",
+    "Scale"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "A bird's characteristic movement is flying; a fish's is swimming."
+  },
+  {
+   "q": "Clock is to Time as Thermometer is to:",
+   "options": [
+    "Heat only",
+    "Temperature",
+    "Mercury",
+    "Weather"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "A clock measures time; a thermometer measures temperature — instrument and quantity."
+  },
+  {
+   "q": "Author is to Book as Poet is to:",
+   "options": [
+    "Poem",
+    "Novel",
+    "Essay",
+    "Drama"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "An author produces a book; a poet produces a poem — creator and creation."
+  },
+  {
+   "q": "Ear is to Hear as Eye is to:",
+   "options": [
+    "Look only",
+    "Blink",
+    "Tear",
+    "See"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "The ear's function is hearing; the eye's function is seeing — organ and sense."
+  },
+  {
+   "q": "'He ran fast lest he ___ miss the train.'",
+   "options": [
+    "will",
+    "shall",
+    "should",
+    "would not"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "After 'lest', the verb takes 'should' (or the subjunctive): 'lest he should miss the train.'"
+  },
+  {
+   "q": "'She has been suffering from fever ___ Monday.'",
+   "options": [
+    "for",
+    "since",
+    "from",
+    "by"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "A point of time with the perfect continuous takes 'since'; a duration takes 'for'. Monday is a point: 'since Monday'."
+  },
+  {
+   "q": "'The jury ___ divided in their opinions.'",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "has"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "When a collective noun's members act separately ('their opinions' differ), the verb is plural: 'The jury were divided.'"
+  },
+  {
+   "q": "'Either Ali or his brothers ___ present at the meeting.'",
+   "options": [
+    "was",
+    "is",
+    "has been",
+    "were"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "With 'either … or', the verb agrees with the nearer subject — 'brothers' is plural, so 'were present'."
+  },
+  {
+   "q": "Passage: Regular exercise is usually praised for strengthening muscles and controlling weight, but its strongest effects may be on the mind. Studies repeatedly find that people who walk briskly for thirty minutes a day report lower anxiety and sharper memory than those who do not. Exercise increases blood flow to the brain and encourages the growth of new connections between brain cells. The benefit does not require a gym: climbing stairs, gardening and walking to work all count, provided the activity is regular.\n\nAccording to the passage, the strongest effects of exercise may be on:",
+   "options": [
+    "Muscles",
+    "Weight",
+    "The mind",
+    "Appetite"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage opens by saying exercise is praised for muscles and weight, 'but its strongest effects may be on the mind.'"
+  },
+  {
+   "q": "Passage: Regular exercise is usually praised for strengthening muscles and controlling weight, but its strongest effects may be on the mind. Studies repeatedly find that people who walk briskly for thirty minutes a day report lower anxiety and sharper memory than those who do not. Exercise increases blood flow to the brain and encourages the growth of new connections between brain cells. The benefit does not require a gym: climbing stairs, gardening and walking to work all count, provided the activity is regular.\n\nThe passage says exercise helps the brain by:",
+   "options": [
+    "Reducing blood flow",
+    "Increasing blood flow and encouraging new connections between brain cells",
+    "Replacing sleep",
+    "Lowering body temperature"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "Directly stated: exercise 'increases blood flow to the brain and encourages the growth of new connections between brain cells.'"
+  },
+  {
+   "q": "Passage: Regular exercise is usually praised for strengthening muscles and controlling weight, but its strongest effects may be on the mind. Studies repeatedly find that people who walk briskly for thirty minutes a day report lower anxiety and sharper memory than those who do not. Exercise increases blood flow to the brain and encourages the growth of new connections between brain cells. The benefit does not require a gym: climbing stairs, gardening and walking to work all count, provided the activity is regular.\n\nWhich of the following counts as exercise according to the passage?",
+   "options": [
+    "Climbing stairs, gardening and walking to work",
+    "Only gym workouts",
+    "Only running",
+    "Watching sports"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage explicitly lists climbing stairs, gardening and walking to work — 'the benefit does not require a gym.'"
+  },
+  {
+   "q": "25% of 480 is:",
+   "options": [
+    "96",
+    "140",
+    "240",
+    "120"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "25% is one quarter: 480 ÷ 4 = 120."
+  },
+  {
+   "q": "If 3x − 5 = 16, then x equals:",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "3x = 16 + 5 = 21, so x = 7."
+  },
+  {
+   "q": "The ratio 2 : 3 is the same as:",
+   "options": [
+    "6 : 12",
+    "8 : 12",
+    "4 : 9",
+    "10 : 12"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Multiply both parts by 4: 2 : 3 = 8 : 12."
+  },
+  {
+   "q": "The average of the first five even numbers (2, 4, 6, 8, 10) is:",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "(2+4+6+8+10)/5 = 30/5 = 6 — also simply the middle number of an even-spaced list."
+  },
+  {
+   "q": "A trader buys an article for Rs 800 and sells it for Rs 1,000. His profit percentage is:",
+   "options": [
+    "20%",
+    "30%",
+    "200%",
+    "25%"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Profit = Rs 200 on a cost of Rs 800: 200/800 × 100 = 25%. Profit % is always calculated on the cost price."
+  },
+  {
+   "q": "The simple interest on Rs 1,000 at 10% per year for 2 years is:",
+   "options": [
+    "Rs 100",
+    "Rs 210",
+    "Rs 200",
+    "Rs 1,200"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "SI = PRT/100 = 1000 × 10 × 2 / 100 = Rs 200."
+  },
+  {
+   "q": "A car covers 150 km in 3 hours at a constant speed. Its speed is:",
+   "options": [
+    "40 km/h",
+    "50 km/h",
+    "45 km/h",
+    "60 km/h"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Speed = 150 ÷ 3 = 50 km/h."
+  },
+  {
+   "q": "The area of a rectangle 8 cm long and 5 cm wide is:",
+   "options": [
+    "40 cm²",
+    "26 cm²",
+    "13 cm²",
+    "80 cm²"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Area = length × width = 8 × 5 = 40 cm²."
+  },
+  {
+   "q": "The perimeter of a square whose side is 9 cm is:",
+   "options": [
+    "81 cm",
+    "18 cm",
+    "27 cm",
+    "36 cm"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Perimeter = 4 × side = 4 × 9 = 36 cm. (81 cm² would be its area.)"
+  },
+  {
+   "q": "The next term of the series 3, 6, 11, 18, … is:",
+   "options": [
+    "24",
+    "25",
+    "27",
+    "29"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "Differences: +3, +5, +7 — the next difference is +9, giving 18 + 9 = 27."
+  },
+  {
+   "q": "If x/4 = 12, then x equals:",
+   "options": [
+    "3",
+    "48",
+    "16",
+    "8"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Multiply both sides by 4: x = 48."
+  },
+  {
+   "q": "In a class of 250 students, 40% are girls. The number of boys is:",
+   "options": [
+    "150",
+    "100",
+    "125",
+    "175"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Boys are 60% of 250 = 0.6 × 250 = 150."
+  },
+  {
+   "q": "5 workers can build a wall in 12 days. Working at the same rate, 10 workers will build the same wall in:",
+   "options": [
+    "24 days",
+    "8 days",
+    "10 days",
+    "6 days"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "The job needs 5 × 12 = 60 worker-days. With 10 workers: 60 ÷ 10 = 6 days."
+  },
+  {
+   "q": "0.75 expressed as a fraction in its lowest terms is:",
+   "options": [
+    "7/5",
+    "5/7",
+    "3/4",
+    "75/10"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "0.75 = 75/100 = 3/4 after dividing numerator and denominator by 25."
+  },
+  {
+   "q": "15² equals:",
+   "options": [
+    "215",
+    "225",
+    "230",
+    "125"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "15² = 15 × 15 = 225. (Numbers ending in 5: 15² = 1×2 | 25 = 225.)"
+  },
+  {
+   "q": "Two numbers add up to 30 and differ by 6. The larger number is:",
+   "options": [
+    "18",
+    "12",
+    "15",
+    "21"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Let the numbers be x and x − 6: 2x − 6 = 30, so x = 18 (the other is 12; 18 + 12 = 30, 18 − 12 = 6)."
+  },
+  {
+   "q": "The sum of the interior angles of a triangle is:",
+   "options": [
+    "90°",
+    "270°",
+    "360°",
+    "180°"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "The angles of any triangle add to 180° — half the 360° of a quadrilateral."
+  },
+  {
+   "q": "Five runners — A, B, C, D and E — finished a race in the first five positions, with no tie. B finished immediately before A. A finished before C. E finished before B. D finished last.\n\nWho finished first?",
+   "options": [
+    "A",
+    "B",
+    "E",
+    "C"
+   ],
+   "answer": 2,
+   "topic": "Analytical Reasoning",
+   "explain": "Chain the clues: E before B, B immediately before A, A before C, D last. The only order that fits is E, B, A, C, D — so E finished first."
+  },
+  {
+   "q": "Five runners — A, B, C, D and E — finished a race in the first five positions, with no tie. B finished immediately before A. A finished before C. E finished before B. D finished last.\n\nWho finished in third position?",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "topic": "Analytical Reasoning",
+   "explain": "From the forced order E, B, A, C, D, third position belongs to A."
+  },
+  {
+   "q": "Five runners — A, B, C, D and E — finished a race in the first five positions, with no tie. B finished immediately before A. A finished before C. E finished before B. D finished last.\n\nWho finished immediately after A?",
+   "options": [
+    "C",
+    "B",
+    "D",
+    "E"
+   ],
+   "answer": 0,
+   "topic": "Analytical Reasoning",
+   "explain": "In the order E, B, A, C, D, the runner immediately after A is C."
+  },
+  {
+   "q": "Five runners — A, B, C, D and E — finished a race in the first five positions, with no tie. B finished immediately before A. A finished before C. E finished before B. D finished last.\n\nWhich statement must be true?",
+   "options": [
+    "C finished second",
+    "D finished third",
+    "B won the race",
+    "E finished before C"
+   ],
+   "answer": 3,
+   "topic": "Analytical Reasoning",
+   "explain": "E is first and C is fourth in the only possible order, so 'E finished before C' must be true. The others contradict the order."
+  },
+  {
+   "q": "Six students — P, Q, R, S, T and U — sit in a single row of six seats, facing forward. R sits at the left-hand end. Q sits next to R. U sits at the right-hand end. S sits between P and T. P sits to the left of T.\n\nWho sits in the fourth seat from the left?",
+   "options": [
+    "P",
+    "T",
+    "S",
+    "Q"
+   ],
+   "answer": 2,
+   "topic": "Analytical Reasoning",
+   "explain": "Fix the ends: R is seat 1, so Q is seat 2; U is seat 6. P, S, T fill seats 3–5 with S in the middle and P left of T: P=3, S=4, T=5. Fourth seat: S."
+  },
+  {
+   "q": "Six students — P, Q, R, S, T and U — sit in a single row of six seats, facing forward. R sits at the left-hand end. Q sits next to R. U sits at the right-hand end. S sits between P and T. P sits to the left of T.\n\nWho sits between Q and S?",
+   "options": [
+    "R",
+    "P",
+    "T",
+    "U"
+   ],
+   "answer": 1,
+   "topic": "Analytical Reasoning",
+   "explain": "The row is R, Q, P, S, T, U — P sits between Q (seat 2) and S (seat 4)."
+  },
+  {
+   "q": "Six students — P, Q, R, S, T and U — sit in a single row of six seats, facing forward. R sits at the left-hand end. Q sits next to R. U sits at the right-hand end. S sits between P and T. P sits to the left of T.\n\nHow many students sit between R and T?",
+   "options": [
+    "Three",
+    "One",
+    "Two",
+    "Four"
+   ],
+   "answer": 0,
+   "topic": "Analytical Reasoning",
+   "explain": "Between R (seat 1) and T (seat 5) sit Q, P and S — three students."
+  },
+  {
+   "q": "Six students — P, Q, R, S, T and U — sit in a single row of six seats, facing forward. R sits at the left-hand end. Q sits next to R. U sits at the right-hand end. S sits between P and T. P sits to the left of T.\n\nWhich statement must be true?",
+   "options": [
+    "Q sits in the middle",
+    "S sits at an end",
+    "P sits next to R",
+    "T sits next to U"
+   ],
+   "answer": 3,
+   "topic": "Analytical Reasoning",
+   "explain": "In the forced row R, Q, P, S, T, U, T (seat 5) sits next to U (seat 6). Q is not in the middle pair alone, S is not at an end, and P is not next to R."
+  },
+  {
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nWhose day off is on Thursday?",
+   "options": [
+    "J",
+    "K",
+    "N",
+    "L"
+   ],
+   "answer": 2,
+   "topic": "Analytical Reasoning",
+   "explain": "L = Monday and M = Friday. J immediately before K must fit Tuesday–Wednesday (the only adjacent pair left), leaving Thursday for N."
+  },
+  {
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nK's day off is on:",
+   "options": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Monday"
+   ],
+   "answer": 1,
+   "topic": "Analytical Reasoning",
+   "explain": "J immediately before K in the remaining days forces J = Tuesday, K = Wednesday."
+  },
+  {
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nWho takes a day off immediately after J?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "answer": 0,
+   "topic": "Analytical Reasoning",
+   "explain": "J is Tuesday; the next day, Wednesday, is K's day off — exactly what 'immediately before' requires."
+  },
+  {
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nHow many employees take their day off between L and M?",
+   "options": [
+    "One",
+    "Two",
+    "None",
+    "Three"
+   ],
+   "answer": 3,
+   "topic": "Analytical Reasoning",
+   "explain": "L is Monday and M is Friday; between them fall the days off of J (Tue), K (Wed) and N (Thu) — three employees."
+  },
+  {
+   "q": "Statements: All roses are flowers. Some flowers fade quickly. Which conclusion follows with certainty?",
+   "options": [
+    "All roses fade quickly",
+    "Some roses fade quickly",
+    "None of these can be concluded with certainty",
+    "No rose fades quickly"
+   ],
+   "answer": 2,
+   "topic": "Analytical Reasoning",
+   "explain": "The fading flowers may or may not include roses — the statements never connect roses to the fading group. No definite conclusion about roses follows; this is the classic GAT trap."
+  },
+  {
+   "q": "A is B's brother. B is C's mother. How is A related to C?",
+   "options": [
+    "Father",
+    "Uncle (mother's brother)",
+    "Brother",
+    "Grandfather"
+   ],
+   "answer": 1,
+   "topic": "Analytical Reasoning",
+   "explain": "A is the brother of C's mother — a maternal uncle. In English the precise term is 'uncle'; the relation is mother's brother."
+  },
+  {
+   "q": "In a code, CAT is written as 3120, using each letter's position in the alphabet (A = 1, B = 2, …). In the same code, DOG is written as:",
+   "options": [
+    "4157",
+    "4715",
+    "4156",
+    "5147"
+   ],
+   "answer": 0,
+   "topic": "Analytical Reasoning",
+   "explain": "D = 4, O = 15, G = 7, written together: 4157. (CAT: C = 3, A = 1, T = 20 → 3120.)"
+  }
+ ]
+}

@@ -28,7 +28,7 @@ const server = http.createServer((req, res) => {
 });
 await new Promise(r => server.listen(8137, r));
 
-async function loadPage(urlPath) {
+async function loadPage(urlPath, extra) {
   const html = await new Promise((resolve, reject) => {
     http.get("http://127.0.0.1:8137" + urlPath, res => {
       let d = ""; res.on("data", c => d += c); res.on("end", () => resolve(d));
@@ -40,8 +40,14 @@ async function loadPage(urlPath) {
     beforeParse(window) {
       window.fetch = (u, o) => fetch(new URL(u, window.location.href).href, o);
       window.scrollTo = window.scrollTo || function () {};
+      window.confirm = () => true;
       if (window.HTMLElement) window.HTMLElement.prototype.scrollIntoView = function () {};
+      if (extra) extra(window);
     } });
+}
+async function waitFor(fn, tries = 50) {
+  for (let i = 0; i < tries; i++) { const v = fn(); if (v) return v; await new Promise(r => setTimeout(r, 200)); }
+  return null;
 }
 const bank = JSON.parse(fs.readFileSync(ROOT + "/assets/data/ppsc-general-knowledge.json", "utf8"));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -95,7 +101,7 @@ try {
     doc.querySelector(".score-sub").textContent.includes("25 correct") &&
     doc.querySelector(".score-sub").textContent.includes("25 wrong") &&
     doc.querySelector(".score-sub").textContent.includes("0 skipped"));
-  const topicRows = doc.querySelectorAll("table.topics tr");
+  const topicRows = doc.querySelectorAll("table.topics")[0].querySelectorAll("tr");
   check("topic table has header + 8 topic rows", topicRows.length === 9);
   check("weak-topic report names weak topics",
     doc.getElementById("mock-root").textContent.includes("Start revision here"));
@@ -115,6 +121,91 @@ try {
   }
   check("MDCAT mock intro loads (no negative marking)", ok2);
   dom2.window.close();
+
+  /* ---------- NEW (perfection pass): ECAT mock — practice mode, timed test, history, Urdu ---------- */
+  const ecat = JSON.parse(fs.readFileSync(ROOT + "/assets/data/ecat-mathematics.json", "utf8"));
+  const dom3 = await loadPage("/mock/ecat-mathematics/");
+  const doc3 = dom3.window.document;
+  const startBtn3 = await waitFor(() =>
+    [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")));
+  check("ECAT intro loads with Start button", !!startBtn3);
+  check("ECAT intro shows the negative-marking ratio",
+    doc3.getElementById("mock-root").textContent.includes("Negative marking"));
+
+  /* Urdu toggle: UI strings switch, questions stay */
+  const urBtn = [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("اردو"));
+  check("Urdu toggle offered on intro", !!urBtn);
+  urBtn.click(); await sleep(60);
+  const urStart = [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("موک ٹیسٹ شروع کریں"));
+  check("Urdu toggle switches the interface to Urdu", !!urStart);
+  [...doc3.querySelectorAll("button")].find(b => b.textContent.trim() === "English").click();
+  await sleep(60);
+
+  /* practice mode: Differentiation topic (7 questions), instant feedback */
+  const sel = doc3.querySelector(".topic-select");
+  check("practice topic picker exists", !!sel);
+  sel.value = "Differentiation";
+  [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Start practice")).click();
+  await sleep(60);
+  const diffQs = ecat.questions.filter(q => q.topic === "Differentiation");
+  check("practice renders first Differentiation question",
+    doc3.querySelector(".q-text") && doc3.querySelector(".q-text").textContent === diffQs[0].q);
+  doc3.querySelectorAll(".opt")[diffQs[0].answer].click();
+  await sleep(60);
+  check("practice gives instant feedback (right option marked + explanation shown)",
+    !!doc3.querySelector(".opt.right") && !!doc3.querySelector(".practice-exp"));
+  for (let pi = 1; pi < diffQs.length; pi++) {
+    [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Next question")).click();
+    await sleep(40);
+    doc3.querySelectorAll(".opt")[0].click();
+    await sleep(40);
+  }
+  [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Practice complete")).click();
+  await sleep(120);
+  check("practice summary renders a score out of 7",
+    !!doc3.querySelector(".score-big") && /\/ 7$/.test(doc3.querySelector(".score-big").textContent.trim()));
+  const hist1 = JSON.parse(dom3.window.localStorage.getItem("ta-hist-ecat-mathematics") || "[]");
+  check("practice attempt saved to history", hist1.length >= 1 && hist1[0].mode === "practice");
+
+  /* timed ECAT test from the practice summary screen: 20 right, 30 wrong -> 20 − 30×0.25 = 12.5 */
+  [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")).click();
+  await sleep(80);
+  for (let qi = 0; qi < 50; qi++) {
+    const q = ecat.questions[qi];
+    const want = qi < 20 ? q.answer : (q.answer + 1) % 4;
+    doc3.querySelectorAll(".opt")[want].click();
+    await sleep(8);
+    if (qi < 49) { [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Next")).click(); await sleep(8); }
+  }
+  [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Finish")).click();
+  await sleep(150);
+  const score3 = doc3.querySelector(".score-big");
+  check("ECAT score is exactly 12.5 / 50 (20 right, 30 wrong × −0.25)",
+    score3 && score3.textContent.trim() === "12.5 / 50");
+  check("ECAT topic table has header + 8 topic rows", doc3.querySelectorAll("table.topics")[0].querySelectorAll("tr").length === 9);
+  const hist2 = JSON.parse(dom3.window.localStorage.getItem("ta-hist-ecat-mathematics") || "[]");
+  check("timed attempt saved to history as a test", hist2.length >= 2 && hist2[0].mode === "test");
+  check("history block renders on results", doc3.getElementById("mock-root").textContent.includes("previous attempts"));
+  dom3.window.close();
+
+  /* ---------- NEW: resume an interrupted attempt (progress pre-seeded) ---------- */
+  const mdcat = JSON.parse(fs.readFileSync(ROOT + "/assets/data/mdcat-biology.json", "utf8"));
+  const progAnswers = new Array(50).fill(null);
+  for (let i = 0; i < 3; i++) progAnswers[i] = mdcat.questions[i].answer;
+  const prog = { answers: progAnswers, current: 3, leftSec: 3000,
+                 order: Array.from({ length: 50 }, (_, i) => i) };
+  const dom4 = await loadPage("/mock/mdcat-biology/", (w) => {
+    w.localStorage.setItem("ta-prog-mdcat-biology", JSON.stringify(prog));
+  });
+  const doc4 = dom4.window.document;
+  const resumeBtn = await waitFor(() =>
+    [...doc4.querySelectorAll("button")].find(b => b.textContent.includes("Resume your unfinished attempt")));
+  check("resume offered for an interrupted attempt", !!resumeBtn);
+  resumeBtn.click(); await sleep(80);
+  check("resume restores question 4 with 3 answered",
+    doc4.querySelector(".q-count") && doc4.querySelector(".q-count").textContent.includes("Question 4 of 50") &&
+    doc4.querySelector(".q-count").textContent.includes("3 answered"));
+  dom4.window.close();
   window.close();
 } finally {
   server.close();

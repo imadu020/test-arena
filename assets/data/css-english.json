@@ -1,0 +1,610 @@
+{
+ "slug": "css-english",
+ "title": "CSS English Mock Test (Precis & Composition MCQs)",
+ "minutes": 45,
+ "negative": 0,
+ "intro": "Fifty MCQs on the objective heart of the CSS English (Precis & Composition) paper — vocabulary, grammar and sentence correction, prepositions, idioms, analogies and two short reading passages. The real paper mixes these MCQs with précis, comprehension and pair-of-words writing; this mock trains the MCQ half, where careless grammar costs easy marks. CSS has no negative marking. Every question is original to Test Arena, with an explanation of the rule behind the answer.",
+ "intro_ur": "یہ موک ٹیسٹ CSS انگریزی (Precis & Composition) کے معروضی حصے کی طرز پر ہے: الفاظ، گرامر، محاورے اور تفہیمِ عبارت۔ CSS میں منفی مارکنگ نہیں ہوتی۔ ہر جواب کے ساتھ اصول کی وضاحت دی گئی ہے۔",
+ "questions": [
+  {
+   "q": "Choose the word closest in meaning to CANDID:",
+   "options": [
+    "Secretive",
+    "Frank",
+    "Rude",
+    "Clever"
+   ],
+   "answer": 1,
+   "topic": "Vocabulary — Synonyms",
+   "explain": "Candid means truthful and straightforward — frank. A candid speaker hides nothing."
+  },
+  {
+   "q": "Choose the word closest in meaning to ABUNDANT:",
+   "options": [
+    "Plentiful",
+    "Scarce",
+    "Costly",
+    "Sufficient"
+   ],
+   "answer": 0,
+   "topic": "Vocabulary — Synonyms",
+   "explain": "Abundant means existing in large quantities — plentiful, more than sufficient."
+  },
+  {
+   "q": "Choose the word closest in meaning to RELUCTANT:",
+   "options": [
+    "Eager",
+    "Ready",
+    "Confident",
+    "Unwilling"
+   ],
+   "answer": 3,
+   "topic": "Vocabulary — Synonyms",
+   "explain": "Reluctant means not wanting to do something — unwilling, hesitant."
+  },
+  {
+   "q": "Choose the word closest in meaning to VIVID:",
+   "options": [
+    "Dull",
+    "Faint",
+    "Lively",
+    "Vague"
+   ],
+   "answer": 2,
+   "topic": "Vocabulary — Synonyms",
+   "explain": "Vivid describes something producing powerful, clear, lively images or impressions."
+  },
+  {
+   "q": "Choose the word closest in meaning to OBSCURE:",
+   "options": [
+    "Famous",
+    "Unclear",
+    "Obvious",
+    "Ancient"
+   ],
+   "answer": 1,
+   "topic": "Vocabulary — Synonyms",
+   "explain": "Obscure means not well known or hard to understand — unclear, hidden from view."
+  },
+  {
+   "q": "Choose the word closest in meaning to PRUDENT:",
+   "options": [
+    "Careful and wise",
+    "Hasty",
+    "Foolish",
+    "Generous"
+   ],
+   "answer": 0,
+   "topic": "Vocabulary — Synonyms",
+   "explain": "A prudent person acts with care and thought for the future — careful and wise."
+  },
+  {
+   "q": "Choose the word closest in meaning to TEDIOUS:",
+   "options": [
+    "Exciting",
+    "Brief",
+    "Difficult",
+    "Boring"
+   ],
+   "answer": 3,
+   "topic": "Vocabulary — Synonyms",
+   "explain": "Tedious means too long, slow or dull — boring."
+  },
+  {
+   "q": "Choose the word opposite in meaning to ANCIENT:",
+   "options": [
+    "Old",
+    "Antique",
+    "Modern",
+    "Historical"
+   ],
+   "answer": 2,
+   "topic": "Vocabulary — Antonyms",
+   "explain": "Ancient means very old; its opposite is modern."
+  },
+  {
+   "q": "Choose the word opposite in meaning to TRANSPARENT:",
+   "options": [
+    "Clear",
+    "Opaque",
+    "Fragile",
+    "Thin"
+   ],
+   "answer": 1,
+   "topic": "Vocabulary — Antonyms",
+   "explain": "Transparent lets light and meaning through clearly; opaque blocks both — the direct opposite."
+  },
+  {
+   "q": "Choose the word opposite in meaning to EXPAND:",
+   "options": [
+    "Contract",
+    "Extend",
+    "Enlarge",
+    "Stretch"
+   ],
+   "answer": 0,
+   "topic": "Vocabulary — Antonyms",
+   "explain": "To expand is to grow larger; to contract is to grow smaller."
+  },
+  {
+   "q": "Choose the word opposite in meaning to GENEROUS:",
+   "options": [
+    "Kind",
+    "Wealthy",
+    "Noble",
+    "Stingy"
+   ],
+   "answer": 3,
+   "topic": "Vocabulary — Antonyms",
+   "explain": "A generous person gives freely; a stingy person avoids giving — the opposite."
+  },
+  {
+   "q": "Choose the word opposite in meaning to VICTORY:",
+   "options": [
+    "Success",
+    "Glory",
+    "Defeat",
+    "Honour"
+   ],
+   "answer": 2,
+   "topic": "Vocabulary — Antonyms",
+   "explain": "Victory and defeat are the two opposite outcomes of a contest."
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "Neither of the students were present.",
+    "Neither of the students was present.",
+    "Neither of the students are present.",
+    "Neither of the students have been present."
+   ],
+   "answer": 1,
+   "topic": "Grammar & Correction",
+   "explain": "'Neither' is singular, so it takes a singular verb: 'was'. This is a favourite CSS/FPSC correction point."
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "He is senior to me.",
+    "He is senior than me.",
+    "He is senior from me.",
+    "He is more senior than me."
+   ],
+   "answer": 0,
+   "topic": "Grammar & Correction",
+   "explain": "Latin comparatives (senior, junior, superior, inferior, prefer) take 'to', not 'than': 'senior to me'."
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "I have seen him yesterday.",
+    "I had seen him yesterday morning at that time tomorrow.",
+    "I am seeing him yesterday.",
+    "I saw him yesterday."
+   ],
+   "answer": 3,
+   "topic": "Grammar & Correction",
+   "explain": "A definite past time ('yesterday') requires the simple past tense: 'I saw him yesterday.' The present perfect cannot be used with a finished time marker."
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "The committee have decided unanimously.",
+    "The committee are decided unanimously.",
+    "The committee has decided unanimously.",
+    "The committee were deciding unanimously yesterday morning time."
+   ],
+   "answer": 2,
+   "topic": "Grammar & Correction",
+   "explain": "Acting as one body, a collective noun takes a singular verb in formal examination English: 'The committee has decided.'"
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "One of my friends are a doctor.",
+    "One of my friends is a doctor.",
+    "One of my friend is a doctor.",
+    "One of my friends have been a doctor."
+   ],
+   "answer": 1,
+   "topic": "Grammar & Correction",
+   "explain": "'One of + plural noun' takes a singular verb, because the subject is 'one': 'One of my friends is a doctor.'"
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "She doesn't like tea.",
+    "She don't like tea.",
+    "She doesn't likes tea.",
+    "She not like tea."
+   ],
+   "answer": 0,
+   "topic": "Grammar & Correction",
+   "explain": "Third-person singular in the present simple takes 'doesn't' + the base verb: 'She doesn't like tea.'"
+  },
+  {
+   "q": "Choose the correct completion: 'By this time tomorrow, I ___ my examination.'",
+   "options": [
+    "will finish",
+    "finish",
+    "am finishing",
+    "will have finished"
+   ],
+   "answer": 3,
+   "topic": "Grammar & Correction",
+   "explain": "'By this time tomorrow' points to a future deadline before which the action completes — the future perfect: 'will have finished'."
+  },
+  {
+   "q": "Choose the correct completion: 'If I were you, I ___ apologise at once.'",
+   "options": [
+    "will",
+    "shall",
+    "would",
+    "must"
+   ],
+   "answer": 2,
+   "topic": "Grammar & Correction",
+   "explain": "An imaginary condition ('If I were you') pairs with 'would' in the main clause: 'I would apologise.'"
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "The news are good.",
+    "The news is good.",
+    "The news were good.",
+    "The news have been good."
+   ],
+   "answer": 1,
+   "topic": "Grammar & Correction",
+   "explain": "'News' is an uncountable noun and always takes a singular verb: 'The news is good.'"
+  },
+  {
+   "q": "Choose the correct preposition: 'He was accused ___ theft.'",
+   "options": [
+    "of",
+    "for",
+    "with",
+    "from"
+   ],
+   "answer": 0,
+   "topic": "Prepositions & Phrasal Verbs",
+   "explain": "One is accused OF an offence. 'Accused of theft' is the fixed collocation."
+  },
+  {
+   "q": "Choose the correct preposition: 'She is very fond ___ classical music.'",
+   "options": [
+    "for",
+    "with",
+    "in",
+    "of"
+   ],
+   "answer": 3,
+   "topic": "Prepositions & Phrasal Verbs",
+   "explain": "'Fond of' is the fixed pair — fondness is always expressed with 'of'."
+  },
+  {
+   "q": "'The match was called ___ because of rain.' — choose the word that means CANCELLED:",
+   "options": [
+    "out",
+    "up",
+    "off",
+    "on"
+   ],
+   "answer": 2,
+   "topic": "Prepositions & Phrasal Verbs",
+   "explain": "'Call off' means to cancel. (Call out = summon; call up = telephone/recall; call on = visit.)"
+  },
+  {
+   "q": "Choose the correct preposition: 'His grandfather died ___ cholera.'",
+   "options": [
+    "from",
+    "of",
+    "by",
+    "with"
+   ],
+   "answer": 1,
+   "topic": "Prepositions & Phrasal Verbs",
+   "explain": "One dies OF a disease (and 'of' is the examination answer for illness as the cause)."
+  },
+  {
+   "q": "Choose the correct preposition: 'I am looking forward ___ meeting you.'",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "answer": 0,
+   "topic": "Prepositions & Phrasal Verbs",
+   "explain": "In 'look forward to', the 'to' is a preposition and is followed by the -ing form: 'looking forward to meeting you.'"
+  },
+  {
+   "q": "'The plane took ___ exactly on time.' — choose the correct word:",
+   "options": [
+    "up",
+    "out",
+    "over",
+    "off"
+   ],
+   "answer": 3,
+   "topic": "Prepositions & Phrasal Verbs",
+   "explain": "'Take off' is what aircraft do when they leave the ground. (Take up = begin a hobby; take over = assume control.)"
+  },
+  {
+   "q": "Choose the correct preposition: 'You must comply ___ the rules of the service.'",
+   "options": [
+    "to",
+    "by",
+    "with",
+    "from"
+   ],
+   "answer": 2,
+   "topic": "Prepositions & Phrasal Verbs",
+   "explain": "'Comply with' is the fixed collocation — comply with rules, orders and conditions."
+  },
+  {
+   "q": "'To bite the dust' means:",
+   "options": [
+    "To eat quickly",
+    "To fail or suffer defeat",
+    "To work in a field",
+    "To hide something"
+   ],
+   "answer": 1,
+   "topic": "Idioms",
+   "explain": "To bite the dust = to fall, fail or be defeated — as a fallen rider lands face down."
+  },
+  {
+   "q": "'A blessing in disguise' means:",
+   "options": [
+    "A hidden benefit in something that seemed bad",
+    "A religious ceremony",
+    "A gift from a stranger",
+    "An obvious advantage"
+   ],
+   "answer": 0,
+   "topic": "Idioms",
+   "explain": "Something that first looks like misfortune but turns out well is a blessing in disguise."
+  },
+  {
+   "q": "'To burn the midnight oil' means:",
+   "options": [
+    "To waste fuel",
+    "To light a lamp",
+    "To stay awake for fun",
+    "To work or study late into the night"
+   ],
+   "answer": 3,
+   "topic": "Idioms",
+   "explain": "The idiom comes from studying by oil lamp after midnight — working late into the night."
+  },
+  {
+   "q": "'By leaps and bounds' means:",
+   "options": [
+    "Slowly and carefully",
+    "With great difficulty",
+    "Rapidly",
+    "In a jumping manner"
+   ],
+   "answer": 2,
+   "topic": "Idioms",
+   "explain": "To progress by leaps and bounds is to advance very rapidly."
+  },
+  {
+   "q": "'To keep an eye on something' means:",
+   "options": [
+    "To ignore it",
+    "To watch it carefully",
+    "To memorise it",
+    "To close one eye"
+   ],
+   "answer": 1,
+   "topic": "Idioms",
+   "explain": "To keep an eye on = to watch or take care of something attentively."
+  },
+  {
+   "q": "Book is to Pages as Wall is to:",
+   "options": [
+    "Bricks",
+    "Roof",
+    "House",
+    "Cement"
+   ],
+   "answer": 0,
+   "topic": "Analogies",
+   "explain": "A book is made up of pages; a wall is made up of bricks — the part–whole relation."
+  },
+  {
+   "q": "Doctor is to Hospital as Teacher is to:",
+   "options": [
+    "Student",
+    "Book",
+    "Lesson",
+    "School"
+   ],
+   "answer": 3,
+   "topic": "Analogies",
+   "explain": "A doctor works in a hospital; a teacher works in a school — the worker–workplace relation."
+  },
+  {
+   "q": "Water is to Thirst as Food is to:",
+   "options": [
+    "Cook",
+    "Table",
+    "Hunger",
+    "Taste"
+   ],
+   "answer": 2,
+   "topic": "Analogies",
+   "explain": "Water relieves thirst; food relieves hunger — the thing–need it satisfies relation."
+  },
+  {
+   "q": "Pen is to Write as Knife is to:",
+   "options": [
+    "Sharp",
+    "Cut",
+    "Kitchen",
+    "Steel"
+   ],
+   "answer": 1,
+   "topic": "Analogies",
+   "explain": "A pen is used to write; a knife is used to cut — the tool–function relation."
+  },
+  {
+   "q": "Day is to Night as White is to:",
+   "options": [
+    "Black",
+    "Colour",
+    "Light",
+    "Grey"
+   ],
+   "answer": 0,
+   "topic": "Analogies",
+   "explain": "Day/Night and White/Black are both pairs of opposites."
+  },
+  {
+   "q": "'No sooner had the bell rung ___ the students rushed out.'",
+   "options": [
+    "when",
+    "then",
+    "so",
+    "than"
+   ],
+   "answer": 3,
+   "topic": "Sentence Completion",
+   "explain": "'No sooner' pairs with 'than': 'No sooner had … than …'. (Hardly/Scarcely pair with 'when'.)"
+  },
+  {
+   "q": "'Hard work is the key ___ success.'",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "towards"
+   ],
+   "answer": 2,
+   "topic": "Sentence Completion",
+   "explain": "The fixed phrase is 'the key to success' — key takes 'to'."
+  },
+  {
+   "q": "'She speaks English as if she ___ an Englishwoman.'",
+   "options": [
+    "is",
+    "were",
+    "was",
+    "has been"
+   ],
+   "answer": 1,
+   "topic": "Sentence Completion",
+   "explain": "After 'as if' for an unreal present supposition, the subjunctive 'were' is used for all persons: 'as if she were …'."
+  },
+  {
+   "q": "'He is so weak that he cannot ___ even a short distance.'",
+   "options": [
+    "walk",
+    "walked",
+    "walks",
+    "walking"
+   ],
+   "answer": 0,
+   "topic": "Sentence Completion",
+   "explain": "After 'cannot' the base form of the verb is required: 'cannot walk'."
+  },
+  {
+   "q": "'The teacher advised the students ___ revise daily.'",
+   "options": [
+    "for",
+    "that",
+    "with",
+    "to"
+   ],
+   "answer": 3,
+   "topic": "Sentence Completion",
+   "explain": "'Advise someone TO do something': 'advised the students to revise daily.'"
+  },
+  {
+   "q": "Passage: For many students the mobile phone has quietly replaced the book. A phone is always at hand, it glows in the dark, and it offers a new distraction every few seconds. Yet teachers point out that deep reading — following an argument for thirty pages, remembering how it began — is a skill built only by practice, and it is exactly the skill that examinations, and later professional life, demand. The phone is not the enemy; but a mind trained only for thirty-second bursts will struggle with a three-hour paper.\n\nThe main idea of the passage is that:",
+   "options": [
+    "Mobile phones should be banned in schools",
+    "Books are cheaper than phones",
+    "Deep reading is a trained skill that short phone bursts do not build",
+    "Examinations are becoming easier"
+   ],
+   "answer": 2,
+   "topic": "Reading Comprehension",
+   "explain": "The passage contrasts thirty-second phone bursts with the sustained reading that exams and professional life demand — deep reading as a skill built by practice."
+  },
+  {
+   "q": "Passage: For many students the mobile phone has quietly replaced the book. A phone is always at hand, it glows in the dark, and it offers a new distraction every few seconds. Yet teachers point out that deep reading — following an argument for thirty pages, remembering how it began — is a skill built only by practice, and it is exactly the skill that examinations, and later professional life, demand. The phone is not the enemy; but a mind trained only for thirty-second bursts will struggle with a three-hour paper.\n\nAccording to the passage, teachers believe deep reading is built by:",
+   "options": [
+    "Buying more books",
+    "Practice",
+    "Using a phone in the dark",
+    "Shorter examinations"
+   ],
+   "answer": 1,
+   "topic": "Reading Comprehension",
+   "explain": "The passage states it directly: deep reading 'is a skill built only by practice'."
+  },
+  {
+   "q": "Passage: For many students the mobile phone has quietly replaced the book. A phone is always at hand, it glows in the dark, and it offers a new distraction every few seconds. Yet teachers point out that deep reading — following an argument for thirty pages, remembering how it began — is a skill built only by practice, and it is exactly the skill that examinations, and later professional life, demand. The phone is not the enemy; but a mind trained only for thirty-second bursts will struggle with a three-hour paper.\n\nThe passage says a mind trained only for 'thirty-second bursts' will struggle most with:",
+   "options": [
+    "A three-hour paper",
+    "Remembering phone numbers",
+    "Buying books",
+    "Using applications"
+   ],
+   "answer": 0,
+   "topic": "Reading Comprehension",
+   "explain": "The closing sentence: such a mind 'will struggle with a three-hour paper' — the examination link the passage builds throughout."
+  },
+  {
+   "q": "Passage: For many students the mobile phone has quietly replaced the book. A phone is always at hand, it glows in the dark, and it offers a new distraction every few seconds. Yet teachers point out that deep reading — following an argument for thirty pages, remembering how it began — is a skill built only by practice, and it is exactly the skill that examinations, and later professional life, demand. The phone is not the enemy; but a mind trained only for thirty-second bursts will struggle with a three-hour paper.\n\nThe author's attitude toward the mobile phone is best described as:",
+   "options": [
+    "Completely hostile",
+    "Enthusiastic",
+    "Indifferent",
+    "Balanced — not the enemy, but a poor trainer for deep reading"
+   ],
+   "answer": 3,
+   "topic": "Reading Comprehension",
+   "explain": "'The phone is not the enemy; but…' — the author is balanced: the problem is what the phone trains, not the device itself."
+  },
+  {
+   "q": "Passage: Pakistan is among the most water-stressed countries in the world. When the country was created, each citizen had more than 5,000 cubic metres of water available per year; today the figure is close to 1,000, the level scientists call absolute scarcity. Population growth explains part of the fall, but waste explains much of the rest: flood irrigation loses half the water before it reaches the crop, and leaking city pipes lose much of the remainder. Experts agree that conservation, not only new dams, is the cheapest new source of water Pakistan has.\n\nAccording to the passage, Pakistan's per-person water availability today is close to:",
+   "options": [
+    "5,000 cubic metres",
+    "2,500 cubic metres",
+    "1,000 cubic metres",
+    "500 cubic metres"
+   ],
+   "answer": 2,
+   "topic": "Reading Comprehension",
+   "explain": "The passage: from over 5,000 cubic metres at independence 'today the figure is close to 1,000' — the absolute-scarcity line."
+  },
+  {
+   "q": "Passage: Pakistan is among the most water-stressed countries in the world. When the country was created, each citizen had more than 5,000 cubic metres of water available per year; today the figure is close to 1,000, the level scientists call absolute scarcity. Population growth explains part of the fall, but waste explains much of the rest: flood irrigation loses half the water before it reaches the crop, and leaking city pipes lose much of the remainder. Experts agree that conservation, not only new dams, is the cheapest new source of water Pakistan has.\n\nThe passage says the LARGER part of the water problem, beyond population growth, is:",
+   "options": [
+    "Climate change",
+    "Waste — flood irrigation and leaking pipes",
+    "Industrial use",
+    "Melting glaciers"
+   ],
+   "answer": 1,
+   "topic": "Reading Comprehension",
+   "explain": "'Population growth explains part of the fall, but waste explains much of the rest' — flood irrigation losses and leaking pipes."
+  },
+  {
+   "q": "Passage: Pakistan is among the most water-stressed countries in the world. When the country was created, each citizen had more than 5,000 cubic metres of water available per year; today the figure is close to 1,000, the level scientists call absolute scarcity. Population growth explains part of the fall, but waste explains much of the rest: flood irrigation loses half the water before it reaches the crop, and leaking city pipes lose much of the remainder. Experts agree that conservation, not only new dams, is the cheapest new source of water Pakistan has.\n\nExperts in the passage describe conservation as:",
+   "options": [
+    "The cheapest new source of water",
+    "Useless without dams",
+    "Only a city issue",
+    "A foreign idea"
+   ],
+   "answer": 0,
+   "topic": "Reading Comprehension",
+   "explain": "The final sentence: 'conservation, not only new dams, is the cheapest new source of water Pakistan has.'"
+  }
+ ]
+}

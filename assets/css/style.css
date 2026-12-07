@@ -89,6 +89,25 @@ table.topics th{background:var(--soft)}
 .tag-right{color:var(--good);font-weight:800}
 .tag-wrong{color:var(--bad);font-weight:800}
 
+/* ---- engine v2: practice, history, urdu, resume ---- */
+.q-text{white-space:pre-line}
+.lang-btn{padding:7px 14px;font-size:.92rem;margin-bottom:10px}
+.shuffle-wrap{display:inline-flex;align-items:center;gap:6px;margin:0 14px;font-weight:600;font-size:.95rem;cursor:pointer;vertical-align:middle}
+.practice-box{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:22px;background:#fff}
+.practice-box h3{margin-top:0}
+.topic-select{font-size:1rem;padding:10px 12px;border:2px solid var(--line);border-radius:10px;margin-right:10px;max-width:100%;background:#fff;color:var(--ink)}
+.opt.right{border-color:var(--good);background:#eafaf0}
+.opt.right .opt-key{background:var(--good);color:#fff;border-color:var(--good)}
+.opt.wrongpick{border-color:var(--bad);background:#fdeceb}
+.opt.wrongpick .opt-key{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt:disabled{cursor:default;opacity:.92}
+.practice-exp{background:var(--soft);border-radius:8px;padding:10px 12px;font-size:.95rem;margin-top:14px}
+.history{margin-top:26px}
+.hist-table{font-size:.92rem}
+[dir="rtl"] .mock-intro,[dir="rtl"] .score-hero{text-align:right}
+[dir="rtl"] .score-hero{text-align:center}
+[dir="rtl"] table.topics th,[dir="rtl"] table.topics td{text-align:right}
+
 /* sisters */
 .sisters{margin-top:44px;max-width:1060px;margin-left:auto;margin-right:auto;padding:0 20px}
 .sister-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 8px}

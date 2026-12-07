@@ -209,6 +209,30 @@ MOCKS = [
      "cat": "matric", "catname": "Matric",
      "blurb": "50 objective MCQs on the Class 10 BISE syllabus — quadratics, variations, sets, statistics, circles and trigonometry — with full working for every answer.",
      "meta": "50 questions · 40 minutes · no negative marking"},
+    {"slug": "ecat-mathematics", "name": "ECAT Mathematics Mock",
+     "cat": "ecat", "catname": "ECAT",
+     "blurb": "50 FSc-level mathematics MCQs — algebra, trigonometry, calculus, geometry, matrices and probability — with the ECAT's +4/−1 marking ratio switched on.",
+     "meta": "50 questions · 50 minutes · −0.25 per wrong answer (the +4/−1 ratio)"},
+    {"slug": "inter-physics", "name": "Inter Physics Mock (Class 12)",
+     "cat": "inter", "catname": "Inter",
+     "blurb": "50 objective MCQs on the Class 12 FSc physics syllabus — electrostatics, current, magnetism, induction, electronics, modern and nuclear physics — with an explanation for every answer.",
+     "meta": "50 questions · 45 minutes · no negative marking"},
+    {"slug": "css-english", "name": "CSS English Mock (Precis & Composition)",
+     "cat": "css-pms", "catname": "CSS & PMS",
+     "blurb": "50 MCQs on the objective heart of the CSS English paper — vocabulary, grammar correction, prepositions, idioms, analogies and two reading passages — every answer explained by its rule.",
+     "meta": "50 questions · 45 minutes · no negative marking"},
+    {"slug": "fpsc-general-knowledge", "name": "FPSC General Knowledge Mock",
+     "cat": "fpsc", "catname": "FPSC",
+     "blurb": "50 MCQs in the FPSC screening spread — English, Pakistan Affairs, world GK, Everyday Science, maths, computer and Islamiat — with an explanation for every answer.",
+     "meta": "50 questions · 45 minutes · no negative marking"},
+    {"slug": "nts-gat-general", "name": "NTS GAT General Mock",
+     "cat": "nts", "catname": "NTS",
+     "blurb": "50 MCQs across the GAT's three sections — verbal, quantitative and analytical reasoning, including full arrangement puzzles — with the reasoning shown for every answer.",
+     "meta": "50 questions · 45 minutes · no negative marking"},
+    {"slug": "army-initial-test", "name": "Armed Forces Initial Test Mock",
+     "cat": "armed-forces", "catname": "Armed Forces",
+     "blurb": "50 speed questions in the initial test's three blocks — verbal intelligence, non-verbal intelligence and academics — at the tight 35-minute pace the selection centres demand.",
+     "meta": "50 questions · 35 minutes · no negative marking"},
 ]
 
 
@@ -238,6 +262,8 @@ def mock_page(m):
     <div class="step"><strong>2 · Auto-marked</strong>Your score appears the second you finish — no waiting, no answer-key PDF to download.</div>
     <div class="step"><strong>3 · Weak-topic report</strong>Results are broken down topic by topic, so you revise what is actually losing you marks.</div>
     <div class="step"><strong>4 · Every answer explained</strong>The review at the end explains each question — a wrong attempt still teaches the point.</div>
+    <div class="step"><strong>5 · Practise by topic</strong>Untimed practice mode drills one topic at a time with instant feedback — the way to fix a weak topic the report names.</div>
+    <div class="step"><strong>6 · Resume &amp; history</strong>Leave mid-test and resume on the same device; every attempt is kept in your own browser so you can watch the score climb.</div>
   </div>
   <p class="small">Questions are original practice material written for Test Arena against the published syllabus — not copies of any official paper. Pattern facts: <a href="/{m['cat']}/">the {m['catname']} page</a>.</p>
 </section>
@@ -264,14 +290,14 @@ CATEGORIES = [
     {"slug": "inter", "name": "Inter (Class 11–12)",
      "title": "Inter Test Prep — FSc, FA, ICS Patterns & What Comes Next",
      "desc": "Intermediate (FSc pre-medical, pre-engineering, ICS, FA) board pattern explained, and how Inter results feed MDCAT, ECAT and university entry tests.",
-     "lede": "Inter is the bridge: your FSc marks decide your aggregate for MDCAT and ECAT, and your board paper pattern is the same objective-plus-subjective build as Matric. Mock tests for Inter subjects are in preparation — the entry-test mocks below are live today, because that is where Inter students are heading.",
+     "lede": "Inter is the bridge: your FSc marks decide your aggregate for MDCAT and ECAT, and your board paper pattern is the same objective-plus-subjective build as Matric. The Class 12 physics mock below is live today, alongside the entry-test mocks Inter students are heading for.",
      "facts": [("Who conducts it", "BISE boards, same as Matric"),
                ("Streams", "FSc (Pre-Medical), FSc (Pre-Engineering), ICS (Computer Science), ICom and FA (Humanities)"),
                ("Why it matters beyond the board", "FSc marks carry heavy weight in MDCAT and ECAT aggregates — the board exam and the entry test must be prepared together"),
                ("Paper pattern", "Objective section first, then subjective — identical structure to Matric papers")],
      "syllabus": ["FSc Pre-Medical: Biology, Chemistry, Physics — the same three sciences the MDCAT examines at greater depth",
                   "FSc Pre-Engineering & ICS: Mathematics/Computer Science, Physics, Chemistry — the ECAT base"],
-     "mock": None},
+     "mock": "inter-physics"},
     {"slug": "mdcat", "name": "MDCAT",
      "title": "MDCAT Pattern & Syllabus — 200 MCQs, PMDC Rules, Free Biology Mock",
      "desc": "The MDCAT as PMDC publishes it: 200 MCQs, 3.5 hours, no negative marking, subject weights (Biology 68, Chemistry 54, Physics 54, English 18, Logic 6) — plus a free 50-question biology mock.",
@@ -287,14 +313,14 @@ CATEGORIES = [
     {"slug": "ecat", "name": "ECAT",
      "title": "ECAT Pattern — UET Entry Test, 100 MCQs, +4/−1 Marking",
      "desc": "The UET combined engineering entry test (ECAT): 100 MCQs, 400 marks, +4 for a correct answer and −1 for a wrong one, across Mathematics, Physics, Chemistry and English.",
-     "lede": "ECAT is the gate to UET and Punjab's public engineering universities — and the only major entry test here with punishing negative marking. Blank answers are a strategy in ECAT; guessing is a cost. Its mocks are in preparation; the pattern facts below are the ones that shape your strategy today.",
+     "lede": "ECAT is the gate to UET and Punjab's public engineering universities — and the only major entry test here with punishing negative marking. Blank answers are a strategy in ECAT; guessing is a cost. The mathematics mock below runs on the same +4/−1 ratio, so the strategy lesson carries over exactly.",
      "facts": [("Conducted by", "University of Engineering & Technology (UET) Lahore — the combined entry test for public-sector engineering institutions in Punjab"),
                ("Total MCQs", "100, carrying 400 marks"),
                ("Marking", "+4 for each correct answer, −1 for each wrong answer — negative marking applies"),
                ("Subject weight", "Mathematics 30 · Physics 30 · Chemistry 30 · English 10"),
                ("Time", "100 minutes")],
      "syllabus": ["Mathematics, Physics and Chemistry from the FSc (Pre-Engineering) syllabus, plus English comprehension"],
-     "mock": None},
+     "mock": "ecat-mathematics"},
     {"slug": "university-entry-tests", "name": "University Entry Tests",
      "title": "University Entry Tests in Pakistan — NET, HAT, USAT & University Tests",
      "desc": "How university admission tests work in Pakistan: NUST NET, HEC's HAT and USAT, and the own-tests of universities like GIKI, PIEAS and COMSATS — patterns compared.",
@@ -308,7 +334,7 @@ CATEGORIES = [
     {"slug": "css-pms", "name": "CSS & PMS",
      "title": "CSS & PMS Pattern — 12 Papers, FPSC Rules, Provincial PMS",
      "desc": "Pakistan's civil service examinations: CSS by FPSC (12 papers, 1,200 marks, six compulsory + six optional) and PMS by the provincial commissions — pattern, eligibility and structure.",
-     "lede": "CSS is the longest test in this arena: twelve papers over several days, then psychological assessment and an interview. PMS follows the same architecture at provincial level. There is no honest shortcut — but there is an honest map of the pattern, which is what this page gives you while CSS mocks are in preparation.",
+     "lede": "CSS is the longest test in this arena: twelve papers over several days, then psychological assessment and an interview. PMS follows the same architecture at provincial level. There is no honest shortcut — but there is an honest map of the pattern, and the English (Precis & Composition) MCQ mock below trains the objective half of its most feared paper.",
      "facts": [("Conducted by", "CSS: Federal Public Service Commission (FPSC). PMS: provincial commissions (PPSC in Punjab, SPSC in Sindh, KPPSC, BPSC)"),
                ("Written papers", "12 papers × 100 marks = 1,200 — six compulsory (600) and six optional (600) chosen from FPSC's groups"),
                ("Compulsory papers", "English Essay, English (Precis & Composition), General Knowledge (three papers: Everyday Science, Current Affairs, Pakistan Affairs) and Islamic Studies / Comparative Religion"),
@@ -316,7 +342,7 @@ CATEGORIES = [
                ("After the written stage", "Medical, psychological assessment and viva voce (interview) of 300 marks")],
      "syllabus": ["Compulsory: Essay, Precis & Composition, Everyday Science, Current Affairs, Pakistan Affairs, Islamic Studies",
                   "Optional subjects are chosen from FPSC's published groups — one subject from most groups, within the 600-mark ceiling"],
-     "mock": None},
+     "mock": "css-english"},
     {"slug": "ppsc", "name": "PPSC",
      "title": "PPSC Test Pattern — One-Paper MCQ Tests, 100 Questions, 90 Minutes",
      "desc": "How PPSC tests work: the one-paper MCQ format (100 questions, 90 minutes, 0.25 negative marking), the subject/GK split, and a free full-length general knowledge mock.",
@@ -330,13 +356,13 @@ CATEGORIES = [
     {"slug": "fpsc", "name": "FPSC",
      "title": "FPSC Tests — Screening MCQs, Descriptive Stage & CSS",
      "desc": "Federal Public Service Commission recruitment: MCQ screening tests of 100 questions for BS-16 and above posts, the descriptive second stage, and FPSC's role running CSS.",
-     "lede": "FPSC is the federal twin of the provincial commissions — and the body that also runs CSS. For most advertised posts the first filter is a 100-question MCQ screening test; those who clear it face a descriptive written stage. Screening mocks are in preparation.",
+     "lede": "FPSC is the federal twin of the provincial commissions — and the body that also runs CSS. For most advertised posts the first filter is a 100-question MCQ screening test; those who clear it face a descriptive written stage. The general knowledge screening mock below runs in that format.",
      "facts": [("Conducted by", "Federal Public Service Commission, for federal ministries and departments"),
                ("Screening stage", "MCQ test of 100 questions for most BS-16+ posts, built from the syllabus printed in the advertisement"),
                ("Second stage", "Descriptive written papers for shortlisted candidates, followed by interview"),
                ("Also runs", "The CSS examination (see the CSS & PMS page) and tests for posts such as FIA, Customs and other federal services as advertised")],
      "syllabus": ["Screening papers typically combine the post's subject with English, general knowledge, current affairs and basic mathematics/IT — the exact split is in each advertisement"],
-     "mock": None},
+     "mock": "fpsc-general-knowledge"},
     {"slug": "nts", "name": "NTS Tests (NAT & GAT)",
      "title": "NTS NAT & GAT Pattern — Test Types, Sections & Scores",
      "desc": "National Testing Service tests explained: NAT for undergraduate admissions (90 MCQs by category) and GAT General for MS/MPhil (100 MCQs) — sections, timing and validity.",
@@ -347,11 +373,11 @@ CATEGORIES = [
                ("Recruitment tests", "NTS also builds employer-specific papers; each job advertisement carries its own content weightage")],
      "syllabus": ["GAT General sections: verbal reasoning, quantitative reasoning, analytical reasoning",
                   "NAT categories follow your class-12 subject group (pre-medical, pre-engineering, computer science, commerce, arts)"],
-     "mock": None},
+     "mock": "nts-gat-general"},
     {"slug": "armed-forces", "name": "Armed Forces Initial Tests",
      "title": "Army, Navy & PAF Initial Tests — Intelligence + Academic Pattern",
      "desc": "How Pakistan's armed forces initial tests work: verbal and non-verbal intelligence tests plus academic papers at selection centres, then medical, interview and ISSB for commissioned courses.",
-     "lede": "Every commissioned route — PMA Long Course, PAF GDP, PN Cadet — starts with the same filter: a computer-based initial test of intelligence and academics at a selection centre. It is a speed test above all: the intelligence sections reward fast pattern-spotting, which is exactly what timed mocks train. Forces mocks are in preparation.",
+     "lede": "Every commissioned route — PMA Long Course, PAF GDP, PN Cadet — starts with the same filter: a computer-based initial test of intelligence and academics at a selection centre. It is a speed test above all: the intelligence sections reward fast pattern-spotting, which is exactly what the timed mock below trains.",
      "facts": [("Stages", "Online registration → initial test at an Army/Pak Navy/PAF selection centre → initial medical → interview → ISSB (for commissioned courses) → final medical and merit list"),
                ("Initial test content", "Verbal intelligence, non-verbal intelligence (shapes and patterns) and an academic section from Matric/Inter English, mathematics, physics and general knowledge"),
                ("Registration", "Army: joinpakarmy.gov.pk · Navy: joinpaknavy.gov.pk · PAF: joinpaf.gov.pk — courses are announced in cycles each year"),
@@ -359,7 +385,7 @@ CATEGORIES = [
      "syllabus": ["Verbal intelligence: series, analogies, odd-one-out, coding",
                   "Non-verbal intelligence: figure patterns, rotations, embedded shapes",
                   "Academics: Matric/Inter level English, maths, physics and Pakistan/general knowledge"],
-     "mock": None},
+     "mock": "army-initial-test"},
     {"slug": "bank-jobs", "name": "Bank Jobs Tests",
      "title": "Bank Job Tests in Pakistan — SBP, NBP & IBP Test Pattern",
      "desc": "How bank recruitment tests work in Pakistan: written tests run by IBP and testing agencies for SBP, NBP and commercial banks — English, quantitative, GK and IQ sections.",
@@ -427,9 +453,9 @@ FAQ = [
     ("Where do the questions come from?",
      "They are written for Test Arena against the published syllabi and the style of past papers (2019–2026 patterns). They are original practice questions — not copies of official papers — and every one carries an explanation so you learn the point either way."),
     ("Which mock tests are live right now?",
-     "Three: a PPSC general knowledge mock, an MDCAT biology mock and a Matric (Class 10) mathematics mock — 50 questions each. Every other category page says honestly that its mocks are in preparation; we never list a test that does not run."),
+     "Nine: PPSC general knowledge, FPSC general knowledge, MDCAT biology, ECAT mathematics, CSS English, NTS GAT General, an armed forces initial test, Inter (Class 12) physics and Matric (Class 10) mathematics — 50 questions each, 450 in total. Every other category page says honestly that its mocks are in preparation; we never list a test that does not run."),
     ("Does Test Arena store my answers or results?",
-     "No. The test runs entirely on your device. Your last score is kept only in your own browser's local storage so you can see it again — nothing is uploaded anywhere."),
+     "Only on your own device. The test runs entirely in your browser; your attempt history and any unfinished test are kept in your browser's local storage so you can resume and compare scores — nothing is uploaded anywhere."),
     ("Can a mock test register me for the real exam?",
      "No. Test Arena is practice only. Registration for every real test happens on the testing body's own site — each category page names the body that conducts the test."),
 ]
@@ -517,7 +543,7 @@ PAGES["privacy/index.html"] = page(
     "/privacy/", """
 <section class="hero"><h1>Privacy</h1></section>
 <section>
-<p>Every mock test on Test Arena runs entirely in your browser: your answers never leave your device. Your most recent score is stored only in your own browser's local storage, on your device, so you can see it again — it is never sent to us. There is no account to create and we do not ask for names, phone numbers or any personal details. We do not collect, sell or share personal information. This site shows ads served by Adsterra; ad partners may use cookies to show and measure ads.</p>
+<p>Every mock test on Test Arena runs entirely in your browser: your answers never leave your device. Your attempt history, your best scores and any unfinished test you may resume are stored only in your own browser's local storage, on your device — they are never sent to us. There is no account to create and we do not ask for names, phone numbers or any personal details. We do not collect, sell or share personal information. This site shows ads served by Adsterra; ad partners may use cookies to show and measure ads.</p>
 </section>""")
 
 PAGES["404.html"] = head("Page not found — Test Arena", "That page is not here.", "/404.html", noindex=True) + """

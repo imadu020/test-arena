@@ -4,12 +4,19 @@ Free timed mock tests for Pakistan's exams — every type of test, every level.
 Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `robots.txt`.
 
 - **Colour:** hard crimson `#DC143C` on a pure white canvas.
-- **Live mocks (v1):** PPSC General Knowledge (50 Qs, −0.25 negative), MDCAT Biology (50 Qs),
-  Matric Class 10 Mathematics (50 Qs). Banks are original questions in `assets/data/*.json`.
+- **Live mocks (9 × 50 Qs = 450):** PPSC GK (−0.25), FPSC GK, MDCAT Biology, ECAT Mathematics
+  (−0.25, the +4/−1 ratio), CSS English, NTS GAT General, Armed Forces Initial Test,
+  Inter Class 12 Physics, Matric Class 10 Mathematics. Banks are original questions in
+  `assets/data/*.json`, each with an original explanation and a topic tag.
 - **Engine:** `assets/js/engine.js` — timer, auto-marking, per-topic results, weak-topic report,
-  full explained review. Pure `grade()` core is exported for tests.
-- **Verify:** `node tests/engine-e2e.mjs` (jsdom harness; answers a full 50-question PPSC mock
-  through the real UI and asserts the marked score 18.75/50, topic table, weak topics, review).
+  full explained review. Perfection pass (7 Dec 2026) added: per-topic untimed practice mode
+  with instant feedback, results history + best score in the visitor's own browser, resume of
+  an interrupted attempt, optional question shuffle, keyboard answering (1–4 / A–D / arrows),
+  and an English/Urdu interface toggle (Urdu instructions in every bank as `intro_ur`).
+  Pure `grade()` core is exported for tests.
+- **Verify:** `node tests/engine-e2e.mjs` (jsdom harness, 29 checks: full PPSC mock through the
+  real UI asserting 18.75/50; ECAT mock asserting 12.5/50; practice mode with instant feedback;
+  history persistence; resume of a seeded interrupted attempt; Urdu toggle).
 - **Rebuild:** `python3 build.py` after editing pages/banks.
 
 ## Launch chain still owed (owner's signed-in Chrome / consoles)

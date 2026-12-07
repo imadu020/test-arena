@@ -1,0 +1,610 @@
+{
+ "slug": "fpsc-general-knowledge",
+ "title": "FPSC General Knowledge Mock Test",
+ "minutes": 45,
+ "negative": 0,
+ "intro": "Fifty MCQs in the spread FPSC uses for its general-recruitment screening tests — English, Pakistan Affairs, current affairs and world general knowledge, Everyday Science, basic mathematics, computer and Islamiat, with the English share FPSC papers are known for. FPSC screening tests carry no negative marking. Every question is original to Test Arena, with an explanation for study after you finish.",
+ "intro_ur": "یہ موک ٹیسٹ FPSC کی اسکریننگ ٹیسٹ کی طرز پر ہے: انگریزی، مطالعہ پاکستان، عمومی معلومات، سائنس، ریاضی، کمپیوٹر اور اسلامیات۔ FPSC میں منفی مارکنگ نہیں ہوتی۔ ہر جواب کی وضاحت موجود ہے۔",
+ "questions": [
+  {
+   "q": "The Objective Resolution was passed by the Constituent Assembly in:",
+   "options": [
+    "1947",
+    "1949",
+    "1951",
+    "1956"
+   ],
+   "answer": 1,
+   "topic": "Pakistan Affairs",
+   "explain": "Moved by Liaquat Ali Khan, the Objective Resolution was adopted on 12 March 1949. It later became a substantive part of the Constitution as Article 2-A."
+  },
+  {
+   "q": "Pakistan's first constitution was enforced on:",
+   "options": [
+    "23 March 1956",
+    "14 August 1947",
+    "8 June 1962",
+    "25 March 1971"
+   ],
+   "answer": 0,
+   "topic": "Pakistan Affairs",
+   "explain": "The Constitution of 1956 came into force on 23 March 1956 — the day now celebrated as Pakistan Day — and Pakistan became a republic."
+  },
+  {
+   "q": "The Simla Agreement between Pakistan and India was signed in:",
+   "options": [
+    "1966",
+    "1971",
+    "1975",
+    "1972"
+   ],
+   "answer": 3,
+   "topic": "Pakistan Affairs",
+   "explain": "Zulfikar Ali Bhutto and Indira Gandhi signed the Simla Agreement in July 1972, after the 1971 war."
+  },
+  {
+   "q": "The Tashkent Declaration (1966) was signed by Ayub Khan and:",
+   "options": [
+    "Jawaharlal Nehru",
+    "Indira Gandhi",
+    "Lal Bahadur Shastri",
+    "Morarji Desai"
+   ],
+   "answer": 2,
+   "topic": "Pakistan Affairs",
+   "explain": "After the 1965 war, Ayub Khan and Indian Prime Minister Lal Bahadur Shastri signed the Tashkent Declaration in January 1966."
+  },
+  {
+   "q": "The One Unit scheme, merging the provinces of West Pakistan, was established in:",
+   "options": [
+    "1948",
+    "1955",
+    "1962",
+    "1970"
+   ],
+   "answer": 1,
+   "topic": "Pakistan Affairs",
+   "explain": "One Unit was created in 1955 to form a single West Pakistan province; it was dissolved in 1970."
+  },
+  {
+   "q": "Which article of the 1973 Constitution declares Urdu the national language?",
+   "options": [
+    "Article 251",
+    "Article 6",
+    "Article 25",
+    "Article 62"
+   ],
+   "answer": 0,
+   "topic": "Pakistan Affairs",
+   "explain": "Article 251 of the 1973 Constitution declares Urdu the national language of Pakistan."
+  },
+  {
+   "q": "Pakistan became a member of the United Nations on:",
+   "options": [
+    "14 August 1947",
+    "1 January 1948",
+    "23 March 1948",
+    "30 September 1947"
+   ],
+   "answer": 3,
+   "topic": "Pakistan Affairs",
+   "explain": "Pakistan was admitted to the United Nations on 30 September 1947, weeks after independence."
+  },
+  {
+   "q": "The first census of Pakistan was held in:",
+   "options": [
+    "1961",
+    "1947",
+    "1951",
+    "1972"
+   ],
+   "answer": 2,
+   "topic": "Pakistan Affairs",
+   "explain": "The first population census of Pakistan was conducted in 1951; censuses since have been held roughly every ten years (1961, 1972, 1981, 1998, 2017, 2023)."
+  },
+  {
+   "q": "Choose the word closest in meaning to HOSTILE:",
+   "options": [
+    "Friendly",
+    "Unfriendly",
+    "Neutral",
+    "Shy"
+   ],
+   "answer": 1,
+   "topic": "English",
+   "explain": "Hostile means unfriendly and opposed — showing or feeling opposition."
+  },
+  {
+   "q": "Choose the word opposite in meaning to SCARCE:",
+   "options": [
+    "Abundant",
+    "Rare",
+    "Costly",
+    "Precious"
+   ],
+   "answer": 0,
+   "topic": "English",
+   "explain": "Scarce means in short supply; abundant means plentiful — the direct opposite."
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "He is working here since 2019.",
+    "He works here since 2019.",
+    "He have been working here since 2019.",
+    "He has been working here since 2019."
+   ],
+   "answer": 3,
+   "topic": "English",
+   "explain": "Actions continuing from a past point ('since 2019') take the present perfect continuous: 'has been working'."
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "The train left before we had arrived at the station tomorrow.",
+    "We arrived and the train had leave before us.",
+    "The train had left before we arrived at the station.",
+    "The train has leave before we arrived."
+   ],
+   "answer": 2,
+   "topic": "English",
+   "explain": "When two past actions occur in sequence, the earlier one takes the past perfect: the train 'had left' before 'we arrived' (simple past)."
+  },
+  {
+   "q": "Choose the correct preposition: 'He is very good ___ mathematics.'",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "for"
+   ],
+   "answer": 1,
+   "topic": "English",
+   "explain": "Skill is expressed with 'good at': good at mathematics, good at English."
+  },
+  {
+   "q": "'To throw dust in someone's eyes' means:",
+   "options": [
+    "To deceive or mislead them",
+    "To blind them with dust",
+    "To insult them publicly",
+    "To surprise them"
+   ],
+   "answer": 0,
+   "topic": "English",
+   "explain": "The idiom means to mislead or deceive someone so they cannot see the truth of a matter."
+  },
+  {
+   "q": "One word: 'A person who speaks many languages' is a:",
+   "options": [
+    "Linguist only",
+    "Bilingual",
+    "Orator",
+    "Polyglot"
+   ],
+   "answer": 3,
+   "topic": "English",
+   "explain": "A polyglot knows or uses several languages. (Bilingual = two languages; a linguist studies language.)"
+  },
+  {
+   "q": "The headquarters of the United Nations is located in:",
+   "options": [
+    "Geneva",
+    "Vienna",
+    "New York",
+    "The Hague"
+   ],
+   "answer": 2,
+   "topic": "Current Affairs & World GK",
+   "explain": "The UN Secretariat sits in New York. (Geneva hosts many UN agencies; The Hague hosts the International Court of Justice.)"
+  },
+  {
+   "q": "The first Secretary-General of the United Nations was:",
+   "options": [
+    "Dag Hammarskjöld",
+    "Trygve Lie",
+    "U Thant",
+    "Kofi Annan"
+   ],
+   "answer": 1,
+   "topic": "Current Affairs & World GK",
+   "explain": "Trygve Lie of Norway served as the first UN Secretary-General, from 1946 to 1952."
+  },
+  {
+   "q": "The headquarters of OPEC is in:",
+   "options": [
+    "Vienna",
+    "Riyadh",
+    "Baghdad",
+    "Geneva"
+   ],
+   "answer": 0,
+   "topic": "Current Affairs & World GK",
+   "explain": "OPEC's secretariat has been in Vienna, Austria, since 1965 — although Austria is not itself an oil exporter of the bloc."
+  },
+  {
+   "q": "The headquarters of SAARC is in:",
+   "options": [
+    "Dhaka",
+    "Islamabad",
+    "New Delhi",
+    "Kathmandu"
+   ],
+   "answer": 3,
+   "topic": "Current Affairs & World GK",
+   "explain": "The SAARC Secretariat is in Kathmandu, Nepal, established in 1987."
+  },
+  {
+   "q": "Japan is known as the land of the:",
+   "options": [
+    "Midnight sun",
+    "Eternal spring",
+    "Rising sun",
+    "Thousand lakes"
+   ],
+   "answer": 2,
+   "topic": "Current Affairs & World GK",
+   "explain": "Japan — Nihon, 'origin of the sun' — is called the Land of the Rising Sun. (Finland is the land of a thousand lakes; Norway sees the midnight sun.)"
+  },
+  {
+   "q": "The largest hot desert in the world is the:",
+   "options": [
+    "Gobi",
+    "Sahara",
+    "Arabian",
+    "Kalahari"
+   ],
+   "answer": 1,
+   "topic": "Current Affairs & World GK",
+   "explain": "The Sahara covers about 9.2 million km² in North Africa — the largest hot desert on Earth. (Antarctica is a larger cold desert.)"
+  },
+  {
+   "q": "The currency of Japan is the:",
+   "options": [
+    "Yen",
+    "Won",
+    "Yuan",
+    "Ringgit"
+   ],
+   "answer": 0,
+   "topic": "Current Affairs & World GK",
+   "explain": "Japan's currency is the yen (¥). The won is Korean, the yuan Chinese, the ringgit Malaysian."
+  },
+  {
+   "q": "The chemical symbol for gold is:",
+   "options": [
+    "Gd",
+    "Ag",
+    "Go",
+    "Au"
+   ],
+   "answer": 3,
+   "topic": "Everyday Science",
+   "explain": "Au comes from 'aurum', the Latin name for gold. (Ag is silver, from argentum.)"
+  },
+  {
+   "q": "Plants absorb which gas from the air for photosynthesis?",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Hydrogen"
+   ],
+   "answer": 2,
+   "topic": "Everyday Science",
+   "explain": "Plants take in carbon dioxide and release oxygen during photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+   "q": "Night blindness is caused by a deficiency of:",
+   "options": [
+    "Vitamin C",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin B12"
+   ],
+   "answer": 1,
+   "topic": "Everyday Science",
+   "explain": "Vitamin A is needed to form the visual pigment rhodopsin; its deficiency first shows as poor vision in dim light — night blindness."
+  },
+  {
+   "q": "The unit of frequency is:",
+   "options": [
+    "Hertz",
+    "Joule",
+    "Newton",
+    "Pascal"
+   ],
+   "answer": 0,
+   "topic": "Everyday Science",
+   "explain": "Frequency — cycles per second — is measured in hertz (Hz)."
+  },
+  {
+   "q": "The hardest naturally occurring substance is:",
+   "options": [
+    "Iron",
+    "Quartz",
+    "Platinum",
+    "Diamond"
+   ],
+   "answer": 3,
+   "topic": "Everyday Science",
+   "explain": "Diamond, a form of carbon, tops the Mohs hardness scale at 10 and can only be scratched by another diamond."
+  },
+  {
+   "q": "Atmospheric pressure is measured with a:",
+   "options": [
+    "Thermometer",
+    "Hygrometer",
+    "Barometer",
+    "Anemometer"
+   ],
+   "answer": 2,
+   "topic": "Everyday Science",
+   "explain": "A barometer measures air pressure. (Hygrometer: humidity; anemometer: wind speed.)"
+  },
+  {
+   "q": "The approximate speed of sound in air at room temperature is:",
+   "options": [
+    "34 m/s",
+    "343 m/s",
+    "3,430 m/s",
+    "300,000 km/s"
+   ],
+   "answer": 1,
+   "topic": "Everyday Science",
+   "explain": "Sound travels at about 343 m/s in air at 20°C — roughly a million times slower than light."
+  },
+  {
+   "q": "15% of 200 is:",
+   "options": [
+    "30",
+    "15",
+    "20",
+    "45"
+   ],
+   "answer": 0,
+   "topic": "Basic Mathematics",
+   "explain": "15% of 200 = (15/100) × 200 = 30."
+  },
+  {
+   "q": "The average of 4, 8 and 12 is:",
+   "options": [
+    "6",
+    "10",
+    "24",
+    "8"
+   ],
+   "answer": 3,
+   "topic": "Basic Mathematics",
+   "explain": "Average = (4 + 8 + 12)/3 = 24/3 = 8."
+  },
+  {
+   "q": "The next number in the series 2, 5, 10, 17, … is:",
+   "options": [
+    "24",
+    "25",
+    "26",
+    "28"
+   ],
+   "answer": 2,
+   "topic": "Basic Mathematics",
+   "explain": "The gaps grow by odd numbers: +3, +5, +7, so next +9 gives 17 + 9 = 26. (The pattern is n² + 1.)"
+  },
+  {
+   "q": "A train travelling at 60 km/h covers 120 km in:",
+   "options": [
+    "1 hour",
+    "2 hours",
+    "1.5 hours",
+    "3 hours"
+   ],
+   "answer": 1,
+   "topic": "Basic Mathematics",
+   "explain": "Time = distance ÷ speed = 120 ÷ 60 = 2 hours."
+  },
+  {
+   "q": "√144 equals:",
+   "options": [
+    "12",
+    "14",
+    "16",
+    "72"
+   ],
+   "answer": 0,
+   "topic": "Basic Mathematics",
+   "explain": "12 × 12 = 144, so √144 = 12."
+  },
+  {
+   "q": "If a book priced at Rs 500 is sold at a 10% discount, the buyer pays:",
+   "options": [
+    "Rs 490",
+    "Rs 510",
+    "Rs 550",
+    "Rs 450"
+   ],
+   "answer": 3,
+   "topic": "Basic Mathematics",
+   "explain": "Discount = 10% of 500 = Rs 50, so the price paid is 500 − 50 = Rs 450."
+  },
+  {
+   "q": "CPU stands for:",
+   "options": [
+    "Computer Personal Unit",
+    "Central Program Utility",
+    "Central Processing Unit",
+    "Control Processing Unit"
+   ],
+   "answer": 2,
+   "topic": "Computer",
+   "explain": "The CPU — Central Processing Unit — is the processor that executes a computer's instructions."
+  },
+  {
+   "q": "One kilobyte (KB) is equal to:",
+   "options": [
+    "1000 bytes",
+    "1024 bytes",
+    "512 bytes",
+    "2048 bytes"
+   ],
+   "answer": 1,
+   "topic": "Computer",
+   "explain": "In computing's binary system, 1 KB = 1024 bytes (2¹⁰). Storage marketing sometimes uses 1000, but the examination answer is 1024."
+  },
+  {
+   "q": "Which of the following is an INPUT device?",
+   "options": [
+    "Keyboard",
+    "Monitor",
+    "Printer",
+    "Speaker"
+   ],
+   "answer": 0,
+   "topic": "Computer",
+   "explain": "A keyboard feeds data into the computer. Monitors, printers and speakers are output devices."
+  },
+  {
+   "q": "Files created in modern Microsoft Word are saved with the extension:",
+   "options": [
+    ".txt",
+    ".xlsx",
+    ".pptx",
+    ".docx"
+   ],
+   "answer": 3,
+   "topic": "Computer",
+   "explain": "Word documents use .docx (since Word 2007). .xlsx is Excel, .pptx is PowerPoint."
+  },
+  {
+   "q": "RAM is described as volatile memory because:",
+   "options": [
+    "It is very fast",
+    "It cannot be upgraded",
+    "Its contents are lost when power is switched off",
+    "It stores data permanently"
+   ],
+   "answer": 2,
+   "topic": "Computer",
+   "explain": "RAM holds data only while powered; switch off and the contents vanish — unlike a hard disk or SSD."
+  },
+  {
+   "q": "The first verses revealed to the Holy Prophet ﷺ belong to Surah:",
+   "options": [
+    "Al-Fatiha",
+    "Al-Alaq",
+    "Al-Mulk",
+    "Yaseen"
+   ],
+   "answer": 1,
+   "topic": "Islamiat",
+   "explain": "The first revelation in Cave Hira began with 'Iqra' — the opening verses of Surah Al-Alaq (96)."
+  },
+  {
+   "q": "The total number of Surahs in the Holy Quran is:",
+   "options": [
+    "114",
+    "99",
+    "116",
+    "120"
+   ],
+   "answer": 0,
+   "topic": "Islamiat",
+   "explain": "The Holy Quran contains 114 Surahs, from Al-Fatiha to An-Nas."
+  },
+  {
+   "q": "Ghazwa-e-Badr was fought in:",
+   "options": [
+    "1 AH",
+    "3 AH",
+    "5 AH",
+    "2 AH"
+   ],
+   "answer": 3,
+   "topic": "Islamiat",
+   "explain": "The first major battle of Islam, Badr, was fought on 17 Ramadan, 2 AH (624 CE), between the Muslims of Madina and the Quraysh of Makkah."
+  },
+  {
+   "q": "The Nisab of Zakat for silver is:",
+   "options": [
+    "7.5 tolas",
+    "40 tolas",
+    "52.5 tolas",
+    "87.5 tolas"
+   ],
+   "answer": 2,
+   "topic": "Islamiat",
+   "explain": "The Nisab for silver is 52.5 tolas (612.36 grams). For gold it is 7.5 tolas."
+  },
+  {
+   "q": "The longest Surah of the Holy Quran is:",
+   "options": [
+    "Aal-e-Imran",
+    "Al-Baqarah",
+    "An-Nisa",
+    "Al-Ma'idah"
+   ],
+   "answer": 1,
+   "topic": "Islamiat",
+   "explain": "Surah Al-Baqarah, with 286 verses, is the longest Surah of the Quran."
+  },
+  {
+   "q": "The Hijrah (migration to Madina) took place in:",
+   "options": [
+    "622 CE",
+    "610 CE",
+    "630 CE",
+    "632 CE"
+   ],
+   "answer": 0,
+   "topic": "Islamiat",
+   "explain": "The Prophet ﷺ migrated from Makkah to Madina in 622 CE — the event from which the Islamic (Hijri) calendar is counted."
+  },
+  {
+   "q": "The longest river of Pakistan is the:",
+   "options": [
+    "Jhelum",
+    "Chenab",
+    "Beas",
+    "Indus"
+   ],
+   "answer": 3,
+   "topic": "Geography",
+   "explain": "The Indus runs about 3,180 km in total, roughly 2,900 km of it through Pakistan — the country's longest and most important river."
+  },
+  {
+   "q": "By area, the largest province of Pakistan is:",
+   "options": [
+    "Punjab",
+    "Sindh",
+    "Balochistan",
+    "Khyber Pakhtunkhwa"
+   ],
+   "answer": 2,
+   "topic": "Geography",
+   "explain": "Balochistan covers about 44% of Pakistan's total area, though it has the smallest population of the four provinces."
+  },
+  {
+   "q": "Tarbela Dam is built on the river:",
+   "options": [
+    "Jhelum",
+    "Indus",
+    "Chenab",
+    "Sutlej"
+   ],
+   "answer": 1,
+   "topic": "Geography",
+   "explain": "Tarbela, one of the world's largest earth-filled dams, stands on the Indus. (Mangla Dam is on the Jhelum.)"
+  },
+  {
+   "q": "Pakistan's coastline runs along the:",
+   "options": [
+    "Arabian Sea",
+    "Bay of Bengal",
+    "Persian Gulf",
+    "Red Sea"
+   ],
+   "answer": 0,
+   "topic": "Geography",
+   "explain": "Pakistan has about 1,046 km of coastline on the Arabian Sea, including the ports of Karachi and Gwadar."
+  }
+ ]
+}

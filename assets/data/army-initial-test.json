@@ -1,0 +1,610 @@
+{
+ "slug": "army-initial-test",
+ "title": "Armed Forces Initial Test Mock (Verbal, Non-Verbal & Academic)",
+ "minutes": 35,
+ "negative": 0,
+ "intro": "Fifty questions in the three blocks of the armed forces initial test — verbal intelligence, non-verbal intelligence and academics (English, mathematics, physics and general knowledge) — at the Matric/Inter level the selection centres test. The real initial test is above all a speed test: short questions, a tight clock, no negative marking. This mock keeps the same pressure at 35 minutes. Every question is original to Test Arena, with the pattern behind each answer explained.",
+ "intro_ur": "یہ موک ٹیسٹ افواج کے ابتدائی ٹیسٹ کی طرز پر ہے: زبانی ذہانت (verbal)، غیر زبانی ذہانت (non-verbal) اور تعلیمی سوالات (انگریزی، ریاضی، فزکس، عمومی معلومات)۔ اصل ٹیسٹ میں رفتار سب سے اہم ہے؛ اس لیے وقت صرف 35 منٹ رکھا گیا ہے۔ منفی مارکنگ نہیں ہے۔",
+ "questions": [
+  {
+   "q": "What comes next in the series: 1, 4, 9, 16, 25, …?",
+   "options": [
+    "30",
+    "36",
+    "32",
+    "49"
+   ],
+   "answer": 1,
+   "topic": "Verbal Intelligence",
+   "explain": "These are square numbers: 1², 2², 3², 4², 5² — the next is 6² = 36."
+  },
+  {
+   "q": "What comes next in the series: 100, 95, 90, 85, …?",
+   "options": [
+    "80",
+    "75",
+    "70",
+    "65"
+   ],
+   "answer": 0,
+   "topic": "Verbal Intelligence",
+   "explain": "Each term falls by 5: 85 − 5 = 80."
+  },
+  {
+   "q": "What comes next in the series: 3, 7, 11, 15, …?",
+   "options": [
+    "17",
+    "18",
+    "21",
+    "19"
+   ],
+   "answer": 3,
+   "topic": "Verbal Intelligence",
+   "explain": "Each term rises by 4: 15 + 4 = 19."
+  },
+  {
+   "q": "What comes next in the series: 2, 6, 12, 20, 30, …?",
+   "options": [
+    "36",
+    "40",
+    "42",
+    "44"
+   ],
+   "answer": 2,
+   "topic": "Verbal Intelligence",
+   "explain": "The gaps are +4, +6, +8, +10 — the next gap is +12, giving 30 + 12 = 42. (Each term is n² + n.)"
+  },
+  {
+   "q": "What comes next in the letter series: A, C, F, J, O, …?",
+   "options": [
+    "T",
+    "U",
+    "S",
+    "V"
+   ],
+   "answer": 1,
+   "topic": "Verbal Intelligence",
+   "explain": "The gaps grow: +2 (C), +3 (F), +4 (J), +5 (O), so next +6 gives U."
+  },
+  {
+   "q": "What comes next in the letter series: Z, X, V, T, …?",
+   "options": [
+    "R",
+    "S",
+    "Q",
+    "U"
+   ],
+   "answer": 0,
+   "topic": "Verbal Intelligence",
+   "explain": "The series steps backwards two letters at a time: Z, X, V, T, so next is R."
+  },
+  {
+   "q": "What comes next in the letter series: B, D, F, H, …?",
+   "options": [
+    "I",
+    "K",
+    "L",
+    "J"
+   ],
+   "answer": 3,
+   "topic": "Verbal Intelligence",
+   "explain": "Alternate letters are skipped: B, D, F, H, J — every second letter of the alphabet."
+  },
+  {
+   "q": "Hand is to Finger as Foot is to:",
+   "options": [
+    "Leg",
+    "Shoe",
+    "Toe",
+    "Heel"
+   ],
+   "answer": 2,
+   "topic": "Verbal Intelligence",
+   "explain": "A finger is a part of the hand; a toe is the corresponding part of the foot."
+  },
+  {
+   "q": "Ship is to Sea as Camel is to:",
+   "options": [
+    "Sand",
+    "Desert",
+    "Oasis",
+    "Saddle"
+   ],
+   "answer": 1,
+   "topic": "Verbal Intelligence",
+   "explain": "The ship travels the sea; the camel — the 'ship of the desert' — travels the desert."
+  },
+  {
+   "q": "Happy is to Sad as Brave is to:",
+   "options": [
+    "Coward",
+    "Bold",
+    "Hero",
+    "Calm"
+   ],
+   "answer": 0,
+   "topic": "Verbal Intelligence",
+   "explain": "Happy/Sad are opposites, so the pair needs the opposite of brave: coward."
+  },
+  {
+   "q": "Find the odd one out:",
+   "options": [
+    "Apple",
+    "Mango",
+    "Banana",
+    "Potato"
+   ],
+   "answer": 3,
+   "topic": "Verbal Intelligence",
+   "explain": "Apple, mango and banana are fruits that grow on trees/plants above ground; the potato is a vegetable that grows underground."
+  },
+  {
+   "q": "Find the odd one out:",
+   "options": [
+    "2",
+    "3",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "topic": "Verbal Intelligence",
+   "explain": "2, 3 and 11 are prime numbers; 9 = 3 × 3 is not prime."
+  },
+  {
+   "q": "Find the odd one out:",
+   "options": [
+    "Cat",
+    "Lion",
+    "Dog",
+    "Cow"
+   ],
+   "answer": 1,
+   "topic": "Verbal Intelligence",
+   "explain": "The cat, dog and cow are domestic animals; the lion is wild."
+  },
+  {
+   "q": "If CAT is written as DBU (each letter moved one step forward), then DOG is written as:",
+   "options": [
+    "EPH",
+    "CPF",
+    "ENF",
+    "DOG"
+   ],
+   "answer": 0,
+   "topic": "Verbal Intelligence",
+   "explain": "Shift every letter one step forward: D→E, O→P, G→H, giving EPH."
+  },
+  {
+   "q": "If PEN is written as QFO, then INK is written as:",
+   "options": [
+    "JML",
+    "HMF",
+    "KPN",
+    "JOL"
+   ],
+   "answer": 3,
+   "topic": "Verbal Intelligence",
+   "explain": "Each letter moves one step forward: P→Q, E→F, N→O. So I→J, N→O, K→L: JOL."
+  },
+  {
+   "q": "If a clock shows 3:00, the angle between its hands is:",
+   "options": [
+    "60°",
+    "75°",
+    "90°",
+    "120°"
+   ],
+   "answer": 2,
+   "topic": "Verbal Intelligence",
+   "explain": "Each hour mark is 30°. At 3:00 the hands are 3 marks apart: 3 × 30° = 90°."
+  },
+  {
+   "q": "What comes next in the pattern: ▲ ● ■ ▲ ● …?",
+   "options": [
+    "▲",
+    "■",
+    "●",
+    "◆"
+   ],
+   "answer": 1,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "The three shapes repeat in a fixed cycle — ▲ ● ■, ▲ ● ■ — so after ▲ ● comes ■."
+  },
+  {
+   "q": "What comes next in the pattern: ↑ → ↓ ← ↑ → …?",
+   "options": [
+    "↓",
+    "↑",
+    "→",
+    "←"
+   ],
+   "answer": 0,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "The arrow rotates 90° clockwise each step: up, right, down, left, up, right — so next it points down."
+  },
+  {
+   "q": "What comes next in the pattern: ● ○ ● ○ ○ ● ○ ○ ○ ● …?",
+   "options": [
+    "●",
+    "■",
+    "▲",
+    "○"
+   ],
+   "answer": 3,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "Black circles are separated by growing runs of white circles: 1, then 2, then 3, then 4 whites. After the fourth ● the run of whites begins, so the next symbol is ○."
+  },
+  {
+   "q": "How many triangles (△) are in this row: △ ○ △ □ △ △ ○ △",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "Count only the triangles: positions 1, 3, 5, 6 and 8 — five triangles. (The circles and the square are distractors.)"
+  },
+  {
+   "q": "What comes next in the pattern: A, AB, ABB, ABBB, …?",
+   "options": [
+    "ABB",
+    "ABBBB",
+    "BABB",
+    "AB"
+   ],
+   "answer": 1,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "The block of B's grows by one each step: 0, 1, 2, 3 — next is A followed by four B's: ABBBB."
+  },
+  {
+   "q": "What comes next in the number pattern: 1, 11, 21, 1211, …?",
+   "options": [
+    "111221",
+    "1221",
+    "2121",
+    "11211"
+   ],
+   "answer": 0,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "Read each term aloud to get the next: 1 → 'one 1' = 11 → 'two 1s' = 21 → 'one 2, one 1' = 1211 → 'one 1, one 2, two 1s' = 111221."
+  },
+  {
+   "q": "What comes next in the pattern: ■, ■■, ■■■, …?",
+   "options": [
+    "■■",
+    "■■■",
+    "■",
+    "■■■■"
+   ],
+   "answer": 3,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "The block grows by one square each step: 1, 2, 3 — next is 4 squares."
+  },
+  {
+   "q": "What comes next in the pattern: ○ □ ○ □ □ ○ □ □ □ ○ …?",
+   "options": [
+    "○",
+    "△",
+    "□",
+    "●"
+   ],
+   "answer": 2,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "Circles are separated by growing runs of squares: 1, 2, 3, and next 4 squares. The circle shown starts the run of four squares, so the next symbol is □."
+  },
+  {
+   "q": "Which number completes the grid?\nRow 1: 2, 4, 8\nRow 2: 3, 6, 12\nRow 3: 5, 10, ?",
+   "options": [
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "answer": 1,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "In each row the second number is double the first and the third is double the second: 5, 10, 20."
+  },
+  {
+   "q": "Which number completes the grid?\nRow 1: 9, 3, 3\nRow 2: 8, 2, 4\nRow 3: 7, 1, ?",
+   "options": [
+    "7",
+    "1",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "In each row the third number is the first divided by the second: 9÷3 = 3, 8÷2 = 4, so 7÷1 = 7."
+  },
+  {
+   "q": "What comes next in the pattern: ☆, ☆☆, ☆☆☆, …?",
+   "options": [
+    "☆☆",
+    "☆☆☆",
+    "☆",
+    "☆☆☆☆"
+   ],
+   "answer": 3,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "One more star is added each step: 1, 2, 3 — next is 4 stars."
+  },
+  {
+   "q": "Find the odd one out:",
+   "options": [
+    "↑",
+    "↓",
+    "●",
+    "→"
+   ],
+   "answer": 2,
+   "topic": "Non-Verbal Intelligence",
+   "explain": "Three of the figures are arrows pointing in different directions; the ● is a circle, not an arrow."
+  },
+  {
+   "q": "Choose the word closest in meaning to HUGE:",
+   "options": [
+    "Tiny",
+    "Enormous",
+    "Heavy",
+    "Round"
+   ],
+   "answer": 1,
+   "topic": "Academic — English",
+   "explain": "Huge means extremely large — enormous."
+  },
+  {
+   "q": "Choose the word opposite in meaning to INCLUDE:",
+   "options": [
+    "Exclude",
+    "Add",
+    "Contain",
+    "Admit"
+   ],
+   "answer": 0,
+   "topic": "Academic — English",
+   "explain": "To include is to put in; to exclude is to keep out — direct opposites."
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "He told me that he is busy at that time yesterday.",
+    "He told me that he will be busy yesterday.",
+    "He told me that he been busy.",
+    "He told me that he was busy."
+   ],
+   "answer": 3,
+   "topic": "Academic — English",
+   "explain": "Reported speech moves the verb one step back: 'I am busy' becomes 'he was busy'."
+  },
+  {
+   "q": "Choose the correct preposition: 'He has been suffering from fever' — in the sentence 'He died ___ fever', the preposition is:",
+   "options": [
+    "from",
+    "with",
+    "of",
+    "by"
+   ],
+   "answer": 2,
+   "topic": "Academic — English",
+   "explain": "In service-exam usage, one 'dies of' a disease. ('Suffering from' is the different fixed pair used in the question stem.)"
+  },
+  {
+   "q": "Choose the correct verb: 'One of the boys ___ broken the window.'",
+   "options": [
+    "have",
+    "has",
+    "are",
+    "were"
+   ],
+   "answer": 1,
+   "topic": "Academic — English",
+   "explain": "The subject is 'one', which is singular: 'One of the boys has broken the window.'"
+  },
+  {
+   "q": "Choose the correct sentence:",
+   "options": [
+    "The scenery of Murree is beautiful.",
+    "The sceneries of Murree are beautiful.",
+    "The scenery of Murree are beautiful.",
+    "Sceneries of Murree is beautiful."
+   ],
+   "answer": 0,
+   "topic": "Academic — English",
+   "explain": "'Scenery' is uncountable — it has no plural and takes a singular verb: 'The scenery … is beautiful.'"
+  },
+  {
+   "q": "Choose the correct preposition: 'He is blind ___ one eye.'",
+   "options": [
+    "of",
+    "from",
+    "by",
+    "in"
+   ],
+   "answer": 3,
+   "topic": "Academic — English",
+   "explain": "The fixed expression is 'blind in one eye' (just as 'deaf in one ear')."
+  },
+  {
+   "q": "20% of 150 is:",
+   "options": [
+    "20",
+    "25",
+    "30",
+    "35"
+   ],
+   "answer": 2,
+   "topic": "Academic — Mathematics",
+   "explain": "20% of 150 = (20/100) × 150 = 30."
+  },
+  {
+   "q": "If x + 9 = 20, then x equals:",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "12"
+   ],
+   "answer": 1,
+   "topic": "Academic — Mathematics",
+   "explain": "Subtract 9 from both sides to isolate x: x = 20 − 9 = 11."
+  },
+  {
+   "q": "The area of a triangle with base 10 cm and height 6 cm is:",
+   "options": [
+    "30 cm²",
+    "60 cm²",
+    "16 cm²",
+    "36 cm²"
+   ],
+   "answer": 0,
+   "topic": "Academic — Mathematics",
+   "explain": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm²."
+  },
+  {
+   "q": "The next prime number after 13 is:",
+   "options": [
+    "15",
+    "19",
+    "21",
+    "17"
+   ],
+   "answer": 3,
+   "topic": "Academic — Mathematics",
+   "explain": "14, 15 and 16 are all composite; 17 is prime."
+  },
+  {
+   "q": "3/5 expressed as a percentage is:",
+   "options": [
+    "35%",
+    "53%",
+    "60%",
+    "75%"
+   ],
+   "answer": 2,
+   "topic": "Academic — Mathematics",
+   "explain": "Convert the fraction to a decimal first: 3/5 = 0.6, and 0.6 × 100 = 60%."
+  },
+  {
+   "q": "The HCF of 12 and 18 is:",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "36"
+   ],
+   "answer": 1,
+   "topic": "Academic — Mathematics",
+   "explain": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. The highest common factor is 6."
+  },
+  {
+   "q": "If a = 5, the value of a² + a is:",
+   "options": [
+    "30",
+    "15",
+    "25",
+    "35"
+   ],
+   "answer": 0,
+   "topic": "Academic — Mathematics",
+   "explain": "Substitute a = 5: a² + a = 5² + 5 = 25 + 5 = 30. (Careful: a² is 25, not 10.)"
+  },
+  {
+   "q": "The SI unit of force is:",
+   "options": [
+    "Joule",
+    "Watt",
+    "Pascal",
+    "Newton"
+   ],
+   "answer": 3,
+   "topic": "Academic — Physics & GK",
+   "explain": "Force is measured in newtons: 1 N = 1 kg·m/s². (Joule: energy; watt: power; pascal: pressure.)"
+  },
+  {
+   "q": "At sea level, pure water boils at:",
+   "options": [
+    "90°C",
+    "95°C",
+    "100°C",
+    "120°C"
+   ],
+   "answer": 2,
+   "topic": "Academic — Physics & GK",
+   "explain": "At standard atmospheric pressure water boils at 100°C. (On high mountains the pressure is lower and water boils below 100°C.)"
+  },
+  {
+   "q": "The national animal of Pakistan is the:",
+   "options": [
+    "Snow leopard",
+    "Markhor",
+    "Indus dolphin",
+    "Chinkara"
+   ],
+   "answer": 1,
+   "topic": "Academic — Physics & GK",
+   "explain": "The markhor, a wild goat native to Pakistan's northern mountains, is the national animal."
+  },
+  {
+   "q": "The first President of Pakistan was:",
+   "options": [
+    "Iskander Mirza",
+    "Liaquat Ali Khan",
+    "Ayub Khan",
+    "Ghulam Muhammad"
+   ],
+   "answer": 0,
+   "topic": "Academic — Physics & GK",
+   "explain": "Iskander Mirza became the first President when Pakistan became a republic in 1956. (Liaquat Ali Khan was the first Prime Minister.)"
+  },
+  {
+   "q": "The speed of light in vacuum is approximately:",
+   "options": [
+    "300 km/s",
+    "3,000 km/s",
+    "30,000 km/s",
+    "300,000 km/s"
+   ],
+   "answer": 3,
+   "topic": "Academic — Physics & GK",
+   "explain": "Light travels at about 3 × 10⁸ m/s = 300,000 km/s — fast enough to circle the Earth about seven times in a second."
+  },
+  {
+   "q": "The chemical formula of common salt is:",
+   "options": [
+    "KCl",
+    "NaOH",
+    "NaCl",
+    "HCl"
+   ],
+   "answer": 2,
+   "topic": "Academic — Physics & GK",
+   "explain": "Common (table) salt is sodium chloride, NaCl."
+  },
+  {
+   "q": "The largest planet in our solar system is:",
+   "options": [
+    "Saturn",
+    "Jupiter",
+    "Neptune",
+    "Earth"
+   ],
+   "answer": 1,
+   "topic": "Academic — Physics & GK",
+   "explain": "Jupiter is the largest planet — more massive than all the other planets combined."
+  },
+  {
+   "q": "Quaid-e-Azam Muhammad Ali Jinnah was born in:",
+   "options": [
+    "Karachi",
+    "Delhi",
+    "Lahore",
+    "Bombay"
+   ],
+   "answer": 0,
+   "topic": "Academic — Physics & GK",
+   "explain": "Muhammad Ali Jinnah was born in Karachi on 25 December 1876."
+  }
+ ]
+}

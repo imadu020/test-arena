@@ -1,0 +1,610 @@
+{
+ "slug": "inter-physics",
+ "title": "Inter Physics Mock Test (Class 12)",
+ "minutes": 45,
+ "negative": 0,
+ "intro": "Fifty MCQs on the Class 12 (FSc) physics syllabus taught by every BISE board — electrostatics, current electricity, electromagnetism, induction and AC, electronics, modern physics, atomic spectra and nuclear physics. The board paper's objective section carries one mark per MCQ with no negative marking; this mock keeps the same rule and explains every answer, so it doubles as revision. Every question is original to Test Arena.",
+ "intro_ur": "یہ موک ٹیسٹ بارہویں جماعت کی فزکس کے بورڈ پیٹرن پر ہے: 50 سوالات، کوئی منفی مارکنگ نہیں۔ ہر جواب کی وضاحت موجود ہے، اس لیے یہ ٹیسٹ دہرائی کا کام بھی دیتا ہے۔ وقت ختم ہونے پر ٹیسٹ خود جمع ہو جائے گا۔",
+ "questions": [
+  {
+   "q": "The SI unit of electric field intensity is:",
+   "options": [
+    "Volt",
+    "Newton per coulomb",
+    "Coulomb per metre",
+    "Joule per coulomb"
+   ],
+   "answer": 1,
+   "topic": "Electrostatics",
+   "explain": "Electric field intensity is force per unit charge, E = F/q, so its unit is the newton per coulomb (equivalently volt per metre)."
+  },
+  {
+   "q": "If the distance between two point charges is doubled, the electrostatic force between them becomes:",
+   "options": [
+    "One quarter",
+    "Half",
+    "Double",
+    "Four times"
+   ],
+   "answer": 0,
+   "topic": "Electrostatics",
+   "explain": "Coulomb's law has an inverse-square form, F ∝ 1/r². Doubling r divides the force by 4."
+  },
+  {
+   "q": "The electric field inside a hollow charged conductor is:",
+   "options": [
+    "Maximum at the centre",
+    "Equal to the surface field",
+    "Constant but non-zero",
+    "Zero"
+   ],
+   "answer": 3,
+   "topic": "Electrostatics",
+   "explain": "In electrostatic equilibrium all charge sits on the outer surface and the field inside the cavity is zero — the principle behind electrostatic shielding."
+  },
+  {
+   "q": "The capacitance of a parallel-plate capacitor increases when:",
+   "options": [
+    "The plates are moved apart",
+    "A weaker battery is used",
+    "The plate area is increased",
+    "The charge is reduced"
+   ],
+   "answer": 2,
+   "topic": "Electrostatics",
+   "explain": "C = ε₀A/d: capacitance grows with plate area A and falls as the separation d grows."
+  },
+  {
+   "q": "Electric potential is measured in:",
+   "options": [
+    "Amperes",
+    "Volts",
+    "Ohms",
+    "Webers"
+   ],
+   "answer": 1,
+   "topic": "Electrostatics",
+   "explain": "Potential is work per unit charge, measured in joules per coulomb — the volt."
+  },
+  {
+   "q": "Inserting a dielectric between the plates of an isolated charged capacitor:",
+   "options": [
+    "Increases its capacitance",
+    "Decreases its capacitance",
+    "Leaves capacitance unchanged",
+    "Discharges it instantly"
+   ],
+   "answer": 0,
+   "topic": "Electrostatics",
+   "explain": "A dielectric polarises and increases the capacitance by the factor κ (the dielectric constant), so more charge can be stored at the same voltage."
+  },
+  {
+   "q": "Ohm's law states that, at constant temperature:",
+   "options": [
+    "V = I/R",
+    "I = VR",
+    "R = V²I",
+    "V = IR"
+   ],
+   "answer": 3,
+   "topic": "Current Electricity",
+   "explain": "For an ohmic conductor the current is proportional to the applied voltage: V = IR."
+  },
+  {
+   "q": "If the length of a uniform wire is doubled (same thickness and material), its resistance:",
+   "options": [
+    "Halves",
+    "Becomes four times",
+    "Doubles",
+    "Stays the same"
+   ],
+   "answer": 2,
+   "topic": "Current Electricity",
+   "explain": "R = ρL/A: resistance is proportional to length, so doubling L doubles R."
+  },
+  {
+   "q": "Kirchhoff's first law (junction rule) is a statement of conservation of:",
+   "options": [
+    "Energy",
+    "Charge",
+    "Momentum",
+    "Mass"
+   ],
+   "answer": 1,
+   "topic": "Current Electricity",
+   "explain": "At a junction the total current entering equals the total leaving — charge is neither created nor destroyed at the junction."
+  },
+  {
+   "q": "Resistors of 2 Ω and 4 Ω connected in parallel have an equivalent resistance of:",
+   "options": [
+    "4/3 Ω",
+    "6 Ω",
+    "3 Ω",
+    "8 Ω"
+   ],
+   "answer": 0,
+   "topic": "Current Electricity",
+   "explain": "1/R = 1/2 + 1/4 = 3/4, so R = 4/3 Ω. A parallel combination is always smaller than the smallest resistor."
+  },
+  {
+   "q": "A galvanometer is converted into an ammeter by connecting:",
+   "options": [
+    "A high resistance in series",
+    "A capacitor in series",
+    "A high resistance in parallel",
+    "A low resistance (shunt) in parallel"
+   ],
+   "answer": 3,
+   "topic": "Current Electricity",
+   "explain": "A low-resistance shunt in parallel diverts most of the current around the galvanometer, letting it measure large currents safely."
+  },
+  {
+   "q": "The drift velocity of electrons in a copper wire carrying a household current is of the order of:",
+   "options": [
+    "Speed of light",
+    "1 m/s",
+    "1 mm/s or less",
+    "100 m/s"
+   ],
+   "answer": 2,
+   "topic": "Current Electricity",
+   "explain": "Electrons drift extremely slowly — fractions of a millimetre per second. The electric field, not the electrons, spreads through the wire at near light speed, which is why lights respond instantly."
+  },
+  {
+   "q": "When a battery of EMF E and internal resistance r discharges through a load, its terminal voltage is:",
+   "options": [
+    "E + Ir",
+    "E − Ir",
+    "E × r",
+    "Always equal to E"
+   ],
+   "answer": 1,
+   "topic": "Current Electricity",
+   "explain": "Part of the EMF is dropped across the internal resistance: V = E − Ir while the battery supplies current."
+  },
+  {
+   "q": "The force on a straight conductor of length L carrying current I in a magnetic field B (perpendicular) is:",
+   "options": [
+    "F = BIL",
+    "F = BI/L",
+    "F = B/IL",
+    "F = IL/B"
+   ],
+   "answer": 0,
+   "topic": "Electromagnetism",
+   "explain": "F = BIL sinθ, and with the conductor perpendicular to the field sinθ = 1, so F = BIL."
+  },
+  {
+   "q": "A charged particle moving in a uniform magnetic field experiences a force that:",
+   "options": [
+    "Increases its speed steadily",
+    "Acts along its velocity",
+    "Stops the particle",
+    "Does no work on the particle"
+   ],
+   "answer": 3,
+   "topic": "Electromagnetism",
+   "explain": "The magnetic force is always perpendicular to the velocity, so it changes only the direction of motion — it does no work and the speed stays constant; the particle moves in a circle."
+  },
+  {
+   "q": "The SI unit of magnetic induction (B) is:",
+   "options": [
+    "Weber",
+    "Henry",
+    "Tesla",
+    "Gauss only"
+   ],
+   "answer": 2,
+   "topic": "Electromagnetism",
+   "explain": "Magnetic induction is measured in tesla (1 T = 1 N/(A·m)). The gauss is the older CGS unit."
+  },
+  {
+   "q": "In a cyclotron, as a particle's speed increases, its revolution frequency:",
+   "options": [
+    "Increases",
+    "Stays the same",
+    "Decreases",
+    "Becomes zero"
+   ],
+   "answer": 1,
+   "topic": "Electromagnetism",
+   "explain": "The cyclotron frequency f = qB/(2πm) does not depend on speed or radius (non-relativistically) — that is why a fixed-frequency alternating voltage can keep accelerating the particle."
+  },
+  {
+   "q": "The torque on a current-carrying coil in a magnetic field is maximum when the plane of the coil is:",
+   "options": [
+    "Parallel to the field",
+    "Perpendicular to the field",
+    "At 45° to the field",
+    "Outside the field"
+   ],
+   "answer": 0,
+   "topic": "Electromagnetism",
+   "explain": "Torque τ = NIAB sinθ, where θ is the angle between the field and the normal to the coil. It is maximum when the normal is perpendicular to B — i.e. the plane of the coil is parallel to the field."
+  },
+  {
+   "q": "An electron beam passes undeflected through crossed electric and magnetic fields. This happens when:",
+   "options": [
+    "E = B",
+    "v = B/E",
+    "The fields are switched off",
+    "v = E/B"
+   ],
+   "answer": 3,
+   "topic": "Electromagnetism",
+   "explain": "For no deflection the electric force qE must balance the magnetic force qvB, giving v = E/B — the principle of the velocity selector."
+  },
+  {
+   "q": "Faraday's law states that the induced EMF is proportional to:",
+   "options": [
+    "The magnetic flux itself",
+    "The resistance of the coil",
+    "The rate of change of magnetic flux",
+    "The area of the coil only"
+   ],
+   "answer": 2,
+   "topic": "Electromagnetic Induction & AC",
+   "explain": "ε = −N ΔΦ/Δt: what matters is how fast the flux through the coil changes, not how large it is."
+  },
+  {
+   "q": "Lenz's law is a consequence of conservation of:",
+   "options": [
+    "Charge",
+    "Energy",
+    "Momentum",
+    "Mass"
+   ],
+   "answer": 1,
+   "topic": "Electromagnetic Induction & AC",
+   "explain": "The induced current opposes the change producing it; without that opposition you could generate energy from nothing, violating energy conservation."
+  },
+  {
+   "q": "A transformer works on the principle of:",
+   "options": [
+    "Mutual induction",
+    "Self-induction only",
+    "Electrostatic induction",
+    "Joule heating"
+   ],
+   "answer": 0,
+   "topic": "Electromagnetic Induction & AC",
+   "explain": "The changing current in the primary coil produces a changing flux that links the secondary coil — mutual induction. This is also why transformers need AC, not steady DC."
+  },
+  {
+   "q": "For a sinusoidal AC supply, V(rms) is related to the peak value V₀ by:",
+   "options": [
+    "V(rms) = V₀",
+    "V(rms) = V₀√2",
+    "V(rms) = V₀/2",
+    "V(rms) = V₀/√2"
+   ],
+   "answer": 3,
+   "topic": "Electromagnetic Induction & AC",
+   "explain": "The root-mean-square value of a sine wave is V₀/√2 ≈ 0.707 V₀. A '220 V' mains supply peaks at about 311 V."
+  },
+  {
+   "q": "The inductive reactance X_L of a coil:",
+   "options": [
+    "Falls as frequency rises",
+    "Is independent of frequency",
+    "Rises as frequency rises",
+    "Depends only on resistance"
+   ],
+   "answer": 2,
+   "topic": "Electromagnetic Induction & AC",
+   "explain": "X_L = 2πfL: the faster the current tries to change, the more the inductor opposes it, so reactance rises with frequency."
+  },
+  {
+   "q": "In a step-up transformer:",
+   "options": [
+    "The secondary has fewer turns than the primary",
+    "The secondary has more turns than the primary",
+    "Both coils have equal turns",
+    "The current in the secondary is larger"
+   ],
+   "answer": 1,
+   "topic": "Electromagnetic Induction & AC",
+   "explain": "V_s/V_p = N_s/N_p. Stepping voltage up needs more secondary turns — and, by energy conservation, the secondary current is smaller."
+  },
+  {
+   "q": "The SI unit of self-inductance is:",
+   "options": [
+    "Henry",
+    "Tesla",
+    "Weber",
+    "Farad"
+   ],
+   "answer": 0,
+   "topic": "Electromagnetic Induction & AC",
+   "explain": "Inductance is measured in henries: 1 H = 1 V·s/A."
+  },
+  {
+   "q": "A p–n junction diode conducts appreciably only when it is:",
+   "options": [
+    "Reverse biased",
+    "Unbiased",
+    "Heated strongly",
+    "Forward biased"
+   ],
+   "answer": 3,
+   "topic": "Electronics",
+   "explain": "Forward bias shrinks the depletion region and lets majority carriers cross; reverse bias widens it and blocks current (until breakdown)."
+  },
+  {
+   "q": "A light-emitting diode (LED) gives out light when:",
+   "options": [
+    "Reverse current flows",
+    "It is placed in sunlight",
+    "It is forward biased and carriers recombine",
+    "Its junction melts"
+   ],
+   "answer": 2,
+   "topic": "Electronics",
+   "explain": "In forward bias, electrons and holes recombine at the junction and release their energy as photons — electroluminescence."
+  },
+  {
+   "q": "In a transistor, the most heavily doped region is the:",
+   "options": [
+    "Base",
+    "Emitter",
+    "Collector",
+    "Depletion region"
+   ],
+   "answer": 1,
+   "topic": "Electronics",
+   "explain": "The emitter is heavily doped so it can inject a large number of charge carriers into the thin, lightly doped base."
+  },
+  {
+   "q": "The output of an AND gate is 1 only when:",
+   "options": [
+    "Both inputs are 1",
+    "At least one input is 1",
+    "Both inputs are 0",
+    "The inputs differ"
+   ],
+   "answer": 0,
+   "topic": "Electronics",
+   "explain": "AND follows the rule of logical multiplication: output 1 requires every input to be 1."
+  },
+  {
+   "q": "A rectifier is used to:",
+   "options": [
+    "Amplify AC",
+    "Convert DC into AC",
+    "Store charge",
+    "Convert AC into DC"
+   ],
+   "answer": 3,
+   "topic": "Electronics",
+   "explain": "A rectifier (diode circuit) allows current in one direction only, turning alternating current into pulsating DC, which a filter then smooths."
+  },
+  {
+   "q": "In the photoelectric effect, no electrons are emitted if the incident light is:",
+   "options": [
+    "Above the threshold frequency",
+    "Polarised",
+    "Very intense but below the threshold frequency",
+    "Coherent"
+   ],
+   "answer": 2,
+   "topic": "Modern Physics",
+   "explain": "Emission depends on frequency, not intensity: below the threshold (work-function) frequency, photons lack the energy to free an electron however many of them arrive."
+  },
+  {
+   "q": "The energy of a photon is given by:",
+   "options": [
+    "E = mc²",
+    "E = hf",
+    "E = h/f",
+    "E = mv²"
+   ],
+   "answer": 1,
+   "topic": "Modern Physics",
+   "explain": "Planck's relation: E = hf, where h is Planck's constant and f the frequency. Higher frequency means a more energetic photon."
+  },
+  {
+   "q": "Einstein's photoelectric equation is:",
+   "options": [
+    "hf = φ + KE(max)",
+    "KE = hf + φ",
+    "φ = hf × KE",
+    "E = mc²"
+   ],
+   "answer": 0,
+   "topic": "Modern Physics",
+   "explain": "The photon's energy hf pays the work function φ to free the electron; the remainder is the electron's maximum kinetic energy."
+  },
+  {
+   "q": "The Compton effect is evidence for:",
+   "options": [
+    "The wave nature of light",
+    "Stationary orbits",
+    "Nuclear fission",
+    "The particle nature of light"
+   ],
+   "answer": 3,
+   "topic": "Modern Physics",
+   "explain": "Compton explained X-ray scattering by treating light as photons colliding with electrons and transferring momentum — particle behaviour."
+  },
+  {
+   "q": "The de Broglie wavelength of a particle is:",
+   "options": [
+    "λ = mv/h",
+    "λ = h·m·v",
+    "λ = h/(mv)",
+    "λ = v/h"
+   ],
+   "answer": 2,
+   "topic": "Modern Physics",
+   "explain": "λ = h/p = h/(mv): every moving particle has a wave nature, noticeable only for very small masses."
+  },
+  {
+   "q": "Pair production is the creation of:",
+   "options": [
+    "Two photons from one atom",
+    "An electron and a positron from a photon",
+    "Two neutrons from a proton",
+    "An alpha particle"
+   ],
+   "answer": 1,
+   "topic": "Modern Physics",
+   "explain": "A sufficiently energetic gamma photon passing near a nucleus converts into an electron–positron pair, turning energy into matter (E = mc² in action)."
+  },
+  {
+   "q": "Planck's constant has the unit:",
+   "options": [
+    "Joule-second",
+    "Joule",
+    "Watt",
+    "Newton-metre"
+   ],
+   "answer": 0,
+   "topic": "Modern Physics",
+   "explain": "Since E = hf, h = E/f has units of joules per (1/second) — the joule-second. Its value is 6.63 × 10⁻³⁴ J·s."
+  },
+  {
+   "q": "According to Bohr's model, the angular momentum of an electron in a stationary orbit is:",
+   "options": [
+    "Any value",
+    "Always zero",
+    "Proportional to the orbit radius only",
+    "An integral multiple of h/2π"
+   ],
+   "answer": 3,
+   "topic": "Atomic Spectra",
+   "explain": "Bohr's postulate: mvr = nh/2π for n = 1, 2, 3, … — only these orbits are allowed, which is why atoms show line spectra."
+  },
+  {
+   "q": "The Balmer series of hydrogen lies mainly in the:",
+   "options": [
+    "Ultraviolet region",
+    "Infrared region",
+    "Visible region",
+    "X-ray region"
+   ],
+   "answer": 2,
+   "topic": "Atomic Spectra",
+   "explain": "Balmer transitions (down to n = 2) produce visible lines — H-alpha red is the famous example. Lyman is ultraviolet; Paschen is infrared."
+  },
+  {
+   "q": "The energy of the hydrogen atom in its ground state is:",
+   "options": [
+    "0 eV",
+    "−13.6 eV",
+    "+13.6 eV",
+    "−3.4 eV"
+   ],
+   "answer": 1,
+   "topic": "Atomic Spectra",
+   "explain": "The ground state (n = 1) energy is −13.6 eV; the negative sign means the electron is bound, and 13.6 eV is needed to ionise the atom."
+  },
+  {
+   "q": "X-rays are produced when:",
+   "options": [
+    "Fast-moving electrons strike a metal target",
+    "Atoms absorb visible light",
+    "A nucleus fissions",
+    "Gases are heated gently"
+   ],
+   "answer": 0,
+   "topic": "Atomic Spectra",
+   "explain": "In an X-ray tube, electrons accelerated through a high voltage slam into a metal target; their sudden deceleration (bremsstrahlung) and inner-shell transitions emit X-rays."
+  },
+  {
+   "q": "The working principle of a laser is:",
+   "options": [
+    "Spontaneous emission",
+    "Photoelectric emission",
+    "Thermionic emission",
+    "Stimulated emission"
+   ],
+   "answer": 3,
+   "topic": "Atomic Spectra",
+   "explain": "LASER = Light Amplification by Stimulated Emission of Radiation: one photon triggers identical photons from excited atoms, producing a coherent beam."
+  },
+  {
+   "q": "An alpha particle is identical to:",
+   "options": [
+    "A hydrogen atom",
+    "Two protons only",
+    "A helium nucleus",
+    "A fast electron"
+   ],
+   "answer": 2,
+   "topic": "Nuclear Physics",
+   "explain": "An alpha particle is ⁴₂He — two protons and two neutrons, the nucleus of helium."
+  },
+  {
+   "q": "After three half-lives, the fraction of a radioactive sample remaining is:",
+   "options": [
+    "1/3",
+    "1/8",
+    "1/6",
+    "1/9"
+   ],
+   "answer": 1,
+   "topic": "Nuclear Physics",
+   "explain": "Each half-life halves the sample: 1 → 1/2 → 1/4 → 1/8. After n half-lives the fraction is (1/2)ⁿ."
+  },
+  {
+   "q": "In beta-minus decay, a neutron changes into:",
+   "options": [
+    "A proton, an electron and an antineutrino",
+    "Two protons",
+    "An alpha particle",
+    "A gamma photon only"
+   ],
+   "answer": 0,
+   "topic": "Nuclear Physics",
+   "explain": "n → p + e⁻ + ν̄: the nucleus gains a proton (atomic number +1) and emits the beta electron and an antineutrino."
+  },
+  {
+   "q": "The mass defect of a nucleus is converted into:",
+   "options": [
+    "Heat in the reactor",
+    "Electric charge",
+    "Neutrons",
+    "Binding energy"
+   ],
+   "answer": 3,
+   "topic": "Nuclear Physics",
+   "explain": "A nucleus weighs less than its separate nucleons; the missing mass Δm is the binding energy, ΔE = Δm·c², that holds the nucleus together."
+  },
+  {
+   "q": "Nuclear fusion powers:",
+   "options": [
+    "A fission reactor",
+    "A car battery",
+    "The Sun",
+    "An X-ray tube"
+   ],
+   "answer": 2,
+   "topic": "Nuclear Physics",
+   "explain": "In the Sun's core, hydrogen nuclei fuse into helium at ~15 million °C, releasing the energy that reaches Earth as sunlight."
+  },
+  {
+   "q": "The radioactive decay law is:",
+   "options": [
+    "N = N₀ + λt",
+    "N = N₀e^(−λt)",
+    "N = N₀/λt",
+    "N = λe^(−N₀t)"
+   ],
+   "answer": 1,
+   "topic": "Nuclear Physics",
+   "explain": "The number of undecayed nuclei falls exponentially: N = N₀e^(−λt), where λ is the decay constant."
+  },
+  {
+   "q": "Binding energy per nucleon is greatest for nuclei near:",
+   "options": [
+    "Iron",
+    "Hydrogen",
+    "Helium",
+    "Uranium"
+   ],
+   "answer": 0,
+   "topic": "Nuclear Physics",
+   "explain": "The binding-energy curve peaks around iron (A ≈ 56). That is why both fission of very heavy nuclei and fusion of very light nuclei release energy — both move products toward iron."
+  }
+ ]
+}

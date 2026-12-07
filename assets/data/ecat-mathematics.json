@@ -1,0 +1,610 @@
+{
+ "slug": "ecat-mathematics",
+ "title": "ECAT Mathematics Mock Test",
+ "minutes": 50,
+ "negative": 0.25,
+ "intro": "Fifty mathematics MCQs at the FSc (Pre-Engineering) level the UET ECAT draws on — algebra, trigonometry, calculus, analytic geometry, matrices, vectors, probability and logarithms. The real ECAT marks +4 for a correct answer and −1 for a wrong one; this mock applies exactly the same ratio (−0.25 against +1), so the strategy lesson is identical: a blind guess is a cost, not a free chance. Every question is original to Test Arena, with an explanation for study after you finish.",
+ "intro_ur": "یہ موک ٹیسٹ ECAT کے ریاضی کے حصے کی طرز پر ہے۔ اصل ECAT میں درست جواب پر +4 اور غلط پر −1 ملتا ہے؛ یہاں بھی یہی تناسب رکھا گیا ہے (درست +1، غلط −0.25)۔ اندازے سے جواب دینا نقصان دے سکتا ہے۔ وقت ختم ہونے پر ٹیسٹ خود جمع ہو جائے گا۔",
+ "questions": [
+  {
+   "q": "If f(x) = 2x + 3, then the inverse function f⁻¹(x) is:",
+   "options": [
+    "(x + 3)/2",
+    "(x − 3)/2",
+    "2x − 3",
+    "x/2 + 3"
+   ],
+   "answer": 1,
+   "topic": "Algebra & Functions",
+   "explain": "Undo the operations in reverse: subtract 3, then divide by 2. So f⁻¹(x) = (x − 3)/2. Check: f((x−3)/2) = x."
+  },
+  {
+   "q": "The domain of f(x) = √(x − 2) is:",
+   "options": [
+    "x ≥ 2",
+    "x > 2",
+    "All real numbers",
+    "x ≤ 2"
+   ],
+   "answer": 0,
+   "topic": "Algebra & Functions",
+   "explain": "A square root needs a non-negative input: x − 2 ≥ 0, so x ≥ 2."
+  },
+  {
+   "q": "If f(x) = x² and g(x) = x + 1, then f(g(2)) equals:",
+   "options": [
+    "5",
+    "10",
+    "25",
+    "9"
+   ],
+   "answer": 3,
+   "topic": "Algebra & Functions",
+   "explain": "Work from the inside out: g(2) = 3, then f(3) = 3² = 9."
+  },
+  {
+   "q": "Which of the following is an even function?",
+   "options": [
+    "f(x) = x³",
+    "f(x) = 2x + 1",
+    "f(x) = x² + 1",
+    "f(x) = 1/x"
+   ],
+   "answer": 2,
+   "topic": "Algebra & Functions",
+   "explain": "An even function satisfies f(−x) = f(x). For f(x) = x² + 1, replacing x by −x changes nothing, so the graph is symmetric about the y-axis."
+  },
+  {
+   "q": "The solution set of |x − 3| = 5 is:",
+   "options": [
+    "{8}",
+    "{8, −2}",
+    "{−2}",
+    "{2, 8}"
+   ],
+   "answer": 1,
+   "topic": "Algebra & Functions",
+   "explain": "|x − 3| = 5 means x − 3 = 5 or x − 3 = −5, giving x = 8 or x = −2."
+  },
+  {
+   "q": "If 2ˣ = 32, then x equals:",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "16"
+   ],
+   "answer": 0,
+   "topic": "Algebra & Functions",
+   "explain": "32 = 2⁵, so equal bases give equal powers: x = 5."
+  },
+  {
+   "q": "For the equation x² − 7x + 10 = 0, the sum of the roots is:",
+   "options": [
+    "10",
+    "−7",
+    "−10",
+    "7"
+   ],
+   "answer": 3,
+   "topic": "Algebra & Functions",
+   "explain": "For ax² + bx + c = 0 the sum of roots is −b/a = −(−7)/1 = 7. (The roots are 2 and 5.)"
+  },
+  {
+   "q": "A set with 3 elements has how many subsets?",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "topic": "Algebra & Functions",
+   "explain": "A set of n elements has 2ⁿ subsets. Here 2³ = 8, including the empty set and the set itself."
+  },
+  {
+   "q": "The exact value of sin 75° is:",
+   "options": [
+    "(√6 − √2)/4",
+    "(√6 + √2)/4",
+    "1/2",
+    "√3/2"
+   ],
+   "answer": 1,
+   "topic": "Trigonometry",
+   "explain": "sin 75° = sin(45° + 30°) = sin45 cos30 + cos45 sin30 = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4."
+  },
+  {
+   "q": "The period of the function y = sin 2x is:",
+   "options": [
+    "π",
+    "2π",
+    "π/2",
+    "4π"
+   ],
+   "answer": 0,
+   "topic": "Trigonometry",
+   "explain": "The period of sin(bx) is 2π/b. With b = 2 the period is 2π/2 = π."
+  },
+  {
+   "q": "cos 2θ can be written as:",
+   "options": [
+    "2cos θ",
+    "sin²θ − 1",
+    "2sin θ cos²θ",
+    "1 − 2sin²θ"
+   ],
+   "answer": 3,
+   "topic": "Trigonometry",
+   "explain": "The double-angle identities give cos 2θ = cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ."
+  },
+  {
+   "q": "In any triangle ABC, the sine rule states that a / sin A equals:",
+   "options": [
+    "R, the circumradius",
+    "The perimeter",
+    "2R, where R is the circumradius",
+    "abc / 4Δ"
+   ],
+   "answer": 2,
+   "topic": "Trigonometry",
+   "explain": "The sine rule: a/sin A = b/sin B = c/sin C = 2R, where R is the radius of the circumcircle."
+  },
+  {
+   "q": "The principal value of sin⁻¹(1/2) is:",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "90°"
+   ],
+   "answer": 1,
+   "topic": "Trigonometry",
+   "explain": "sin 30° = 1/2, and 30° lies in the principal range of sin⁻¹, so sin⁻¹(1/2) = 30°."
+  },
+  {
+   "q": "The general solution of sin x = 0 is:",
+   "options": [
+    "x = nπ, n ∈ ℤ",
+    "x = 2nπ only",
+    "x = (2n+1)π/2",
+    "x = nπ/2"
+   ],
+   "answer": 0,
+   "topic": "Trigonometry",
+   "explain": "Sine is zero at every multiple of π: 0, ±π, ±2π, …, so x = nπ for any integer n."
+  },
+  {
+   "q": "If tan θ = 3/4 and θ is acute, then sin θ equals:",
+   "options": [
+    "4/5",
+    "5/3",
+    "4/3",
+    "3/5"
+   ],
+   "answer": 3,
+   "topic": "Trigonometry",
+   "explain": "tan θ = opposite/adjacent = 3/4, so the hypotenuse is 5 (a 3-4-5 triangle) and sin θ = opposite/hypotenuse = 3/5."
+  },
+  {
+   "q": "In an arithmetic progression with first term 3 and common difference 4, the 10th term is:",
+   "options": [
+    "43",
+    "36",
+    "39",
+    "40"
+   ],
+   "answer": 2,
+   "topic": "Sequences & Series",
+   "explain": "a₁₀ = a + (n−1)d = 3 + 9×4 = 39."
+  },
+  {
+   "q": "The sum of the first 20 natural numbers is:",
+   "options": [
+    "200",
+    "210",
+    "190",
+    "220"
+   ],
+   "answer": 1,
+   "topic": "Sequences & Series",
+   "explain": "S = n(n+1)/2 = 20×21/2 = 210."
+  },
+  {
+   "q": "The 6th term of the geometric progression 2, 6, 18, … is:",
+   "options": [
+    "486",
+    "162",
+    "324",
+    "1458"
+   ],
+   "answer": 0,
+   "topic": "Sequences & Series",
+   "explain": "The common ratio is 3, so a₆ = 2 × 3⁵ = 2 × 243 = 486."
+  },
+  {
+   "q": "The sum to infinity of the GP 4 + 2 + 1 + … is:",
+   "options": [
+    "6",
+    "7",
+    "It diverges",
+    "8"
+   ],
+   "answer": 3,
+   "topic": "Sequences & Series",
+   "explain": "a = 4, r = 1/2, so S∞ = a/(1 − r) = 4/(1/2) = 8."
+  },
+  {
+   "q": "The arithmetic mean of 4 and 16 is:",
+   "options": [
+    "8",
+    "12",
+    "10",
+    "20"
+   ],
+   "answer": 2,
+   "topic": "Sequences & Series",
+   "explain": "The arithmetic mean of two numbers is half their sum: (4 + 16)/2 = 20/2 = 10."
+  },
+  {
+   "q": "d/dx (x⁵) equals:",
+   "options": [
+    "x⁴",
+    "5x⁴",
+    "5x⁵",
+    "4x⁵"
+   ],
+   "answer": 1,
+   "topic": "Differentiation",
+   "explain": "The power rule: d/dx (xⁿ) = n·xⁿ⁻¹, so d/dx (x⁵) = 5x⁴."
+  },
+  {
+   "q": "d/dx (sin x) equals:",
+   "options": [
+    "cos x",
+    "−cos x",
+    "−sin x",
+    "tan x"
+   ],
+   "answer": 0,
+   "topic": "Differentiation",
+   "explain": "The derivative of sin x is cos x — one of the standard results used throughout ECAT calculus."
+  },
+  {
+   "q": "d/dx (e²ˣ) equals:",
+   "options": [
+    "e²ˣ",
+    "2eˣ",
+    "e²",
+    "2e²ˣ"
+   ],
+   "answer": 3,
+   "topic": "Differentiation",
+   "explain": "By the chain rule, d/dx (eᵘ) = eᵘ · u′ with u = 2x, u′ = 2: the result is 2e²ˣ."
+  },
+  {
+   "q": "If y = x³ − 3x, then dy/dx at x = 2 is:",
+   "options": [
+    "6",
+    "12",
+    "9",
+    "3"
+   ],
+   "answer": 2,
+   "topic": "Differentiation",
+   "explain": "dy/dx = 3x² − 3. At x = 2: 3(4) − 3 = 9."
+  },
+  {
+   "q": "d/dx (ln x) equals:",
+   "options": [
+    "x",
+    "1/x",
+    "eˣ",
+    "ln x"
+   ],
+   "answer": 1,
+   "topic": "Differentiation",
+   "explain": "The derivative of the natural logarithm ln x is 1/x (for x > 0)."
+  },
+  {
+   "q": "The slope of the curve y = x² at the point x = 3 is:",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "12"
+   ],
+   "answer": 0,
+   "topic": "Differentiation",
+   "explain": "dy/dx = 2x, so at x = 3 the slope is 2×3 = 6."
+  },
+  {
+   "q": "d/dx (x² sin x) equals:",
+   "options": [
+    "2x sin x",
+    "x² cos x",
+    "2x cos x",
+    "2x sin x + x² cos x"
+   ],
+   "answer": 3,
+   "topic": "Differentiation",
+   "explain": "Product rule: (x²)′ sin x + x² (sin x)′ = 2x sin x + x² cos x."
+  },
+  {
+   "q": "∫ x³ dx equals:",
+   "options": [
+    "3x² + C",
+    "x⁴ + C",
+    "x⁴/4 + C",
+    "4x⁴ + C"
+   ],
+   "answer": 2,
+   "topic": "Integration",
+   "explain": "Reverse the power rule: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C, so ∫x³ dx = x⁴/4 + C."
+  },
+  {
+   "q": "∫ (1/x) dx equals:",
+   "options": [
+    "1/x² + C",
+    "ln|x| + C",
+    "x ln x + C",
+    "eˣ + C"
+   ],
+   "answer": 1,
+   "topic": "Integration",
+   "explain": "1/x is the one power whose integral is not a power: ∫(1/x) dx = ln|x| + C."
+  },
+  {
+   "q": "The value of ∫₀¹ x dx is:",
+   "options": [
+    "1/2",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 0,
+   "topic": "Integration",
+   "explain": "∫₀¹ x dx = [x²/2]₀¹ = 1/2 − 0 = 1/2."
+  },
+  {
+   "q": "∫ cos x dx equals:",
+   "options": [
+    "−sin x + C",
+    "−cos x + C",
+    "tan x + C",
+    "sin x + C"
+   ],
+   "answer": 3,
+   "topic": "Integration",
+   "explain": "Since d/dx (sin x) = cos x, the integral of cos x is sin x + C."
+  },
+  {
+   "q": "∫ (3x² + 2x) dx equals:",
+   "options": [
+    "6x + 2 + C",
+    "3x³ + 2x² + C",
+    "x³ + x² + C",
+    "x³ + 2x + C"
+   ],
+   "answer": 2,
+   "topic": "Integration",
+   "explain": "Integrate term by term: ∫3x² dx = x³ and ∫2x dx = x², giving x³ + x² + C."
+  },
+  {
+   "q": "The slope of the line through (1, 2) and (3, 6) is:",
+   "options": [
+    "1/2",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 1,
+   "topic": "Analytic Geometry",
+   "explain": "Slope = (6 − 2)/(3 − 1) = 4/2 = 2."
+  },
+  {
+   "q": "The distance between (0, 0) and (3, 4) is:",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "25"
+   ],
+   "answer": 0,
+   "topic": "Analytic Geometry",
+   "explain": "Distance = √(3² + 4²) = √25 = 5 — the classic 3-4-5 triangle."
+  },
+  {
+   "q": "The equation of a circle with centre at the origin and radius 5 is:",
+   "options": [
+    "x² + y² = 5",
+    "(x−5)² + y² = 25",
+    "x² + y² = 10",
+    "x² + y² = 25"
+   ],
+   "answer": 3,
+   "topic": "Analytic Geometry",
+   "explain": "Centre (0,0), radius r: x² + y² = r² = 25."
+  },
+  {
+   "q": "The midpoint of the segment joining (2, 4) and (6, 8) is:",
+   "options": [
+    "(8, 12)",
+    "(3, 5)",
+    "(4, 6)",
+    "(4, 4)"
+   ],
+   "answer": 2,
+   "topic": "Analytic Geometry",
+   "explain": "Midpoint = ((2+6)/2, (4+8)/2) = (4, 6)."
+  },
+  {
+   "q": "A line perpendicular to a line of slope 2 has slope:",
+   "options": [
+    "2",
+    "−1/2",
+    "−2",
+    "1/2"
+   ],
+   "answer": 1,
+   "topic": "Analytic Geometry",
+   "explain": "Perpendicular slopes multiply to −1, so the required slope is −1/2."
+  },
+  {
+   "q": "The focus of the parabola y² = 4x is:",
+   "options": [
+    "(1, 0)",
+    "(0, 1)",
+    "(4, 0)",
+    "(0, 4)"
+   ],
+   "answer": 0,
+   "topic": "Analytic Geometry",
+   "explain": "For y² = 4ax the focus is (a, 0). Here 4a = 4, so a = 1 and the focus is (1, 0)."
+  },
+  {
+   "q": "The eccentricity of a circle is:",
+   "options": [
+    "1",
+    "1/2",
+    "Undefined",
+    "0"
+   ],
+   "answer": 3,
+   "topic": "Analytic Geometry",
+   "explain": "A circle is the limiting conic with eccentricity 0 — both foci coincide at the centre."
+  },
+  {
+   "q": "If A is a 2×3 matrix and B is a 3×4 matrix, the order of AB is:",
+   "options": [
+    "3×3",
+    "4×2",
+    "2×4",
+    "AB is not defined"
+   ],
+   "answer": 2,
+   "topic": "Matrices & Vectors",
+   "explain": "The inner dimensions (3 and 3) must match; the product takes the outer dimensions: 2×4."
+  },
+  {
+   "q": "The determinant of [[1, 2], [3, 4]] is:",
+   "options": [
+    "2",
+    "−2",
+    "10",
+    "−10"
+   ],
+   "answer": 1,
+   "topic": "Matrices & Vectors",
+   "explain": "det = (1)(4) − (2)(3) = 4 − 6 = −2."
+  },
+  {
+   "q": "For unit vectors, i × j equals:",
+   "options": [
+    "k",
+    "0",
+    "1",
+    "−k"
+   ],
+   "answer": 0,
+   "topic": "Matrices & Vectors",
+   "explain": "The cyclic rule: i × j = k, j × k = i, k × i = j."
+  },
+  {
+   "q": "The determinant of a 3×3 identity matrix is:",
+   "options": [
+    "0",
+    "3",
+    "9",
+    "1"
+   ],
+   "answer": 3,
+   "topic": "Matrices & Vectors",
+   "explain": "The identity matrix has determinant 1 at every size — multiplying by it changes nothing, including areas and volumes."
+  },
+  {
+   "q": "The dot product (1, 2) · (3, 4) equals:",
+   "options": [
+    "10",
+    "24",
+    "11",
+    "7"
+   ],
+   "answer": 2,
+   "topic": "Matrices & Vectors",
+   "explain": "Multiply corresponding components and add: 1×3 + 2×4 = 3 + 8 = 11."
+  },
+  {
+   "q": "Two fair dice are rolled. The probability that the sum is 7 is:",
+   "options": [
+    "7/36",
+    "1/6",
+    "5/36",
+    "1/7"
+   ],
+   "answer": 1,
+   "topic": "Probability & Logarithms",
+   "explain": "Six of the 36 equally likely outcomes give 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1). So P = 6/36 = 1/6."
+  },
+  {
+   "q": "log₁₀ 1000 equals:",
+   "options": [
+    "3",
+    "2",
+    "10",
+    "100"
+   ],
+   "answer": 0,
+   "topic": "Probability & Logarithms",
+   "explain": "1000 = 10³, so log₁₀ 1000 = 3."
+  },
+  {
+   "q": "log 2 + log 5 (base 10) equals:",
+   "options": [
+    "log 7",
+    "10",
+    "log 25",
+    "1"
+   ],
+   "answer": 3,
+   "topic": "Probability & Logarithms",
+   "explain": "log 2 + log 5 = log(2×5) = log 10 = 1."
+  },
+  {
+   "q": "log₂ 8 equals:",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": 2,
+   "topic": "Probability & Logarithms",
+   "explain": "Ask: 2 raised to what power gives 8? Since 2³ = 8, the answer is log₂ 8 = 3."
+  },
+  {
+   "q": "A card is drawn at random from a standard pack of 52. The probability it is an ace is:",
+   "options": [
+    "1/52",
+    "1/13",
+    "4/13",
+    "1/4"
+   ],
+   "answer": 1,
+   "topic": "Probability & Logarithms",
+   "explain": "There are 4 aces in 52 cards: 4/52 = 1/13."
+  },
+  {
+   "q": "If P(A) = 0.3, then P(not A) equals:",
+   "options": [
+    "0.7",
+    "0.3",
+    "1.3",
+    "Cannot be found"
+   ],
+   "answer": 0,
+   "topic": "Probability & Logarithms",
+   "explain": "An event either happens or does not: P(not A) = 1 − P(A) = 1 − 0.3 = 0.7."
+  }
+ ]
+}
