@@ -160,7 +160,10 @@
     var m = Math.floor(s / 60), r = s % 60;
     return (m < 10 ? "0" : "") + m + ":" + (r < 10 ? "0" : "") + r;
   }
-  function applyDir() { root.setAttribute("dir", lang === "ur" ? "rtl" : "ltr"); }
+  function applyDir() {
+    root.setAttribute("dir", lang === "ur" ? "rtl" : "ltr");
+    root.setAttribute("lang", lang === "ur" ? "ur" : "en");
+  }
   function langToggle() {
     var b = el("button", "btn ghost lang-btn", lang === "ur" ? "English" : "اردو میں دیکھیں");
     b.type = "button";
@@ -385,7 +388,7 @@
     applyDir();
     root.innerHTML = "";
     var top = el("div", "quiz-top");
-    var timer = el("div", "timer"); timer.id = "ta-timer"; timer.textContent = fmtTime(Math.max(leftSec, 0));
+    var timer = el("div", "timer"); timer.id = "ta-timer"; timer.setAttribute("role", "timer"); timer.textContent = fmtTime(Math.max(leftSec, 0));
     if (leftSec <= 60) timer.classList.add("low");
     top.appendChild(timer);
     var prog = el("div", "progress");
