@@ -14,9 +14,17 @@ Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `
   an interrupted attempt, optional question shuffle, keyboard answering (1–4 / A–D / arrows),
   and an English/Urdu interface toggle (Urdu instructions in every bank as `intro_ur`).
   Pure `grade()` core is exported for tests.
-- **Verify:** `node tests/engine-e2e.mjs` (jsdom harness, 29 checks: full PPSC mock through the
+- **Progress layer (7 Dec 2026):** `/progress/` — "My Progress" dashboard built from the engine's
+  existing `ta-hist-<slug>` localStorage history (no new store; existing history untouched).
+  Per category: attempts, best mock score, latest score, weak topics (aggregated from the
+  per-topic results the engine now saves with each new attempt — older entries without topics
+  are labelled honestly) and a trend (latest mock % vs previous). Linked from the nav, the
+  homepage and every mock page; empty state says "Take a mock to see your progress here".
+  Everything stays client-side, labelled "saved on this device only".
+- **Verify:** `node tests/engine-e2e.mjs` (jsdom harness, 38 checks: full PPSC mock through the
   real UI asserting 18.75/50; ECAT mock asserting 12.5/50; practice mode with instant feedback;
-  history persistence; resume of a seeded interrupted attempt; Urdu toggle).
+  history persistence incl. saved per-topic results; resume of a seeded interrupted attempt;
+  Urdu toggle; progress dashboard empty state + seeded-history state).
 - **Rebuild:** `python3 build.py` after editing pages/banks.
 
 ## Launch chain still owed (owner's signed-in Chrome / consoles)

@@ -364,7 +364,13 @@
     if (timerId) { clearInterval(timerId); timerId = null; }
     try { localStorage.removeItem("ta-prog-" + slug); } catch (e) {}
     var res = grade(wbank, answers);
-    saveHistory({ when: new Date().toISOString(), mode: "test", score: res.score, max: res.maxScore, pct: res.pct });
+    /* topics are saved with the attempt (same ta-hist-<slug> store) so the
+       /progress/ dashboard can name weak topics from real past attempts.
+       Older entries without topics stay valid — the dashboard says so. */
+    saveHistory({ when: new Date().toISOString(), mode: "test", score: res.score, max: res.maxScore, pct: res.pct,
+                  topics: res.topics.map(function (r) {
+                    return { topic: r.topic, total: r.total, correct: r.correct, pct: r.pct };
+                  }) });
     renderResults(res);
     root.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -495,7 +501,8 @@
     finished = true;
     var total = pList.length;
     var pct = total ? Math.round((pCorrect / total) * 100) : 0;
-    saveHistory({ when: new Date().toISOString(), mode: "practice", score: pCorrect, max: total, pct: pct });
+    saveHistory({ when: new Date().toISOString(), mode: "practice", score: pCorrect, max: total, pct: pct,
+                  topics: [{ topic: pTopic, total: total, correct: pCorrect, pct: pct }] });
     applyDir();
     root.innerHTML = "";
     var hero = el("div", "score-hero");

@@ -14,7 +14,8 @@ DISCLAIMER = ("Test Arena is a free practice site. Its mock tests are original p
               "here does not register you for any real test. Always confirm dates, fees and rules on the "
               "official site of the testing body before you apply.")
 
-NAV = [("Mock tests", "/#mocks"), ("Test types", "/#categories"), ("PPSC mock", "/mock/ppsc-general-knowledge/"),
+NAV = [("Mock tests", "/#mocks"), ("Test types", "/#categories"), ("My Progress", "/progress/"),
+       ("PPSC mock", "/mock/ppsc-general-knowledge/"),
        ("MDCAT mock", "/mock/mdcat-biology/"), ("Matric mock", "/mock/matric-maths/"), ("About", "/about/")]
 
 
@@ -255,6 +256,7 @@ def mock_page(m):
 <div class="mock-shell" id="mock-root" data-test="{m['slug']}">
   <p>Loading the test…</p>
 </div>
+<div class="note-box"><strong>Track it in <a href="/progress/">My Progress</a>.</strong> Every attempt on this device is saved in your own browser — your progress page shows attempts, best and latest scores, weak topics and your trend for every category. Free, no sign-up, saved on this device only.</div>
 <section>
   <h2>How this mock works</h2>
   <div class="steps">
@@ -488,7 +490,12 @@ PAGES["index.html"] = page(
   <p class="kicker">Free mock tests · Timed · Auto-marked</p>
   <h1>Every test. Every level. <span>One arena.</span></h1>
   <p class="lede">Pakistan's test sites hand you PDFs and wish you luck. Test Arena puts you under the real clock instead: timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks — from Matric boards to MDCAT, PPSC, CSS and the armed forces.</p>
-  <p><a class="btn" href="#mocks">Start a free mock test</a></p>
+  <p><a class="btn" href="#mocks">Start a free mock test</a> <a class="btn ghost" href="/progress/">My Progress</a></p>
+</section>
+<section>
+  <h2>See whether you are actually improving</h2>
+  <p>Every mock you finish on this device is remembered by your browser — so <a href="/progress/"><strong>My Progress</strong></a> can show you, category by category: how many attempts you have made, your best and latest scores, the topics still costing you marks, and whether your scores are trending up. Free, no sign-up — and honest about its limit: the history is saved on this device only, so it lives and clears with this browser.</p>
+  <p><a class="btn ghost" href="/progress/">Open My Progress →</a></p>
 </section>
 <section id="mocks">
   <h2>Live mock tests</h2>
@@ -518,6 +525,24 @@ for _m in MOCKS:
 
 for _c in CATEGORIES:
     PAGES[f"{_c['slug']}/index.html"] = category_page(_c)
+
+_progress_cats = json.dumps([{"slug": m["slug"], "name": m["name"], "cat": m["cat"], "catname": m["catname"]}
+                             for m in MOCKS])
+
+PAGES["progress/index.html"] = page(
+    "My Progress — Your Mock Scores, Weak Topics & Trend by Category | Test Arena",
+    "Your Test Arena progress on this device: attempts, best and latest scores, weak topics and trend for every category — built from your own saved mock attempts. Free, no sign-up.",
+    "/progress/", f"""
+<section class="hero">
+  <p class="kicker">My Progress · Saved on this device only</p>
+  <h1>See your scores climb, <span>category by category</span></h1>
+  <p class="lede">This page is built entirely from the mock attempts saved in this browser: how many you have taken, your best and latest score in each category, the weak topics still costing you marks, and whether you are improving. Free, no sign-up — nothing is uploaded, so the honest limit is that this history lives on this device only.</p>
+</section>
+<div id="progress-root">
+  <p>Loading your progress…</p>
+</div>
+<script>window.TA_PROGRESS_CATS = {_progress_cats};</script>
+<script src="/assets/js/progress.js" defer></script>""")
 
 PAGES["about/index.html"] = page(
     "About Test Arena — Why We Build Working Mocks, Not PDFs",

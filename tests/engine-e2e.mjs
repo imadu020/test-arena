@@ -186,7 +186,64 @@ try {
   const hist2 = JSON.parse(dom3.window.localStorage.getItem("ta-hist-ecat-mathematics") || "[]");
   check("timed attempt saved to history as a test", hist2.length >= 2 && hist2[0].mode === "test");
   check("history block renders on results", doc3.getElementById("mock-root").textContent.includes("previous attempts"));
+  check("timed history entry saves per-topic results for the progress dashboard",
+    Array.isArray(hist2[0].topics) && hist2[0].topics.length === 8 &&
+    hist2[0].topics.every(t => typeof t.correct === "number" && typeof t.total === "number"));
   dom3.window.close();
+
+  /* ---------- NEW (progress layer): /progress/ dashboard — surface links, empty + seeded states ---------- */
+  const homeSrc = fs.readFileSync(ROOT + "/index.html", "utf8");
+  check("homepage surfaces a My Progress entry",
+    homeSrc.includes('href="/progress/"') && homeSrc.includes("My Progress"));
+  const mockSrc = fs.readFileSync(ROOT + "/mock/ppsc-general-knowledge/index.html", "utf8");
+  check("mock pages surface a My Progress entry",
+    mockSrc.includes('href="/progress/"') && mockSrc.includes("My Progress"));
+
+  /* empty state: a fresh browser has no ta-hist-* keys at all */
+  const domP = await loadPage("/progress/");
+  const emptyRoot = await waitFor(() => {
+    const r = domP.window.document.getElementById("progress-root");
+    return r && r.textContent.includes("Take a mock to see your progress here") ? r : null;
+  });
+  check("progress dashboard shows the honest empty state with no attempts", !!emptyRoot);
+  check("progress dashboard labels history as saved on this device only",
+    !!emptyRoot && emptyRoot.textContent.includes("Saved on this device only"));
+  domP.window.close();
+
+  /* seeded state: 3 PPSC test attempts (scores climbing, English weak) in the
+     engine's own ta-hist-<slug> store + 1 old-style MDCAT entry with no topics */
+  const seedTopic = (topic, correct, total) => ({ topic, total, correct, pct: Math.round((correct / total) * 100) });
+  const seedPPSC = [
+    { when: "2026-12-05T10:00:00.000Z", mode: "test", score: 35, max: 50, pct: 70,
+      topics: [seedTopic("English", 4, 10), seedTopic("Mathematics", 9, 10)] },
+    { when: "2026-12-03T10:00:00.000Z", mode: "test", score: 25, max: 50, pct: 50,
+      topics: [seedTopic("English", 3, 10), seedTopic("Mathematics", 8, 10)] },
+    { when: "2026-12-01T10:00:00.000Z", mode: "test", score: 20, max: 50, pct: 40,
+      topics: [seedTopic("English", 2, 10), seedTopic("Mathematics", 7, 10)] }
+  ];
+  const seedMDCAT = [{ when: "2026-12-04T10:00:00.000Z", mode: "test", score: 22, max: 50, pct: 44 }];
+  const domS = await loadPage("/progress/", (w) => {
+    w.localStorage.setItem("ta-hist-ppsc-general-knowledge", JSON.stringify(seedPPSC));
+    w.localStorage.setItem("ta-hist-mdcat-biology", JSON.stringify(seedMDCAT));
+  });
+  const seedRoot = await waitFor(() => {
+    const r = domS.window.document.getElementById("progress-root");
+    return r && r.textContent.includes("Attempts: 3 (3 mock tests, 0 practice)") ? r : null;
+  });
+  check("seeded dashboard renders per-category stats from stored history", !!seedRoot);
+  const seedText = seedRoot ? seedRoot.textContent : "";
+  check("seeded dashboard summary counts real attempts only (4 across 2 of 9 categories)",
+    seedText.includes("4 attempts across 2 of 9 categories"));
+  check("seeded dashboard shows PPSC best + latest score",
+    seedText.includes("Best mock score: 35 / 50 (70%)") && seedText.includes("Latest: 35 / 50 (70%)"));
+  check("seeded dashboard trend is Improving (latest mock 70% vs previous 50%)",
+    seedText.includes("Improving") && seedText.includes("latest mock 70% vs previous 50%"));
+  check("seeded dashboard names the weak topic from saved per-topic results (English 30%)",
+    seedText.includes("Weak topics:") && seedText.includes("English (30%)") && !seedText.includes("Mathematics (80%)"));
+  check("seeded dashboard is honest for old entries with no topic breakdown (MDCAT)",
+    seedText.includes("no topic breakdown was saved") &&
+    seedText.includes("finish one more mock test to see whether you are improving"));
+  domS.window.close();
 
   /* ---------- NEW: resume an interrupted attempt (progress pre-seeded) ---------- */
   const mdcat = JSON.parse(fs.readFileSync(ROOT + "/assets/data/mdcat-biology.json", "utf8"));

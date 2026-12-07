@@ -108,6 +108,19 @@ table.topics th{background:var(--soft)}
 [dir="rtl"] .score-hero{text-align:center}
 [dir="rtl"] table.topics th,[dir="rtl"] table.topics td{text-align:right}
 
+/* ---- My Progress dashboard (/progress/) ---- */
+.progress-note{margin-top:4px}
+.progress-empty{font-size:1.02rem}
+.progress-summary{border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin:16px 0;background:var(--soft)}
+.progress-card{cursor:default}
+.progress-lines p{margin:.35em 0;font-size:.97rem}
+.progress-card .card-go{margin-top:12px}
+.trend{font-weight:700}
+.trend-improving{color:var(--good)}
+.trend-declining{color:var(--bad)}
+.trend-steady{color:var(--warn)}
+.progress-weak strong{color:var(--bad)}
+
 /* sisters */
 .sisters{margin-top:44px;max-width:1060px;margin-left:auto;margin-right:auto;padding:0 20px}
 .sister-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 8px}
