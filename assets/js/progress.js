@@ -80,8 +80,50 @@
     });
   }
 
+  /* Spaced review queue — plain interval arithmetic on stored attempt
+     dates, nothing more: a topic scoring under 60% becomes due again
+     2 days after its first saved mock attempt, 5 days after its second,
+     then 10 days after the third and later ones. "Attempts" counts the
+     saved full-mock attempts whose breakdown includes the topic. */
+  var DAY_MS = 86400000;
+  function computeReviewQueue(histories, nowMs) {
+    var now = typeof nowMs === "number" ? nowMs : Date.now();
+    var items = [];
+    (histories || []).forEach(function (h) {
+      var tmap = {}, torder = [];
+      (h.entries || []).forEach(function (e) {
+        if (!e || e.mode === "practice" || !Array.isArray(e.topics)) return;
+        var t = entryTime(e);
+        e.topics.forEach(function (r) {
+          if (!r || typeof r.total !== "number" || !r.total) return;
+          if (!tmap[r.topic]) {
+            tmap[r.topic] = { topic: r.topic, total: 0, correct: 0, attempts: 0, last: 0 };
+            torder.push(r.topic);
+          }
+          var s = tmap[r.topic];
+          s.total += r.total;
+          s.correct += (typeof r.correct === "number" ? r.correct : 0);
+          s.attempts++;
+          if (t > s.last) s.last = t;
+        });
+      });
+      torder.forEach(function (tn) {
+        var s = tmap[tn];
+        var pct = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+        if (pct >= 60 || !s.last) return;
+        var intervalDays = s.attempts >= 3 ? 10 : (s.attempts === 2 ? 5 : 2);
+        var dueAt = s.last + intervalDays * DAY_MS;
+        items.push({ topic: s.topic, slug: h.slug, name: h.name, catname: h.catname,
+                     pct: pct, attempts: s.attempts, intervalDays: intervalDays,
+                     lastWhen: new Date(s.last).toISOString(), dueAt: dueAt,
+                     due: dueAt <= now });
+      });
+    });
+    return items.sort(function (a, b) { return a.pct - b.pct || a.dueAt - b.dueAt; });
+  }
+
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { computeProgress: computeProgress };
+    module.exports = { computeProgress: computeProgress, computeReviewQueue: computeReviewQueue };
     return; /* node test harness — no DOM work */
   }
 
@@ -141,6 +183,73 @@
       rootEl.appendChild(sum);
     }
 
+    /* ---------- Beyond-Winners tools: review queue + adaptive re-test ---------- */
+    var weakItems = computeReviewQueue(histories, Date.now());
+    var dueItems = weakItems.filter(function (i) { return i.due; });
+    var weakBySlug = {};
+    weakItems.forEach(function (i) {
+      (weakBySlug[i.slug] = weakBySlug[i.slug] || []).push(i);
+    });
+    var tools = el("div", "progress-tools");
+
+    var queueBox = el("div", "note-box queue-box");
+    queueBox.appendChild(el("h2", null, "Review queue"));
+    if (!totalAttempts) {
+      queueBox.appendChild(el("p", null,
+        "Finish a mock first — topics you score under 60% on will come back here a few days after each attempt, ready for another practice round. The timing is a simple rule based on your past scores: a weak topic returns after 2 days, then 5, then 10."));
+    } else {
+      queueBox.appendChild(el("p", "queue-count",
+        "Due for review today: " + dueItems.length + " topic" + (dueItems.length === 1 ? "" : "s")));
+      if (!dueItems.length) {
+        queueBox.appendChild(el("p", "small",
+          weakItems.length
+            ? "Nothing is due today. Weak topics return here 2 days after an attempt, then 5, then 10 — based on your past scores."
+            : "No weak topics right now — nothing under 60% in your saved mock attempts, so nothing is queued."));
+      }
+      dueItems.forEach(function (i) {
+        var row = el("div", "queue-row");
+        var info = el("div", "queue-info");
+        info.appendChild(el("strong", null, i.topic));
+        info.appendChild(document.createTextNode(
+          " — " + i.name + " · " + i.pct + "% across your saved attempts · last attempted " +
+          (fmtWhen(i.lastWhen) || "earlier") + " · due again after " + i.intervalDays + " days"));
+        row.appendChild(info);
+        var pa = el("a", "btn ghost queue-btn", "Practise this topic");
+        pa.href = "/mock/" + i.slug + "/#practice=" + encodeURIComponent(i.topic);
+        row.appendChild(pa);
+        queueBox.appendChild(row);
+      });
+    }
+    tools.appendChild(queueBox);
+
+    var adaptBox = el("div", "note-box adaptive-retest-box");
+    adaptBox.appendChild(el("h2", null, "Adaptive re-test"));
+    if (!totalAttempts) {
+      adaptBox.appendChild(el("p", null,
+        "Finish a mock first — then one tap builds a personal practice set drawn only from your weakest topics (under 60%), weakest first, from the scores saved on this device."));
+    } else if (!weakItems.length) {
+      adaptBox.appendChild(el("p", null,
+        "No topics under 60% in your saved mock attempts — there is nothing weak to re-test right now. Take another mock and any topic that slips under 60% will appear here."));
+    } else {
+      adaptBox.appendChild(el("p", "small",
+        "One tap builds a practice set from only your weakest topics, weakest first — based on your past scores."));
+      Object.keys(weakBySlug).forEach(function (slug) {
+        var items = weakBySlug[slug];
+        var row = el("div", "queue-row");
+        var info = el("div", "queue-info");
+        info.appendChild(el("strong", null, items[0].name));
+        info.appendChild(document.createTextNode(" — weakest: " +
+          items.map(function (i) { return i.topic + " (" + i.pct + "%)"; }).join(" · ")));
+        row.appendChild(info);
+        var aa = el("a", "btn queue-btn", "Re-test weak topics");
+        aa.href = "/mock/" + slug + "/#adaptive";
+        row.appendChild(aa);
+        adaptBox.appendChild(row);
+      });
+    }
+    tools.appendChild(adaptBox);
+    rootEl.appendChild(tools);
+
     var grid = el("div", "cards progress-grid");
     stats.forEach(function (s) {
       var card = el("div", "card progress-card");
@@ -187,6 +296,20 @@
         var link = el("a", "card-go", (s.attempts ? "Practise again: " : "Start: ") + m.name + " →");
         link.href = m.url;
         card.appendChild(link);
+        /* each stored attempt gets its own printable report — the index is
+           the entry's position in this mock's saved history (newest first) */
+        var hist = histories.filter(function (h) { return h.slug === m.slug; })[0];
+        (hist ? hist.entries : []).slice(0, 3).forEach(function (e, i) {
+          if (!e || typeof e.score !== "number") return;
+          var line = el("p", "attempt-line");
+          line.appendChild(document.createTextNode(
+            (fmtWhen(e.when) || "Earlier") + " · " + (e.mode === "practice" ? "Practice" : "Mock test") +
+            " · " + e.score + " / " + e.max + " (" + (typeof e.pct === "number" ? e.pct : 0) + "%) · "));
+          var ra = el("a", null, "Printable report");
+          ra.href = "/report/?m=" + encodeURIComponent(m.slug) + "&i=" + i;
+          line.appendChild(ra);
+          card.appendChild(line);
+        });
       });
       grid.appendChild(card);
     });

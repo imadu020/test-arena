@@ -146,6 +146,26 @@ table.topics th{background:var(--soft)}
 .site-foot-in{max-width:1060px;margin:0 auto}
 .foot-note{color:var(--muted);font-size:.88rem}
 
+/* ---- Beyond Winners: review queue, adaptive re-test, plan, report ---- */
+.progress-tools{margin:20px 0}
+.progress-tools .note-box h2{margin-top:.1em}
+.queue-count{font-size:1.08rem;font-weight:800;color:var(--accent-dark)}
+.queue-row{display:flex;gap:14px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0;flex-wrap:wrap}
+.queue-info{flex:1;min-width:220px;font-size:.97rem}
+.queue-btn{white-space:nowrap;padding:9px 16px;font-size:.95rem}
+.attempt-line{font-size:.9rem;color:var(--muted);margin:.3em 0}
+.plan-form{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0 6px}
+.plan-week{border:1px solid var(--line);border-radius:12px;padding:6px 18px 10px;margin:14px 0}
+.plan-week h3{color:var(--accent-dark)}
+.report-meta{font-weight:700;color:var(--muted)}
+@media print{
+  .site-head,.site-foot,.sisters,.fleet-dir,.ad-slot,.no-print{display:none!important}
+  main{max-width:none;padding:0}
+  body{font-size:12.5pt}
+  .card,.note-box,.progress-summary,.plan-week{break-inside:avoid}
+  a{color:var(--ink);text-decoration:none}
+}
+
 .ad-slot{margin:22px auto;text-align:center}
 .ad-label{display:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted,#666);text-align:center;margin-bottom:6px}
 .ad-slot.filled .ad-label{display:block}

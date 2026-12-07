@@ -15,6 +15,7 @@ DISCLAIMER = ("Test Arena is a free practice site. Its mock tests are original p
               "official site of the testing body before you apply.")
 
 NAV = [("Mock tests", "/#mocks"), ("Test types", "/#categories"), ("My Progress", "/progress/"),
+       ("Exam-day plan", "/plan/"),
        ("PPSC mock", "/mock/ppsc-general-knowledge/"),
        ("MDCAT mock", "/mock/mdcat-biology/"), ("Matric mock", "/mock/matric-maths/"), ("About", "/about/")]
 
@@ -542,7 +543,57 @@ PAGES["progress/index.html"] = page(
   <p>Loading your progress…</p>
 </div>
 <script>window.TA_PROGRESS_CATS = {_progress_cats};</script>
-<script src="/assets/js/progress.js" defer></script>""")
+<script src="/assets/js/progress.js" defer></script>
+<section>
+  <h2>Turn the scores into a plan</h2>
+  <p>Your weak topics are only useful if they land on a calendar. The <a href="/plan/"><strong>exam-day plan</strong></a> spreads your category's full syllabus week by week up to your exam date — with your weakest topics scheduled first and repeated — and every saved attempt above has its own printable report.</p>
+  <p><a class="btn ghost" href="/plan/">Make an exam-day plan →</a></p>
+</section>""")
+
+# ---- Exam-day plan: syllabus topics come from the banks themselves ----
+import collections as _collections
+_plan_data = []
+for _m in MOCKS:
+    with open(os.path.join(ROOT, "assets", "data", _m["slug"] + ".json"), encoding="utf-8") as _f:
+        _bank = json.load(_f)
+    _cnt, _order = _collections.Counter(), []
+    for _q in _bank["questions"]:
+        if _q["topic"] not in _cnt:
+            _order.append(_q["topic"])
+        _cnt[_q["topic"]] += 1
+    _plan_data.append({"slug": _m["slug"], "name": _m["name"], "cat": _m["cat"],
+                       "catname": _m["catname"],
+                       "topics": [{"topic": _t, "count": _cnt[_t]} for _t in _order]})
+
+PAGES["plan/index.html"] = page(
+    "Exam-Day Plan — A Week-by-Week Topic Plan to Your Exam Date | Test Arena",
+    "Pick a category and your exam date: Test Arena builds a week-by-week plan from the full syllabus topics in its question banks, with your weakest topics first when you have saved attempts. Free, printable, no sign-up.",
+    "/plan/", f"""
+<section class="hero">
+  <p class="kicker">Exam-day plan · From the syllabus + your past scores</p>
+  <h1>Your week-by-week plan <span>to exam day</span></h1>
+  <p class="lede">Choose a category and the date of your real exam. The plan spreads that category's full syllabus — the topic list of its question bank — across the weeks you have left. If you have finished a mock in that category on this device, the topics you scored under 60% on are scheduled earliest and repeated once more. Plain rules, based on your past scores — and printable, so it can live on your wall.</p>
+</section>
+<div id="plan-root">
+  <p>Loading the planner…</p>
+</div>
+<script>window.TA_PLAN_DATA = {json.dumps(_plan_data)};</script>
+<script src="/assets/js/plan.js" defer></script>""")
+
+# ---- Printable result report (per stored attempt; noindex, kept out of the sitemap) ----
+PAGES["report/index.html"] = head(
+    "Result Report — Your Stored Attempt, Printable | Test Arena",
+    "A clean printable report of one of your stored Test Arena attempts: score, date and the per-topic breakdown, weakest first.",
+    "/report/", breadcrumb_ld("Result Report", "/report/"), noindex=True) + f"""
+<section class="hero">
+  <p class="kicker">Result report · Saved on this device only</p>
+  <h1>Your result <span>report</span></h1>
+</section>
+<div id="report-root">
+  <p>Loading your report…</p>
+</div>
+<script>window.TA_PROGRESS_CATS = {_progress_cats};</script>
+<script src="/assets/js/report.js" defer></script>""" + foot()
 
 PAGES["about/index.html"] = page(
     "About Test Arena — Why We Build Working Mocks, Not PDFs",
@@ -597,7 +648,7 @@ def build():
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
             f.write(html)
-    urls = [BASE + ("/" if rel == "index.html" else "/" + rel.replace("index.html", "")) for rel in PAGES if rel != "404.html"]
+    urls = [BASE + ("/" if rel == "index.html" else "/" + rel.replace("index.html", "")) for rel in PAGES if rel not in ("404.html", "report/index.html")]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{u}</loc></url>" for u in sorted(urls)]
     sm.append("</urlset>")

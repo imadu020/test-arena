@@ -80,6 +80,13 @@
       nextQ: "Next question →", practiceDone: "Practice complete",
       practiceSummary: function (c, t, topic) { return "You answered " + c + " of " + t + " " + topic + " questions correctly. The explanations above are the revision — re-read the ones you missed, then try the full mock."; },
       practiceAnother: "Practise another topic",
+      adaptiveHead: "Adaptive re-test — your weakest topics only",
+      adaptiveNote: "Built from your past scores on this device: only the topics where you scored under 60%, weakest first. Nothing else is in this set.",
+      adaptiveBtn: function (n) { return "Re-test your weak topics (" + n + " questions)"; },
+      adaptiveLabel: "Your weakest topics",
+      adaptiveEmpty: "Finish a mock first — once a full mock is marked, your weak topics (under 60%) show up here, and one tap builds a practice set from those topics alone.",
+      adaptiveSummary: function (c, t) { return "You answered " + c + " of " + t + " questions from your weakest topics correctly. Re-read the explanations for the ones you missed — then take the full mock again and watch the weak list shrink."; },
+      reportLink: "Printable report for this attempt",
       loadFail: "This mock test could not be loaded. Check your connection and refresh the page.",
       keys: "Tip: on a keyboard, press 1–4 (or A–D) to answer, and use the arrow keys to move."
     },
@@ -115,6 +122,13 @@
       nextQ: "اگلا سوال →", practiceDone: "مشق مکمل",
       practiceSummary: function (c, t, topic) { return "آپ نے " + topic + " کے " + t + " سوالات میں سے " + c + " درست کیے۔ اوپر دی گئی وضاحتیں ہی دہرائی ہیں — جو رہ گئے انہیں دوبارہ پڑھیں، پھر پورا موک آزمائیں۔"; },
       practiceAnother: "کسی اور موضوع کی مشق کریں",
+      adaptiveHead: "انطباقی دوبارہ ٹیسٹ — صرف آپ کے کمزور ترین موضوعات",
+      adaptiveNote: "یہ سیٹ اسی آلے پر محفوظ آپ کے ماضی کے اسکورز سے بنایا گیا ہے: صرف وہ موضوعات جن میں آپ کا اسکور 60 فیصد سے کم رہا، کمزور ترین پہلے۔ اس سیٹ میں اور کچھ نہیں۔",
+      adaptiveBtn: function (n) { return "کمزور موضوعات دوبارہ آزمائیں (" + n + " سوالات)"; },
+      adaptiveLabel: "آپ کے کمزور ترین موضوعات",
+      adaptiveEmpty: "پہلے ایک مکمل موک دیں — موک پر نمبر لگنے کے بعد آپ کے کمزور موضوعات (60 فیصد سے کم) یہاں نظر آئیں گے، اور ایک ٹیپ سے صرف انہی کی مشق بن جائے گی۔",
+      adaptiveSummary: function (c, t) { return "آپ نے اپنے کمزور ترین موضوعات کے " + t + " سوالات میں سے " + c + " درست کیے۔ جو رہ گئے ان کی وضاحتیں دوبارہ پڑھیں — پھر پورا موک دوبارہ دیں اور دیکھیں کمزور فہرست سکڑتی ہے۔"; },
+      reportLink: "اس کوشش کی پرنٹ رپورٹ",
       loadFail: "یہ موک ٹیسٹ لوڈ نہیں ہو سکا۔ اپنا کنکشن چیک کر کے صفحہ دوبارہ لوڈ کریں۔",
       keys: "اشارہ: کی بورڈ پر 1 تا 4 (یا A تا D) دبا کر جواب دیں اور تیر والے بٹنوں سے آگے پیچھے جائیں۔"
     }
@@ -128,7 +142,8 @@
   var wbank = null;       /* working bank (possibly shuffled) */
   var answers = [], current = 0, timerId = null, leftSec = 0, finished = false;
   var mode = "test";      /* "test" | "practice" */
-  var pList = [], pPos = 0, pPicked = null, pCorrect = 0, pTopic = "";
+  var pList = [], pPos = 0, pPicked = null, pCorrect = 0, pLabel = "", pStats = {};
+  var introNote = null;   /* one-shot note (e.g. adaptive asked for with no history) */
   var lang = "en";
   try { lang = localStorage.getItem("ta-lang") === "ur" ? "ur" : "en"; } catch (e) {}
   function S() { return STR[lang]; }
@@ -190,6 +205,48 @@
     return wrap;
   }
 
+  /* ---------- adaptive re-test (rules-based, from saved history) ---------- */
+  /* Weak topics = topics under 60% aggregated across this mock's saved
+     full-test attempts — the same rule the /progress/ dashboard uses.
+     Practice attempts do not feed it, so the list only moves when a real
+     mock is re-taken. Plain arithmetic on the visitor's own scores. */
+  function weakFromHistory() {
+    var h = read("ta-hist-" + slug, []);
+    var map = {}, order = [];
+    h.forEach(function (e) {
+      if (!e || e.mode !== "test" || !Array.isArray(e.topics)) return;
+      e.topics.forEach(function (r) {
+        if (!r || typeof r.total !== "number" || !r.total) return;
+        if (!map[r.topic]) { map[r.topic] = { topic: r.topic, total: 0, correct: 0 }; order.push(r.topic); }
+        map[r.topic].total += r.total;
+        map[r.topic].correct += (typeof r.correct === "number" ? r.correct : 0);
+      });
+    });
+    return order.map(function (t) {
+      var s = map[t];
+      s.pct = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+      return s;
+    }).filter(function (s) { return s.pct < 60; })
+      .sort(function (a, b) { return a.pct - b.pct || b.total - a.total; });
+  }
+  function countQuestions(weakList) {
+    var set = {};
+    weakList.forEach(function (w) { set[w.topic] = true; });
+    return bank.questions.filter(function (q) { return set[q.topic]; }).length;
+  }
+  /* Build a practice set containing ONLY the given topics' questions,
+     weakest topic first. Returns false when there is nothing to build. */
+  function startAdaptive(weakList) {
+    if (!weakList || !weakList.length || !bank) return false;
+    var idx = [];
+    weakList.forEach(function (w) {
+      bank.questions.forEach(function (q, i) { if (q.topic === w.topic) idx.push(i); });
+    });
+    if (!idx.length) return false;
+    startPracticeSet(idx, S().adaptiveLabel);
+    return true;
+  }
+
   /* ---------- intro ---------- */
   function topicNames() {
     var seen = [], map = {};
@@ -204,6 +261,12 @@
     root.innerHTML = "";
     var box = el("div", "mock-intro");
     box.appendChild(langToggle());
+    if (introNote) {
+      var nb = el("div", "note-box");
+      nb.appendChild(document.createTextNode(introNote));
+      box.appendChild(nb);
+      introNote = null;
+    }
     var introText = (lang === "ur" && bank.intro_ur) ? bank.intro_ur : bank.intro;
     box.appendChild(el("p", null, introText));
     var meta = el("div", "mock-meta");
@@ -249,6 +312,22 @@
     pb.addEventListener("click", function () { startPractice(sel.value); });
     prac.appendChild(pb);
     box.appendChild(prac);
+
+    /* adaptive re-test: a practice set built only from this visitor's
+       weakest topics (<60% across their saved mock attempts on this device) */
+    var weakHist = weakFromHistory();
+    if (weakHist.length) {
+      var abox = el("div", "practice-box adaptive-box");
+      abox.appendChild(el("h3", null, S().adaptiveHead));
+      abox.appendChild(el("p", "small", S().adaptiveNote));
+      abox.appendChild(el("p", "small", weakHist.map(function (w) {
+        return w.topic + " (" + w.pct + "%)";
+      }).join(" · ")));
+      var abtn = el("button", "btn", S().adaptiveBtn(countQuestions(weakHist)));
+      abtn.addEventListener("click", function () { startAdaptive(weakHist); });
+      abox.appendChild(abtn);
+      box.appendChild(abox);
+    }
 
     var hist = historyBlock();
     if (hist) box.appendChild(hist);
@@ -415,6 +494,20 @@
     again.addEventListener("click", showIntro);
     root.appendChild(again);
 
+    /* one tap from the results: re-test only the weak topics just marked,
+       and a printable report of the attempt just saved (it is the newest
+       entry — index 0 — in this mock's history) */
+    var postNav = el("div", "quiz-nav");
+    if (res.weak.length) {
+      var abtn2 = el("button", "btn", S().adaptiveBtn(countQuestions(res.weak)));
+      abtn2.addEventListener("click", function () { startAdaptive(res.weak); });
+      postNav.appendChild(abtn2);
+    }
+    var reportA = el("a", "btn ghost", S().reportLink);
+    reportA.href = "/report/?m=" + encodeURIComponent(slug) + "&i=0";
+    postNav.appendChild(reportA);
+    root.appendChild(postNav);
+
     var hist = historyBlock();
     if (hist) root.appendChild(hist);
 
@@ -436,10 +529,25 @@
 
   /* ---------- practice mode ---------- */
   function startPractice(topic) {
-    mode = "practice"; finished = false; pTopic = topic; pPos = 0; pPicked = null; pCorrect = 0;
+    var idx = [];
+    bank.questions.forEach(function (q, i) { if (q.topic === topic) idx.push(i); });
+    startPracticeSet(idx, topic);
+  }
+
+  /* A practice set is any ordered list of question indices with a label —
+     one topic (classic practice) or several weak topics (adaptive re-test).
+     Per-topic results are tracked as it runs so the saved history entry
+     carries the same breakdown shape a full mock saves. */
+  function startPracticeSet(indices, label) {
+    mode = "practice"; finished = false; pLabel = label; pPos = 0; pPicked = null; pCorrect = 0;
     if (timerId) { clearInterval(timerId); timerId = null; }
-    pList = [];
-    bank.questions.forEach(function (q, i) { if (q.topic === topic) pList.push(i); });
+    pList = indices.slice();
+    pStats = {};
+    pList.forEach(function (qi) {
+      var t = bank.questions[qi].topic;
+      if (!pStats[t]) pStats[t] = { topic: t, total: 0, correct: 0 };
+      pStats[t].total++;
+    });
     renderPractice();
   }
 
@@ -449,7 +557,7 @@
     var qi = pList[pPos];
     var q = bank.questions[qi];
     var top = el("div", "quiz-top");
-    top.appendChild(el("div", "q-count", S().practiceOf(pPos + 1, pList.length, pTopic)));
+    top.appendChild(el("div", "q-count", S().practiceOf(pPos + 1, pList.length, pLabel)));
     top.appendChild(langToggle());
     root.appendChild(top);
     root.appendChild(el("span", "q-topic", q.topic));
@@ -469,7 +577,7 @@
       b.addEventListener("click", function () {
         if (pPicked !== null) return;
         pPicked = oi;
-        if (oi === q.answer) pCorrect++;
+        if (oi === q.answer) { pCorrect++; pStats[q.topic].correct++; }
         renderPractice();
       });
       opts.appendChild(b);
@@ -501,15 +609,22 @@
     finished = true;
     var total = pList.length;
     var pct = total ? Math.round((pCorrect / total) * 100) : 0;
+    var rows = Object.keys(pStats).map(function (t) {
+      var s = pStats[t];
+      return { topic: s.topic, total: s.total, correct: s.correct,
+               pct: s.total ? Math.round((s.correct / s.total) * 100) : 0 };
+    }).sort(function (a, b) { return a.pct - b.pct || b.total - a.total; });
     saveHistory({ when: new Date().toISOString(), mode: "practice", score: pCorrect, max: total, pct: pct,
-                  topics: [{ topic: pTopic, total: total, correct: pCorrect, pct: pct }] });
+                  topics: rows });
     applyDir();
     root.innerHTML = "";
     var hero = el("div", "score-hero");
     hero.appendChild(el("div", "score-big", pCorrect + " / " + total));
-    hero.appendChild(el("div", "score-sub", S().practiceDone + " · " + pTopic));
+    hero.appendChild(el("div", "score-sub", S().practiceDone + " · " + pLabel));
     root.appendChild(hero);
-    root.appendChild(el("p", null, S().practiceSummary(pCorrect, total, pTopic)));
+    root.appendChild(el("p", null, rows.length === 1
+      ? S().practiceSummary(pCorrect, total, rows[0].topic)
+      : S().adaptiveSummary(pCorrect, total)));
     var nav = el("div", "quiz-nav");
     var again = el("button", "btn", S().practiceAnother);
     again.addEventListener("click", showIntro);
@@ -538,7 +653,23 @@
 
   fetch("/assets/data/" + slug + ".json")
     .then(function (r) { if (!r.ok) throw new Error("bank missing"); return r.json(); })
-    .then(function (data) { bank = data; showIntro(); })
+    .then(function (data) {
+      bank = data;
+      /* deep links from /progress/: #adaptive builds the weak-topic set,
+         #practice=<topic> opens that topic's practice set directly */
+      var hash = "";
+      try { hash = window.location.hash || ""; } catch (e) {}
+      if (hash === "#adaptive") {
+        if (!startAdaptive(weakFromHistory())) {
+          introNote = S().adaptiveEmpty;
+          showIntro();
+        }
+      } else if (hash.indexOf("#practice=") === 0) {
+        var want = decodeURIComponent(hash.slice("#practice=".length));
+        if (topicNames().some(function (t) { return t.topic === want; })) startPractice(want);
+        else showIntro();
+      } else showIntro();
+    })
     .catch(function () {
       root.innerHTML = "";
       root.appendChild(el("p", null, STR.en.loadFail));

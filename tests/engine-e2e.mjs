@@ -263,6 +263,202 @@ try {
     doc4.querySelector(".q-count") && doc4.querySelector(".q-count").textContent.includes("Question 4 of 50") &&
     doc4.querySelector(".q-count").textContent.includes("3 answered"));
   dom4.window.close();
+
+  /* ---------- NEW (Beyond Winners Wave A): adaptive re-test, review queue, plan, report ---------- */
+  const { grade } = require(ROOT + "/assets/js/engine.js");
+  const { computeReviewQueue } = require(ROOT + "/assets/js/progress.js");
+  const { buildPlan } = require(ROOT + "/assets/js/plan.js");
+  const DAY = 86400000;
+  const NOW = Date.parse("2026-12-10T12:00:00.000Z");
+  const agoISO = d => new Date(NOW - d * DAY).toISOString();
+  const qEntry = (d, topics, mode) => ({ when: agoISO(d), mode: mode || "test", score: 10, max: 50, pct: 20, topics });
+  const qTopic = (topic, correct, total) => ({ topic, total, correct, pct: Math.round((correct / total) * 100) });
+
+  /* spaced review queue maths on seeded history dates:
+     1st attempt -> due after 2 days; 2nd -> 5 days; 3rd+ -> 10 days */
+  const queue = computeReviewQueue([{ slug: "s", name: "S", entries: [
+    qEntry(3, [qTopic("A-once-3d", 1, 10)]),                       /* due (2d rule) */
+    qEntry(1, [qTopic("B-once-1d", 1, 10)]),                       /* not due yet */
+    qEntry(4, [qTopic("C-twice-4d", 1, 10)]), qEntry(9, [qTopic("C-twice-4d", 1, 10)]),   /* 5d rule: not due */
+    qEntry(6, [qTopic("D-twice-6d", 1, 10)]), qEntry(9, [qTopic("D-twice-6d", 1, 10)]),   /* 5d rule: due */
+    qEntry(9, [qTopic("E-thrice-9d", 1, 10)]), qEntry(12, [qTopic("E-thrice-9d", 1, 10)]), qEntry(15, [qTopic("E-thrice-9d", 1, 10)]), /* 10d: not due */
+    qEntry(11, [qTopic("F-thrice-11d", 1, 10)]), qEntry(13, [qTopic("F-thrice-11d", 1, 10)]), qEntry(16, [qTopic("F-thrice-11d", 1, 10)]), /* 10d: due */
+    qEntry(30, [qTopic("G-strong", 9, 10)]),                       /* >=60%: never queued */
+    qEntry(30, [qTopic("H-practice-only", 0, 10)], "practice")     /* practice entries do not count */
+  ] }], NOW);
+  const byTopic = Object.fromEntries(queue.map(i => [i.topic, i]));
+  check("review queue: weak topic is due 2 days after its first attempt",
+    !!byTopic["A-once-3d"] && byTopic["A-once-3d"].due === true && byTopic["A-once-3d"].intervalDays === 2);
+  check("review queue: weak topic is NOT due 1 day after its first attempt",
+    !!byTopic["B-once-1d"] && byTopic["B-once-1d"].due === false);
+  check("review queue: second attempt stretches the interval to 5 days (4d not due, 6d due)",
+    byTopic["C-twice-4d"].intervalDays === 5 && byTopic["C-twice-4d"].due === false &&
+    byTopic["D-twice-6d"].due === true);
+  check("review queue: third attempt stretches the interval to 10 days (9d not due, 11d due)",
+    byTopic["E-thrice-9d"].intervalDays === 10 && byTopic["E-thrice-9d"].due === false &&
+    byTopic["F-thrice-11d"].due === true);
+  check("review queue: strong topics and practice-only topics are never queued",
+    !("G-strong" in byTopic) && !("H-practice-only" in byTopic));
+
+  /* exam-day plan maths: covers every syllabus topic, weak first + repeated */
+  const ppscTopics = [];
+  { const seen = new Map();
+    bank.questions.forEach(q => seen.set(q.topic, (seen.get(q.topic) || 0) + 1));
+    seen.forEach((count, topic) => ppscTopics.push({ topic, count })); }
+  const plan = buildPlan(ppscTopics, [{ topic: "English", pct: 30 }], "2026-12-07", "2027-01-04");
+  const plannedTopics = plan.weeks.flatMap(w => w.topics);
+  check("plan: 28 days out builds a 4-week plan", plan.weekCount === 4 && plan.weeks.length === 4);
+  check("plan: covers ALL syllabus topics of the chosen category",
+    ppscTopics.every(t => plannedTopics.includes(t.topic)));
+  check("plan: weakest topic is scheduled in week 1 and repeated (appears exactly twice)",
+    plan.weeks[0].topics.includes("English") &&
+    plannedTopics.filter(t => t === "English").length === 2 &&
+    plannedTopics.filter(t => t === "Pakistan Affairs").length === 1);
+  check("plan: a past exam date is refused honestly",
+    buildPlan(ppscTopics, [], "2026-12-07", "2026-12-01").error === "past");
+
+  /* review queue + adaptive + report links on /progress/ (dates relative to real now) */
+  const relISO = d => new Date(Date.now() - d * DAY).toISOString();
+  const seedQueue = [{ when: relISO(3), mode: "test", score: 20, max: 50, pct: 40,
+    topics: [{ topic: "English", total: 6, correct: 1, pct: 17 },
+             { topic: "Pakistan Affairs", total: 10, correct: 9, pct: 90 }] }];
+  const domQ = await loadPage("/progress/", (w) => {
+    w.localStorage.setItem("ta-hist-ppsc-general-knowledge", JSON.stringify(seedQueue));
+  });
+  const queueRoot = await waitFor(() => {
+    const r = domQ.window.document.getElementById("progress-root");
+    return r && r.textContent.includes("Due for review today:") ? r : null;
+  });
+  check("progress page shows the spaced review queue with the due count",
+    !!queueRoot && queueRoot.textContent.includes("Due for review today: 1 topic"));
+  check("progress page due row offers one-tap practice for the due topic",
+    !!queueRoot && [...queueRoot.querySelectorAll("a")].some(a =>
+      (a.getAttribute("href") || "").includes("/mock/ppsc-general-knowledge/#practice=English")));
+  check("progress page offers the adaptive re-test for the mock with weak topics",
+    !!queueRoot && [...queueRoot.querySelectorAll("a")].some(a =>
+      a.getAttribute("href") === "/mock/ppsc-general-knowledge/#adaptive"));
+  check("progress page links each stored attempt to its printable report",
+    !!queueRoot && [...queueRoot.querySelectorAll("a")].some(a =>
+      a.getAttribute("href") === "/report/?m=ppsc-general-knowledge&i=0"));
+  domQ.window.close();
+
+  /* adaptive re-test via #adaptive: the set contains ONLY the weak topic */
+  const domA = await loadPage("/mock/ppsc-general-knowledge/#adaptive", (w) => {
+    w.localStorage.setItem("ta-hist-ppsc-general-knowledge", JSON.stringify(seedQueue));
+  });
+  const docA = domA.window.document;
+  const firstTopic = await waitFor(() => docA.querySelector(".q-topic"));
+  check("adaptive deep link starts a practice set immediately", !!firstTopic);
+  const seenTopics = [];
+  for (let step = 0; step < 20; step++) {
+    const t = docA.querySelector(".q-topic");
+    if (!t) break;
+    seenTopics.push(t.textContent);
+    docA.querySelectorAll(".opt")[0].click();
+    await sleep(30);
+    const nextB = [...docA.querySelectorAll("button")].find(b => b.textContent.includes("Next question"));
+    if (nextB) { nextB.click(); await sleep(30); continue; }
+    const doneB = [...docA.querySelectorAll("button")].find(b => b.textContent.includes("Practice complete"));
+    if (doneB) { doneB.click(); await sleep(80); }
+    break;
+  }
+  check("adaptive set contains ONLY weak-topic questions (English ×6, nothing else)",
+    seenTopics.length === 6 && seenTopics.every(t => t === "English"));
+  const histA = JSON.parse(domA.window.localStorage.getItem("ta-hist-ppsc-general-knowledge") || "[]");
+  check("adaptive practice saves a per-topic history entry for its single weak topic",
+    histA[0].mode === "practice" && histA[0].topics.length === 1 && histA[0].topics[0].topic === "English");
+  domA.window.close();
+
+  /* adaptive with no history: honest finish-a-mock-first state */
+  const domE = await loadPage("/mock/mdcat-biology/#adaptive");
+  const emptyNote = await waitFor(() => {
+    const r = domE.window.document.getElementById("mock-root");
+    return r && r.textContent.includes("Finish a mock first") ? r : null;
+  });
+  check("adaptive with empty history shows the honest 'finish a mock first' state", !!emptyNote);
+  domE.window.close();
+
+  /* results screen: adaptive button builds a set of exactly the just-marked weak topics */
+  const matric = JSON.parse(fs.readFileSync(ROOT + "/assets/data/matric-maths.json", "utf8"));
+  const zeroAnswers = new Array(50).fill(0);
+  const expected = grade(matric, zeroAnswers);
+  check("premise: answering option A throughout leaves weak topics in Matric Maths",
+    expected.weak.length > 0);
+  const domM = await loadPage("/mock/matric-maths/");
+  const docM = domM.window.document;
+  const startM = await waitFor(() =>
+    [...docM.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")));
+  startM.click(); await sleep(80);
+  for (let qi = 0; qi < 50; qi++) {
+    docM.querySelectorAll(".opt")[0].click(); await sleep(6);
+    if (qi < 49) { [...docM.querySelectorAll("button")].find(b => b.textContent.includes("Next")).click(); await sleep(6); }
+  }
+  [...docM.querySelectorAll("button")].find(b => b.textContent.includes("Finish")).click();
+  await sleep(150);
+  const retestBtn = [...docM.querySelectorAll("button")].find(b => b.textContent.includes("Re-test your weak topics"));
+  check("results screen offers one-tap adaptive re-test of the weak topics", !!retestBtn);
+  check("results screen links to the printable report of the attempt just saved",
+    [...docM.querySelectorAll("a")].some(a => a.getAttribute("href") === "/report/?m=matric-maths&i=0"));
+  retestBtn.click(); await sleep(80);
+  const seenM = [];
+  for (let step = 0; step < 60; step++) {
+    const t = docM.querySelector(".q-topic");
+    if (!t) break;
+    seenM.push(t.textContent);
+    docM.querySelectorAll(".opt")[0].click(); await sleep(20);
+    const nextB = [...docM.querySelectorAll("button")].find(b => b.textContent.includes("Next question"));
+    if (nextB) { nextB.click(); await sleep(20); continue; }
+    break;
+  }
+  const expectedWeakNames = expected.weak.map(w => w.topic);
+  const expectedCount = matric.questions.filter(q => expectedWeakNames.includes(q.topic)).length;
+  check("results adaptive set contains ONLY the weak topics, weakest first, all of them",
+    seenM.length === expectedCount && seenM.every(t => expectedWeakNames.includes(t)) &&
+    seenM[0] === expectedWeakNames[0]);
+  domM.window.close();
+
+  /* exam-day plan page: builds a plan covering the whole PPSC syllabus */
+  const domPlan = await loadPage("/plan/");
+  const docPlan = domPlan.window.document;
+  const buildBtn = await waitFor(() => docPlan.getElementById("plan-build"));
+  check("plan page renders the planner form", !!buildBtn);
+  docPlan.getElementById("plan-cat").value = "ppsc-general-knowledge";
+  const examDate = new Date(Date.now() + 28 * DAY);
+  docPlan.getElementById("plan-date").value =
+    examDate.getFullYear() + "-" + String(examDate.getMonth() + 1).padStart(2, "0") + "-" + String(examDate.getDate()).padStart(2, "0");
+  buildBtn.click(); await sleep(80);
+  const planOut = docPlan.getElementById("plan-out").textContent;
+  check("plan page covers every PPSC syllabus topic",
+    ppscTopics.every(t => planOut.includes(t.topic)));
+  check("plan page labels the schedule as week by week", planOut.includes("Week 1") && planOut.includes("Week 4"));
+  domPlan.window.close();
+
+  /* printable report: renders a stored attempt verbatim, weakest first */
+  const seedReport = [{ when: "2026-12-05T10:00:00.000Z", mode: "test", score: 35, max: 50, pct: 70,
+    topics: [{ topic: "Mathematics", total: 10, correct: 9, pct: 90 },
+             { topic: "English", total: 10, correct: 3, pct: 30 }] }];
+  const domR = await loadPage("/report/?m=ppsc-general-knowledge&i=0", (w) => {
+    w.localStorage.setItem("ta-hist-ppsc-general-knowledge", JSON.stringify(seedReport));
+  });
+  const repRoot = await waitFor(() => {
+    const r = domR.window.document.getElementById("report-root");
+    return r && r.textContent.includes("35 / 50") ? r : null;
+  });
+  check("report renders the stored attempt's score verbatim", !!repRoot);
+  const repText = repRoot ? repRoot.textContent : "";
+  check("report shows the attempt date, mode and percentage",
+    repText.includes("Mock test") && repText.includes("2026") && repText.includes("70% correct"));
+  check("report lists topics weakest first (English 30% before Mathematics 90%)",
+    repText.indexOf("English") > -1 && repText.indexOf("English") < repText.indexOf("Mathematics") &&
+    repText.includes("Weak — revise this"));
+  domR.window.close();
+  const domR2 = await loadPage("/report/?m=ppsc-general-knowledge&i=0");
+  const missRoot = await waitFor(() => {
+    const r = domR2.window.document.getElementById("report-root");
+    return r && r.textContent.includes("not saved on this device") ? r : null;
+  });
+  check("report is honest when the attempt is not stored on this device", !!missRoot);
+  domR2.window.close();
   window.close();
 } finally {
   server.close();
