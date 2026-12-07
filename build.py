@@ -46,6 +46,9 @@ def head(title, desc, path, ld_extra="", noindex=False):
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script type="application/ld+json">{ld}</script>
 {ld_extra}
@@ -487,23 +490,44 @@ PAGES["index.html"] = page(
     "Test Arena — Free Mock Tests for Every Exam in Pakistan: PPSC, MDCAT, Matric & More",
     "Timed, auto-marked mock tests with explanations and weak-topic reports: PPSC, MDCAT, Matric, ECAT, CSS, FPSC, NTS, armed forces, bank and teaching tests. Free, in your browser, no sign-up.",
     "/", f"""
-<section class="hero">
-  <p class="kicker">Free mock tests · Timed · Auto-marked</p>
-  <h1>Every test. Every level. <span>One arena.</span></h1>
-  <p class="lede">Pakistan's test sites hand you PDFs and wish you luck. Test Arena puts you under the real clock instead: timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks — from Matric boards to MDCAT, PPSC, CSS and the armed forces.</p>
+<section class="hero hero-home">
+  <p class="eyebrow">Free mock tests · Timed · Auto-marked</p>
+  <h1>Every test, every level, in one <span>arena.</span></h1>
+  <p class="lede">Timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks.</p>
   <p><a class="btn" href="#mocks">Start a free mock test</a> <a class="btn ghost" href="/progress/">My Progress</a></p>
+  <div class="proof-row">
+    <div class="proof-stat"><span class="num">9</span><span class="lbl">live mock tests</span></div>
+    <div class="proof-stat"><span class="num">450</span><span class="lbl">questions, every one explained</span></div>
+    <div class="proof-stat"><span class="num">12</span><span class="lbl">test categories covered</span></div>
+  </div>
+  <div class="hero-panel">
+    <div class="hp-top"><span class="hp-timer">44:12</span><span class="hp-count">Question 1 of 50</span><span class="hp-topic">Pakistan Affairs</span></div>
+    <div class="hp-bar"><i></i></div>
+    <p class="hp-q">The Pakistan Resolution was passed on 23 March 1940 at which city?</p>
+    <div class="hp-options">
+      <span class="hp-opt"><b>A</b>Karachi</span>
+      <span class="hp-opt sel"><b>B</b>Lahore</span>
+      <span class="hp-opt"><b>C</b>Delhi</span>
+      <span class="hp-opt"><b>D</b>Dhaka</span>
+    </div>
+    <div class="hp-palette"><span class="done now">1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span class="hp-more">… 50</span></div>
+    <p class="hp-note">This is a real question from the PPSC General Knowledge mock, shown in the real test screen — timer, options and question palette included. <a href="/mock/ppsc-general-knowledge/">Start this mock →</a></p>
+  </div>
 </section>
-<section>
+<section class="band band-first">
+  <p class="eyebrow">01 · Progress</p>
   <h2>See whether you are actually improving</h2>
-  <p>Every mock you finish on this device is remembered by your browser — so <a href="/progress/"><strong>My Progress</strong></a> can show you, category by category: how many attempts you have made, your best and latest scores, the topics still costing you marks, and whether your scores are trending up. Free, no sign-up — and honest about its limit: the history is saved on this device only, so it lives and clears with this browser.</p>
+  <p>Pakistan's test sites hand you PDFs and wish you luck. Test Arena puts you under the real clock instead — and every mock you finish on this device is remembered by your browser, so <a href="/progress/"><strong>My Progress</strong></a> can show you, category by category: how many attempts you have made, your best and latest scores, the topics still costing you marks, and whether your scores are trending up. Free, no sign-up — and honest about its limit: the history is saved on this device only, so it lives and clears with this browser.</p>
   <p><a class="btn ghost" href="/progress/">Open My Progress →</a></p>
 </section>
-<section id="mocks">
+<section id="mocks" class="band band-tint band-full">
+  <p class="eyebrow">02 · Mock tests</p>
   <h2>Live mock tests</h2>
   <div class="cards">{_mock_cards}</div>
   <p class="small">Every mock is a complete, working test — timer, auto-marking, topic-by-topic report. If a test is listed here, it runs.</p>
 </section>
-<section>
+<section class="band">
+  <p class="eyebrow">03 · Why mocks</p>
   <h2>Why a mock beats a PDF</h2>
   <div class="steps">
     <div class="step"><strong>The clock is the test</strong>Most students fail on time, not knowledge. Mocks train the pace the real paper demands.</div>
@@ -512,13 +536,22 @@ PAGES["index.html"] = page(
     <div class="step"><strong>Explanations, not just keys</strong>Every question explains itself, so even a wrong attempt leaves you knowing the point.</div>
   </div>
 </section>
-<section id="categories">
+<section id="categories" class="band band-tint band-full">
+  <p class="eyebrow">04 · Test types</p>
   <h2>Every type of test</h2>
   <div class="cards">{_cat_cards}</div>
 </section>
-<section>
+<section class="band">
+  <p class="eyebrow">05 · Honest answers</p>
   <h2>Questions, answered honestly</h2>
   {_faq_html}
+</section>
+<section class="band band-full closing">
+  <p class="eyebrow">Start now</p>
+  <h2>Every test, every level, in one arena.</h2>
+  <p>Pick a mock, sit it under the real clock, and leave knowing exactly which topics to revise next.</p>
+  <p><a class="btn" href="#mocks">Start a free mock test</a></p>
+  <p class="fine">Free in your browser, no sign-up. The mocks are original practice material written against published syllabi — not official papers, and a mock here never registers you for a real test.</p>
 </section>""", FAQ_LD)
 
 for _m in MOCKS:
@@ -599,7 +632,7 @@ PAGES["about/index.html"] = page(
     "About Test Arena — Why We Build Working Mocks, Not PDFs",
     "Test Arena is a free practice site for Pakistan's tests: timed, auto-marked mock tests with original questions and explanations, built against published syllabi.",
     "/about/", f"""
-<section class="hero"><h1>About <span>Test Arena</span></h1></section>
+<section class="hero"><p class="kicker">About</p><h1>About <span>Test Arena</span></h1></section>
 <section>
 <p>Test Arena exists because of a gap anyone who has prepared for a Pakistani test knows well: the internet is full of past-paper PDFs and dead answer keys, and almost empty of tests you can actually <em>sit</em> — against a clock, with marking and feedback at the end. Incumbents publish files. We build the exam hall.</p>
 <h2>How we work</h2>
@@ -617,13 +650,13 @@ PAGES["privacy/index.html"] = page(
     "Privacy — Test Arena",
     "Mock tests run entirely in your browser. No account, no uploaded answers — we neither need nor want them.",
     "/privacy/", """
-<section class="hero"><h1>Privacy</h1></section>
+<section class="hero"><p class="kicker">Privacy</p><h1>Privacy</h1></section>
 <section>
 <p>Every mock test on Test Arena runs entirely in your browser: your answers never leave your device. Your attempt history, your best scores and any unfinished test you may resume are stored only in your own browser's local storage, on your device — they are never sent to us. There is no account to create and we do not ask for names, phone numbers or any personal details. We do not collect, sell or share personal information. This site shows ads served by Adsterra; ad partners may use cookies to show and measure ads.</p>
 </section>""")
 
 PAGES["404.html"] = head("Page not found — Test Arena", "That page is not here.", "/404.html", noindex=True) + """
-<section class="hero"><h1>404 — <span>wrong arena</span></h1>
+<section class="hero"><p class="kicker">Not found</p><h1>404 — <span>wrong arena</span></h1>
 <p class="lede">That page does not exist. The mock tests do:</p>
 <p><a class="btn" href="/#mocks">Open the mock tests</a></p></section>""" + foot()
 
