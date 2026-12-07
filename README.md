@@ -22,7 +22,7 @@ Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `
 ## Launch chain still owed (owner's signed-in Chrome / consoles)
 1. Create GitHub repo `imadu020/test-arena` and push this repo.
 2. Cloudflare Pages project `test-arena` (production branch = repo default, framework None,
-   build command empty, output `/`) → live at https://test-arena.pages.dev.
+   build command empty, output `/`) → live at https://test-arena-1nz.pages.dev.
 3. IndexNow ping with key file `2c55cf942349a5b3995d774d22936326.txt` (key is in the repo root).
 4. GSC property + sitemap submission (verification meta already in every page head).
 5. Bing Webmaster add/verify + sitemap (msvalidate meta already in place).

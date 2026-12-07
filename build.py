@@ -6,7 +6,7 @@ syllabi and past-paper patterns of PPSC / PMDC / BISE; pattern facts are
 stated as published by the testing bodies and dated on each page."""
 import json, os, re
 
-BASE = "https://test-arena.pages.dev"
+BASE = "https://test-arena-1nz.pages.dev"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CHECKED = "7 December 2026"
 DISCLAIMER = ("Test Arena is a free practice site. Its mock tests are original practice material written "
