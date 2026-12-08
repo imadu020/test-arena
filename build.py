@@ -296,6 +296,62 @@ MOCKS = [
      "cat": "sat", "catname": "SAT",
      "blurb": "A full-length, original 44-question SAT Math practice set built on the College Board digital SAT blueprint — Algebra, Advanced Math, Problem-Solving & Data Analysis, and Geometry & Trigonometry — at real-test timing. The real test is module-adaptive and includes type-the-answer questions; this mock is multiple choice throughout and cannot produce an official 200–800 score.",
      "meta": "44 questions · 70 minutes · calculator allowed · no negative marking"},
+    {"slug": "usat-medical-mock", "name": "USAT Mock Test — Pre-Medical (USAT-M)",
+     "cat": "usat", "catname": "USAT",
+     "blurb": "50 original MCQs scaled from USAT Part I for pre-medical students — 13 verbal, 17 quantitative, and a 20-question subject block weighted like the real paper (Biology 8 · Chemistry 6 · Physics 6). Part I only: the real test's essay part cannot be auto-marked.",
+     "meta": "50 questions · 65 minutes · no negative marking"},
+    {"slug": "usat-medical-pattern", "name": "USAT Past-Paper Pattern Set (USAT-M)", "kind": "Past-Paper Pattern",
+     "cat": "usat", "catname": "USAT",
+     "blurb": "30 fresh MCQs in the style and mix of ETC's free official USAT-M sample paper — verbal, quantitative and the pre-medical subjects — every question original and explained.",
+     "meta": "30 questions · 40 minutes · no negative marking"},
+    {"slug": "usat-cs-mock", "name": "USAT Mock Test — Computer Science (USAT-CS)",
+     "cat": "usat", "catname": "USAT",
+     "blurb": "50 original MCQs scaled from USAT Part I for computer-science students — 13 verbal, 17 quantitative, and a 20-question subject block where Computer Science carries the largest share (9), with Physics and Mathematics — the code questions were compiled and run to check them. Part I only, like every honest USAT mock.",
+     "meta": "50 questions · 65 minutes · no negative marking"},
+    {"slug": "hat-ii-mock", "name": "HAT Mock Test — HAT-II (Management Sciences & Business Education)",
+     "cat": "hat", "catname": "HAT",
+     "blurb": "50 original MCQs at HAT-II's official 30/40/30 weights — analytical reasoning is the biggest section for management and business graduates — at the real test's pace, every answer explained.",
+     "meta": "50 questions · 60 minutes · no negative marking"},
+    {"slug": "net-business-mock", "name": "NET Business Studies & Social Sciences Mock Test (NUST pattern)",
+     "cat": "net", "catname": "NET (NUST)",
+     "blurb": "50 original MCQs in the NET Business paper's exact split — 25 quantitative mathematics, 25 English — for BBA, social sciences, LLB and humanities applicants to NUST.",
+     "meta": "50 questions · 45 minutes · no negative marking"},
+    {"slug": "net-applied-mock", "name": "NET Applied Sciences Mock Test (NUST pattern)",
+     "cat": "net", "catname": "NET (NUST)",
+     "blurb": "50 original MCQs in the NET Applied Sciences weights — Biology 25, Chemistry 15, English 10 — for pre-medical students applying to NUST's biotechnology, environmental, food and agriculture programmes.",
+     "meta": "50 questions · 45 minutes · no negative marking"},
+    {"slug": "gre-quant", "name": "GRE Quantitative Reasoning Practice (GRE Pattern)",
+     "cat": "gre", "catname": "GRE",
+     "blurb": "30 original GRE-pattern questions in the two formats a single-answer engine can mark honestly — Quantitative Comparison and Select-One multiple choice, including data-interpretation sets. The real GRE also uses numeric-entry and select-all-that-apply questions, which this set does not fake; it reports a raw score, never an invented 130–170 scaled score.",
+     "meta": "30 questions · 52 minutes · on-screen calculator allowed in the real test · no negative marking"},
+    {"slug": "gre-verbal", "name": "GRE Verbal Reasoning Practice (GRE Pattern)",
+     "cat": "gre", "catname": "GRE",
+     "blurb": "30 original GRE-pattern questions — reading comprehension passages (including a paired-passage argument question) and single-blank text completions, all in the single-answer formats. Sentence Equivalence and multi-blank items need two answers and are honestly excluded, not faked; the set reports a raw score only.",
+     "meta": "30 questions · 46 minutes · no negative marking"},
+    {"slug": "jee-main-mock", "name": "JEE Main Practice Test (Paper 1 Pattern — MCQ Portion)",
+     "cat": "jee-main", "catname": "JEE Main",
+     "blurb": "60 original MCQs — Physics 20, Chemistry 20, Mathematics 20 — the complete MCQ sections of JEE Main Paper 1, with the real +4/−1 marking ratio. The real paper adds 15 numerical-value questions (5 per subject) that a multiple-choice engine cannot reproduce; this set says so instead of faking them, and every answer carries a full solution.",
+     "meta": "60 questions · 72 minutes · −0.25 per wrong answer (the +4/−1 ratio)"},
+    {"slug": "act-english", "name": "ACT English Practice Set (Enhanced ACT Pattern)",
+     "cat": "act", "catname": "ACT",
+     "blurb": "40 original ACT English questions across five passages — Conventions of Standard English, Production of Writing, Knowledge of Language in ACT's reporting proportions — at the real section's 42-seconds-per-question pace. A scaled practice set of the 50-question section; it reports a raw score, never an invented 1–36.",
+     "meta": "40 questions · 28 minutes · no negative marking"},
+    {"slug": "act-math", "name": "ACT Math Practice Set (Enhanced ACT Pattern)",
+     "cat": "act", "catname": "ACT",
+     "blurb": "40 original ACT Math questions in the Enhanced format — four options each, calculator allowed — across Number & Quantity, Algebra, Functions, Geometry, Statistics & Probability and Integrating Essential Skills, with Preparing for Higher Math at the official 80%. Scaled from the 45-question section at real pace.",
+     "meta": "40 questions · 44 minutes · calculator allowed · no negative marking"},
+    {"slug": "act-reading", "name": "ACT Reading Practice Set (Enhanced ACT Pattern)",
+     "cat": "act", "catname": "ACT",
+     "blurb": "35 original ACT Reading questions over four passages — literary narrative, social science, humanities, natural science — in ACT's reporting mix (Key Ideas & Details heaviest), every answer traceable to a line of its passage. Scaled from the 36-question section at real pace.",
+     "meta": "35 questions · 39 minutes · no negative marking"},
+    {"slug": "act-science", "name": "ACT Science Practice Set (Enhanced ACT Pattern)",
+     "cat": "act", "catname": "ACT",
+     "blurb": "35 original ACT Science questions — data representation, research summaries and conflicting viewpoints, all data printed inside the questions — in ACT's reporting mix. Science is optional in the Enhanced ACT and outside the Composite; this set trains it for the colleges and STEM scores that ask for it.",
+     "meta": "35 questions · 35 minutes · no negative marking"},
+    {"slug": "neet-mock", "name": "NEET-UG Practice Mock Test",
+     "cat": "neet", "catname": "NEET-UG",
+     "blurb": "60 original MCQs in NEET-UG's exact proportions — Biology 30 (Botany + Zoology), Physics 15, Chemistry 15 — with the real +4/−1 marking ratio. A scaled practice sitting of the 180-question paper; NTA publishes answer keys, not past papers, so every question here is original.",
+     "meta": "60 questions · 60 minutes · −0.25 per wrong answer (the +4/−1 ratio)"},
 ]
 
 
@@ -503,7 +559,86 @@ CATEGORIES = [
                   "Quantitative Reasoning: arithmetic, algebra & functions, geometry, equations, statistics, scenario-based / mental mathematics",
                   "Subject MCQs at intermediate (HSSC) level for the candidate's category — USAT-E: Physics, Chemistry, Mathematics",
                   "Part II essays (written, not MCQ): one argument-based and one narrative-based essay, in English or Urdu"],
-     "mocks": ["usat-engineering-mock", "usat-past-paper-pattern"]},
+     "mocks": ["usat-engineering-mock", "usat-past-paper-pattern", "usat-medical-mock", "usat-medical-pattern", "usat-cs-mock"],
+     "downloads": ["usat-model-paper-e", "usat-model-paper-m", "usat-model-paper-cs", "study-plan-template"],
+     "official": [("ETC sample papers — one free official sample per USAT category (HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Pages/HAT-Sample-Papers.aspx",
+                   "HEC's own page listing the official sample paper for every USAT and HAT category — shortened style samples (23 MCQs + essay prompts + key), not full papers."),
+                  ("Official USAT-E sample paper (PDF, HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-USAT-PRE-ENGINEERING.pdf",
+                   "ETC's free Pre-Engineering sample, on HEC's site — the style model for our USAT-E pattern set."),
+                  ("Official USAT-M sample paper (PDF, HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-USAT-PRE-MEDICAL.pdf",
+                   "ETC's free Pre-Medical sample, on HEC's site."),
+                  ("Official USAT-A sample paper (PDF, HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-USAT-ARTS%20%26%20HUMANITIES.pdf",
+                   "ETC's free Arts & Humanities sample, on HEC's site."),
+                  ("USAT content weightages (PDF, HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/PublishingImages/Content%20Weightages%20for%20%28USAT%29.pdf",
+                   "The official document behind every number on this page — the six categories and their exact section splits."),
+                  ("ETC registration portal",
+                   "https://etc.hec.gov.pk",
+                   "Where USAT registration, the test calendar and your 1Bill fee invoice actually live — the fee is set per sitting there; HEC publishes no standing fee, so we print none.")],
+     "roadmap": [("Diagnose on your category", "Sit the mock for YOUR category first — the subject block is a third of Part I and differs completely between categories. Your topic report names the weak block."),
+                 ("Win the common core", "Verbal (20) + Quantitative (25) are 45 of the 75 MCQ marks in every category. Drill analogy, sentence completion and scenario-based maths daily — they are the most trainable marks on the paper."),
+                 ("Drill your subject block", "30 MCQs at HSSC level in your stream's subjects. Revise from your intermediate textbooks chapter by chapter, then re-sit the mock until the subject topics stop appearing in your weak list."),
+                 ("Write the essays — 25 marks", "Part II cannot be auto-marked, so no mock here trains it. Practise one argument essay and one narrative essay a week using the prompts in ETC's official samples, in English or Urdu, inside 40 minutes."),
+                 ("Final week", "One full timed Part I sitting every other day, essays on the off days, and the official sample paper read once more the night before.")],
+     "types": [
+        {"slug": "e", "name": "USAT-E — Pre-Engineering",
+         "desc": "For HSSC Pre-Engineering students: Physics, Chemistry and Mathematics share the 30-question subject block equally.",
+         "lede": "USAT-E is the engineering stream of HEC's admission test. Its subject block splits evenly — Physics 10, Chemistry 10, Mathematics 10 — on top of the verbal and quantitative core every USAT candidate sits.",
+         "pattern": "Part I (75 MCQs, 100 min): Verbal 20 · Quantitative 25 · Physics 10 · Chemistry 10 · Mathematics 10 — plus Part II written essays (25 marks)",
+         "mocks": ["usat-engineering-mock", "usat-past-paper-pattern"],
+         "downloads": ["usat-model-paper-e", "study-plan-template"],
+         "official": [("Official USAT-E sample paper (PDF, HEC)",
+                       "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-USAT-PRE-ENGINEERING.pdf",
+                       "ETC's free Pre-Engineering sample — 23 MCQs in the real style, the two essay prompts, and the answer key.")]},
+        {"slug": "m", "name": "USAT-M — Pre-Medical",
+         "desc": "For HSSC Pre-Medical students: Biology carries 14 of the 30 subject questions — nearly half the block.",
+         "lede": "USAT-M is the medical stream. Biology is weighted almost double the other subjects (14 of 30), so a pre-medical student's revision should be biology-first — the mock below is built in exactly those proportions.",
+         "pattern": "Part I (75 MCQs, 100 min): Verbal 20 · Quantitative 25 · Physics 8 · Chemistry 8 · Biology 14 — plus Part II written essays (25 marks)",
+         "mocks": ["usat-medical-mock", "usat-medical-pattern"],
+         "downloads": ["usat-model-paper-m", "study-plan-template"],
+         "official": [("Official USAT-M sample paper (PDF, HEC)",
+                       "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-USAT-PRE-MEDICAL.pdf",
+                       "ETC's free Pre-Medical sample — 23 MCQs in the real style, the two essay prompts, and the answer key.")]},
+        {"slug": "cs", "name": "USAT-CS — Computer Science",
+         "desc": "For HSSC Computer Science students: Computer Science itself carries 14 of the 30 subject questions.",
+         "lede": "USAT-CS serves ICS students. Computer Science is the heavyweight subject (14 of 30) with Physics and Mathematics at 8 each — and its questions include real code-tracing, which is why every code item in our mock was compiled and run before it shipped.",
+         "pattern": "Part I (75 MCQs, 100 min): Verbal 20 · Quantitative 25 · Physics 8 · Computer Science 14 · Mathematics 8 — plus Part II written essays (25 marks)",
+         "mocks": ["usat-cs-mock"],
+         "downloads": ["usat-model-paper-cs", "study-plan-template"]},
+        {"slug": "a", "name": "USAT-A — Arts & Humanities",
+         "desc": "For HSSC Arts & Humanities students: Islamiat/Ethics, Pakistan Studies and General Knowledge, 10 each.",
+         "lede": "USAT-A is the humanities stream — note the official code is USAT-A (there is no 'USAT-AH'). Its subject block is Islamiat/Ethics, Pakistan Studies and General Knowledge in equal thirds. A timed mock for this category is in preparation; the official sample and the preparation material below are live now.",
+         "pattern": "Part I (75 MCQs, 100 min): Verbal 20 · Quantitative 25 · Islamiat/Ethics 10 · Pakistan Studies 10 · General Knowledge 10 — plus Part II written essays (25 marks)",
+         "mocks": [],
+         "downloads": ["study-plan-template"],
+         "official": [("Official USAT-A sample paper (PDF, HEC)",
+                       "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-USAT-ARTS%20%26%20HUMANITIES.pdf",
+                       "ETC's free Arts & Humanities sample — 23 MCQs in the real style, the two essay prompts, and the answer key.")],
+         "note": "<strong>Honest state:</strong> the USAT-A mock is being written and independently key-checked. Until it ships, prepare with ETC's official sample above and the common-core sets on the USAT hub — Verbal and Quantitative are identical across all six categories."},
+        {"slug": "gs", "name": "USAT-GS — General Science",
+         "desc": "For HSSC General Science students: Mathematics, Statistics and Economics, 10 questions each.",
+         "lede": "USAT-GS serves the General Science group — the only USAT category whose subject block is entirely numerical: Mathematics, Statistics and Economics in equal thirds. Its mock is in preparation; the official sample route and study material below are live now.",
+         "pattern": "Part I (75 MCQs, 100 min): Verbal 20 · Quantitative 25 · Mathematics 10 · Statistics 10 · Economics 10 — plus Part II written essays (25 marks)",
+         "mocks": [],
+         "downloads": ["study-plan-template"],
+         "official": [("ETC sample papers page (HEC)",
+                       "https://www.hec.gov.pk/english/services/students/etc/Pages/HAT-Sample-Papers.aspx",
+                       "HEC's page lists the official USAT-GS sample paper alongside the other five categories.")],
+         "note": "<strong>Honest state:</strong> the USAT-GS mock is in preparation. The quantitative core (45 of 75 marks) is shared with every category — the USAT-E and USAT-M mocks on the hub train exactly that core today."},
+        {"slug": "com", "name": "USAT-COM — Commerce",
+         "desc": "For HSSC Commerce students: Accounting, Commerce and Economics, 10 questions each.",
+         "lede": "USAT-COM is the commerce stream — Accounting, Commerce and Economics share the subject block equally. Its mock is in preparation; the official sample route and study material below are live now.",
+         "pattern": "Part I (75 MCQs, 100 min): Verbal 20 · Quantitative 25 · Accounting 10 · Commerce 10 · Economics 10 — plus Part II written essays (25 marks)",
+         "mocks": [],
+         "downloads": ["study-plan-template"],
+         "official": [("ETC sample papers page (HEC)",
+                       "https://www.hec.gov.pk/english/services/students/etc/Pages/HAT-Sample-Papers.aspx",
+                       "HEC's page lists the official USAT-COM sample paper alongside the other five categories.")],
+         "note": "<strong>Honest state:</strong> the USAT-COM mock is in preparation. The verbal + quantitative core (45 of 75 marks) is identical across categories — train it today with the live USAT mocks on the hub."}]},
     {"slug": "hat", "name": "HAT",
      "title": "HAT Pattern & Syllabus — HEC Higher Education Aptitude Test, 100 MCQs",
      "desc": "HEC's Higher Education Aptitude Test (HAT) by ETC: 100 MCQs in 120 minutes for MS/MPhil/PhD admission and HEC scholarships — all five category weights, qualifying 50/100, validity 2 years, plus a free HAT-I mock and sample-style practice.",
@@ -520,7 +655,68 @@ CATEGORIES = [
      "syllabus": ["English / Verbal Reasoning: vocabulary, grammar, sentence completion, reading comprehension",
                   "Analytical Reasoning: logic sets and arrangement puzzles, assumptions, conclusions, cause and effect",
                   "Quantitative Reasoning: arithmetic, algebra, percentages, ratios, data interpretation, basic statistics and probability"],
-     "mocks": ["hat-i-mock", "hat-past-paper-pattern"]},
+     "mocks": ["hat-i-mock", "hat-past-paper-pattern", "hat-ii-mock"],
+     "downloads": ["hat-model-paper-ii", "study-plan-template"],
+     "official": [("ETC sample papers — the official HAT samples (HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Pages/HAT-Sample-Papers.aspx",
+                   "HEC's own page listing the free HAT sample papers (MS/MPhil fields + Overseas Scholarship) — flat 10/10/10 style samplers that do not follow category weights."),
+                  ("Official HAT General sample paper (PDF, HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-HAT-GENERAL%20(MS).pdf",
+                   "ETC's free general HAT sample, on HEC's site — the style model for our pattern set."),
+                  ("Official HAT Engineering sample paper (PDF, HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-HAT-ENGINEERING-%28MS%29.pdf",
+                   "ETC's free engineering HAT sample, on HEC's site."),
+                  ("HAT content weightages (PDF, HEC)",
+                   "https://www.hec.gov.pk/english/services/students/etc/Documents/Approved%20Content%20Weightages%20for%20HEC%20HAT%20Regular%20Streams..pdf",
+                   "The official document behind the category weights on this page — who sits which category, and each section's exact share."),
+                  ("ETC registration portal",
+                   "https://etc.hec.gov.pk",
+                   "HAT registration and the current sitting's fee live here — the fee is set per sitting on the portal, so we print no standing figure.")],
+     "roadmap": [("Find your category first", "Your degree field fixes your category and its weights — HAT-II candidates face 40% analytical reasoning, HAT-III candidates 40% verbal. Preparing at the wrong weights is the most common HAT mistake."),
+                 ("Diagnose at your weights", "Sit the mock for your category (or the pattern set for the style) and read the topic report: HAT is three skills, and the report shows which one is leaking marks."),
+                 ("Train analytical like a sport", "Logic sets, seating arrangements, assumptions and conclusions improve fastest with daily timed practice — 20 minutes a day beats a weekend binge."),
+                 ("Build verbal range", "HAT verbal rewards vocabulary depth and precise reading. Learn words in sentences, and practise comprehension under a clock, not above one."),
+                 ("Full sittings at the real pace", "100 questions in 120 minutes is 72 seconds each. Two full timed sittings a week in the final month, reviewed question by question.")],
+     "types": [
+        {"slug": "i", "name": "HAT-I — Engineering & Technology",
+         "desc": "For Engineering & Technology, Computer Science, Mathematics, Statistics and Physics graduates — quantitative reasoning carries 40%.",
+         "lede": "HAT-I is the quantitative-heavy category: 40 of its 100 questions are quantitative reasoning, the largest single-section weight in the HAT family. The mock below runs at exactly those weights.",
+         "pattern": "100 MCQs · 120 minutes — Verbal 30 · Analytical 30 · Quantitative 40",
+         "mocks": ["hat-i-mock", "hat-past-paper-pattern"],
+         "downloads": ["study-plan-template"],
+         "official": [("Official HAT Engineering sample paper (PDF, HEC)",
+                       "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-HAT-ENGINEERING-%28MS%29.pdf",
+                       "ETC's free engineering-field HAT sample — a 10/10/10 style sampler (the real HAT-I weights are 30/30/40).")]},
+        {"slug": "ii", "name": "HAT-II — Management Sciences & Business Education",
+         "desc": "For Management Sciences and Business Education graduates — analytical reasoning carries 40%, the heaviest reasoning load of any category.",
+         "lede": "HAT-II flips the HAT-I emphasis: analytical reasoning is the 40% section. Logic sets and arrangement puzzles decide this category, and the mock below is weighted to prove it.",
+         "pattern": "100 MCQs · 120 minutes — Verbal 30 · Analytical 40 · Quantitative 30",
+         "mocks": ["hat-ii-mock"],
+         "downloads": ["hat-model-paper-ii", "study-plan-template"]},
+        {"slug": "iii", "name": "HAT-III — Arts, Humanities & Social Sciences",
+         "desc": "For Arts & Humanities, Social Sciences, Psychology and Law graduates — verbal reasoning carries 40%, quantitative drops to 25%.",
+         "lede": "HAT-III is the verbal-heavy category: 40% English/verbal and the lightest quantitative section (25%) in the family. Its mock is in preparation; the pattern, official samples and roadmap here are live now.",
+         "pattern": "100 MCQs · 120 minutes — Verbal 40 · Analytical 35 · Quantitative 25",
+         "mocks": [],
+         "downloads": ["study-plan-template"],
+         "note": "<strong>Honest state:</strong> the HAT-III mock is in preparation. Verbal and analytical technique transfers across categories — the HAT-I and HAT-II mocks on the hub train the same three skills at neighbouring weights today."},
+        {"slug": "iv", "name": "HAT-IV — Agriculture, Biological & Medical Sciences",
+         "desc": "For Agriculture & Veterinary, Biological & Medical and Physical Sciences graduates — a balanced 40/30/30 paper led by verbal.",
+         "lede": "HAT-IV serves the agriculture, veterinary, biological, medical and physical-science fields at 40/30/30. Its mock is in preparation; everything else on this page is live.",
+         "pattern": "100 MCQs · 120 minutes — Verbal 40 · Analytical 30 · Quantitative 30",
+         "mocks": [],
+         "downloads": ["study-plan-template"],
+         "note": "<strong>Honest state:</strong> the HAT-IV mock is in preparation. The three skills are the same as every HAT category — train them today with the live HAT mocks on the hub."},
+        {"slug": "general", "name": "HAT-General — Religious Studies",
+         "desc": "For Religious Studies graduates — and, from Fall 2027, the announced route for all MS/MPhil admissions.",
+         "lede": "HAT-General is the Religious Studies category at 40/30/30 — and the category HEC has announced will serve all MS/MPhil admissions from Fall 2027, which makes its pattern worth knowing beyond its own field. Its mock is in preparation.",
+         "pattern": "100 MCQs · 120 minutes — Verbal 40 · Analytical 30 · Quantitative 30",
+         "mocks": [],
+         "downloads": ["study-plan-template"],
+         "official": [("Official HAT General sample paper (PDF, HEC)",
+                       "https://www.hec.gov.pk/english/services/students/etc/Documents/SAMPLE%20PAPER-HAT-GENERAL%20(MS).pdf",
+                       "ETC's free general sample — a 10/10/10 style sampler (the real category weights are 40/30/30).")],
+         "note": "<strong>Honest state:</strong> the HAT-General mock is in preparation. The official sample above shows the question style; our hub mocks train the same skills at the same 40/30/30 weights (HAT-IV) today."}]},
     {"slug": "net", "name": "NET (NUST Entry Test)",
      "title": "NET Pattern — NUST Entry Test, 200 MCQs, Section Weights & Free Mocks",
      "desc": "The NUST Entry Test (NET-Engineering): 200 MCQs in 180 minutes — Mathematics 50%, Physics 30%, English 20%, no negative marking — the same paper for Engineering and BS Computer Science, plus free pattern-true mocks.",
@@ -531,11 +727,60 @@ CATEGORIES = [
                ("Negative marking", "None — confirmed in NUST's official undergraduate brochure and FAQ"),
                ("Merit formula", "NET 75% + HSSC 15% + SSC 10%; your best score across attempts counts"),
                ("Sessions", "Four series per admission cycle (Series-1 to Series-4); one attempt per discipline per series, repeat attempts allowed. Computer-based (CBNET) at Islamabad & Quetta; paper-based (PBNET) at Karachi & Gilgit"),
+               ("Five separate papers", "NET is not one paper: NUST runs five — Engineering, Applied Sciences, Business Studies & Social Sciences, Architecture, and Natural Sciences — each with its own section weights (see the type pages below). You sit the one paper matching your background and programme"),
                ("Official sample", "NUST's free official CBNET demo (ugadmissions.nust.edu.pk/demo) shows the interface and question style — it is a demo, not a full paper. NUST publishes no past papers")],
      "syllabus": ["Mathematics (FSc): algebra, functions, trigonometry, calculus (limits, derivatives, integrals), matrices, vectors, conic sections, sequences & series",
                   "Physics (FSc): mechanics, waves & oscillations, electricity & magnetism, thermodynamics, modern physics",
                   "English (SAT pattern): vocabulary in context, sentence correction, reading comprehension"],
-     "mocks": ["net-engineering-mock", "net-past-paper-pattern"]},
+     "mocks": ["net-engineering-mock", "net-past-paper-pattern", "net-applied-mock", "net-business-mock"],
+     "downloads": ["net-model-paper", "net-model-paper-applied", "net-model-paper-business", "formula-sheet-net-fast", "study-plan-template"],
+     "official": [("NET subjects & weightings — NUST's official page",
+                   "https://nust.edu.pk/admissions/undergraduates/subjects-included-in-net-with-weightings/",
+                   "The page behind every weight on this hub: the five NET papers, who sits each, and each section's share."),
+                  ("Official CBNET demo — NUST",
+                   "https://ugadmissions.nust.edu.pk/demo/index.htm",
+                   "NUST's free interface demo — the real test's look and question style. NUST publishes no past papers and no other preparation material.")],
+     "roadmap": [("Maths is half the battle (Engineering & Natural Sciences)", "On the Engineering paper, mathematics alone is 100 of 200 marks. FSc maths — algebra, trigonometry, calculus — deserves half your study time, not a third."),
+                 ("Use the series system", "NET runs four series a year and your BEST score counts. Sit an early series as a full-dress rehearsal, then target the later series with your weak topics fixed."),
+                 ("English follows the SAT pattern", "NUST states NET English follows the SAT pattern — vocabulary in context and sentence correction. Our SAT Reading & Writing mock is legitimate extra training for it."),
+                 ("Attempt everything", "There is no negative marking. A blank answer is a guaranteed zero; an educated guess is not. Budget your last five minutes to filling every bubble."),
+                 ("Rehearse on the official demo", "Run NUST's free CBNET demo once so the interface is familiar before your computer-based sitting.")],
+     "types": [
+        {"slug": "engineering", "name": "NET-Engineering",
+         "desc": "The flagship paper — for every Engineering programme AND Computing (BS CS, SE, AI, DS). Mathematics 50%, Physics 30%, English 20%.",
+         "lede": "One paper serves all NUST Engineering programmes and all Computing programmes — there is no separate computer-science paper. Half of it is mathematics, and it is the NET most candidates sit.",
+         "pattern": "200 MCQs · 180 minutes — Mathematics 100 (50%) · Physics 60 (30%) · English 40 (20%) · no negative marking",
+         "mocks": ["net-engineering-mock", "net-past-paper-pattern"],
+         "downloads": ["net-model-paper", "formula-sheet-net-fast", "study-plan-template"]},
+        {"slug": "applied-sciences", "name": "NET-Applied Sciences",
+         "desc": "For pre-medical students heading to BS Biotechnology, Environmental Science, Agriculture, Food Science, Bioinformatics, Chemistry and Physics. Biology 50%.",
+         "lede": "NET-Applied Sciences is the pre-medical route into NUST's science programmes. Biology is half the paper; chemistry and English split the rest. (The paper's official name is Applied Sciences — 'Applied Biosciences' is a programme name, not the test.)",
+         "pattern": "200 MCQs · 180 minutes — Biology 100 (50%) · Chemistry 60 (30%) · English 40 (20%) · no negative marking",
+         "mocks": ["net-applied-mock"],
+         "downloads": ["net-model-paper-applied", "study-plan-template"]},
+        {"slug": "business", "name": "NET-Business Studies & Social Sciences",
+         "desc": "Open to HSSC students of any combination — for BBA, Public Administration, Mass Communication, Economics, Psychology, Accounting & Finance, LLB and more. Half maths, half English.",
+         "lede": "The Business Studies & Social Sciences paper is the most open NET: any HSSC combination qualifies, and the paper is just two sections — quantitative mathematics and English, 100 questions each.",
+         "pattern": "200 MCQs · 180 minutes — Quantitative Mathematics 100 (50%) · English 100 (50%) · no negative marking",
+         "mocks": ["net-business-mock"],
+         "downloads": ["net-model-paper-business", "study-plan-template"]},
+        {"slug": "architecture", "name": "NET-Architecture",
+         "desc": "For B Architecture and B Industrial Design applicants with HSSC Mathematics and Physics — half the paper is Design Aptitude.",
+         "lede": "NET-Architecture is half design aptitude — drawing, visualisation and design judgement — which a multiple-choice engine cannot honestly reproduce. We publish the pattern and the route to NUST's official design-aptitude guidance rather than a fake mock.",
+         "pattern": "200 MCQs · 180 minutes — Design Aptitude 100 (50%) · Mathematics 60 (30%) · English 40 (20%) · no negative marking",
+         "mocks": [],
+         "downloads": ["formula-sheet-net-fast", "study-plan-template"],
+         "official": [("NET subjects & weightings — NUST's official page",
+                       "https://nust.edu.pk/admissions/undergraduates/subjects-included-in-net-with-weightings/",
+                       "NUST links the official Design Aptitude guidelines (via its School of Art, Design & Architecture) from this page — follow them there; we do not reproduce them.")],
+         "note": "<strong>Honest state:</strong> no NET-Architecture mock — the paper's biggest section is a drawing/design assessment that an MCQ engine would only fake. The Mathematics and English thirds can be trained with the NET-Engineering mock on the hub."},
+        {"slug": "natural-sciences", "name": "NET-Natural Sciences",
+         "desc": "For BS Mathematics, Physics and Chemistry applicants whose HSSC background is outside the standard streams. Half mathematics, half English.",
+         "lede": "NET-Natural Sciences exists for a narrow group: candidates for BS Mathematics, Physics or Chemistry whose intermediate background is not one of NUST's standard streams. Its paper is mathematics and English in equal halves.",
+         "pattern": "200 MCQs · 180 minutes — Mathematics 100 (50%) · English 100 (50%) · no negative marking",
+         "mocks": [],
+         "downloads": ["formula-sheet-net-fast", "study-plan-template"],
+         "note": "<strong>Honest state:</strong> the Natural Sciences mock is in preparation. Its two sections mirror the Business paper's — train quantitative mathematics and English with the NET Business mock on the hub today."}]},
     {"slug": "fast", "name": "FAST-NUCES Admission Test",
      "title": "FAST-NUCES Admission Test Pattern — 70% Mathematics, Sections & Free Mocks",
      "desc": "The FAST-NUCES (National University of Computer and Emerging Sciences) admission test for Computing: Advanced Mathematics 50%, Basic Mathematics 20%, Analytical Skills & IQ 20%, English 10% — plus free original mocks in the official weights.",
@@ -568,8 +813,295 @@ CATEGORIES = [
                ("Trademark", "SAT is a trademark of the College Board, which does not endorse Test Arena. Every question here is original to Test Arena — College Board does not license its questions for reproduction")],
      "syllabus": ["Reading & Writing: words in context, text structure & purpose, cross-text connections, central ideas & details, command of evidence (textual and quantitative), inferences, punctuation & grammar conventions, transitions, rhetorical synthesis from notes",
                   "Math: linear equations, inequalities & systems; equivalent expressions, quadratics & polynomials, exponents & radicals; ratios, rates, percent, data analysis & probability; geometry, trigonometry and circle equations"],
-     "mocks": ["sat-reading-writing", "sat-math"]},
+     "mocks": ["sat-reading-writing", "sat-math"],
+     "downloads": ["sat-model-paper-rw", "sat-model-paper-math", "formula-sheet-sat-act", "study-plan-template"],
+     "official": [("Official SAT practice — College Board",
+                   "https://satsuite.collegeboard.org/practice",
+                   "The College Board's own practice page: the Bluebook app's free full-length adaptive practice tests and the official Student Question Bank. For official material, start here — we link rather than re-host, per the College Board's terms.")],
+     "roadmap": [("Take an official baseline", "Sit one free full-length practice test in the College Board's Bluebook app first — it is the only practice that adapts and scores like the real test. Note your two section scores."),
+                 ("Drill by domain here", "Use our full-length section mocks for explained practice: every wrong answer names its domain (Craft and Structure, Algebra, …), so your revision list writes itself."),
+                 ("Learn the module game", "The real test's Module 2 difficulty depends on Module 1. Accuracy early beats speed early — never rush the first module to save time for the second."),
+                 ("Maths: Desmos is a tool, not a crutch", "The built-in calculator solves many algebra items faster by graph than by hand. Practise deciding, per question, which route is quicker."),
+                 ("Final fortnight", "Alternate full official sittings (Bluebook) with targeted domain drills here; taper the day before — the SAT rewards a rested brain.")],
+     "types": [
+        {"slug": "reading-writing", "name": "SAT Reading & Writing",
+         "desc": "54 questions in 64 minutes across four domains — one short passage per question, two adaptive modules.",
+         "lede": "The Reading & Writing section tests four domains — Craft and Structure, Information and Ideas, Standard English Conventions, Expression of Ideas — one discrete question per short passage. Our mock is the full 54 questions at real timing.",
+         "pattern": "54 questions · 64 minutes (2 modules × 27 questions / 32 minutes) · scored 200–800 · no negative marking",
+         "mocks": ["sat-reading-writing"],
+         "downloads": ["sat-model-paper-rw", "study-plan-template"]},
+        {"slug": "math", "name": "SAT Math",
+         "desc": "44 questions in 70 minutes — Algebra and Advanced Math dominate; calculator allowed throughout.",
+         "lede": "SAT Math is two-thirds algebra: Algebra and Advanced Math are about 35% each, with Problem-Solving & Data Analysis and Geometry & Trigonometry making up the rest. About a quarter of real questions are type-the-answer; our mock is multiple choice throughout and says so.",
+         "pattern": "44 questions · 70 minutes (2 modules × 22 / 35 minutes) · calculator allowed · scored 200–800 · no negative marking",
+         "mocks": ["sat-math"],
+         "downloads": ["sat-model-paper-math", "formula-sheet-sat-act", "study-plan-template"]}]},
+    {"slug": "act", "name": "ACT", "country": "United States",
+     "title": "ACT Pattern — Enhanced ACT Sections, Composite Score & Free Practice Sets",
+     "desc": "The Enhanced ACT as ACT publishes it: English 50, Math 45, Reading 36 (Composite = their average, 1–36), optional Science excluded from the Composite — plus free original practice sets for all four sections and printable model papers.",
+     "lede": "The ACT is America's other great admission test — and since September 2025 it is the Enhanced ACT: shorter, with Science made optional and removed from the Composite score. Most prep material online still describes the old test. This page states the current blueprint from ACT's own publications, and our practice sets follow it — four options per question (Math dropped its fifth), real per-question pacing, and an honest scaled length.",
+     "facts": [("Conducted by", "ACT Education Corp. (United States) — act.org; taken at national test dates and, internationally, in computer-based windows"),
+               ("Current form", "The Enhanced ACT — in force for all national tests since September 2025. Older guides describe a longer test with a compulsory Science section; that test no longer exists"),
+               ("Core sections", "English 50 questions / 35 minutes · Math 45 / 50 · Reading 36 / 40 — the Composite (1–36) is the rounded average of these three sections only"),
+               ("Science", "40 questions / 40 minutes — OPTIONAL in the Enhanced ACT and NOT counted in the Composite. It earns its own 1–36 score and feeds a separate STEM score with Math. Take it if your colleges ask for it or your STEM score matters"),
+               ("Writing", "One optional essay, 40 minutes, scored 2–12 — an essay cannot be auto-marked, so Test Arena offers the pattern facts and ACT's free resources rather than a fake writing mock"),
+               ("Format", "Four answer choices on every question (Math dropped from five to four), linear — not adaptive — on paper or computer. ACT does not deduct for wrong answers: never leave a blank"),
+               ("Fees (as published by ACT)", "Core test US$70; adding Science +US$5; adding Writing +US$25. Fee waivers exist for eligible US students. Confirm the current schedule on act.org when you register — fees change"),
+               ("Our sets, honestly", "Scaled practice sets — English 40, Math 40, Reading 35, Science 35 — at the real test's per-question pace, with ACT's reporting-category mixes. A static set reports a raw score; converting it to the official 1–36 scale needs ACT's own equating, so we never print an invented scale score")],
+     "syllabus": ["English: Production of Writing, Knowledge of Language, Conventions of Standard English — five short passages, usage/mechanics and rhetorical skills",
+                  "Math: Number & Quantity, Algebra, Functions, Geometry, Statistics & Probability, plus Integrating Essential Skills (about 80% 'Preparing for Higher Math') — calculator allowed",
+                  "Reading: four passages (literary narrative, social science, humanities, natural science) — Key Ideas & Details, Craft & Structure, Integration of Knowledge & Ideas",
+                  "Science: data representation, research summaries, conflicting viewpoints — Interpretation of Data, Scientific Investigation, Evaluation of Models"],
+     "mocks": ["act-english", "act-math", "act-reading", "act-science"],
+     "downloads": ["act-model-paper-english", "act-model-paper-math", "act-model-paper-reading", "act-model-paper-science", "formula-sheet-sat-act", "study-plan-template"],
+     "official": [("Free ACT Test Prep — ACT's official page",
+                   "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html",
+                   "Four free official full-length practice tests (interactive and as printable booklets with scoring keys), section practice and the 'Preparing for the ACT Test' booklet. ACT's terms prohibit re-hosting its material — so we link here instead of copying files.")],
+     "roadmap": [("Baseline with the real thing", "Sit one of ACT's four free official practice tests first (linked above) — it is full-length and scored on the real 1–36 scale. That score is your map."),
+                 ("Decide on Science early", "Science is optional and outside the Composite. Check whether your target colleges want it (or a STEM score) before spending a third of your prep time on it."),
+                 ("Drill sections at real pace", "English runs at 42 seconds per question — the fastest section in US admissions. Our sets run at the real per-question pace so the clock in your head is calibrated, not surprised."),
+                 ("Math: know your formulas cold", "Unlike the SAT, the ACT provides no formula sheet. The downloadable SAT & ACT facts sheet lists what to memorise."),
+                 ("Final fortnight", "Alternate full official sittings with targeted section drills here; practise bubbling/answering at section pace, and rehearse the decision to skip-and-return inside a section.")],
+     "types": [
+        {"slug": "english", "name": "ACT English",
+         "desc": "50 questions in 35 minutes across five passages — usage, punctuation, and rhetorical skill at 42 seconds a question.",
+         "lede": "ACT English is the fastest section in American admissions testing: 50 questions, 35 minutes, five passages. It tests Conventions of Standard English, Production of Writing and Knowledge of Language — and it rewards concise, correct choices over elaborate ones.",
+         "pattern": "50 questions · 35 minutes · counts toward the Composite (1–36)",
+         "mocks": ["act-english"],
+         "downloads": ["act-model-paper-english", "study-plan-template"]},
+        {"slug": "math", "name": "ACT Math",
+         "desc": "45 questions in 50 minutes, four options each, calculator allowed — and no formula sheet provided.",
+         "lede": "Enhanced ACT Math is 45 four-option questions in 50 minutes, spanning Number & Quantity through Statistics & Probability. The ACT gives you a calculator and no formulas — what you memorise is part of the test.",
+         "pattern": "45 questions · 50 minutes · 4 options per question · counts toward the Composite (1–36)",
+         "mocks": ["act-math"],
+         "downloads": ["act-model-paper-math", "formula-sheet-sat-act", "study-plan-template"]},
+        {"slug": "reading", "name": "ACT Reading",
+         "desc": "36 questions in 40 minutes over four passages — literary narrative, social science, humanities, natural science.",
+         "lede": "ACT Reading is four passages and 36 questions in 40 minutes — under 9 minutes a passage, questions included. It is a locating-and-inferring sprint: Key Ideas & Details carry the most weight, and every answer must be traceable to a line.",
+         "pattern": "36 questions · 40 minutes · 4 passages · counts toward the Composite (1–36)",
+         "mocks": ["act-reading"],
+         "downloads": ["act-model-paper-reading", "study-plan-template"]},
+        {"slug": "science", "name": "ACT Science",
+         "desc": "40 questions in 40 minutes — optional in the Enhanced ACT, excluded from the Composite, feeding the STEM score.",
+         "lede": "ACT Science tests data literacy, not memorised science: read the table, graph or experiment and answer from what is printed. In the Enhanced ACT it is optional and outside the Composite — sit it when your colleges or your STEM score call for it.",
+         "pattern": "40 questions · 40 minutes · OPTIONAL · own 1–36 score + STEM score with Math · not in the Composite",
+         "mocks": ["act-science"],
+         "downloads": ["act-model-paper-science", "study-plan-template"]}]},
+    {"slug": "jee-main", "name": "JEE Main", "country": "India",
+     "title": "JEE Main Pattern — Paper 1: 75 Questions, 300 Marks, +4/−1 & Free MCQ Mock",
+     "desc": "India's JEE Main Paper 1 (B.E./B.Tech) as NTA publishes it: 75 questions (60 MCQ + 15 numerical), 300 marks, 3 hours, +4/−1 — plus a free 60-question mock of the full MCQ portion with complete solutions.",
+     "lede": "JEE Main is India's gateway to the NITs, IIITs and CFTIs — and the first screen for JEE Advanced and the IITs. NTA runs it twice a year, and the paper is unforgiving: 75 questions in 180 minutes with a mark lost for every wrong answer. Our mock covers the complete MCQ portion (60 of 75 questions) with the real marking; the 15 numerical-value questions need typed answers, so we name that limit instead of faking them.",
+     "facts": [("Conducted by", "National Testing Agency (NTA), India — official site jeemain.nta.nic.in"),
+               ("Who it is for", "Class 12 students (or recent pass-outs — no age limit) with Physics and Mathematics compulsory, seeking B.E./B.Tech admission"),
+               ("Paper 1 pattern", "75 questions · 300 marks · 180 minutes, computer-based. Per subject (Physics, Chemistry, Mathematics): 20 MCQs + 5 numerical-value questions — all compulsory"),
+               ("Marking", "+4 for a correct answer, −1 for a wrong answer (the MCQ scheme is not in dispute; our mock applies the same +4/−1 ratio)"),
+               ("Sessions", "Two per year — Session 1 in January, Session 2 in April; the better score counts for ranking"),
+               ("Our mock, honestly", "The full MCQ portion: 60 questions (20 per subject) with complete worked solutions, at a brisk training pace. The numerical-value section is excluded and labelled — a multiple-choice engine cannot reproduce typed answers"),
+               ("Official papers", "NTA publishes final answer keys and recent-session material on the JEE Main site — linked below. Older 'past paper' PDFs on coaching sites are not NTA publications; we never present them as official")],
+     "syllabus": ["Physics: mechanics, thermodynamics, optics, electricity & magnetism, modern physics — Class 11–12 NCERT-based syllabus",
+                  "Chemistry: physical (mole concept, thermodynamics, electrochemistry, kinetics), organic (GOC, hydrocarbons, named reactions), inorganic (periodic table, coordination compounds, qualitative analysis)",
+                  "Mathematics: calculus (limits, integrals, differential equations), algebra (complex numbers, matrices, probability), coordinate geometry, vectors & 3D, trigonometry"],
+     "mocks": ["jee-main-mock"],
+     "downloads": ["jee-model-paper", "study-plan-template"],
+     "official": [("JEE Main — official NTA site",
+                   "https://jeemain.nta.nic.in",
+                   "Registration, the Information Bulletin, final answer keys and NTA's own downloads — the only official source for JEE Main papers and keys."),
+                  ("National Testing Agency",
+                   "https://nta.ac.in",
+                   "NTA's main site, whose Download section carries question papers and notices across its exams.")],
+     "roadmap": [("Master the NCERT base first", "JEE Main is built on the Class 11–12 NCERT syllabus — chemistry especially rewards line-by-line NCERT reading. No shortcut around it exists."),
+                 ("Train the MCQ portion under the clock", "Our 60-question mock runs the complete MCQ sections at the real +4/−1 marking. Review every solution — in JEE, the method is the mark."),
+                 ("Respect the −1", "With 300 marks and negative marking, blind guessing is a losing strategy over 75 questions. Learn the elimination discipline: two options removed turns a guess positive."),
+                 ("Add numerical practice separately", "The 15 numerical-value questions cannot be practised in an MCQ engine — drill them from your textbook problem sets, and use NTA's official material linked above."),
+                 ("Use both sessions", "January is your diagnostic, April your peak. Most rank improvements happen between the two sessions — plan revision backwards from both dates.")],
+     "types": [
+        {"slug": "physics", "name": "JEE Main Physics",
+         "desc": "20 MCQs + 5 numerical questions: mechanics, electricity, optics, thermodynamics and modern physics.",
+         "lede": "Physics is a third of Paper 1 — 20 MCQs plus 5 numerical-value questions, drawn from the Class 11–12 syllabus with mechanics and electrodynamics carrying the most weight historically. The mock below contains the paper's full physics MCQ section inside the complete 60-question MCQ sitting.",
+         "pattern": "25 questions (20 MCQ + 5 numerical) · 100 marks · +4 / −1",
+         "mocks": ["jee-main-mock"],
+         "downloads": ["jee-model-paper", "study-plan-template"]},
+        {"slug": "chemistry", "name": "JEE Main Chemistry",
+         "desc": "20 MCQs + 5 numerical questions across physical, organic and inorganic chemistry — the most NCERT-faithful section.",
+         "lede": "Chemistry rewards NCERT precision more than any other JEE section — inorganic and organic questions often track textbook lines closely. The mock below carries the full chemistry MCQ section inside the complete MCQ sitting.",
+         "pattern": "25 questions (20 MCQ + 5 numerical) · 100 marks · +4 / −1",
+         "mocks": ["jee-main-mock"],
+         "downloads": ["jee-model-paper", "study-plan-template"]},
+        {"slug": "mathematics", "name": "JEE Main Mathematics",
+         "desc": "20 MCQs + 5 numerical questions: calculus and algebra dominate, with coordinate geometry, vectors and probability.",
+         "lede": "Mathematics is where JEE Main time goes to die — long calculus and algebra items at 2.4 minutes each on average. Speed with accuracy is the whole skill; the mock below trains it inside the full MCQ sitting.",
+         "pattern": "25 questions (20 MCQ + 5 numerical) · 100 marks · +4 / −1",
+         "mocks": ["jee-main-mock"],
+         "downloads": ["jee-model-paper", "study-plan-template"]}]},
+    {"slug": "neet", "name": "NEET-UG", "country": "India",
+     "title": "NEET-UG Pattern — 180 Questions, 720 Marks, Biology Half the Paper & Free Mock",
+     "desc": "India's NEET-UG as NTA publishes it: 180 compulsory MCQs (Physics 45, Chemistry 45, Biology 90), 720 marks, 3 hours, +4/−1, pen-and-paper — plus a free scaled mock in the exact proportions, and the honest truth about 'past papers'.",
+     "lede": "NEET-UG is the single entrance test for MBBS, BDS and AYUSH undergraduate admissions across India — one pen-and-paper sitting, 180 questions, and biology worth half the marks. One honesty note matters here: NTA publishes answer keys, not past question papers — the 'NEET past paper PDFs' sold and shared elsewhere are reconstructions, not NTA releases. Every question in our mock is original, in the exact NEET proportions.",
+     "facts": [("Conducted by", "National Testing Agency (NTA), India — official site neet.nta.nic.in"),
+               ("Who it is for", "Students who are 17 or older by 31 December of the exam year, with Physics, Chemistry, Biology/Biotechnology and English in Class 12 — no upper age limit"),
+               ("Pattern", "180 MCQs, all compulsory · 720 marks · 180 minutes · pen-and-paper (OMR), single day, single shift, in 13 languages"),
+               ("Subject split", "Physics 45 · Chemistry 45 · Biology (Botany + Zoology) 90 — biology alone is half the paper"),
+               ("Marking", "+4 for a correct answer, −1 for a wrong answer, 0 unattempted"),
+               ("Past papers — the honest position", "NTA officially publishes provisional and final ANSWER KEYS and candidates' own response sheets — not full past question papers (the NEET 2020 booklets are the known exception). Third-party 'past papers' are scans and reconstructions; we link NTA's keys and never label a reconstruction official"),
+               ("Our mock, honestly", "60 original questions in the exact proportions (Biology 30 · Physics 15 · Chemistry 15) at the real +4/−1 ratio — a scaled training sitting of the 180-question paper")],
+     "syllabus": ["Biology (half the paper): cell biology, genetics, human physiology, plant physiology, ecology, biotechnology — NCERT Class 11–12 line by line",
+                  "Physics: mechanics, thermodynamics, optics, electrodynamics, modern physics",
+                  "Chemistry: physical, organic and inorganic — NCERT-based"],
+     "mocks": ["neet-mock"],
+     "downloads": ["neet-model-paper", "study-plan-template"],
+     "official": [("NEET-UG — official NTA site",
+                   "https://neet.nta.nic.in",
+                   "The Information Bulletin, notices and the official answer keys — the only official NEET material. If a site offers you an 'official NEET past paper PDF', it is not from NTA.")],
+     "roadmap": [("Biology is half the paper — study like it", "90 of 180 questions are biology, and most are NCERT-direct. Read NCERT biology until the lines are familiar, then drill — our mock's topic report shows which units leak marks."),
+                 ("Physics and chemistry: concepts, then volume", "45 questions each reward NCERT concepts plus practised numericals. Daily mixed sets beat weekend marathons at this scale."),
+                 ("Practise the OMR discipline", "NEET is pen-and-paper: bubbling 180 answers cleanly inside 3 hours is a physical skill. Print our model paper and bubble it by hand at least twice before the real day."),
+                 ("Respect the −1, attempt smart", "A wrong answer costs 1 of the 4 a right one earns. Eliminate to two options and the guess turns favourable; guess blind only when the clock forces it."),
+                 ("One sitting, once a year", "NEET runs once a year — there is no second session to peak at. Build to a single peak: full-length practice weekly from three months out.")],
+     "types": [
+        {"slug": "biology", "name": "NEET Biology (Botany & Zoology)",
+         "desc": "90 of the 180 questions — half the entire paper. NCERT biology, unit by unit.",
+         "lede": "Biology decides NEET ranks: 90 questions, 360 marks, drawn overwhelmingly from NCERT Class 11–12. The mock below carries a 30-question biology block in exact proportion inside the scaled sitting.",
+         "pattern": "90 questions (Botany + Zoology) · 360 marks · +4 / −1",
+         "mocks": ["neet-mock"],
+         "downloads": ["neet-model-paper", "study-plan-template"]},
+        {"slug": "physics", "name": "NEET Physics",
+         "desc": "45 questions — mechanics, thermodynamics, optics, electrodynamics and modern physics at Class 11–12 level.",
+         "lede": "NEET physics is concept-and-formula work at speed — 45 questions that punish shaky mechanics. The mock below carries 15 physics questions in exact proportion inside the scaled sitting.",
+         "pattern": "45 questions · 180 marks · +4 / −1",
+         "mocks": ["neet-mock"],
+         "downloads": ["neet-model-paper", "study-plan-template"]},
+        {"slug": "chemistry", "name": "NEET Chemistry",
+         "desc": "45 questions across physical, organic and inorganic chemistry — NCERT-based throughout.",
+         "lede": "NEET chemistry splits across physical (numericals), organic (mechanisms and named reactions) and inorganic (NCERT facts). The mock below carries 15 chemistry questions in exact proportion inside the scaled sitting.",
+         "pattern": "45 questions · 180 marks · +4 / −1",
+         "mocks": ["neet-mock"],
+         "downloads": ["neet-model-paper", "study-plan-template"]}]},
+    {"slug": "gre", "name": "GRE General Test", "country": "Worldwide",
+     "title": "GRE Pattern — Verbal & Quantitative 130–170, Sections, Timing & Free Practice",
+     "desc": "The GRE General Test as ETS publishes it: 1 hour 58 minutes, Verbal 27 questions, Quantitative 27 questions, one Analytical Writing task, section-level adaptive — plus free original practice in the formats an MCQ engine can mark honestly.",
+     "lede": "The GRE General Test is the world's graduate-school admission test, taken year-round in almost every country for MS, PhD, MBA and even law admissions. Since 2023 it is under two hours — and it is section-level adaptive, so your first section in each measure sets the difficulty of your second. Our practice sets cover the question formats a single-answer engine can mark truthfully, and say plainly which formats they leave out.",
+     "facts": [("Conducted by", "ETS (United States) — taken worldwide at test centres and at home, year-round"),
+               ("Who it is for", "Prospective graduate, business and law school applicants — ETS requires only valid ID; there is no degree prerequisite to sit the test"),
+               ("Total time", "About 1 hour 58 minutes across 5 sections — Analytical Writing first, then Verbal and Quantitative in either order"),
+               ("Verbal Reasoning", "2 sections · 27 questions · 41 minutes — scored 130–170"),
+               ("Quantitative Reasoning", "2 sections · 27 questions · 47 minutes — scored 130–170. An on-screen calculator is provided"),
+               ("Analytical Writing", "One 'Analyze an Issue' essay · 30 minutes — scored 0–6. An essay cannot be auto-marked, so Test Arena offers guidance and ETS's official topic pool (linked below), not a fake writing mock"),
+               ("Adaptivity", "Section-level adaptive: the second Verbal/Quant section's difficulty depends on your first-section performance — a static practice set cannot reproduce this, and ours does not claim to"),
+               ("Formats we cannot fake", "Numeric Entry (typed answers), Select One or More (multi-select), Select-in-Passage and two-answer Sentence Equivalence need answer types this engine does not have. Our sets use only Quantitative Comparison, Select-One and single-blank Text Completion — and report a raw score, never an invented 130–170")],
+     "syllabus": ["Quantitative: arithmetic, algebra, geometry, data analysis (ETS's four content areas) — maths at roughly secondary-school level, tested for reasoning rather than advanced technique",
+                  "Verbal: reading comprehension (including paired-passage argument questions), text completion, sentence equivalence (two-answer — guidance only here)",
+                  "Analytical Writing: one Issue task from ETS's published pool — analyse a claim and its assumptions in 30 minutes"],
+     "mocks": ["gre-quant", "gre-verbal"],
+     "downloads": ["gre-model-paper-quant", "gre-model-paper-verbal", "study-plan-template"],
+     "official": [("GRE test structure — ETS",
+                   "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+                   "ETS's own structure page — sections, timing, adaptivity — and the route to the two free POWERPREP practice tests. ETS prohibits reproducing its material, so we link, never copy."),
+                  ("ETS — GRE home",
+                   "https://www.ets.org/gre",
+                   "Registration, fees for your country, the free Math Review and sample-question PDFs, and the full published pool of Analytical Writing Issue topics.")],
+     "roadmap": [("Diagnose both measures", "Sit the Quantitative and Verbal practice sets and read the topic reports — GRE preparation splits cleanly into the measure that is costing you more."),
+                 ("Quant: rebuild the school maths", "GRE quant is secondary-school maths at reasoning speed. Work ETS's free Math Review (linked above) topic by topic, then drill Quantitative Comparison — its four fixed options reward technique, not calculation."),
+                 ("Verbal: words in context", "Learn vocabulary inside sentences, and practise reading dense passages against a clock. Text completion is a logic puzzle wearing a vocabulary costume."),
+                 ("Write the Issue essay weekly", "One 30-minute essay a week from ETS's published topic pool — the pool is finite and public, so no topic on test day should feel new."),
+                 ("Book a real POWERPREP run", "ETS's two free POWERPREP tests are the only practice that is section-adaptive and scored. Save one for your final fortnight as the dress rehearsal.")],
+     "types": [
+        {"slug": "quantitative", "name": "GRE Quantitative Reasoning",
+         "desc": "27 questions across two adaptive sections — arithmetic, algebra, geometry, data analysis. Scored 130–170.",
+         "lede": "GRE Quantitative Reasoning tests secondary-school mathematics as reasoning: Quantitative Comparison items ask which quantity is bigger, and data sets ask you to read before you compute. Our set covers the two single-answer formats in full.",
+         "pattern": "2 sections · 27 questions · 47 minutes · on-screen calculator · scored 130–170",
+         "mocks": ["gre-quant"],
+         "downloads": ["gre-model-paper-quant", "study-plan-template"]},
+        {"slug": "verbal", "name": "GRE Verbal Reasoning",
+         "desc": "27 questions across two adaptive sections — reading comprehension and text completion carry this set; sentence equivalence needs two answers.",
+         "lede": "GRE Verbal Reasoning is dense reading plus precise vocabulary. Our set covers reading comprehension (including a paired-passage argument item) and single-blank text completion — the formats with one defensible answer.",
+         "pattern": "2 sections · 27 questions · 41 minutes · scored 130–170",
+         "mocks": ["gre-verbal"],
+         "downloads": ["gre-model-paper-verbal", "study-plan-template"]},
+        {"slug": "analytical-writing", "name": "GRE Analytical Writing",
+         "desc": "One 'Analyze an Issue' essay in 30 minutes, scored 0–6. Guidance and ETS's official topic pool — no fake auto-marked writing mock.",
+         "lede": "Analytical Writing is a single 30-minute essay: take a position on an Issue prompt and reason it through. No engine can mark an essay honestly, so this page gives you the task's real rules and ETS's complete published topic pool instead of a pretend writing test.",
+         "pattern": "1 Issue task · 30 minutes · scored 0–6 in half-point steps",
+         "mocks": [],
+         "downloads": ["study-plan-template"],
+         "official": [("GRE test structure — ETS",
+                       "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+                       "ETS's structure page for Analytical Writing, with the route to the published Issue topic pool and the free POWERPREP tests.")],
+         "note": "<strong>How to practise honestly:</strong> pick topics from ETS's published pool, write for exactly 30 minutes, then grade yourself against the task's demands — a clear position, developed reasoning, considered counterarguments. One essay a week beats ten the night before."}]},
 ]
+
+
+# ------------------------------------------------------------ downloads
+# Test Arena's OWN downloadable material (generated by tools/make_pdfs.py
+# from our banks, or authored sheets). Official papers are NEVER hosted —
+# they are linked on the body's own site (see each category's "official"
+# list), per the bodies' terms and the §9 honesty ruling in
+# RESEARCH_WORLDWIDE2.md.
+DOWNLOADS = {
+    "sat-model-paper-math": {"file": "sat-model-paper-math.pdf", "title": "SAT Math — Model Paper", "kind": "Model paper", "pages": 13,
+        "blurb": "All 44 questions of the SAT Math mock in print form — sit it on paper, then check the answer key and explanations at the end."},
+    "sat-model-paper-rw": {"file": "sat-model-paper-rw.pdf", "title": "SAT Reading & Writing — Model Paper", "kind": "Model paper", "pages": 26,
+        "blurb": "All 54 questions of the SAT Reading & Writing mock in print form, with the answer key and explanations at the end."},
+    "net-model-paper": {"file": "net-model-paper.pdf", "title": "NET Engineering — Model Paper", "kind": "Model paper", "pages": 14,
+        "blurb": "The 50-question NET Engineering & Computing mock in print form, in NUST's section weights, with key and explanations."},
+    "usat-model-paper-e": {"file": "usat-model-paper-e.pdf", "title": "USAT-E — Model Paper (Part I)", "kind": "Model paper", "pages": 14,
+        "blurb": "The 50-question USAT-E mock in print form — Part I only, like the online mock; the real test's Part II is two written essays."},
+    "usat-model-paper-m": {"file": "usat-medical-mock-model-paper.pdf", "title": "USAT-M — Model Paper (Part I)", "kind": "Model paper", "pages": 14,
+        "blurb": "The 50-question USAT-M mock in print form — verbal, quantitative and the Biology-heavy subject block, with key and explanations."},
+    "usat-model-paper-cs": {"file": "usat-cs-mock-model-paper.pdf", "title": "USAT-CS — Model Paper (Part I)", "kind": "Model paper", "pages": 14,
+        "blurb": "The 50-question USAT-CS mock in print form — Computer Science carries 14 of the 30 subject questions, as in the real paper."},
+    "hat-model-paper-ii": {"file": "hat-ii-mock-model-paper.pdf", "title": "HAT-II — Model Paper", "kind": "Model paper", "pages": 16,
+        "blurb": "The 50-question HAT-II mock in print form, at the category's real 30/40/30 weights — analytical reasoning is the biggest section."},
+    "net-model-paper-business": {"file": "net-business-mock-model-paper.pdf", "title": "NET Business & Social Sciences — Model Paper", "kind": "Model paper", "pages": 15,
+        "blurb": "The 50-question NET Business mock in print form — half quantitative mathematics, half English, exactly the real paper's split."},
+    "net-model-paper-applied": {"file": "net-applied-mock-model-paper.pdf", "title": "NET Applied Sciences — Model Paper", "kind": "Model paper", "pages": 14,
+        "blurb": "The 50-question NET Applied Sciences mock in print form — Biology 50%, Chemistry 30%, English 20%, with key and explanations."},
+    "act-model-paper-english": {"file": "act-english-model-paper.pdf", "title": "ACT English — Model Paper", "kind": "Model paper", "pages": 17,
+        "blurb": "Our ACT English practice set in print form, with the answer key and explanations at the end."},
+    "act-model-paper-math": {"file": "act-math-model-paper.pdf", "title": "ACT Math — Model Paper", "kind": "Model paper", "pages": 13,
+        "blurb": "Our ACT Math practice set in print form, with the answer key and worked explanations at the end."},
+    "act-model-paper-reading": {"file": "act-reading-model-paper.pdf", "title": "ACT Reading — Model Paper", "kind": "Model paper", "pages": 34,
+        "blurb": "Our ACT Reading practice set in print form — four passage types, with the answer key and explanations at the end."},
+    "act-model-paper-science": {"file": "act-science-model-paper.pdf", "title": "ACT Science — Model Paper", "kind": "Model paper", "pages": 28,
+        "blurb": "Our ACT Science practice set in print form — data representation, research summaries and conflicting viewpoints, with key and explanations."},
+    "gre-model-paper-quant": {"file": "gre-quant-model-paper.pdf", "title": "GRE Quantitative — Model Paper", "kind": "Model paper", "pages": 11,
+        "blurb": "Our GRE Quantitative Reasoning set in print form — Quantitative Comparison and Select-One questions, with key and explanations."},
+    "gre-model-paper-verbal": {"file": "gre-verbal-model-paper.pdf", "title": "GRE Verbal — Model Paper", "kind": "Model paper", "pages": 15,
+        "blurb": "Our GRE Verbal Reasoning set in print form — reading comprehension and single-blank text completion, with key and explanations."},
+    "jee-model-paper": {"file": "jee-main-mock-model-paper.pdf", "title": "JEE Main — Model Paper (MCQ sections)", "kind": "Model paper", "pages": 19,
+        "blurb": "The 60 MCQ-section questions of our JEE Main mock in print form — Physics, Chemistry, Mathematics — with key and full solutions."},
+    "neet-model-paper": {"file": "neet-mock-model-paper.pdf", "title": "NEET-UG — Model Paper", "kind": "Model paper", "pages": 19,
+        "blurb": "Our 60-question NEET-UG practice set in print form — Biology half the paper, as in the real test — with key and explanations."},
+    "formula-sheet-net-fast": {"file": "formula-sheet-net-fast.pdf", "title": "NET & FAST — Formula Sheet", "kind": "Formula sheet", "pages": 4,
+        "blurb": "The formulas the NET and FAST papers actually use — algebra, trigonometry, calculus, mechanics, electricity — on four printable pages."},
+    "formula-sheet-sat-act": {"file": "formula-sheet-sat-act.pdf", "title": "SAT & ACT — Formula & Facts Sheet", "kind": "Formula sheet", "pages": 2,
+        "blurb": "Geometry, trigonometry and algebra facts for SAT and ACT maths — including the formulas the ACT expects you to know from memory."},
+    "study-plan-template": {"file": "study-plan-template.pdf", "title": "12-Week Study Plan Template", "kind": "Study plan", "pages": 3,
+        "blurb": "A printable 12-week planner: diagnose with a mock, fix weak topics, re-test weekly — the loop every Test Arena roadmap follows."},
+}
+
+
+def _dl_card(key):
+    d = DOWNLOADS[key]
+    meta = d["kind"] + (f' · {d["pages"]} pages' if d.get("pages") else "") + " · PDF · free"
+    return (f'<div class="dl-item"><span class="dl-kind">{d["kind"]}</span>'
+            f'<span class="dl-title">{d["title"]}</span><span class="dl-ex">{d["blurb"]}</span>'
+            f'<span class="dl-meta">{meta}</span>'
+            f'<a class="dl-btn" href="/downloads/{d["file"]}" download data-dl>Download PDF</a></div>')
+
+
+def _downloads_block(dl_keys, official, heading="Downloads &amp; study material"):
+    parts = [f"<h2>{heading}</h2>"]
+    if dl_keys:
+        parts.append('<div class="dl-list">' + "".join(_dl_card(k) for k in dl_keys) + "</div>")
+        parts.append("<p class=\"small\">Every PDF above is Test Arena's own material, generated from our question banks and labelled as ours on every page — never an official paper. Downloads start immediately; nothing is gated or delayed.</p>")
+    if official:
+        items = "".join(
+            f'<li><a href="{u}" target="_blank" rel="noopener">{label}</a><span class="ext-note">{note}</span></li>'
+            for label, u, note in official)
+        parts.append("<h3>Official material — on the conducting body's own site</h3>"
+                     f'<ul class="ext-list">{items}</ul>')
+        parts.append("<p class=\"small\">Official papers belong to the bodies that publish them, and their terms do not allow re-hosting — so we link to the body's own page instead of copying their files.</p>")
+    return "".join(parts)
 
 
 MOCK_BY_SLUG = {m["slug"]: m for m in MOCKS}
@@ -609,6 +1141,24 @@ def category_page(c):
         live = " · ".join(f'<a href="/mock/{m["slug"]}/">{m["name"]}</a>' for m in MOCKS)
         mock_block = f"""<h2>Mock tests for this category</h2>
 <div class="note-box"><strong>In preparation.</strong> Timed mocks for {c['name']} are being built and checked. We only list a mock when it actually runs — no fake tests. Live today: {live}.</div>"""
+    types_block = ""
+    if c.get("types"):
+        tcards = "".join(
+            f'<a class="card" href="/{c["slug"]}/{t["slug"]}/">'
+            + ('<span class="badge">Mocks live</span>' if t.get("mocks") else '<span class="badge soon">Guide &amp; materials</span>')
+            + f'<span class="card-title">{t["name"]}</span><span class="card-ex">{t["desc"]}</span>'
+            f'<span class="card-go">Mocks, papers &amp; materials →</span></a>' for t in c["types"])
+        types_block = f"""<h2>The types of {c['name']} — pick yours</h2>
+<div class="cards">{tcards}</div>
+<p class="small">Each type has its own page: its pattern, its mocks, its model papers and its study material — nothing mixed together.</p>"""
+    dl_block = ""
+    if c.get("downloads") or c.get("official"):
+        dl_block = _downloads_block(c.get("downloads") or [], c.get("official") or [])
+    roadmap_block = ""
+    if c.get("roadmap"):
+        steps = "".join(f'<div class="step"><strong>{i + 1} · {h}</strong>{b}</div>'
+                        for i, (h, b) in enumerate(c["roadmap"]))
+        roadmap_block = f'<h2>Preparation roadmap</h2><div class="steps">{steps}</div>'
     body = f"""
 <section class="hero">
   <p class="kicker">Test type</p>
@@ -621,9 +1171,54 @@ def category_page(c):
   <p class="small">Pattern facts checked {CHECKED} against the testing body's published material. Confirm dates, fees and any change on the official site before applying.</p>
   <h2>What the test covers</h2>
   <ul class="notes">{syl}</ul>
+  {types_block}
   {mock_block}
+  {dl_block}
+  {roadmap_block}
 </section>"""
     return page(c["title"] + " | Test Arena", c["desc"], "/" + c["slug"] + "/", body)
+
+
+def type_page(c, t):
+    rows = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in
+                   [("Exam", c["name"]), ("Country", c.get("country", "Pakistan")),
+                    ("This type", t["name"]), ("Pattern", t["pattern"])] + list(c["facts"][:1]))
+    mock_slugs = t.get("mocks") or []
+    if mock_slugs:
+        cards = "".join(_mock_card(MOCK_BY_SLUG[s]) for s in mock_slugs)
+        mock_block = f"""<h2>Free practice sets for this type</h2>
+<div class="cards">{cards}</div>"""
+    else:
+        mock_block = f"""<h2>Mock tests for this type</h2>
+<div class="note-box"><strong>In preparation.</strong> A timed mock for {t['name']} is being written and independently checked — we only list a mock when it actually runs. The pattern, official samples and study material on this page are live today, and the exam hub lists every type that already has mocks.</div>"""
+    note_block = f'<div class="note-box">{t["note"]}</div>' if t.get("note") else ""
+    dl_block = ""
+    if t.get("downloads") or t.get("official"):
+        dl_block = _downloads_block(t.get("downloads") or [], t.get("official") or [])
+    roadmap_block = ""
+    if c.get("roadmap"):
+        steps = "".join(f'<div class="step"><strong>{i + 1} · {h}</strong>{b}</div>'
+                        for i, (h, b) in enumerate(c["roadmap"]))
+        roadmap_block = f'<h2>Preparation roadmap</h2><div class="steps">{steps}</div>'
+    body = f"""
+<section class="hero">
+  <p class="kicker">{c['name']} · Type</p>
+  <h1>{t['name']}: <span>pattern, mocks &amp; material</span></h1>
+  <p class="lede">{t['lede']}</p>
+  <p><a class="btn ghost" href="/{c['slug']}/">← All {c['name']} types &amp; the full pattern</a></p>
+</section>
+<section>
+  <h2>The pattern for this type</h2>
+  <div class="table-scroll"><table class="data">{rows}</table></div>
+  <p class="small">Pattern facts checked {CHECKED} against the testing body's published material. Confirm dates, fees and any change on the official site before applying.</p>
+  {note_block}
+  {mock_block}
+  {dl_block}
+  {roadmap_block}
+</section>"""
+    return page(f"{t['name']} — Pattern, Mocks, Model Papers & Material | Test Arena",
+                t["desc"] + " Free timed mocks, printable model papers and study material — Test Arena.",
+                "/" + c["slug"] + "/" + t["slug"] + "/", body)
 
 
 # ------------------------------------------------------------ countries
@@ -637,10 +1232,20 @@ COUNTRIES = [
      "lede": "Pakistan is Test Arena's home ground and its deepest catalogue: commission tests, medical and engineering entry tests, university admission tests and board patterns — each with the conducting body's real pattern stated up front, then timed mocks and practice sets built to that pattern.",
      "blurb": "Commission, entry, university and board tests — PPSC, MDCAT, NET, USAT, HAT, FAST, CSS and more, each on its real pattern."},
     {"slug": "usa", "name": "United States",
-     "title": "US Test Prep — Digital SAT Mocks on the College Board Pattern",
-     "desc": "United States test preparation starting with the digital SAT: full-length Reading & Writing and Math section mocks on the official College Board blueprint — timed, auto-marked, explained. Free, no sign-up.",
-     "lede": "Test Arena's worldwide catalogue opens with the test the whole world sits: the digital SAT. Both sections are here at full official length — Reading & Writing (54 questions, 64 minutes) and Math (44 questions, 70 minutes) — built to the College Board's published blueprint, with the official free practice sources credited on the SAT page. More US tests (ACT next) are on the published roadmap, not silently promised.",
-     "blurb": "The digital SAT at full section length on the College Board blueprint — Reading & Writing and Math mocks, free."},
+     "title": "US Test Prep — Digital SAT & ACT Mocks on the Official Patterns",
+     "desc": "United States test preparation: the digital SAT at full section length on the College Board blueprint, and the ACT in all four sections on ACT's published blueprint — timed, auto-marked, explained, with model papers to download. Free, no sign-up.",
+     "lede": "America's two great admission tests live here. The digital SAT is here at full official length — Reading & Writing (54 questions, 64 minutes) and Math (44 questions, 70 minutes) on the College Board blueprint. The ACT joins it with practice sets for all four sections — English, Math, Reading and the now-optional Science — on ACT's Enhanced blueprint, each with a printable model paper. Official free practice from both bodies is credited and linked on the exam pages; our questions are original throughout.",
+     "blurb": "The digital SAT at full section length, plus the ACT in all four sections — mocks and printable model papers, free."},
+    {"slug": "india", "name": "India",
+     "title": "India Test Prep — JEE Main & NEET-UG Patterns, Mocks & Model Papers",
+     "desc": "India's two giant NTA entrance tests with their official patterns stated and dated: JEE Main Paper 1 (75 questions, 300 marks) and NEET-UG (180 questions, 720 marks) — free original mocks in the exact proportions, printable model papers, and the honest position on official past papers.",
+     "lede": "India runs the largest entrance tests on earth, both through the National Testing Agency. JEE Main opens the NITs, IIITs and the road to the IITs; NEET-UG is the single gate to medical admissions. Both pages state NTA's published pattern, carry original mocks in the exact proportions with the real +4/−1 marking, and tell the truth about past papers: NTA publishes answer keys, and for NEET that is all it publishes — anything else labelled 'official' is not.",
+     "blurb": "JEE Main and NEET-UG on NTA's real patterns — original mocks, model papers, and honest past-paper guidance."},
+    {"slug": "worldwide", "name": "Worldwide",
+     "title": "Worldwide Tests — GRE Practice for Graduate Admissions Everywhere",
+     "desc": "Tests taken across borders, starting with the GRE General Test: ETS's pattern stated in full, free original Quantitative and Verbal practice in the honestly-markable formats, and guidance for the essay measure.",
+     "lede": "Some tests belong to no single country. The GRE General Test is sat in almost every country on earth for graduate admissions — so it lives here, organised by measure rather than by border: Quantitative, Verbal, and Analytical Writing, each with its own page, pattern and material.",
+     "blurb": "Cross-border tests, organised by the test itself — the GRE General Test, measure by measure."},
 ]
 
 
@@ -728,13 +1333,13 @@ for _slug, _ix in _MINI_SRC:
 _MINI_JSON = json.dumps(_mini_samples)
 
 PAGES["index.html"] = page(
-    "Test Arena — Free Mock Tests for Every Exam: Pakistan & Worldwide (SAT, PPSC, MDCAT, NET)",
-    "Timed, auto-marked mock tests with explanations and weak-topic reports — Pakistan (PPSC, MDCAT, ECAT, CSS, FPSC, NTS, NET, USAT, HAT, FAST) and worldwide (digital SAT). Free, in your browser, no sign-up.",
+    "Test Arena — Free Mock Tests for Every Exam: Pakistan & Worldwide (SAT, ACT, GRE, JEE, NEET)",
+    "Timed, auto-marked mock tests with explanations and weak-topic reports — Pakistan (PPSC, MDCAT, ECAT, CSS, FPSC, NTS, NET, USAT, HAT, FAST), the United States (digital SAT, ACT), India (JEE Main, NEET-UG) and worldwide (GRE). Free, in your browser, no sign-up.",
     "/", f"""
 <section class="hero hero-home">
   <p class="eyebrow">Free mock tests · Timed · Auto-marked</p>
   <h1>Every test, every level, in one <span>arena.</span></h1>
-  <p class="lede">Timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks — from PPSC and MDCAT in Pakistan to the digital SAT sat around the world.</p>
+  <p class="lede">Timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks — from PPSC and MDCAT in Pakistan to the SAT and ACT, India's JEE Main and NEET-UG, and the GRE sat around the world — every exam organised by country, then by exam, then by type, with model papers and study material to download.</p>
   <p><a class="btn" href="#mocks">Start a free mock test</a> <a class="btn ghost" href="/progress/">My Progress</a></p>
   <div class="proof-row">
     <div class="proof-stat"><span class="num">{len(MOCKS)}</span><span class="lbl">live practice sets</span></div>
@@ -804,6 +1409,8 @@ for _m in MOCKS:
 
 for _c in CATEGORIES:
     PAGES[f"{_c['slug']}/index.html"] = category_page(_c)
+    for _t in _c.get("types", []):
+        PAGES[f"{_c['slug']}/{_t['slug']}/index.html"] = type_page(_c, _t)
 
 for _co in COUNTRIES:
     PAGES[f"{_co['slug']}/index.html"] = country_page(_co)
@@ -948,7 +1555,7 @@ PAGES["about/index.html"] = page(
     "/about/", f"""
 <section class="hero"><p class="kicker">About</p><h1>About <span>Test Arena</span></h1></section>
 <section>
-<p>Test Arena exists because of a gap anyone who has prepared for a big test knows well: the internet is full of past-paper PDFs and dead answer keys, and almost empty of tests you can actually <em>sit</em> — against a clock, with marking and feedback at the end. Incumbents publish files. We build the exam hall. The arena started with Pakistan's tests and now covers the digital SAT for students everywhere; every exam is organised by country, with its conducting body's pattern stated and dated.</p>
+<p>Test Arena exists because of a gap anyone who has prepared for a big test knows well: the internet is full of past-paper PDFs and dead answer keys, and almost empty of tests you can actually <em>sit</em> — against a clock, with marking and feedback at the end. Incumbents publish files. We build the exam hall. The arena started with Pakistan's tests and now covers the SAT and ACT (United States), JEE Main and NEET-UG (India) and the GRE (worldwide); every exam is organised by country, then by exam, then by type — hub, types, mocks, model papers and material, never one jumbled list — with its conducting body's pattern stated and dated.</p>
 <h2>How we work</h2>
 <ul class="notes">
 <li><strong>Original questions.</strong> Every question is written for Test Arena against the published syllabus of the test it prepares you for, modelled on past-paper patterns (2019–2026). We never copy an official paper and sell it back to you as a "mock".</li>

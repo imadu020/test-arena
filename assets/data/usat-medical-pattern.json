@@ -1,0 +1,369 @@
+{
+ "slug": "usat-medical-pattern",
+ "title": "USAT Past-Paper Pattern Set (USAT-M)",
+ "intro": "This 30-question set mirrors the style and mix of the free official USAT-M sample paper published by HEC's Education Testing Council (ETC) — 8 Verbal Reasoning, 10 Quantitative Reasoning and 12 subject questions (Biology, Chemistry and Physics) — with every question written fresh for Test Arena in that style. Like all our USAT sets it covers the MCQ Part I only: the real USAT also includes Part II, two written essays worth 25 of the 100 marks, which no auto-marked set can reproduce (real Part I: 75 MCQs in 100 minutes; the whole test lasts 140 minutes). No negative marking is applied in this set, and HEC publishes no negative-marking rule for USAT.",
+ "minutes": 40,
+ "negative": 0,
+ "questions": [
+  {
+   "q": "Scale is to Weight as Ruler is to:",
+   "options": [
+    "Breadth",
+    "Length",
+    "Volume",
+    "Speed"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "A scale measures weight; a ruler measures length. The relation is instrument-to-what-it-measures."
+  },
+  {
+   "q": "Root is to Plant as Foundation is to:",
+   "options": [
+    "Wall",
+    "Roof",
+    "Brick",
+    "Building"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "A root supports and anchors a plant from below; a foundation supports and anchors a building from below."
+  },
+  {
+   "q": "Choose the word closest in meaning to PREVENT:",
+   "options": [
+    "Stop",
+    "Allow",
+    "Cause",
+    "Delay"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "To prevent something is to stop it from happening. Delay only puts it off, and allow is the opposite."
+  },
+  {
+   "q": "Choose the word opposite in meaning to ADVANCE:",
+   "options": [
+    "Proceed",
+    "Progress",
+    "Retreat",
+    "Continue"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "As a verb, advance means to move forward; retreat means to move back — the exact opposite. Proceed, progress and continue all point in the forward direction."
+  },
+  {
+   "q": "The patient was advised to rest _____ a week.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "by"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "'For' is used with a length of time (a week); 'since' takes a point of time, such as Monday."
+  },
+  {
+   "q": "Each of the samples _____ tested in the laboratory yesterday.",
+   "options": [
+    "were",
+    "are",
+    "have been",
+    "was"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "'Each' is singular, and the sentence is in the past tense, so the singular past verb 'was' is correct."
+  },
+  {
+   "q": "Passage: Clean drinking water prevents many diseases. Health workers advise families to boil water from open wells for at least one minute before drinking it. Boiling kills most germs that cause diarrhoea and typhoid, and the water stays safe if it is then stored in a clean, covered container. — According to the passage, boiling water makes it safer because it:",
+   "options": [
+    "Kills most germs that cause diseases such as diarrhoea and typhoid",
+    "Removes all minerals from the water",
+    "Makes the water taste better",
+    "Cools the water for drinking"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage states directly that boiling kills most germs that cause diarrhoea and typhoid."
+  },
+  {
+   "q": "Passage: Clean drinking water prevents many diseases. Health workers advise families to boil water from open wells for at least one minute before drinking it. Boiling kills most germs that cause diarrhoea and typhoid, and the water stays safe if it is then stored in a clean, covered container. — After boiling, the water stays safe if it is stored:",
+   "options": [
+    "In an open bucket",
+    "Near the well",
+    "In a clean, covered container",
+    "For only one minute"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage says the water stays safe if it is then stored in a clean, covered container."
+  },
+  {
+   "q": "What is 30% of 260?",
+   "options": [
+    "26",
+    "78",
+    "60",
+    "90"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "30% of 260 = 0.30 × 260 = 78. (26 is 10%.)"
+  },
+  {
+   "q": "If 7x + 5 = 40, then x =",
+   "options": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "7x = 40 − 5 = 35, so x = 35 ÷ 7 = 5."
+  },
+  {
+   "q": "The sum of the first 8 natural numbers (1 + 2 + … + 8) is:",
+   "options": [
+    "36",
+    "28",
+    "44",
+    "64"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Sum = n(n+1)/2 = 8 × 9 / 2 = 36."
+  },
+  {
+   "q": "A book priced at Rs 1,200 is sold at a profit of 10%. Its selling price is:",
+   "options": [
+    "Rs 1,210",
+    "Rs 1,300",
+    "Rs 1,320",
+    "Rs 1,080"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "Profit = 10% of 1,200 = Rs 120. Selling price = 1,200 + 120 = Rs 1,320. (Rs 1,080 would be a 10% loss.)"
+  },
+  {
+   "q": "The perimeter of a rectangle 14 cm long and 6 cm wide is:",
+   "options": [
+    "20 cm",
+    "40 cm",
+    "84 cm",
+    "48 cm"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Perimeter = 2 × (length + width) = 2 × (14 + 6) = 40 cm. (84 cm² is the area — the common slip.)"
+  },
+  {
+   "q": "What comes next in the series: 1, 4, 10, 22, 46, …?",
+   "options": [
+    "90",
+    "92",
+    "98",
+    "94"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Each term is double the previous term plus 2: 1×2+2=4, 4×2+2=10, 10×2+2=22, 22×2+2=46, so next is 46×2+2 = 94."
+  },
+  {
+   "q": "The mean of 4, 10, 16 and 22 is:",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "16"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Sum = 4 + 10 + 16 + 22 = 52. Mean = 52 ÷ 4 = 13."
+  },
+  {
+   "q": "A fair coin is tossed once. The probability of getting heads is:",
+   "options": [
+    "1/4",
+    "1",
+    "1/2",
+    "0"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "A fair coin has 2 equally likely outcomes and 1 of them is heads: probability = 1/2."
+  },
+  {
+   "q": "If a = 3 and b = 4, the value of a² + b² is:",
+   "options": [
+    "14",
+    "25",
+    "24",
+    "49"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "a² + b² = 3² + 4² = 9 + 16 = 25. (49 is (a + b)² — the common error.)"
+  },
+  {
+   "q": "A jug holds 2.4 litres of juice. How many 200 mL glasses can be filled from it?",
+   "options": [
+    "8",
+    "10",
+    "24",
+    "12"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "2.4 litres = 2,400 mL. Glasses = 2,400 ÷ 200 = 12."
+  },
+  {
+   "q": "Which cell structure is the site of protein synthesis?",
+   "options": [
+    "Ribosome",
+    "Vacuole",
+    "Lysosome",
+    "Cell membrane"
+   ],
+   "answer": 0,
+   "topic": "Biology",
+   "explain": "Ribosomes assemble amino acids into proteins. Lysosomes contain digestive enzymes and the vacuole stores substances."
+  },
+  {
+   "q": "The protein in red blood cells that carries oxygen is:",
+   "options": [
+    "Insulin",
+    "Keratin",
+    "Haemoglobin",
+    "Collagen"
+   ],
+   "answer": 2,
+   "topic": "Biology",
+   "explain": "Haemoglobin in red blood cells binds oxygen in the lungs and releases it to the tissues. Insulin is a hormone and collagen and keratin are structural proteins."
+  },
+  {
+   "q": "Vaccination protects a person from a disease mainly because it:",
+   "options": [
+    "Kills all germs already in the body",
+    "Stimulates the body to make antibodies and memory cells against that germ",
+    "Supplies ready-made red blood cells",
+    "Lowers the body temperature permanently"
+   ],
+   "answer": 1,
+   "topic": "Biology",
+   "explain": "A vaccine presents a harmless form of the germ so the immune system produces antibodies and memory cells, giving a faster, stronger response on real infection. It does not supply blood cells or treat an existing infection."
+  },
+  {
+   "q": "Aerobic respiration in cells releases energy from glucose using:",
+   "options": [
+    "Carbon dioxide",
+    "Nitrogen",
+    "Hydrogen",
+    "Oxygen"
+   ],
+   "answer": 3,
+   "topic": "Biology",
+   "explain": "Aerobic respiration: glucose + oxygen → carbon dioxide + water + energy (ATP). Carbon dioxide is a product, not the gas used."
+  },
+  {
+   "q": "The scientist known for his experiments with pea plants that founded the science of genetics is:",
+   "options": [
+    "Gregor Mendel",
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Robert Hooke"
+   ],
+   "answer": 0,
+   "topic": "Biology",
+   "explain": "Gregor Mendel's crosses of pea plants revealed the laws of inheritance. Darwin proposed evolution by natural selection, Pasteur worked on microbes, and Hooke first described cells."
+  },
+  {
+   "q": "In human beings, the organ that filters the blood to form urine is the:",
+   "options": [
+    "Liver",
+    "Spleen",
+    "Kidney",
+    "Gall bladder"
+   ],
+   "answer": 2,
+   "topic": "Biology",
+   "explain": "The kidneys filter waste products and excess water from the blood to form urine. The liver produces bile and the gall bladder stores it."
+  },
+  {
+   "q": "When a dilute acid reacts with a metal carbonate, the gas released is:",
+   "options": [
+    "Hydrogen",
+    "Carbon dioxide",
+    "Oxygen",
+    "Chlorine"
+   ],
+   "answer": 1,
+   "topic": "Chemistry",
+   "explain": "Acid + carbonate → salt + water + carbon dioxide. (Hydrogen is released when an acid reacts with a reactive metal, not a carbonate.)"
+  },
+  {
+   "q": "A solution with a pH of 3 is:",
+   "options": [
+    "Neutral",
+    "Alkaline",
+    "A salt solution",
+    "Acidic"
+   ],
+   "answer": 3,
+   "topic": "Chemistry",
+   "explain": "On the pH scale, values below 7 are acidic, 7 is neutral and values above 7 are alkaline. A pH of 3 is clearly acidic."
+  },
+  {
+   "q": "How many atoms are there in total in one molecule of glucose, C₆H₁₂O₆?",
+   "options": [
+    "24",
+    "18",
+    "21",
+    "12"
+   ],
+   "answer": 0,
+   "topic": "Chemistry",
+   "explain": "Atoms = 6 carbon + 12 hydrogen + 6 oxygen = 24 atoms."
+  },
+  {
+   "q": "The SI unit of pressure is the:",
+   "options": [
+    "Joule",
+    "Newton",
+    "Pascal",
+    "Watt"
+   ],
+   "answer": 2,
+   "topic": "Physics",
+   "explain": "Pressure is measured in pascals (1 Pa = 1 N/m²). The joule measures energy, the newton force and the watt power."
+  },
+  {
+   "q": "A stone of mass 2 kg is raised to a height of 5 m. Taking g = 10 m/s², its gain in gravitational potential energy is:",
+   "options": [
+    "10 J",
+    "100 J",
+    "50 J",
+    "200 J"
+   ],
+   "answer": 1,
+   "topic": "Physics",
+   "explain": "GPE = mgh = 2 × 10 × 5 = 100 J. (50 J forgets the mass of 2 kg.)"
+  },
+  {
+   "q": "The speed of light in a vacuum is approximately:",
+   "options": [
+    "3 × 10⁶ m/s",
+    "300 m/s",
+    "1.5 × 10⁸ m/s",
+    "3 × 10⁸ m/s"
+   ],
+   "answer": 3,
+   "topic": "Physics",
+   "explain": "Light travels at about 3 × 10⁸ m/s in a vacuum — the fastest speed possible. (About 300 m/s is roughly the speed of sound in air.)"
+  }
+ ]
+}

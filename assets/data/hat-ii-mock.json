@@ -1,0 +1,609 @@
+{
+ "intro": "A 50-question practice bank for HAT-II, the HEC Higher Education Aptitude Test category for graduates in Management Sciences and Business Education, scaled to the official HAT-II weights (English/Verbal 30%, Analytical 40%, Quantitative 30%) — note that the analytical section is the heaviest for HAT-II, unlike HAT-I. The real HAT set by HEC's Education Testing Council has 100 MCQs in 120 minutes, so this bank runs at the same pace in half the size. HEC publishes no negative-marking rule for HAT, so this mock deducts nothing for a wrong answer (negative 0). Every question is original to Test Arena, written in the style of ETC's free official sample papers.",
+ "minutes": 60,
+ "negative": 0,
+ "questions": [
+  {
+   "answer": 1,
+   "explain": "Pragmatic means dealing with problems in a practical, realistic way rather than by fixed ideals. Idealistic is nearly the opposite, and emotional and hesitant describe temperament, not approach.",
+   "options": [
+    "idealistic",
+    "practical",
+    "emotional",
+    "hesitant"
+   ],
+   "q": "Choose the word closest in meaning to PRAGMATIC.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Volatile means liable to change rapidly and unpredictably. Its opposite is stable — steady and unlikely to change. Explosive and changeable are near-synonyms, and temporary concerns duration only.",
+   "options": [
+    "explosive",
+    "changeable",
+    "temporary",
+    "stable"
+   ],
+   "q": "Choose the word most opposite in meaning to VOLATILE.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "The clue is that even a new employee could follow it: the report was lucid — clear and easy to understand. Convoluted and vague would make it hard to follow, and redundant means unnecessarily repetitive.",
+   "options": [
+    "lucid",
+    "vague",
+    "convoluted",
+    "redundant"
+   ],
+   "q": "Although the report was lengthy, it was so ______ that even a newly hired employee could follow its recommendations.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "A ledger is the working record an accountant works from; a blueprint is the working plan an architect designs and works from. A builder follows a blueprint but does not produce it as his professional plan, and an account book is another name for a ledger.",
+   "options": [
+    "builder",
+    "bricklayer",
+    "account book",
+    "architect"
+   ],
+   "q": "Ledger is to accountant as blueprint is to ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The subject is 'the manager' (singular); the phrase 'along with his assistants' does not make the subject plural, so the singular verb 'was' is required. The other options pair plural verbs with the singular subject (and two also clash with 'yesterday').",
+   "options": [
+    "The manager, along with his assistants, were present at the launch.",
+    "The manager, along with his assistants, are present at the launch yesterday.",
+    "The manager, along with his assistants, was present at the launch.",
+    "The manager, along with his assistants, have been present at the launch yesterday."
+   ],
+   "q": "Which of the following sentences is grammatically correct?",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "To scrutinise is to examine something closely and critically. Ignoring and approving quickly are the reverse of careful examination, and summarising briefly does not imply close inspection.",
+   "options": [
+    "ignore casually",
+    "approve quickly",
+    "summarise briefly",
+    "examine closely"
+   ],
+   "q": "Choose the word closest in meaning to SCRUTINISE.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Ambiguous means open to more than one interpretation — unclear. Its opposite is clear. Vague and uncertain are near-synonyms, and two-sided describes one way a statement can be ambiguous.",
+   "options": [
+    "vague",
+    "clear",
+    "uncertain",
+    "two-sided"
+   ],
+   "q": "Choose the word most opposite in meaning to AMBIGUOUS.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Cutting paperwork helps traders, so the policy will benefit them. Burden is the opposite of the stated effect, and auditing or registering traders is not what reduced paperwork does.",
+   "options": [
+    "benefit",
+    "audit",
+    "burden",
+    "register"
+   ],
+   "q": "The new licensing policy will ______ small traders by cutting the paperwork they must file each month.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "The idiom pictures someone perched between two sides: to sit on the fence is to avoid committing to either side of a dispute. It has nothing to do with resting, guarding land, or winning.",
+   "options": [
+    "avoid taking sides in a dispute",
+    "rest after hard work",
+    "guard a piece of land",
+    "win an argument easily"
+   ],
+   "q": "To 'sit on the fence' means to ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "An entrepreneur starts and runs a new business at his or her own risk. An investor supplies money, a broker arranges deals for others, and an auditor examines accounts — none of them necessarily founds a business.",
+   "options": [
+    "auditor",
+    "broker",
+    "investor",
+    "entrepreneur"
+   ],
+   "q": "One word: a person who sets up and runs a new business, taking on financial risk, is an ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The passage gives benefits (less cash risk, a record that helps with loans), obstacles (customer distrust, unreliable internet) and a response (training sessions). It never argues for abolishing cash, loan decisions are mentioned only in passing, and internet quality is one obstacle, not the main subject.",
+   "options": [
+    "proving that cash should be abolished in retail trade",
+    "describing the benefits and obstacles of mobile payments for small retailers, and how one problem is being addressed",
+    "explaining how banks decide whether to approve business loans",
+    "comparing internet quality in large and small towns"
+   ],
+   "q": "Read the passage and answer: Over the past decade, many small retailers in Pakistan have begun accepting mobile payments alongside cash. Shopkeepers say digital payments reduce the risk of keeping large amounts of cash on the premises and create a transaction record that can help them qualify for bank loans. Yet adoption remains uneven: some customers still distrust phone-based payments, and unreliable internet connections in smaller towns can delay transactions at busy hours. Trade associations have responded by running short training sessions that show retailers how to confirm a payment before handing over goods and how to keep a simple backup ledger when the network fails. — The passage is mainly concerned with ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The passage states directly that digital payments 'create a transaction record that can help them qualify for bank loans.' The backup ledger is a separate response to network failure, and the record is not said to change customer trust or internet speed.",
+   "options": [
+    "replace the backup ledger entirely",
+    "help the retailer qualify for a bank loan",
+    "persuade customers to trust phone payments",
+    "speed up the internet connection"
+   ],
+   "q": "According to the passage above, a transaction record from mobile payments helps a retailer because it can ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "The sessions teach two practical skills named in the passage — confirming a payment before handing over goods and keeping a backup ledger when the network fails — so they focus on handling problems at the point of payment. Marketing, bank charges and ending cash payments are not mentioned.",
+   "options": [
+    "marketing mobile payments to new customers",
+    "negotiating lower bank charges",
+    "persuading shopkeepers to stop accepting cash",
+    "handling the practical problems that arise when a payment is made or the network fails"
+   ],
+   "q": "It can be inferred from the passage above that the trade associations' training sessions focus on ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "'By the time the auditors arrived' sets a past reference point, and the closing happened before it, so the past perfect 'had closed' is required. 'Has close' is malformed, and 'closes' and 'will close' clash with the past time frame.",
+   "options": [
+    "has close",
+    "closes",
+    "had closed",
+    "will close"
+   ],
+   "q": "By the time the auditors arrived, the finance team ______ the accounts for the quarter.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Claims fully supported by figures make a proposal compelling — convincing and hard to resist. Flimsy, evasive and vague all describe weak or unclear argument, the opposite of what the supporting figures show.",
+   "options": [
+    "flimsy",
+    "evasive",
+    "vague",
+    "compelling"
+   ],
+   "q": "His proposal was ______: every claim in it was supported by figures from the company's own sales records.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Erum, immediately right of Chen (seat 3), takes seat 4, and Daniyal is fixed in seat 5. The Areeba–Bilal pair, with Areeba immediately left of Bilal, can then only fit in seats 1–2: Areeba 1, Bilal 2. Seat 2 is Bilal. (Enumeration of all 120 seatings confirms this is the only arrangement satisfying every clue.)",
+   "options": [
+    "Areeba",
+    "Bilal",
+    "Daniyal",
+    "Erum"
+   ],
+   "q": "Five executives — Areeba, Bilal, Chen, Daniyal and Erum — sit in a row of seats numbered 1 to 5 from left to right, one person per seat. Chen sits in seat 3. Erum sits immediately to the right of Chen. Areeba sits immediately to the left of Bilal. Daniyal sits in seat 5. Who sits in seat 2?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The unique seating is Areeba 1, Bilal 2, Chen 3, Erum 4, Daniyal 5. Areeba (1) is immediately left of Bilal (2) — true. Erum is in seat 4, not an end; Chen is in seat 3; Bilal is in seat 2, not 5.",
+   "options": [
+    "Erum sits at an end of the row",
+    "Areeba sits immediately to the left of Bilal",
+    "Chen sits in seat 2",
+    "Bilal sits in seat 5"
+   ],
+   "q": "Using the same seating clues as the previous question, which of the following statements is true?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Javeria is Monday and Hina is Friday, leaving Tuesday–Thursday for Imran, Fatima and Gohar. The Imran–Fatima adjacent pair can start on Tuesday (Imran Tue, Fatima Wed, Gohar Thu) or Wednesday (Imran Wed, Fatima Thu) — but the second leaves no day after Fatima for Gohar except Friday, which is Hina's. So the order is forced: Javeria, Imran, Fatima, Gohar, Hina. Tuesday is Imran. (Enumeration of all 120 orders confirms uniqueness.)",
+   "options": [
+    "Fatima",
+    "Gohar",
+    "Javeria",
+    "Imran"
+   ],
+   "q": "Five managers — Fatima, Gohar, Hina, Imran and Javeria — each present on a different day from Monday to Friday. Javeria presents on Monday. Hina presents on Friday. Imran presents on the day immediately before Fatima. Gohar presents on a day after Fatima. Who presents on Tuesday?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "From the forced order Javeria (Mon), Imran (Tue), Fatima (Wed), Gohar (Thu), Hina (Fri), Gohar presents on Thursday.",
+   "options": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "q": "Using the same presentation clues as the previous question, on which day does Gohar present?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Kashif is excluded from Audit and Procurement, and Compliance is Lubna's, so Kashif must take Budget. Mahad is not in Audit, and with Budget and Compliance taken he must take Procurement. That leaves Audit for Noreen. Every step is forced, so the assignment is unique (confirmed by enumerating all 24 assignments).",
+   "options": [
+    "Kashif",
+    "Lubna",
+    "Mahad",
+    "Noreen"
+   ],
+   "q": "Four employees — Kashif, Lubna, Mahad and Noreen — are each assigned to a different department: Audit, Budget, Compliance and Procurement. Lubna is assigned to Compliance. Kashif is assigned to neither Audit nor Procurement. Mahad is not assigned to Audit. Who is assigned to Audit?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "The unique assignment is Kashif–Budget, Lubna–Compliance, Mahad–Procurement, Noreen–Audit. Only 'Mahad — Procurement' matches it; the other three pairings contradict the forced assignment.",
+   "options": [
+    "Mahad — Procurement",
+    "Kashif — Compliance",
+    "Lubna — Budget",
+    "Noreen — Procurement"
+   ],
+   "q": "Using the same department clues as the previous question, which pairing is correct?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Ahmed's mother's brother is his maternal uncle. The uncle's daughter is Ahmed's cousin. She is of Ahmed's own generation, so she cannot be his aunt or niece, and she is not his parents' daughter, so not his sister.",
+   "options": [
+    "his aunt",
+    "his sister",
+    "his cousin",
+    "his niece"
+   ],
+   "q": "Pointing to a woman, Ahmed says: 'She is the daughter of my mother's only brother.' How is the woman related to Ahmed?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Rashid is the brother of Bilal's mother Sana, so he is Bilal's maternal uncle (mamoon). He is not Bilal's father, belongs to the mother's generation rather than the grandfather's, and an uncle is not a cousin.",
+   "options": [
+    "his father",
+    "his maternal uncle",
+    "his grandfather",
+    "his cousin"
+   ],
+   "q": "If Rashid is the brother of Sana, and Sana is the mother of Bilal, how is Rashid related to Bilal?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Because every auditor is a graduate, the graduates certainly include the auditors — so II follows. But the managers among the graduates need not include any auditor; the 'some graduates' who are managers could all be non-auditors, so I does not follow.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "q": "Statements: All auditors are graduates. Some graduates are managers. Conclusions: I. Some auditors are managers. II. Some graduates are auditors. Which conclusion follows?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Chain the statements: every contract is a document and every document is recorded, so every contract is recorded — I follows. And since all contracts are documents, some documents (namely the contracts) are contracts — II follows. Both follow.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "q": "Statements: All contracts are documents. All documents are recorded. Conclusions: I. All contracts are recorded. II. Some documents are contracts. Which conclusion follows?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "'Only candidates whose degrees have been verified may join' makes verification a necessary condition for joining. Nadia joined, so the necessary condition must have been met: her degree had been verified. Nothing follows about promotion, application order or experience.",
+   "options": [
+    "Nadia's degree had been verified",
+    "Nadia applied before all other candidates",
+    "Nadia will become a manager",
+    "Nadia has previous work experience"
+   ],
+   "q": "Only candidates whose degrees have been verified may join the company's management training programme. Nadia joined the programme. What can be validly concluded?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "If a comparable branch without flexible hours showed no fall over the same period, a general cause (season, economy-wide trends) is ruled out and the flexible-hours explanation gains support. Preference and popularity do not show cause, and a fall before the change would, if anything, weaken the claim.",
+   "options": [
+    "Many employees said they preferred the new hours",
+    "A comparable branch that kept fixed hours over the same period showed no fall in absenteeism",
+    "Flexible hours are common in other industries",
+    "Absenteeism had also fallen in the year before the change"
+   ],
+   "q": "A company introduced flexible working hours, and absenteeism in its head office fell sharply over the next six months. The company concludes that flexible hours caused the fall. Which of the following, if true, most strengthens the conclusion?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "If drinks with unchanged labels rose by the same amount in the same quarter, the rise is better explained by some market-wide cause than by the new label — directly undercutting the credit claim. Awards, cost and customer liking do not bear on whether the label caused the sales rise.",
+   "options": [
+    "The new label won a design award",
+    "The redesign cost less than expected",
+    "Sales of the company's other drinks, whose labels were unchanged, also rose by about 12% in the same quarter",
+    "Most customers surveyed said they liked the new label"
+   ],
+   "q": "After a soft-drink company redesigned its bottle label, sales rose by 12% in the following quarter, and the company credits the new label. Which of the following, if true, most weakens that claim?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Shorter travel alone does not produce new accounts unless the firms are actually willing to switch to the nearby branch — that willingness is the unstated assumption the conclusion depends on. The head office's location, rivals' past thoughts and relative profitability are not required by the argument.",
+   "options": [
+    "the estate's firms are dissatisfied with their present bank and willing to move their accounts to a nearby branch",
+    "the bank's head office is located in the industrial estate",
+    "no other bank has ever considered opening a branch in the estate",
+    "business accounts are more profitable than personal accounts"
+   ],
+   "q": "Argument: 'If our bank opens a branch in the industrial estate, it will attract a large number of new business accounts, because the estate's firms currently travel across the city for their banking.' The argument assumes that ______.",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Each letter of MARKET advances two places: M→O, A→C, R→T, K→M, E→G, T→V. Applying +2 to PROFIT: P→R, R→T, O→Q, F→H, I→K, T→V gives RTQHKV.",
+   "options": [
+    "RTQHKV",
+    "RTPHKV",
+    "QSPGJS",
+    "RTQHKW"
+   ],
+   "q": "In a certain code, MARKET is written as OCTMGV. In the same code, how is PROFIT written?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Facing north, a right turn points him east, so his two legs form the perpendicular sides of a right triangle: 3 km north and 4 km east. The straight-line distance is √(3² + 4²) = √25 = 5 km. (7 km is the distance walked, not the distance from the start.)",
+   "options": [
+    "7 km",
+    "6 km",
+    "5 km",
+    "1 km"
+   ],
+   "q": "A courier walks 3 km north from his office, then turns right and walks 4 km. How far is he from his office?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The differences are 4, 6, 8, 10 — increasing by 2 each time. The next difference is 12, so the next term is 31 + 12 = 43.",
+   "options": [
+    "39",
+    "41",
+    "43",
+    "45"
+   ],
+   "q": "What comes next in the series 3, 7, 13, 21, 31, …?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Argument I rests on relevant evidence — measured output and costs — so it is strong. Argument II rests only on some managers' personal preference, which is not a substantive ground for company policy, so it is weak. Only Argument I is strong.",
+   "options": [
+    "Only Argument I is strong",
+    "Only Argument II is strong",
+    "Both arguments are strong",
+    "Neither argument is strong"
+   ],
+   "q": "Question: Should a company make work-from-home permanent for all office staff? Argument I: Yes — the company's own records show output per employee rose after remote work began, while office costs fell. Argument II: No — some managers say they simply enjoy seeing their staff in the office. Which argument is strong?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Chain the comparisons: Alpha > Bravo > Delta > Echo > Charlie. Every pair is ordered, so the ranking is fully determined and second place is Bravo.",
+   "options": [
+    "Alpha",
+    "Bravo",
+    "Delta",
+    "Echo"
+   ],
+   "q": "Five products — Alpha, Bravo, Charlie, Delta and Echo — are ranked by monthly sales from highest to lowest, with no ties. Bravo sold more than Delta. Delta sold more than Echo. Charlie sold less than Echo. Alpha sold more than Bravo. Which product ranked second?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Check each team: Pervez–Rizwan–Tariq fails because Pervez requires Sana. Rizwan–Sana–Ali fails because Rizwan and Sana cannot serve together. Sana–Tariq–Bina fails because Tariq requires Rizwan. Pervez–Sana–Ali breaks no rule: Pervez is paired with Sana, Rizwan is absent so the Rizwan–Sana ban is untouched, and Tariq is not chosen. Only this team works.",
+   "options": [
+    "Pervez, Rizwan, Tariq",
+    "Rizwan, Sana, Ali",
+    "Pervez, Sana, Ali",
+    "Sana, Tariq, Bina"
+   ],
+   "q": "A project team of exactly three consultants must be chosen from Ali, Bina, Pervez, Rizwan, Sana and Tariq. Rules: if Pervez is chosen, Sana must also be chosen; Rizwan and Sana cannot both be chosen; Tariq can be chosen only if Rizwan is also chosen. Which of the following teams satisfies all the rules?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Profit = 920 − 800 = Rs 120. Profit percentage on cost = 120 ÷ 800 × 100 = 15%. (Dividing by the selling price, 920, gives about 13% — the planted error.)",
+   "options": [
+    "12%",
+    "13%",
+    "20%",
+    "15%"
+   ],
+   "q": "A trader buys an article for Rs 800 and sells it for Rs 920. His profit percentage (on cost price) is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Selling price = 2,500 × 0.80 = Rs 2,000. Profit = 2,000 − 1,600 = Rs 400. Profit percentage = 400 ÷ 1,600 × 100 = 25%.",
+   "options": [
+    "20%",
+    "36%",
+    "25%",
+    "56.25%"
+   ],
+   "q": "An article marked at Rs 2,500 is sold at a 20% discount. If its cost price is Rs 1,600, the profit percentage (on cost price) is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Total parts = 5 + 3 = 8, so one part = 64,000 ÷ 8 = Rs 8,000. The smaller share is 3 parts = Rs 24,000. (Rs 40,000 is the larger share.)",
+   "options": [
+    "Rs 24,000",
+    "Rs 32,000",
+    "Rs 40,000",
+    "Rs 38,400"
+   ],
+   "q": "Two partners share a profit of Rs 64,000 in the ratio of their investments, 5 : 3. What is the smaller share?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Total = 12,000 + 15,000 + 9,000 + 14,000 + 10,000 = Rs 60,000. Average = 60,000 ÷ 5 = Rs 12,000.",
+   "options": [
+    "Rs 11,000",
+    "Rs 12,000",
+    "Rs 12,500",
+    "Rs 13,000"
+   ],
+   "q": "A shop's sales on five days were Rs 12,000, Rs 15,000, Rs 9,000, Rs 14,000 and Rs 10,000. The average daily sale was:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Increase = 54,000 − 45,000 = Rs 9,000. Percentage increase = 9,000 ÷ 45,000 × 100 = 20%. (Dividing by the new salary gives 16.67% — the wrong base.)",
+   "options": [
+    "20%",
+    "18%",
+    "16.67%",
+    "25%"
+   ],
+   "q": "An employee's monthly salary rises from Rs 45,000 to Rs 54,000. The percentage increase is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Simple interest = P × r × t = 200,000 × 0.09 × 2 = Rs 36,000. (Rs 18,000 is one year's interest only; Rs 236,000 is principal plus interest.)",
+   "options": [
+    "Rs 18,000",
+    "Rs 36,000",
+    "Rs 38,000",
+    "Rs 236,000"
+   ],
+   "q": "What is the simple interest on a business loan of Rs 200,000 at 9% per annum for 2 years?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Year's total = 120 + 150 + 130 + 200 = 600 (thousand). Q4 share = 200 ÷ 600 × 100 = 33.33%.",
+   "options": [
+    "25%",
+    "30%",
+    "40%",
+    "33.33%"
+   ],
+   "q": "A firm's quarterly sales (in thousands of rupees) were: Q1 120, Q2 150, Q3 130, Q4 200. Q4 sales were what percentage of the year's total sales?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Contribution per unit = 250 − 150 = Rs 100. Break-even units = fixed costs ÷ contribution = 50,000 ÷ 100 = 500 units. Check: 500 × 100 = Rs 50,000, exactly covering fixed costs.",
+   "options": [
+    "200 units",
+    "334 units",
+    "500 units",
+    "1,000 units"
+   ],
+   "q": "A product sells for Rs 250 per unit. Its variable cost is Rs 150 per unit and the firm's monthly fixed costs are Rs 50,000. How many units must be sold in a month to break even?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Total parts = 7 + 5 = 12, so one part = 240 ÷ 12 = 20. Women = 5 parts = 100. (140 is the number of men.)",
+   "options": [
+    "100",
+    "120",
+    "140",
+    "171"
+   ],
+   "q": "In a firm of 240 employees, the ratio of men to women is 7 : 5. How many women are employed?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Take the marked price as 100. After 20% off: 80. After a further 10% off: 80 × 0.90 = 72. Total reduction = 100 − 72 = 28, i.e. a single discount of 28%. (Simply adding gives the wrong 30%, because the second discount acts on the reduced price.)",
+   "options": [
+    "30%",
+    "25%",
+    "28%",
+    "32%"
+   ],
+   "q": "A retailer offers successive discounts of 20% and then 10% on a marked price. The single discount equivalent to the two successive discounts is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Total earnings = (10 × 30,000) + (5 × 60,000) = 300,000 + 300,000 = Rs 600,000. Average = 600,000 ÷ 15 = Rs 40,000. (Rs 45,000, the simple mean of the two averages, ignores the different group sizes.)",
+   "options": [
+    "Rs 40,000",
+    "Rs 42,000",
+    "Rs 45,000",
+    "Rs 38,000"
+   ],
+   "q": "Ten workers earn an average of Rs 30,000 a month and five managers earn an average of Rs 60,000 a month. The average monthly earning of all fifteen people is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "After year 1: 500,000 × 0.90 = Rs 450,000. After year 2: 450,000 × 0.90 = Rs 405,000. (Rs 400,000 wrongly deducts 10% of the original price twice.)",
+   "options": [
+    "Rs 400,000",
+    "Rs 405,000",
+    "Rs 410,000",
+    "Rs 450,000"
+   ],
+   "q": "A machine bought for Rs 500,000 depreciates by 10% of its value each year. Its value at the end of two years is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Difference = 60,000 − 40,000 = Rs 20,000. Percentage more, measured against administration, = 20,000 ÷ 40,000 × 100 = 50%. (Dividing by 60,000 gives 33.33% — the wrong base.)",
+   "options": [
+    "20%",
+    "33.33%",
+    "66.67%",
+    "50%"
+   ],
+   "q": "A company's monthly spending includes Rs 40,000 on administration and Rs 60,000 on marketing. Marketing spending is what percentage more than administration spending?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Profit is shared in the ratio of investment × time: Ahmed 60,000 × 12 = 720,000; Bilal 50,000 × 6 = 300,000. Ratio = 720 : 300 = 12 : 5 (17 parts). Ahmed's share = 34,000 × 12/17 = Rs 24,000.",
+   "options": [
+    "Rs 24,000",
+    "Rs 22,500",
+    "Rs 20,000",
+    "Rs 25,500"
+   ],
+   "q": "Ahmed invests Rs 60,000 in a business for the full year. Bilal invests Rs 50,000 in the same business but only for 6 months. If the year's profit is Rs 34,000, what is Ahmed's share?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Commission is paid only on sales above Rs 100,000: 300,000 − 100,000 = Rs 200,000. Commission = 5% × 200,000 = Rs 10,000. (Rs 15,000 wrongly charges commission on the full Rs 300,000.)",
+   "options": [
+    "Rs 15,000",
+    "Rs 12,500",
+    "Rs 10,000",
+    "Rs 20,000"
+   ],
+   "q": "A salesperson earns a 5% commission on all sales above Rs 100,000 in a month. If his sales in a month are Rs 300,000, his commission is:",
+   "topic": "Quantitative Reasoning"
+  }
+ ],
+ "slug": "hat-ii-mock",
+ "title": "HAT Mock Test — HAT-II (Management Sciences & Business Education)"
+}

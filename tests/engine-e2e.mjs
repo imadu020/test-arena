@@ -232,8 +232,8 @@ try {
   });
   check("seeded dashboard renders per-category stats from stored history", !!seedRoot);
   const seedText = seedRoot ? seedRoot.textContent : "";
-  check("seeded dashboard summary counts real attempts only (4 across 2 of 14 categories)",
-    seedText.includes("4 attempts across 2 of 14 categories"));
+  check("seeded dashboard summary counts real attempts only (4 across 2 of 18 categories)",
+    seedText.includes("4 attempts across 2 of 18 categories"));
   check("seeded dashboard shows PPSC best + latest score",
     seedText.includes("Best mock score: 35 / 50 (70%)") && seedText.includes("Latest: 35 / 50 (70%)"));
   check("seeded dashboard trend is Improving (latest mock 70% vs previous 50%)",

@@ -1,0 +1,729 @@
+{
+ "slug": "neet-mock",
+ "title": "NEET-UG Practice Mock Test",
+ "intro": "Sixty original practice questions in the official NEET-UG pattern and proportions, at NCERT Class 11–12 syllabus level (NEET-UG is NCERT-based). The real NEET-UG, conducted by the NTA, has 180 questions for 720 marks in 180 minutes — Physics 45, Chemistry 45 and Biology 90 (Botany + Zoology) — and is a pen-and-paper test. This mock scales that blueprint down to 60 questions in 60 minutes in the same proportions: Biology 30 (Botany 15 + Zoology 15), Physics 15 and Chemistry 15. The real paper marks +4 for a correct answer and −1 for a wrong one; this mock applies exactly the same ratio (−0.25 against +1), so a blind guess is a cost, not a free chance. Every question here is original to Test Arena — the NTA does not officially publish past-paper question booklets, and nothing in this mock is a real or previous-year NEET question. Because this is a shortened practice set, your score here cannot be converted into an official NEET score, rank, percentile or admission prediction. Every question carries an explanation for study after you finish.",
+ "minutes": 60,
+ "negative": 0.25,
+ "questions": [
+  {
+   "q": "A stone is dropped from rest from a height of 20 m. Taking g = 10 m/s² and neglecting air resistance, its speed just before it reaches the ground is:",
+   "options": [
+    "20 m/s",
+    "10 m/s",
+    "40 m/s",
+    "5 m/s"
+   ],
+   "answer": 0,
+   "explain": "v² = u² + 2gh = 0 + 2 × 10 × 20 = 400, so v = 20 m/s.",
+   "topic": "Physics — Kinematics"
+  },
+  {
+   "q": "The SI unit of electric flux is:",
+   "options": [
+    "tesla (T)",
+    "volt metre (V m)",
+    "weber (Wb)",
+    "newton per coulomb (N/C)"
+   ],
+   "answer": 1,
+   "explain": "Electric flux = E × area, so its unit is (V/m) × m² = V m. The weber is the unit of magnetic flux.",
+   "topic": "Physics — Units and Electrostatics"
+  },
+  {
+   "q": "A 2 kg block rests on a rough horizontal surface. If the coefficient of static friction is 0.5 and g = 10 m/s², the maximum static friction force is:",
+   "options": [
+    "5 N",
+    "20 N",
+    "10 N",
+    "2 N"
+   ],
+   "answer": 2,
+   "explain": "Maximum static friction = μsN = μsmg = 0.5 × 2 × 10 = 10 N.",
+   "topic": "Physics — Friction"
+  },
+  {
+   "q": "The kinetic energy of a 2 kg body moving at 10 m/s is:",
+   "options": [
+    "20 J",
+    "50 J",
+    "200 J",
+    "100 J"
+   ],
+   "answer": 3,
+   "explain": "KE = ½mv² = ½ × 2 × 10² = 100 J.",
+   "topic": "Physics — Work and Energy"
+  },
+  {
+   "q": "The moment of inertia of a uniform solid sphere of mass M and radius R about an axis through its centre is:",
+   "options": [
+    "(2/5)MR²",
+    "MR²",
+    "(1/2)MR²",
+    "(2/3)MR²"
+   ],
+   "answer": 0,
+   "explain": "For a uniform solid sphere about a diameter, I = (2/5)MR². (2/3)MR² is the value for a thin hollow sphere.",
+   "topic": "Physics — Rotational Motion"
+  },
+  {
+   "q": "At a height above Earth's surface equal to Earth's radius R, the acceleration due to gravity (surface value g) becomes:",
+   "options": [
+    "g/2",
+    "g/4",
+    "g/16",
+    "g"
+   ],
+   "answer": 1,
+   "explain": "g falls with the inverse square of distance from the centre. At height R the distance is 2R, so g' = g × (R/2R)² = g/4.",
+   "topic": "Physics — Gravitation"
+  },
+  {
+   "q": "A Carnot engine works between a source at 600 K and a sink at 300 K. Its efficiency is:",
+   "options": [
+    "25%",
+    "75%",
+    "50%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "η = 1 − T(cold)/T(hot) = 1 − 300/600 = 0.5, i.e. 50%. Temperatures must be in kelvin.",
+   "topic": "Physics — Thermodynamics"
+  },
+  {
+   "q": "If the length of a simple pendulum is increased to four times its original value, its time period will:",
+   "options": [
+    "become four times the original",
+    "remain unchanged",
+    "become half the original",
+    "become twice the original"
+   ],
+   "answer": 3,
+   "explain": "T = 2π√(L/g), so T is proportional to √L. Quadrupling L multiplies T by √4 = 2.",
+   "topic": "Physics — Oscillations"
+  },
+  {
+   "q": "A wave of frequency 50 Hz travels at 100 m/s. Its wavelength is:",
+   "options": [
+    "2 m",
+    "0.5 m",
+    "50 m",
+    "5000 m"
+   ],
+   "answer": 0,
+   "explain": "v = fλ, so λ = v/f = 100/50 = 2 m.",
+   "topic": "Physics — Waves"
+  },
+  {
+   "q": "A convex lens has power +2.5 D. Its focal length is:",
+   "options": [
+    "2.5 m",
+    "0.40 m",
+    "0.25 m",
+    "4.0 m"
+   ],
+   "answer": 1,
+   "explain": "P = 1/f (in metres), so f = 1/2.5 = 0.40 m. The positive sign shows the lens is converging.",
+   "topic": "Physics — Ray Optics"
+  },
+  {
+   "q": "Two point charges are separated by a distance r. If the separation is doubled, the electrostatic force between them becomes:",
+   "options": [
+    "one-half of its original value",
+    "twice its original value",
+    "one-fourth of its original value",
+    "unchanged"
+   ],
+   "answer": 2,
+   "explain": "By Coulomb's law F ∝ 1/r². Doubling r gives F/2² = F/4.",
+   "topic": "Physics — Electrostatics"
+  },
+  {
+   "q": "A resistor of 4 Ω is connected across a 12 V battery. The power dissipated in the resistor is:",
+   "options": [
+    "3 W",
+    "48 W",
+    "16 W",
+    "36 W"
+   ],
+   "answer": 3,
+   "explain": "P = V²/R = 12²/4 = 144/4 = 36 W.",
+   "topic": "Physics — Current Electricity"
+  },
+  {
+   "q": "A charge q moves with velocity v perpendicular to a uniform magnetic field B. The magnitude of the magnetic force on it is:",
+   "options": [
+    "qvB",
+    "zero",
+    "qvB²",
+    "qB/v"
+   ],
+   "answer": 0,
+   "explain": "F = qvB sinθ. With θ = 90° between v and B, sinθ = 1, so F = qvB.",
+   "topic": "Physics — Magnetism"
+  },
+  {
+   "q": "In the photoelectric effect, the maximum kinetic energy of the emitted electrons increases when the incident light's:",
+   "options": [
+    "intensity is increased",
+    "frequency is increased",
+    "exposure time is increased",
+    "area of the metal surface is increased"
+   ],
+   "answer": 1,
+   "explain": "Einstein's equation: KEmax = hf − φ. Raising the frequency raises each photon's energy; raising intensity only increases the number of photons (and electrons), not their energy.",
+   "topic": "Physics — Dual Nature of Radiation"
+  },
+  {
+   "q": "An alternating current has a peak value of 10 A. Its rms value is approximately:",
+   "options": [
+    "10 A",
+    "14.14 A",
+    "7.07 A",
+    "5 A"
+   ],
+   "answer": 2,
+   "explain": "Irms = I₀/√2 = 10/1.414 ≈ 7.07 A.",
+   "topic": "Physics — Alternating Current"
+  },
+  {
+   "q": "The mass of 0.5 mol of carbon dioxide (CO₂) is: (Atomic masses: C = 12, O = 16)",
+   "options": [
+    "44 g",
+    "11 g",
+    "88 g",
+    "22 g"
+   ],
+   "answer": 3,
+   "explain": "Molar mass of CO₂ = 12 + 2×16 = 44 g/mol. Mass = 0.5 × 44 = 22 g.",
+   "topic": "Chemistry — Mole Concept"
+  },
+  {
+   "q": "The number of neutrons in a carbon-14 atom (atomic number 6) is:",
+   "options": [
+    "8",
+    "6",
+    "14",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "Neutrons = mass number − atomic number = 14 − 6 = 8.",
+   "topic": "Chemistry — Atomic Structure"
+  },
+  {
+   "q": "Which of the following elements has the largest atomic radius?",
+   "options": [
+    "Mg",
+    "Na",
+    "Al",
+    "Si"
+   ],
+   "answer": 1,
+   "explain": "Atomic radius decreases across a period as effective nuclear charge increases. Na, Mg, Al and Si are in the same period, and Na is furthest left, so it is the largest.",
+   "topic": "Chemistry — Periodic Table"
+  },
+  {
+   "q": "The shape of an ammonia (NH₃) molecule is:",
+   "options": [
+    "trigonal planar",
+    "tetrahedral",
+    "trigonal pyramidal",
+    "linear"
+   ],
+   "answer": 2,
+   "explain": "Nitrogen in NH₃ has three bond pairs and one lone pair. The electron geometry is tetrahedral, but the molecular shape, counting atoms only, is trigonal pyramidal.",
+   "topic": "Chemistry — Chemical Bonding"
+  },
+  {
+   "q": "For an exothermic reaction carried out at constant pressure, the enthalpy change ΔH is:",
+   "options": [
+    "positive",
+    "always zero",
+    "equal to the activation energy",
+    "negative"
+   ],
+   "answer": 3,
+   "explain": "An exothermic reaction releases heat to the surroundings, so the products have lower enthalpy than the reactants and ΔH < 0.",
+   "topic": "Chemistry — Thermodynamics"
+  },
+  {
+   "q": "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing the pressure at constant temperature will:",
+   "options": [
+    "shift the equilibrium towards ammonia formation",
+    "shift the equilibrium towards nitrogen and hydrogen",
+    "have no effect on the equilibrium position",
+    "stop the reaction completely"
+   ],
+   "answer": 0,
+   "explain": "By Le Chatelier's principle, higher pressure favours the side with fewer gas moles: 2 mol of NH₃ against 4 mol of reactants, so the equilibrium shifts towards NH₃.",
+   "topic": "Chemistry — Equilibrium"
+  },
+  {
+   "q": "The oxidation number of sulphur in H₂SO₄ is:",
+   "options": [
+    "+4",
+    "+6",
+    "−2",
+    "+2"
+   ],
+   "answer": 1,
+   "explain": "Let the oxidation number of S be x: 2(+1) + x + 4(−2) = 0, so x = +6.",
+   "topic": "Chemistry — Redox Reactions"
+  },
+  {
+   "q": "Successive members of a homologous series differ by a:",
+   "options": [
+    "CH group",
+    "CH₃ group",
+    "CH₂ group",
+    "H₂ group"
+   ],
+   "answer": 2,
+   "explain": "Each successive member of a homologous series has one more carbon and two more hydrogen atoms than the previous member — a difference of CH₂ (14 u in molar mass).",
+   "topic": "Chemistry — Organic Chemistry Basics"
+  },
+  {
+   "q": "The general formula of alkenes containing one carbon–carbon double bond is:",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ"
+   ],
+   "answer": 3,
+   "explain": "Acyclic alkenes with one double bond follow CₙH₂ₙ; CₙH₂ₙ₊₂ is the alkane formula and CₙH₂ₙ₋₂ is the alkyne formula.",
+   "topic": "Chemistry — Hydrocarbons"
+  },
+  {
+   "q": "A solution is prepared by dissolving 0.5 mol of a solute and making the volume up to 500 mL. Its molarity is:",
+   "options": [
+    "1.0 mol/L",
+    "0.5 mol/L",
+    "0.25 mol/L",
+    "2.0 mol/L"
+   ],
+   "answer": 0,
+   "explain": "Molarity = moles / volume in litres = 0.5 / 0.500 = 1.0 mol/L.",
+   "topic": "Chemistry — Solutions"
+  },
+  {
+   "q": "In a galvanic (voltaic) cell, oxidation takes place at the:",
+   "options": [
+    "cathode",
+    "anode",
+    "salt bridge",
+    "external circuit"
+   ],
+   "answer": 1,
+   "explain": "Oxidation is loss of electrons, and in a galvanic cell it occurs at the anode; reduction occurs at the cathode.",
+   "topic": "Chemistry — Electrochemistry"
+  },
+  {
+   "q": "The half-life of a first-order reaction depends on:",
+   "options": [
+    "the initial concentration only",
+    "both the initial concentration and the rate constant",
+    "the rate constant only, not the initial concentration",
+    "the volume of the reaction vessel"
+   ],
+   "answer": 2,
+   "explain": "For a first-order reaction t½ = 0.693/k, which contains the rate constant but no concentration term — the half-life is independent of initial concentration.",
+   "topic": "Chemistry — Chemical Kinetics"
+  },
+  {
+   "q": "The pH of a 0.001 M HCl solution (completely ionised) is:",
+   "options": [
+    "1",
+    "11",
+    "0.001",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "[H⁺] = 10⁻³ mol/L, so pH = −log(10⁻³) = 3.",
+   "topic": "Chemistry — Equilibrium (Ionic)"
+  },
+  {
+   "q": "EDTA, a ligand used in complexometric titrations, is a:",
+   "options": [
+    "hexadentate ligand",
+    "monodentate ligand",
+    "bidentate ligand",
+    "tridentate ligand"
+   ],
+   "answer": 0,
+   "explain": "EDTA can donate six lone pairs (two from nitrogen atoms and four from oxygen atoms), so it binds a metal ion at six sites — it is hexadentate.",
+   "topic": "Chemistry — Coordination Compounds"
+  },
+  {
+   "q": "A peptide bond is formed between two amino acids by a reaction between:",
+   "options": [
+    "two amino groups, with loss of water",
+    "the carboxyl group of one and the amino group of the other, with loss of water",
+    "two carboxyl groups, with loss of hydrogen",
+    "a hydroxyl group and a hydrogen atom of the same molecule only"
+   ],
+   "answer": 1,
+   "explain": "Condensation of the −COOH group of one amino acid with the −NH₂ group of another releases a water molecule and forms the −CO−NH− peptide linkage.",
+   "topic": "Chemistry — Biomolecules"
+  },
+  {
+   "q": "In a plant cell, the site of protein synthesis is the:",
+   "options": [
+    "Golgi apparatus",
+    "lysosome",
+    "ribosome",
+    "vacuole"
+   ],
+   "answer": 2,
+   "explain": "Ribosomes translate messenger RNA into polypeptide chains, so they are the sites of protein synthesis in all cells.",
+   "topic": "Biology (Botany) — Cell Biology"
+  },
+  {
+   "q": "The Calvin cycle (light-independent reactions) of photosynthesis takes place in the:",
+   "options": [
+    "thylakoid membrane",
+    "grana lumen only",
+    "mitochondrial matrix",
+    "stroma of the chloroplast"
+   ],
+   "answer": 3,
+   "explain": "The light reactions occur on the thylakoid membranes; the carbon-fixing Calvin cycle uses their ATP and NADPH in the surrounding stroma.",
+   "topic": "Biology (Botany) — Photosynthesis"
+  },
+  {
+   "q": "Glycolysis in a plant cell occurs in the:",
+   "options": [
+    "cytoplasm (cytosol)",
+    "mitochondrial matrix",
+    "chloroplast stroma",
+    "nucleus"
+   ],
+   "answer": 0,
+   "explain": "Glycolysis — the breakdown of glucose to pyruvate — takes place in the cytoplasm in both plant and animal cells; only the later stages of respiration are mitochondrial.",
+   "topic": "Biology (Botany) — Respiration in Plants"
+  },
+  {
+   "q": "Apical dominance — suppression of lateral bud growth by the shoot tip — is mainly caused by:",
+   "options": [
+    "cytokinin produced at the shoot apex",
+    "auxin produced at the shoot apex",
+    "abscisic acid in the leaves",
+    "ethylene in the roots"
+   ],
+   "answer": 1,
+   "explain": "Auxin synthesised in the apical bud moves downwards and inhibits the growth of lateral buds; removing the tip releases them, which is why pruning makes a plant bushier.",
+   "topic": "Biology (Botany) — Plant Growth and Hormones"
+  },
+  {
+   "q": "In most flowering plants, water absorbed by the roots rises to the leaves mainly through the:",
+   "options": [
+    "sieve tubes of the phloem",
+    "cambium",
+    "vessels and tracheids of the xylem",
+    "lenticels"
+   ],
+   "answer": 2,
+   "explain": "The xylem's dead, hollow vessels and tracheids form the conducting pathway for water and dissolved minerals from root to leaf.",
+   "topic": "Biology (Botany) — Transport in Plants"
+  },
+  {
+   "q": "A potato tuber is a modified:",
+   "options": [
+    "root",
+    "leaf",
+    "flower",
+    "stem"
+   ],
+   "answer": 3,
+   "explain": "The potato bears buds (the 'eyes') in the axils of scale leaves and shows nodes and internodes — stem characters — so it is a modified underground stem, not a root.",
+   "topic": "Biology (Botany) — Morphology of Flowering Plants"
+  },
+  {
+   "q": "In Mendel's dihybrid cross between two double heterozygotes (AaBb × AaBb) with independent assortment, the expected phenotypic ratio in the offspring is:",
+   "options": [
+    "9 : 3 : 3 : 1",
+    "3 : 1",
+    "1 : 2 : 1",
+    "1 : 1 : 1 : 1"
+   ],
+   "answer": 0,
+   "explain": "Independent assortment of two gene pairs gives four phenotypic classes in the ratio 9 (both dominant) : 3 : 3 (one dominant each) : 1 (both recessive).",
+   "topic": "Biology (Botany) — Principles of Inheritance"
+  },
+  {
+   "q": "During transcription, the RNA strand is built using the DNA template strand read in the direction:",
+   "options": [
+    "5′ → 3′, so the RNA grows 3′ → 5′",
+    "3′ → 5′, so the RNA grows 5′ → 3′",
+    "5′ → 3′ on both strands simultaneously",
+    "either direction with equal speed"
+   ],
+   "answer": 1,
+   "explain": "RNA polymerase moves along the template strand from 3′ to 5′ and synthesises the new RNA in the 5′ → 3′ direction, complementary to the template.",
+   "topic": "Biology (Botany) — Molecular Basis of Inheritance"
+  },
+  {
+   "q": "Bt cotton gets its resistance to certain insect pests from a cry gene obtained from:",
+   "options": [
+    "Agrobacterium tumefaciens",
+    "Escherichia coli",
+    "Bacillus thuringiensis",
+    "Rhizobium leguminosarum"
+   ],
+   "answer": 2,
+   "explain": "The cry genes of the bacterium Bacillus thuringiensis code for a protoxin that becomes active in the insect gut and kills bollworm larvae.",
+   "topic": "Biology (Botany) — Biotechnology Applications"
+  },
+  {
+   "q": "In primary succession on a bare rock surface, the pioneer species are usually:",
+   "options": [
+    "herbs",
+    "shrubs",
+    "climax trees",
+    "lichens"
+   ],
+   "answer": 3,
+   "explain": "Lichens are the first organisms able to colonise bare rock; their acids slowly weather the rock and begin soil formation for later stages.",
+   "topic": "Biology (Botany) — Ecology and Succession"
+  },
+  {
+   "q": "Magnesium is an essential element for plants chiefly because it is:",
+   "options": [
+    "a constituent of the chlorophyll molecule",
+    "a constituent of every protein",
+    "the main component of the cell wall",
+    "required for opening of stomata only"
+   ],
+   "answer": 0,
+   "explain": "A magnesium atom sits at the centre of every chlorophyll molecule, so magnesium deficiency causes yellowing (chlorosis) of leaves.",
+   "topic": "Biology (Botany) — Mineral Nutrition"
+  },
+  {
+   "q": "In double fertilisation in flowering plants, the triploid (3n) endosperm is formed by the fusion of:",
+   "options": [
+    "one male gamete with the egg cell",
+    "one male gamete with the two polar nuclei (secondary nucleus)",
+    "both male gametes with the egg cell",
+    "one male gamete with a synergid"
+   ],
+   "answer": 1,
+   "explain": "One male gamete fuses with the egg to form the diploid zygote; the second fuses with the diploid secondary nucleus (two polar nuclei), giving the triploid primary endosperm cell.",
+   "topic": "Biology (Botany) — Sexual Reproduction in Flowering Plants"
+  },
+  {
+   "q": "Bryophytes are commonly called the 'amphibians of the plant kingdom' because they:",
+   "options": [
+    "live partly in water and partly in air as adults",
+    "have both aquatic and terrestrial species in equal numbers",
+    "live on land but depend on water for fertilisation",
+    "can breathe through both lungs and skin"
+   ],
+   "answer": 2,
+   "explain": "Bryophyte male gametes are motile and must swim through a film of water to reach the egg, so although the plants live on land, reproduction still depends on water.",
+   "topic": "Biology (Botany) — Plant Kingdom"
+  },
+  {
+   "q": "Mycorrhiza is a symbiotic association between a fungus and:",
+   "options": [
+    "an alga",
+    "a bacterium",
+    "a moss protonema",
+    "the roots of a higher plant"
+   ],
+   "answer": 3,
+   "explain": "In mycorrhiza the fungal partner (for example Glomus) lives in or on plant roots, absorbing water and minerals such as phosphorus for the plant in exchange for food.",
+   "topic": "Biology (Botany) — Microbes and Plant Associations"
+  },
+  {
+   "q": "The bundle sheath cells surrounding the vascular bundles in the leaves of C₄ plants are characterised by:",
+   "options": [
+    "large chloroplasts arranged in a wreath (Kranz anatomy)",
+    "a complete absence of chloroplasts",
+    "the presence of lenticels",
+    "storing starch only at night"
+   ],
+   "answer": 0,
+   "explain": "C₄ leaves show Kranz anatomy: a ring of large bundle sheath cells, rich in chloroplasts, around the veins, where the Calvin cycle operates after initial CO₂ fixation in the mesophyll.",
+   "topic": "Biology (Botany) — Photosynthesis in C₄ Plants"
+  },
+  {
+   "q": "Bile, which emulsifies fats during digestion, is produced by the:",
+   "options": [
+    "gall bladder",
+    "liver",
+    "pancreas",
+    "duodenal glands"
+   ],
+   "answer": 1,
+   "explain": "Bile is secreted by the liver and only stored and concentrated in the gall bladder. Its salts break large fat globules into small droplets, increasing the surface for lipase action.",
+   "topic": "Biology (Zoology) — Digestion and Absorption"
+  },
+  {
+   "q": "During inspiration in humans, contraction of the diaphragm causes the thoracic volume to:",
+   "options": [
+    "decrease, so air is drawn in",
+    "increase, so air is pushed out",
+    "increase, so air is drawn in",
+    "remain unchanged"
+   ],
+   "answer": 2,
+   "explain": "The contracting diaphragm flattens and moves down, enlarging the thoracic cavity; pressure inside falls below atmospheric pressure and air flows in.",
+   "topic": "Biology (Zoology) — Breathing and Exchange of Gases"
+  },
+  {
+   "q": "The natural pacemaker of the human heart is the:",
+   "options": [
+    "atrio-ventricular node (AV node)",
+    "Bundle of His",
+    "Purkinje fibres",
+    "sino-atrial node (SA node)"
+   ],
+   "answer": 3,
+   "explain": "The SA node in the wall of the right atrium generates the heart's rhythmical impulses at the fastest rate, so it sets the pace for the whole heart.",
+   "topic": "Biology (Zoology) — Body Fluids and Circulation"
+  },
+  {
+   "q": "Filtration of blood to form the initial filtrate in a nephron occurs at the:",
+   "options": [
+    "glomerulus and Bowman's capsule",
+    "loop of Henle",
+    "collecting duct",
+    "distal convoluted tubule only"
+   ],
+   "answer": 0,
+   "explain": "Blood pressure forces water and small solutes from the glomerular capillaries into Bowman's capsule; the tubules then reabsorb useful substances from this filtrate.",
+   "topic": "Biology (Zoology) — Excretory Products and Elimination"
+  },
+  {
+   "q": "In the peripheral nervous system, the myelin sheath around axons is formed by:",
+   "options": [
+    "oligodendrocytes",
+    "Schwann cells",
+    "astrocytes",
+    "microglia"
+   ],
+   "answer": 1,
+   "explain": "Schwann cells wrap around peripheral axons to form myelin; in the central nervous system the same job is done by oligodendrocytes.",
+   "topic": "Biology (Zoology) — Neural Control and Coordination"
+  },
+  {
+   "q": "Insulin is secreted by which cells of the islets of Langerhans?",
+   "options": [
+    "Alpha (α) cells",
+    "Delta (δ) cells",
+    "Beta (β) cells",
+    "Acinar cells"
+   ],
+   "answer": 2,
+   "explain": "The β cells of the pancreatic islets secrete insulin, which lowers blood glucose; the α cells secrete glucagon, which raises it.",
+   "topic": "Biology (Zoology) — Chemical Coordination and Integration"
+  },
+  {
+   "q": "In human females, fertilisation normally takes place in the:",
+   "options": [
+    "uterus",
+    "cervix",
+    "ovary",
+    "ampullary region of the fallopian tube"
+   ],
+   "answer": 3,
+   "explain": "The ovum and sperm meet in the ampulla of the fallopian (uterine) tube; the resulting zygote then travels to the uterus for implantation.",
+   "topic": "Biology (Zoology) — Human Reproduction"
+  },
+  {
+   "q": "Haemophilia in humans is an example of a:",
+   "options": [
+    "sex-linked recessive disorder",
+    "autosomal dominant disorder",
+    "autosomal recessive disorder",
+    "sex-linked dominant disorder"
+   ],
+   "answer": 0,
+   "explain": "The haemophilia gene lies on the X chromosome and is recessive, which is why the disorder appears far more often in males, who have only one X chromosome.",
+   "topic": "Biology (Zoology) — Principles of Inheritance (Human Genetics)"
+  },
+  {
+   "q": "Wings of a bird and wings of an insect perform the same function but have different basic structure and origin. They are an example of:",
+   "options": [
+    "homologous organs showing divergent evolution",
+    "analogous organs showing convergent evolution",
+    "vestigial organs",
+    "atavism"
+   ],
+   "answer": 1,
+   "explain": "Similar function with different structure and origin defines analogous organs; they arise when unrelated organisms adapt to similar demands — convergent evolution.",
+   "topic": "Biology (Zoology) — Evolution"
+  },
+  {
+   "q": "Which of the following statements about an earthworm is correct?",
+   "options": [
+    "Sexes are separate in earthworms",
+    "It has a closed circulatory system absent",
+    "It is hermaphrodite, bearing both male and female reproductive organs",
+    "It breathes through lungs"
+   ],
+   "answer": 2,
+   "explain": "An earthworm has both testes and ovaries in the same individual (hermaphrodite), although cross-fertilisation still occurs between two worms.",
+   "topic": "Biology (Zoology) — Animal Kingdom"
+  },
+  {
+   "q": "Antibodies are produced by:",
+   "options": [
+    "T-lymphocytes directly",
+    "red blood cells",
+    "platelets",
+    "plasma cells derived from B-lymphocytes"
+   ],
+   "answer": 3,
+   "explain": "When B-lymphocytes are activated by an antigen they multiply and differentiate into plasma cells, which secrete the antibodies of the humoral immune response.",
+   "topic": "Biology (Zoology) — Human Health and Disease (Immunity)"
+  },
+  {
+   "q": "The infective stage of Plasmodium that enters the human body through a mosquito bite is the:",
+   "options": [
+    "sporozoite",
+    "merozoite",
+    "gametocyte",
+    "trophozoite"
+   ],
+   "answer": 0,
+   "explain": "The female Anopheles mosquito injects sporozoites with its saliva; these first multiply in liver cells before the parasite enters red blood cells.",
+   "topic": "Biology (Zoology) — Human Health and Disease"
+  },
+  {
+   "q": "The Taq polymerase used in the polymerase chain reaction (PCR) is obtained from the bacterium:",
+   "options": [
+    "Escherichia coli",
+    "Thermus aquaticus",
+    "Bacillus thuringiensis",
+    "Agrobacterium tumefaciens"
+   ],
+   "answer": 1,
+   "explain": "Taq polymerase comes from the heat-loving bacterium Thermus aquaticus, so it survives the high temperatures used to separate DNA strands in each PCR cycle.",
+   "topic": "Biology (Zoology) — Biotechnology Principles and Processes"
+  },
+  {
+   "q": "In the logistic growth model of a population, the letter K stands for the:",
+   "options": [
+    "intrinsic rate of natural increase",
+    "number of individuals at time zero",
+    "carrying capacity of the habitat",
+    "death rate of the population"
+   ],
+   "answer": 2,
+   "explain": "Logistic growth levels off at K, the carrying capacity — the maximum population size the habitat's resources can support.",
+   "topic": "Biology (Zoology) — Ecology and Populations"
+  },
+  {
+   "q": "According to the sliding filament theory of muscle contraction, during contraction:",
+   "options": [
+    "the actin and myosin filaments themselves shorten",
+    "the Z-lines move further apart",
+    "the A-band lengthens",
+    "the actin filaments slide over the myosin filaments, shortening the sarcomere"
+   ],
+   "answer": 3,
+   "explain": "The filaments do not change length; the thin actin filaments slide inward over the thick myosin filaments, so the sarcomere and the I-band shorten while the A-band stays the same.",
+   "topic": "Biology (Zoology) — Locomotion and Movement"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "intro": "Fifty original MCQs in the NET-Applied Sciences pattern — Biology 25, Chemistry 15, English 10 — at the SSC + HSSC (Matric/FSc) textbook level NUST draws on, with English in the SAT pattern. The real NET-Applied Sciences paper has 200 MCQs in 180 minutes with no negative marking and serves NUST's applied biosciences admissions, including BS Biotechnology, Environmental Science, Agriculture, Food Science & Technology, Bioinformatics, Chemistry and Physics; this shorter set keeps the same 50/30/20 section weights and the same no-penalty marking so you can practise pacing and accuracy. Every question is written by Test Arena in the style of NUST's official CBNET demo — none is copied from any paper.",
+ "minutes": 45,
+ "negative": 0,
+ "questions": [
+  {
+   "answer": 1,
+   "explain": "Most ATP is produced by aerobic respiration in the mitochondria. Ribosomes make proteins, the Golgi apparatus modifies and packages them, and the nucleus stores DNA.",
+   "options": [
+    "Ribosome",
+    "Mitochondrion",
+    "Golgi apparatus",
+    "Nucleus"
+   ],
+   "q": "Which organelle is the main site of ATP production in a eukaryotic cell?",
+   "topic": "Biology"
+  },
+  {
+   "answer": 0,
+   "explain": "Ribosomes translate messenger RNA into polypeptide chains, so they are the sites of protein synthesis.",
+   "options": [
+    "Ribosomes",
+    "Lysosomes",
+    "Vacuoles",
+    "Centrioles"
+   ],
+   "q": "Protein synthesis in a cell takes place primarily at the:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 2,
+   "explain": "The fluid-mosaic model describes the membrane as a double layer of phospholipids with proteins embedded in it; it is selectively permeable.",
+   "options": [
+    "Single layer of cellulose fibres",
+    "Solid sheet of protein only",
+    "Phospholipid bilayer with embedded proteins",
+    "Layer of starch molecules"
+   ],
+   "q": "The plasma membrane is best described as a:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 3,
+   "explain": "Amylase, found in saliva and pancreatic juice, breaks starch down into maltose. Proteases act on proteins and lipases on fats.",
+   "options": [
+    "Proteins",
+    "Fats",
+    "Nucleic acids",
+    "Starch"
+   ],
+   "q": "The enzyme amylase acts mainly on:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 0,
+   "explain": "Base pairing in DNA is complementary: adenine pairs with thymine through two hydrogen bonds, and guanine pairs with cytosine. Uracil occurs in RNA, not DNA.",
+   "options": [
+    "Thymine",
+    "Guanine",
+    "Cytosine",
+    "Uracil"
+   ],
+   "q": "In a DNA double helix, adenine pairs with:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 1,
+   "explain": "Chloroplasts contain the pigment chlorophyll, which absorbs light energy for photosynthesis.",
+   "options": [
+    "Mitochondria",
+    "Chloroplasts",
+    "Nucleus",
+    "Ribosomes"
+   ],
+   "q": "Photosynthesis in a green plant cell takes place in the:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 3,
+   "explain": "Glycolysis splits one glucose molecule into two pyruvate molecules in the cytoplasm; the later stages of aerobic respiration occur in the mitochondria.",
+   "options": [
+    "Mitochondrial matrix",
+    "Nucleus",
+    "Chloroplast",
+    "Cytoplasm"
+   ],
+   "q": "Glycolysis, the first stage of cellular respiration, occurs in the:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 2,
+   "explain": "Mitosis produces two daughter cells, each genetically identical to the parent and with the same chromosome number. Halving the chromosome number is the job of meiosis.",
+   "options": [
+    "Four genetically different cells",
+    "One cell with double the chromosomes",
+    "Two genetically identical cells",
+    "Two cells with half the chromosomes"
+   ],
+   "q": "A cell divides by mitosis to repair damaged tissue. Mitosis of one parent cell produces:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 2,
+   "explain": "Meiosis halves the chromosome number, producing haploid gametes. When two gametes fuse at fertilisation, the diploid number is restored.",
+   "options": [
+    "Identical daughter cells",
+    "Diploid body cells",
+    "Haploid gametes",
+    "Cells without any chromosomes"
+   ],
+   "q": "Meiosis is essential for sexual reproduction because it produces:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 3,
+   "explain": "Aa × Aa gives genotypes 1 AA : 2 Aa : 1 aa. Because A is dominant, AA and Aa show the same phenotype, giving 3 dominant : 1 recessive. (1 : 2 : 1 is the genotypic ratio; 9 : 3 : 3 : 1 belongs to a dihybrid cross.)",
+   "options": [
+    "1 : 1",
+    "9 : 3 : 3 : 1",
+    "1 : 2 : 1",
+    "3 : 1"
+   ],
+   "q": "In a monohybrid cross Aa × Aa, the expected phenotypic ratio in the offspring is:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 0,
+   "explain": "Homozygous means both alleles are the same, and recessive alleles are written in lower case, so aa is homozygous recessive.",
+   "options": [
+    "aa",
+    "Aa",
+    "AB",
+    "AA"
+   ],
+   "q": "Which of the following genotypes is homozygous recessive?",
+   "topic": "Biology"
+  },
+  {
+   "answer": 1,
+   "explain": "O negative red cells carry neither A nor B antigens nor the Rh (D) antigen, so they are least likely to be attacked by the recipient's antibodies — the basis of the 'universal donor' rule for red cells.",
+   "options": [
+    "AB positive",
+    "O negative",
+    "A positive",
+    "B negative"
+   ],
+   "q": "For an emergency transfusion when the patient's blood group is unknown, the safest red-cell donor group is:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 3,
+   "explain": "The left ventricle pumps oxygenated blood into the aorta, which distributes it to the body. The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs.",
+   "options": [
+    "Pulmonary vein",
+    "Pulmonary artery",
+    "Vena cava",
+    "Aorta"
+   ],
+   "q": "Oxygenated blood leaves the left ventricle of the human heart through the:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 2,
+   "explain": "Synapses use chemical messengers called neurotransmitters, released from the first neurone, to pass the signal to the next cell.",
+   "options": [
+    "Hormones",
+    "Enzymes",
+    "Neurotransmitters",
+    "Antibodies"
+   ],
+   "q": "At a synapse, a nerve impulse is passed from one neurone to the next by:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 1,
+   "explain": "Insulin is secreted by the beta cells of the islets of Langerhans in the pancreas and lowers blood glucose, for example by promoting its uptake and storage as glycogen.",
+   "options": [
+    "Liver, and it raises blood glucose",
+    "Pancreas, and it lowers blood glucose",
+    "Thyroid gland, and it controls metabolic rate",
+    "Adrenal gland, and it raises blood glucose"
+   ],
+   "q": "The hormone insulin is produced by the ___ and its main effect is to ___.",
+   "topic": "Biology"
+  },
+  {
+   "answer": 0,
+   "explain": "Each kidney contains about a million nephrons, the microscopic tubules in which filtration and selective reabsorption form urine.",
+   "options": [
+    "Nephron",
+    "Alveolus",
+    "Villus",
+    "Neurone"
+   ],
+   "q": "The structural and functional unit of the kidney is the:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 1,
+   "explain": "Xylem vessels carry water and dissolved minerals upward from the roots. Phloem translocates sugars made in the leaves.",
+   "options": [
+    "Phloem, as sugars from the leaves to the roots",
+    "Xylem, as water and minerals from the roots to the leaves",
+    "Cambium, as food to growing points",
+    "Epidermis, as water from the leaves to the air"
+   ],
+   "q": "In a flowering plant, water absorbed by the roots reaches the leaves through the:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 3,
+   "explain": "Primary consumers feed directly on producers, so they are herbivores. Carnivores that eat them are secondary consumers.",
+   "options": [
+    "Carnivores that eat other animals",
+    "Green plants that make their own food",
+    "Organisms that break down dead matter",
+    "Herbivores that feed on producers"
+   ],
+   "q": "In a food chain, primary consumers are:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 0,
+   "explain": "Decomposers such as bacteria and fungi break down dead organisms and waste, returning mineral nutrients to the soil for producers to use again.",
+   "options": [
+    "Decomposers",
+    "Herbivores",
+    "Top predators",
+    "Producers"
+   ],
+   "q": "Dead organisms in an ecosystem are broken down and their nutrients returned to the soil mainly by:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 2,
+   "explain": "In Darwin's theory, individuals with variations suited to their environment are more likely to survive and reproduce — natural selection.",
+   "options": [
+    "Sudden appearance of new species fully formed",
+    "Use and disuse of organs",
+    "Natural selection",
+    "Inheritance of acquired characteristics"
+   ],
+   "q": "According to Darwin, evolution occurs mainly through:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 0,
+   "explain": "Bacteria are prokaryotes: their DNA lies free in the cytoplasm in a single circular chromosome, with no membrane-bound nucleus.",
+   "options": [
+    "DNA free in the cytoplasm, with no membrane-bound nucleus",
+    "No DNA at all",
+    "A membrane-bound nucleus containing several chromosomes",
+    "A nucleus but no cell wall"
+   ],
+   "q": "A bacterial cell differs from an animal cell because the bacterium has:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 2,
+   "explain": "A virus consists of nucleic acid (DNA or RNA) inside a protein coat; it has no cytoplasm or organelles and can reproduce only inside a living host cell.",
+   "options": [
+    "A nucleus and cytoplasm, like a small cell",
+    "Only protein, with no genetic material",
+    "Genetic material inside a protein coat, with no cytoplasm",
+    "Its own ribosomes for making proteins outside a host"
+   ],
+   "q": "A virus particle is best described as:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 3,
+   "explain": "Bile, made by the liver and stored in the gall bladder, emulsifies large fat globules into tiny droplets, increasing the surface area for lipase. Bile itself contains no enzymes.",
+   "options": [
+    "Lipase, which digests fat chemically",
+    "Hydrochloric acid, which kills microbes",
+    "Insulin, which controls blood sugar",
+    "Bile, which emulsifies fats into small droplets"
+   ],
+   "q": "Fat digestion in the small intestine is helped by the liver secreting:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 1,
+   "explain": "When the diaphragm contracts it flattens and moves down, increasing the chest volume so that air is drawn into the lungs.",
+   "options": [
+    "Relaxes and domes upward",
+    "Contracts and flattens",
+    "Stops moving completely",
+    "Contracts and rises higher"
+   ],
+   "q": "During inhalation (breathing in), the diaphragm:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 2,
+   "explain": "Antibodies are proteins produced by B lymphocytes (which develop into plasma cells) in response to a specific antigen.",
+   "options": [
+    "Red blood cells",
+    "Platelets",
+    "B lymphocytes",
+    "Phagocytes only"
+   ],
+   "q": "Antibodies in the blood are produced by:",
+   "topic": "Biology"
+  },
+  {
+   "answer": 0,
+   "explain": "Moles = mass ÷ molar mass = 18 g ÷ 18 g/mol = 1 mol.",
+   "options": [
+    "1 mol",
+    "0.5 mol",
+    "2 mol",
+    "18 mol"
+   ],
+   "q": "The number of moles in 18 g of water (H₂O, molar mass 18 g/mol) is:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 1,
+   "explain": "Number of molecules = moles × Avogadro's number = 0.5 × 6.02 × 10²³ = 3.01 × 10²³.",
+   "options": [
+    "6.02 × 10²³",
+    "3.01 × 10²³",
+    "1.51 × 10²³",
+    "1.20 × 10²⁴"
+   ],
+   "q": "How many molecules are there in 0.5 mol of carbon dioxide? (Avogadro's number = 6.02 × 10²³)",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 3,
+   "explain": "CaCO₃ = 40 (Ca) + 12 (C) + 3 × 16 (O) = 40 + 12 + 48 = 100 g/mol.",
+   "options": [
+    "116 g/mol",
+    "68 g/mol",
+    "84 g/mol",
+    "100 g/mol"
+   ],
+   "q": "The molar mass of calcium carbonate, CaCO₃, is: (Ca = 40, C = 12, O = 16)",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 3,
+   "explain": "The equation shows 1 mol of O₂ produces 2 mol of H₂O, so 3 mol of O₂ produces 3 × 2 = 6 mol of H₂O.",
+   "options": [
+    "2 mol",
+    "3 mol",
+    "1.5 mol",
+    "6 mol"
+   ],
+   "q": "In the reaction 2H₂ + O₂ → 2H₂O, how many moles of water are formed from 3 mol of oxygen, with hydrogen in excess?",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 1,
+   "explain": "Molarity = moles ÷ volume in litres = 0.25 mol ÷ 0.500 L = 0.50 mol/L.",
+   "options": [
+    "0.25 mol/L",
+    "0.50 mol/L",
+    "1.25 mol/L",
+    "125 mol/L"
+   ],
+   "q": "A solution contains 0.25 mol of solute dissolved in 500 cm³ of solution. Its molarity is:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 2,
+   "explain": "NaCl = 23 + 35.5 = 58.5 g/mol. Mass = moles × molar mass = 2 × 58.5 = 117 g.",
+   "options": [
+    "58.5 g",
+    "29.25 g",
+    "117 g",
+    "234 g"
+   ],
+   "q": "The mass of 2 mol of sodium chloride, NaCl, is: (Na = 23, Cl = 35.5)",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 0,
+   "explain": "Isotopes are atoms of the same element — so the same number of protons — with different numbers of neutrons, and therefore different mass numbers.",
+   "options": [
+    "Protons but different numbers of neutrons",
+    "Neutrons but different numbers of protons",
+    "Protons and neutrons but different numbers of electrons only in neutral atoms",
+    "Electrons arranged in different shells only"
+   ],
+   "q": "Isotopes of an element have the same number of:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 0,
+   "explain": "In sodium chloride, each sodium atom transfers an electron to a chlorine atom, forming Na⁺ and Cl⁻ ions held together by ionic (electrostatic) attraction.",
+   "options": [
+    "Transfer of electrons from sodium to chlorine",
+    "Metallic bonding between sodium atoms",
+    "Sharing pairs of electrons equally",
+    "Hydrogen bonding between molecules"
+   ],
+   "q": "The bonding in sodium chloride is formed by the:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 3,
+   "explain": "pH = −log₁₀[H⁺] = −log₁₀(1 × 10⁻⁴) = 4.",
+   "options": [
+    "10",
+    "14",
+    "−4",
+    "4"
+   ],
+   "q": "A solution has a hydrogen-ion concentration of 1 × 10⁻⁴ mol/L. Its pH is:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 1,
+   "explain": "Acid + alkali → salt + water. HCl + NaOH → NaCl + H₂O.",
+   "options": [
+    "NaCl and H₂",
+    "NaCl and H₂O",
+    "NaCl only, with no water",
+    "NaOH and HCl"
+   ],
+   "q": "Hydrochloric acid is neutralised by sodium hydroxide. The products are:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 2,
+   "explain": "Alcohols are characterised by the hydroxyl group, –OH, attached to a carbon chain, as in ethanol, C₂H₅OH. –COOH is the carboxylic acid group.",
+   "options": [
+    "–NH₂ (amino)",
+    "–COOH (carboxyl)",
+    "–OH (hydroxyl)",
+    "–CHO (aldehyde)"
+   ],
+   "q": "The functional group that characterises alcohols is:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 1,
+   "explain": "Alkanes fit CₙH₂ₙ₊₂. For n = 3: H = 2(3) + 2 = 8, so propane is C₃H₈. C₂H₄ and C₃H₆ are alkenes (CₙH₂ₙ), and C₂H₂ is an alkyne.",
+   "options": [
+    "C₂H₄",
+    "C₃H₈",
+    "C₂H₂",
+    "C₃H₆"
+   ],
+   "q": "Which formula belongs to an alkane? (Alkanes have the general formula CₙH₂ₙ₊₂)",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 2,
+   "explain": "Oxidation is loss of electrons (OIL: Oxidation Is Loss). Gain of electrons is reduction.",
+   "options": [
+    "Gain of electrons",
+    "Gain of protons",
+    "Loss of electrons",
+    "Loss of neutrons"
+   ],
+   "q": "In terms of electrons, oxidation is the:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 0,
+   "explain": "Divide the subscripts in C₂H₄ by their common factor 2: the simplest whole-number ratio is CH₂.",
+   "options": [
+    "CH₂",
+    "CH₄",
+    "C₁H₂",
+    "C₂H₄"
+   ],
+   "q": "The empirical formula of ethene, C₂H₄, is:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 3,
+   "explain": "A water molecule has two bonding pairs and two lone pairs around oxygen. The lone pairs repel the bonding pairs into a bent (V-shaped) arrangement.",
+   "options": [
+    "Perfectly tetrahedral with no lone pairs",
+    "Linear",
+    "Trigonal planar",
+    "Bent (V-shaped)"
+   ],
+   "q": "The shape of a water molecule is:",
+   "topic": "Chemistry"
+  },
+  {
+   "answer": 3,
+   "explain": "Context: 'reluctant' and the contrast with friends who 'rushed' show the farmer hesitated — reluctant means unwilling or hesitant.",
+   "options": [
+    "eager and enthusiastic",
+    "very experienced",
+    "completely indifferent",
+    "unwilling and hesitant"
+   ],
+   "q": "Read the sentence: \"Although his friends rushed to invest in the new scheme, the old farmer was reluctant to risk his savings.\" The word \"reluctant\" is closest in meaning to:",
+   "topic": "English"
+  },
+  {
+   "answer": 0,
+   "explain": "'Survived on very little food' shows the soldiers endured hardship: endure means to bear or withstand something difficult.",
+   "options": [
+    "endured",
+    "enjoyed",
+    "forgot",
+    "avoided"
+   ],
+   "q": "Read the sentence: \"During the long march across the desert, the soldiers had to endure extreme heat and survived on very little food.\" The word \"endure\" is closest in meaning to:",
+   "topic": "English"
+  },
+  {
+   "answer": 2,
+   "explain": "'A number of' takes a plural verb, and 'students' is plural, so 'were' is correct. ('The number of students' would be singular, but that is not what is written.)",
+   "options": [
+    "A number of students is absent from the class yesterday.",
+    "A number of students was absent from the class yesterday.",
+    "A number of students were absent from the class yesterday.",
+    "A number of students has been absent from the class yesterday."
+   ],
+   "q": "Select the one sentence below that is grammatically correct:",
+   "topic": "English"
+  },
+  {
+   "answer": 1,
+   "explain": "The other items are nouns (a pen, a notebook), so the third item must also be a noun: 'a ruler'.",
+   "options": [
+    "to measure",
+    "a ruler",
+    "measuring",
+    "measured"
+   ],
+   "q": "Choose the option that keeps the sentence parallel: \"In her bag, Ayesha carried a pen, a notebook, and ___.\"",
+   "topic": "English"
+  },
+  {
+   "answer": 2,
+   "explain": "'The team' is treated here as a single unit, so it takes the singular verb form 'has won'. 'Have win' is not a correct verb form for this subject, 'were won' is an impossible passive form, and 'winning' alone leaves the sentence without a finite verb.",
+   "options": [
+    "have win the trophy",
+    "were won the trophy",
+    "has won the trophy",
+    "winning the trophy"
+   ],
+   "q": "Choose the correct words to complete the sentence: \"After a close match, the team ___ .\"",
+   "topic": "English"
+  },
+  {
+   "answer": 1,
+   "explain": "Every detail — shade, beauty, birdsong — describes people gathering to enjoy the tree, i.e. why it was valued. Nothing says it was the tallest or oldest, or who planted it.",
+   "options": [
+    "the banyan tree was the tallest tree in the region",
+    "the banyan tree was valued as a pleasant meeting place",
+    "birds nested in the tree only during winter",
+    "the tree had been planted by the village founder"
+   ],
+   "q": "Read the passage: \"For generations, the old banyan tree at the edge of the village had been a gathering place. Farmers rested in its shade at noon, children played beneath its branches, and in the evenings elders sat there to talk while birds settled in its leaves for the night.\" The passage mainly describes:",
+   "topic": "English"
+  },
+  {
+   "answer": 3,
+   "explain": "Sales rose only after the price was cut, which supports the inference that customers were responding to the lower price. The passage says nothing about quality changes or advertising.",
+   "options": [
+    "customers disliked the new stock",
+    "the shop had improved the quality of its shoes",
+    "the shopkeeper had advertised in the newspaper",
+    "customers were attracted by the lower price"
+   ],
+   "q": "Read the passage: \"When the shoe shop reduced its prices by a third, its daily sales doubled within a week, although its stock and staff remained exactly the same.\" It can be inferred from the passage that:",
+   "topic": "English"
+  },
+  {
+   "answer": 0,
+   "explain": "Because the rumour was false and spread without any checking, it was baseless: groundless means without foundation or evidence.",
+   "options": [
+    "without any foundation",
+    "widely believed because it was true",
+    "well supported by evidence",
+    "carefully investigated"
+   ],
+   "q": "Read the sentence: \"The rumour that the factory would close proved to be entirely groundless; not a single worker had been given notice.\" The word \"groundless\" is closest in meaning to:",
+   "topic": "English"
+  },
+  {
+   "answer": 0,
+   "explain": "'Ancient' means very old; its opposite is 'modern', meaning of the present time. 'Old', 'antique' and 'historic' are near-synonyms or close associates, not opposites.",
+   "options": [
+    "modern",
+    "old",
+    "antique",
+    "historic"
+   ],
+   "q": "Choose the word most nearly OPPOSITE in meaning to ANCIENT:",
+   "topic": "English"
+  },
+  {
+   "answer": 1,
+   "explain": "The introductory phrase 'Having finished his homework' must describe the subject of the main clause. Only 'Bilal' can have finished homework, so 'Bilal went out to play' is correct.",
+   "options": [
+    "the television was switched on by him",
+    "Bilal went out to play",
+    "the dinner was served on the table",
+    "his mother called him for dinner"
+   ],
+   "q": "Choose the option that correctly completes the sentence without a dangling modifier: \"Having finished his homework, ___.\"",
+   "topic": "English"
+  }
+ ],
+ "slug": "net-applied-mock",
+ "title": "NET Applied Sciences Mock Test (NUST pattern)"
+}

@@ -1,0 +1,729 @@
+{
+ "slug": "jee-main-mock",
+ "title": "JEE Main Practice Test (Paper 1 Pattern — MCQ Portion)",
+ "minutes": 72,
+ "negative": 0.25,
+ "intro": "Sixty original MCQs at JEE Main Paper 1 (B.E./B.Tech) standard — 20 each from Physics, Chemistry and Mathematics — written for Test Arena against the NTA blueprint. The real JEE Main Paper 1 has 75 questions for 300 marks in 180 minutes: per subject, 20 MCQs plus 5 numerical-value questions. This engine is MCQ-only, so this practice test reproduces only the 60-question MCQ portion, at a proportional pace of 72 minutes; the numerical-value questions are part of the real paper and cannot be reproduced in this MCQ format. The real paper marks +4 for a correct answer and −1 for a wrong one; this mock applies exactly the same ratio (−0.25 against +1), so a blind guess carries the same cost. Your score here is out of the MCQ portion only and cannot be converted into an official percentile or NTA score. Every question is original to Test Arena, with a worked explanation for study after you finish.",
+ "questions": [
+  {
+   "q": "A projectile is launched at 20 m/s at an angle of 37° above the horizontal (take sin 37° = 0.6, cos 37° = 0.8, g = 10 m/s²). Its range on level ground is:",
+   "options": [
+    "38.4 m",
+    "32.0 m",
+    "48.0 m",
+    "19.2 m"
+   ],
+   "answer": 0,
+   "explain": "Range R = u² sin 2θ / g. sin 2θ = 2 sinθ cosθ = 2 × 0.6 × 0.8 = 0.96. So R = (20² × 0.96)/10 = 400 × 0.96 / 10 = 38.4 m.",
+   "topic": "Physics — Kinematics"
+  },
+  {
+   "q": "A block slides down a rough incline of angle 37° (sin 37° = 0.6, cos 37° = 0.8) with coefficient of kinetic friction 0.5. Taking g = 10 m/s², its acceleration down the plane is:",
+   "options": [
+    "1.0 m/s²",
+    "2.0 m/s²",
+    "3.0 m/s²",
+    "5.0 m/s²"
+   ],
+   "answer": 1,
+   "explain": "Along the plane: mg sinθ − μ mg cosθ = ma, so a = g(sinθ − μ cosθ) = 10 × (0.6 − 0.5 × 0.8) = 10 × (0.6 − 0.4) = 10 × 0.2 = 2.0 m/s².",
+   "topic": "Physics — Laws of Motion"
+  },
+  {
+   "q": "A spring of force constant 200 N/m is compressed by 0.10 m and released against a 0.50 kg block on a frictionless horizontal surface. The speed of the block as it leaves the spring is:",
+   "options": [
+    "1.0 m/s",
+    "1.5 m/s",
+    "2.0 m/s",
+    "4.0 m/s"
+   ],
+   "answer": 2,
+   "explain": "Elastic potential energy converts fully to kinetic energy: ½kx² = ½ × 200 × (0.10)² = 1.0 J. Then ½mv² = 1.0 gives v² = 2 × 1.0 / 0.50 = 4, so v = 2.0 m/s.",
+   "topic": "Physics — Work, Energy and Power"
+  },
+  {
+   "q": "A solid disc of mass 2 kg and radius 0.50 m rotates about its central axis at 10 rad/s. Its rotational kinetic energy is:",
+   "options": [
+    "5.0 J",
+    "6.25 J",
+    "25 J",
+    "12.5 J"
+   ],
+   "answer": 3,
+   "explain": "For a disc, I = ½MR² = ½ × 2 × (0.50)² = 0.25 kg·m². Rotational KE = ½Iω² = ½ × 0.25 × 10² = ½ × 0.25 × 100 = 12.5 J.",
+   "topic": "Physics — Rotational Motion"
+  },
+  {
+   "q": "A satellite in a circular orbit of radius R around the Earth has orbital speed v₀. The orbital speed of a satellite in a circular orbit of radius 4R is:",
+   "options": [
+    "v₀/4",
+    "v₀/2",
+    "v₀/√2",
+    "2v₀"
+   ],
+   "answer": 1,
+   "explain": "Orbital speed v = √(GM/r), so v ∝ 1/√r. Increasing r by a factor of 4 changes v by 1/√4 = 1/2, giving v₀/2.",
+   "topic": "Physics — Gravitation"
+  },
+  {
+   "q": "A particle executes simple harmonic motion with amplitude 0.10 m and time period 2.0 s. The magnitude of its maximum acceleration is closest to:",
+   "options": [
+    "0.25 m/s²",
+    "0.49 m/s²",
+    "0.99 m/s²",
+    "1.97 m/s²"
+   ],
+   "answer": 2,
+   "explain": "Maximum acceleration a_max = ω²A with ω = 2π/T = 2π/2.0 = π rad/s. So a_max = π² × 0.10 = 9.87 × 0.10 ≈ 0.99 m/s².",
+   "topic": "Physics — Oscillations"
+  },
+  {
+   "q": "A source emitting sound of frequency 500 Hz moves directly towards a stationary observer at 20 m/s. Taking the speed of sound as 340 m/s, the frequency heard by the observer is:",
+   "options": [
+    "469 Hz",
+    "500 Hz",
+    "515 Hz",
+    "531 Hz"
+   ],
+   "answer": 3,
+   "explain": "For a source moving towards a stationary observer, f′ = f × v/(v − v_s) = 500 × 340/(340 − 20) = 500 × 340/320 = 531.25 Hz ≈ 531 Hz.",
+   "topic": "Physics — Waves"
+  },
+  {
+   "q": "A Carnot engine operates between a hot reservoir at 400 K and a cold reservoir at 300 K. Its efficiency is:",
+   "options": [
+    "25%",
+    "33%",
+    "75%",
+    "20%"
+   ],
+   "answer": 0,
+   "explain": "Carnot efficiency η = 1 − T_cold/T_hot = 1 − 300/400 = 1 − 0.75 = 0.25, i.e. 25%.",
+   "topic": "Physics — Thermodynamics"
+  },
+  {
+   "q": "Two point charges of +1.0 μC and −1.0 μC are separated by 2.0 cm, forming an electric dipole. The magnitude of the electric field on the axial line at a distance of 20 cm from the centre of the dipole is (take 1/(4πε₀) = 9 × 10⁹ N·m²/C²):",
+   "options": [
+    "9.0 × 10³ N/C",
+    "2.25 × 10⁴ N/C",
+    "4.5 × 10⁴ N/C",
+    "9.0 × 10⁴ N/C"
+   ],
+   "answer": 2,
+   "explain": "Dipole moment p = q × d = 1.0 × 10⁻⁶ × 0.020 = 2.0 × 10⁻⁸ C·m. Axial field E = (1/(4πε₀)) × 2p/r³ = 9 × 10⁹ × 2 × 2.0 × 10⁻⁸ / (0.20)³ = 360 / 0.008 = 4.5 × 10⁴ N/C.",
+   "topic": "Physics — Electrostatics"
+  },
+  {
+   "q": "Capacitors of 2 μF and 3 μF are connected in series across a 10 V battery. The total energy stored in the combination is:",
+   "options": [
+    "15 μJ",
+    "30 μJ",
+    "120 μJ",
+    "60 μJ"
+   ],
+   "answer": 3,
+   "explain": "Series equivalent: C = (2 × 3)/(2 + 3) = 1.2 μF. Energy U = ½CV² = ½ × 1.2 × 10⁻⁶ × 10² = ½ × 1.2 × 10⁻⁴ = 6.0 × 10⁻⁵ J = 60 μJ.",
+   "topic": "Physics — Capacitance"
+  },
+  {
+   "q": "A 12 V battery is connected to a 2 Ω resistor in series with the parallel combination of 3 Ω and 6 Ω resistors. The current drawn from the battery is:",
+   "options": [
+    "3 A",
+    "2 A",
+    "1.5 A",
+    "6 A"
+   ],
+   "answer": 0,
+   "explain": "The parallel pair gives (3 × 6)/(3 + 6) = 2 Ω. Total resistance = 2 + 2 = 4 Ω. Current I = V/R = 12/4 = 3 A.",
+   "topic": "Physics — Current Electricity"
+  },
+  {
+   "q": "A proton (mass 1.67 × 10⁻²⁷ kg, charge 1.6 × 10⁻¹⁹ C) enters a uniform magnetic field of 0.50 T with a speed of 1.0 × 10⁵ m/s perpendicular to the field. The radius of its circular path is approximately:",
+   "options": [
+    "1.0 mm",
+    "2.1 mm",
+    "4.2 mm",
+    "0.50 mm"
+   ],
+   "answer": 1,
+   "explain": "r = mv/(qB) = (1.67 × 10⁻²⁷ × 1.0 × 10⁵) / (1.6 × 10⁻¹⁹ × 0.50) = 1.67 × 10⁻²² / 8.0 × 10⁻²⁰ = 2.09 × 10⁻³ m ≈ 2.1 mm.",
+   "topic": "Physics — Magnetism"
+  },
+  {
+   "q": "A coil of 100 turns, each of area 0.020 m², is placed in a uniform magnetic field perpendicular to its plane. The field decreases uniformly by 0.40 T in 0.20 s. The magnitude of the emf induced in the coil is:",
+   "options": [
+    "0.40 V",
+    "1.0 V",
+    "2.0 V",
+    "4.0 V"
+   ],
+   "answer": 3,
+   "explain": "Induced emf = N × A × ΔB/Δt = 100 × 0.020 × 0.40 / 0.20 = 100 × 0.020 × 2.0 = 4.0 V (Faraday's law).",
+   "topic": "Physics — Electromagnetic Induction"
+  },
+  {
+   "q": "An AC circuit contains an inductor of 0.10 H and a capacitor of 10 μF in series. The resonant frequency of the circuit is approximately:",
+   "options": [
+    "159 Hz",
+    "50 Hz",
+    "318 Hz",
+    "100 Hz"
+   ],
+   "answer": 0,
+   "explain": "Resonant frequency f = 1/(2π√(LC)). LC = 0.10 × 10 × 10⁻⁶ = 1.0 × 10⁻⁶, so √(LC) = 1.0 × 10⁻³ s. Then f = 1/(2π × 10⁻³) ≈ 159 Hz.",
+   "topic": "Physics — Alternating Current"
+  },
+  {
+   "q": "An object is placed 30 cm in front of a convex lens of focal length 20 cm. The image is formed at a distance of:",
+   "options": [
+    "12 cm",
+    "60 cm",
+    "30 cm",
+    "20 cm"
+   ],
+   "answer": 1,
+   "explain": "Lens formula 1/f = 1/v − 1/u with u = −30 cm, f = +20 cm: 1/v = 1/20 − 1/30 = (3 − 2)/60 = 1/60, so v = +60 cm — a real image 60 cm on the other side.",
+   "topic": "Physics — Ray Optics"
+  },
+  {
+   "q": "Monochromatic light of wavelength 400 nm falls on a metal surface of work function 2.1 eV. The maximum kinetic energy of the emitted photoelectrons is (take hc = 1240 eV·nm):",
+   "options": [
+    "2.1 eV",
+    "3.1 eV",
+    "1.0 eV",
+    "5.2 eV"
+   ],
+   "answer": 2,
+   "explain": "Photon energy E = hc/λ = 1240/400 = 3.1 eV. By Einstein's photoelectric equation, KE_max = E − φ = 3.1 − 2.1 = 1.0 eV.",
+   "topic": "Physics — Dual Nature of Radiation"
+  },
+  {
+   "q": "In the hydrogen atom, the wavelength of the photon emitted in the transition from n = 3 to n = 2 is approximately (take the ground-state energy as −13.6 eV and hc = 1240 eV·nm):",
+   "options": [
+    "656 nm",
+    "486 nm",
+    "434 nm",
+    "122 nm"
+   ],
+   "answer": 0,
+   "explain": "ΔE = 13.6 × (1/2² − 1/3²) = 13.6 × (1/4 − 1/9) = 13.6 × 5/36 = 1.89 eV. λ = hc/ΔE = 1240/1.89 ≈ 656 nm — the red H-alpha line of the Balmer series.",
+   "topic": "Physics — Atoms"
+  },
+  {
+   "q": "Water (density 1000 kg/m³) flows horizontally through a pipe that narrows so that the speed rises from 2.0 m/s to 4.0 m/s. The pressure drop between the wider and narrower sections is:",
+   "options": [
+    "3000 Pa",
+    "6000 Pa",
+    "8000 Pa",
+    "12000 Pa"
+   ],
+   "answer": 1,
+   "explain": "By Bernoulli's equation for horizontal flow, Δp = ½ρ(v₂² − v₁²) = ½ × 1000 × (4.0² − 2.0²) = 500 × (16 − 4) = 500 × 12 = 6000 Pa.",
+   "topic": "Physics — Mechanical Properties of Fluids"
+  },
+  {
+   "q": "A quantity X is computed as X = A²B/C. The percentage errors in A, B and C are 1%, 2% and 3% respectively. The maximum percentage error in X is:",
+   "options": [
+    "3%",
+    "6%",
+    "7%",
+    "11%"
+   ],
+   "answer": 2,
+   "explain": "Powers multiply the relative errors: ΔX/X = 2(ΔA/A) + (ΔB/B) + (ΔC/C) = 2 × 1% + 2% + 3% = 7%.",
+   "topic": "Physics — Units and Measurement"
+  },
+  {
+   "q": "A steel wire of length 2.0 m and cross-sectional area 1.0 mm² carries a load of 100 N. Taking Young's modulus of steel as 2.0 × 10¹¹ Pa, the extension of the wire is:",
+   "options": [
+    "0.25 mm",
+    "0.50 mm",
+    "2.0 mm",
+    "1.0 mm"
+   ],
+   "answer": 3,
+   "explain": "Stress = F/A = 100 / (1.0 × 10⁻⁶) = 1.0 × 10⁸ Pa. Strain = stress/Y = 1.0 × 10⁸ / 2.0 × 10¹¹ = 5.0 × 10⁻⁴. Extension = strain × length = 5.0 × 10⁻⁴ × 2.0 m = 1.0 × 10⁻³ m = 1.0 mm.",
+   "topic": "Physics — Mechanical Properties of Solids"
+  },
+  {
+   "q": "28 g of N₂ is reacted with 10 g of H₂ according to N₂ + 3H₂ → 2NH₃. The mass of ammonia formed is (molar masses: N₂ = 28, H₂ = 2, NH₃ = 17 g/mol):",
+   "options": [
+    "17 g",
+    "25.5 g",
+    "34 g",
+    "51 g"
+   ],
+   "answer": 2,
+   "explain": "28 g N₂ = 1 mol; 10 g H₂ = 5 mol. One mole of N₂ needs only 3 mol of H₂, so N₂ is the limiting reagent and H₂ is in excess. NH₃ formed = 2 mol × 17 g/mol = 34 g.",
+   "topic": "Chemistry — Mole Concept and Stoichiometry"
+  },
+  {
+   "q": "An electron moves with a speed of 1.0 × 10⁶ m/s. Its de Broglie wavelength is approximately (h = 6.63 × 10⁻³⁴ J·s, mass of electron = 9.11 × 10⁻³¹ kg):",
+   "options": [
+    "0.73 nm",
+    "0.073 nm",
+    "7.3 nm",
+    "73 nm"
+   ],
+   "answer": 0,
+   "explain": "λ = h/(mv) = 6.63 × 10⁻³⁴ / (9.11 × 10⁻³¹ × 1.0 × 10⁶) = 6.63 × 10⁻³⁴ / 9.11 × 10⁻²⁵ = 7.28 × 10⁻¹⁰ m ≈ 0.73 nm.",
+   "topic": "Chemistry — Atomic Structure"
+  },
+  {
+   "q": "Which of the following is the correct order of first ionisation energy?",
+   "options": [
+    "Na < Mg < Al < Si",
+    "Mg < Na < Al < Si",
+    "Al < Na < Si < Mg",
+    "Na < Al < Mg < Si"
+   ],
+   "answer": 3,
+   "explain": "Ionisation energy generally rises across the period, but Mg (filled 3s²) is harder to ionise than Al (3p¹, and the p electron is better shielded). Hence Na < Al < Mg < Si.",
+   "topic": "Chemistry — Periodic Table and Periodicity"
+  },
+  {
+   "q": "The bond order of the superoxide-like species O₂⁺, from molecular orbital theory, is:",
+   "options": [
+    "2.0",
+    "2.5",
+    "1.5",
+    "3.0"
+   ],
+   "answer": 1,
+   "explain": "O₂ has 16 electrons and bond order 2. Removing one electron to form O₂⁺ removes it from an antibonding π* orbital, leaving 10 bonding and 5 antibonding electrons: bond order = (10 − 5)/2 = 2.5.",
+   "topic": "Chemistry — Chemical Bonding"
+  },
+  {
+   "q": "The density of carbon dioxide gas at STP (273 K, 1 atm, molar volume 22.4 L) is approximately:",
+   "options": [
+    "1.96 g/L",
+    "0.98 g/L",
+    "3.92 g/L",
+    "1.25 g/L"
+   ],
+   "answer": 0,
+   "explain": "Density = molar mass / molar volume = 44 g/mol ÷ 22.4 L/mol = 1.96 g/L.",
+   "topic": "Chemistry — States of Matter (Gases)"
+  },
+  {
+   "q": "Given C(s) + O₂(g) → CO₂(g), ΔH = −393 kJ/mol and CO(g) + ½O₂(g) → CO₂(g), ΔH = −283 kJ/mol, the enthalpy of formation of CO(g) from C(s) + ½O₂(g) is:",
+   "options": [
+    "−676 kJ/mol",
+    "−283 kJ/mol",
+    "−393 kJ/mol",
+    "−110 kJ/mol"
+   ],
+   "answer": 3,
+   "explain": "By Hess's law, subtract the second equation from the first: ΔH = −393 − (−283) = −110 kJ/mol.",
+   "topic": "Chemistry — Thermodynamics"
+  },
+  {
+   "q": "A buffer is made from acetic acid (pKa = 4.74) with the concentration of acetate ion ten times that of the acid. The pH of the buffer is:",
+   "options": [
+    "4.74",
+    "5.74",
+    "3.74",
+    "6.74"
+   ],
+   "answer": 1,
+   "explain": "Henderson–Hasselbalch: pH = pKa + log([salt]/[acid]) = 4.74 + log(10) = 4.74 + 1 = 5.74.",
+   "topic": "Chemistry — Equilibrium"
+  },
+  {
+   "q": "The oxidation number of chromium in K₂Cr₂O₇ is:",
+   "options": [
+    "+3",
+    "+5",
+    "+6",
+    "+7"
+   ],
+   "answer": 2,
+   "explain": "Let the oxidation number of Cr be x: 2(+1) + 2x + 7(−2) = 0, so 2x = 14 − 2 = 12 and x = +6.",
+   "topic": "Chemistry — Redox Reactions"
+  },
+  {
+   "q": "The osmotic pressure of a 0.10 M glucose solution at 300 K is (R = 0.0821 L·atm·mol⁻¹·K⁻¹):",
+   "options": [
+    "0.82 atm",
+    "1.23 atm",
+    "4.93 atm",
+    "2.46 atm"
+   ],
+   "answer": 3,
+   "explain": "π = CRT = 0.10 × 0.0821 × 300 = 2.463 atm ≈ 2.46 atm. Glucose is a non-electrolyte, so no van't Hoff factor correction applies.",
+   "topic": "Chemistry — Solutions"
+  },
+  {
+   "q": "The standard emf of the cell Zn(s)|Zn²⁺(1 M)||Cu²⁺(1 M)|Cu(s) is (E°(Zn²⁺/Zn) = −0.76 V, E°(Cu²⁺/Cu) = +0.34 V):",
+   "options": [
+    "+0.34 V",
+    "+1.10 V",
+    "+0.76 V",
+    "−1.10 V"
+   ],
+   "answer": 1,
+   "explain": "E°cell = E°cathode − E°anode = (+0.34) − (−0.76) = +1.10 V. Copper is reduced and zinc is oxidised.",
+   "topic": "Chemistry — Electrochemistry"
+  },
+  {
+   "q": "A first-order reaction has a rate constant k = 0.0231 min⁻¹. Its half-life is:",
+   "options": [
+    "10 min",
+    "20 min",
+    "30 min",
+    "69.3 min"
+   ],
+   "answer": 2,
+   "explain": "For a first-order reaction, t½ = 0.693/k = 0.693/0.0231 = 30 min. The half-life is independent of the initial concentration.",
+   "topic": "Chemistry — Chemical Kinetics"
+  },
+  {
+   "q": "The number of atoms per unit cell in a face-centred cubic (fcc) structure is:",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Corners contribute 8 × 1/8 = 1 atom and the six face centres contribute 6 × 1/2 = 3 atoms, giving 1 + 3 = 4 atoms per unit cell.",
+   "topic": "Chemistry — Solid State"
+  },
+  {
+   "q": "The spin-only magnetic moment of a high-spin Fe²⁺ ion (atomic number of Fe = 26) is approximately:",
+   "options": [
+    "2.83 BM",
+    "4.90 BM",
+    "5.92 BM",
+    "1.73 BM"
+   ],
+   "answer": 1,
+   "explain": "Fe²⁺ is 3d⁶. In a high-spin arrangement there are 4 unpaired electrons, so μ = √(n(n+2)) = √(4 × 6) = √24 ≈ 4.90 BM.",
+   "topic": "Chemistry — Coordination Compounds"
+  },
+  {
+   "q": "Which of the following is the strongest acid in aqueous solution?",
+   "options": [
+    "Ethanol",
+    "Water",
+    "Acetic acid",
+    "Phenol"
+   ],
+   "answer": 2,
+   "explain": "Approximate pKa values: ethanol ≈ 16, water ≈ 15.7, phenol ≈ 10, acetic acid ≈ 4.76. The lowest pKa belongs to acetic acid, so it is the strongest acid of the four.",
+   "topic": "Chemistry — Organic Chemistry: Acids and Bases"
+  },
+  {
+   "q": "The major product of the addition of HBr to propene (in the absence of peroxides) is:",
+   "options": [
+    "2-Bromopropane",
+    "1-Bromopropane",
+    "1,2-Dibromopropane",
+    "Propan-2-ol"
+   ],
+   "answer": 0,
+   "explain": "HBr adds by Markovnikov's rule: the hydrogen goes to the carbon already bearing more hydrogens, and bromine attaches to the more substituted (secondary) carbon, giving 2-bromopropane.",
+   "topic": "Chemistry — Hydrocarbons"
+  },
+  {
+   "q": "Which alkyl chloride reacts fastest by the SN1 mechanism?",
+   "options": [
+    "Methyl chloride",
+    "Ethyl chloride",
+    "Isopropyl chloride",
+    "tert-Butyl chloride"
+   ],
+   "answer": 3,
+   "explain": "SN1 rate follows carbocation stability: tertiary > secondary > primary > methyl. tert-Butyl chloride forms the most stable (tertiary) carbocation, so it reacts fastest.",
+   "topic": "Chemistry — Haloalkanes"
+  },
+  {
+   "q": "Phenol reacts with bromine water to give a white precipitate of:",
+   "options": [
+    "2-Bromophenol",
+    "4-Bromophenol",
+    "2,4,6-Tribromophenol",
+    "Bromobenzene"
+   ],
+   "answer": 2,
+   "explain": "The strongly activating –OH group directs bromination to both ortho positions and the para position, and phenol is reactive enough that all three are substituted by bromine water, giving white 2,4,6-tribromophenol.",
+   "topic": "Chemistry — Alcohols, Phenols and Ethers"
+  },
+  {
+   "q": "Benzaldehyde treated with concentrated KOH undergoes the Cannizzaro reaction. The products are:",
+   "options": [
+    "Benzyl alcohol and potassium benzoate",
+    "Benzoic acid only",
+    "Benzyl alcohol only",
+    "Benzene and potassium formate"
+   ],
+   "answer": 0,
+   "explain": "Benzaldehyde has no α-hydrogen, so it disproportionates: one molecule is reduced to benzyl alcohol and another is oxidised to benzoate (potassium benzoate in KOH).",
+   "topic": "Chemistry — Aldehydes and Ketones"
+  },
+  {
+   "q": "Which of the following is the strongest base in aqueous solution?",
+   "options": [
+    "Aniline",
+    "Ammonia",
+    "Ethylamine",
+    "Diethylamine"
+   ],
+   "answer": 3,
+   "explain": "In water, secondary amines are the most basic of the simple amines because inductive donation and solvation of the conjugate acid balance best; aniline is far weaker because its lone pair is delocalised into the ring. Diethylamine is the strongest here.",
+   "topic": "Chemistry — Amines"
+  },
+  {
+   "q": "Which carbohydrate does NOT reduce Fehling's solution?",
+   "options": [
+    "Glucose",
+    "Sucrose",
+    "Fructose",
+    "Maltose"
+   ],
+   "answer": 1,
+   "explain": "Sucrose is a non-reducing sugar: the glycosidic bond joins the anomeric carbons of glucose and fructose, leaving no free aldehyde or α-hydroxy ketone group to reduce Fehling's solution. Glucose, fructose and maltose all reduce it.",
+   "topic": "Chemistry — Biomolecules"
+  },
+  {
+   "q": "The principal argument of the complex number z = −1 − i√3 is:",
+   "options": [
+    "π/3",
+    "2π/3",
+    "−π/3",
+    "−2π/3"
+   ],
+   "answer": 3,
+   "explain": "z lies in the third quadrant with tanθ = √3, so the reference angle is π/3. The principal argument (in (−π, π]) is −(π − π/3) = −2π/3.",
+   "topic": "Mathematics — Complex Numbers"
+  },
+  {
+   "q": "For the quadratic equation x² − 5x + k = 0 to have two distinct real roots, k must satisfy:",
+   "options": [
+    "k > 25/4",
+    "k = 25/4",
+    "k < 25/4",
+    "k < 5"
+   ],
+   "answer": 2,
+   "explain": "Distinct real roots require discriminant > 0: (−5)² − 4k > 0, i.e. 25 > 4k, so k < 25/4.",
+   "topic": "Mathematics — Quadratic Equations"
+  },
+  {
+   "q": "The sum of the first 10 terms of the arithmetic progression 2, 5, 8, … is:",
+   "options": [
+    "145",
+    "155",
+    "165",
+    "140"
+   ],
+   "answer": 1,
+   "explain": "a = 2, d = 3, n = 10. S = (n/2)[2a + (n−1)d] = 5 × [4 + 27] = 5 × 31 = 155.",
+   "topic": "Mathematics — Sequences and Series"
+  },
+  {
+   "q": "The coefficient of x³ in the expansion of (2 + x)⁵ is:",
+   "options": [
+    "40",
+    "80",
+    "10",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "The x³ term is C(5,3) × 2² × x³ = 10 × 4 × x³ = 40x³, so the coefficient is 40.",
+   "topic": "Mathematics — Binomial Theorem"
+  },
+  {
+   "q": "A committee of 3 is chosen from 5 men and 4 women. The number of committees containing at least one woman is:",
+   "options": [
+    "60",
+    "84",
+    "74",
+    "70"
+   ],
+   "answer": 2,
+   "explain": "Total committees C(9,3) = 84; all-men committees C(5,3) = 10. Committees with at least one woman = 84 − 10 = 74.",
+   "topic": "Mathematics — Permutations and Combinations"
+  },
+  {
+   "q": "Bag A contains 3 red and 2 blue balls; bag B contains 2 red and 3 blue balls. One bag is chosen at random and a ball drawn from it is red. The probability that it came from bag A is:",
+   "options": [
+    "0.50",
+    "0.60",
+    "0.40",
+    "2/3"
+   ],
+   "answer": 1,
+   "explain": "By Bayes' theorem: P(A|red) = (½ × 3/5) / [(½ × 3/5) + (½ × 2/5)] = (3/10) / (3/10 + 2/10) = 3/5 = 0.60.",
+   "topic": "Mathematics — Probability"
+  },
+  {
+   "q": "The determinant of the matrix [[1, 2, 3], [0, 4, 5], [0, 0, 6]] is:",
+   "options": [
+    "24",
+    "12",
+    "0",
+    "48"
+   ],
+   "answer": 0,
+   "explain": "The matrix is upper triangular, so its determinant is the product of the diagonal entries: 1 × 4 × 6 = 24.",
+   "topic": "Mathematics — Matrices and Determinants"
+  },
+  {
+   "q": "The value of lim (x→0) (1 − cos 2x)/x² is:",
+   "options": [
+    "0",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "1 − cos 2x = 2 sin²x, and sin x / x → 1, so the limit is 2 × (sin x / x)² → 2 × 1 = 2.",
+   "topic": "Mathematics — Limits"
+  },
+  {
+   "q": "The local maximum value of f(x) = x³ − 3x is:",
+   "options": [
+    "−2",
+    "2",
+    "0",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "f′(x) = 3x² − 3 = 0 at x = ±1. f″(x) = 6x is negative at x = −1, so x = −1 gives the local maximum: f(−1) = −1 + 3 = 2.",
+   "topic": "Mathematics — Application of Derivatives"
+  },
+  {
+   "q": "The value of the definite integral ∫₀¹ x·eˣ dx is:",
+   "options": [
+    "1",
+    "e",
+    "e − 1",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "Integrating by parts: ∫x eˣ dx = (x − 1)eˣ. Evaluating from 0 to 1: (0)(e) − (−1)(1) = 0 + 1 = 1.",
+   "topic": "Mathematics — Definite Integration"
+  },
+  {
+   "q": "The value of ∫₀¹ dx/(1 + x²) is:",
+   "options": [
+    "π/2",
+    "1",
+    "π/6",
+    "π/4"
+   ],
+   "answer": 3,
+   "explain": "∫ dx/(1 + x²) = tan⁻¹x. Evaluating from 0 to 1: tan⁻¹(1) − tan⁻¹(0) = π/4 − 0 = π/4.",
+   "topic": "Mathematics — Definite Integration"
+  },
+  {
+   "q": "The area of the region bounded by y = x², y = x and the lines x = 0 and x = 1 is:",
+   "options": [
+    "1/3",
+    "1/2",
+    "1/6",
+    "2/3"
+   ],
+   "answer": 2,
+   "explain": "On [0, 1], x ≥ x², so area = ∫₀¹ (x − x²) dx = [x²/2 − x³/3]₀¹ = 1/2 − 1/3 = 1/6 square units.",
+   "topic": "Mathematics — Application of Integrals"
+  },
+  {
+   "q": "The solution of the differential equation dy/dx = 3y with y(0) = 2 is:",
+   "options": [
+    "y = 2e^(3x)",
+    "y = 2e^(x/3)",
+    "y = 3e^(2x)",
+    "y = 2 + 3x"
+   ],
+   "answer": 0,
+   "explain": "Separating variables: dy/y = 3 dx, so ln y = 3x + C and y = A e^(3x). The condition y(0) = 2 gives A = 2, hence y = 2e^(3x).",
+   "topic": "Mathematics — Differential Equations"
+  },
+  {
+   "q": "The angle between the vectors a = (1, 1, 0) and b = (1, 0, 1) is:",
+   "options": [
+    "30°",
+    "45°",
+    "90°",
+    "60°"
+   ],
+   "answer": 3,
+   "explain": "a·b = 1 × 1 + 1 × 0 + 0 × 1 = 1. |a| = |b| = √2. cosθ = 1/(√2 × √2) = 1/2, so θ = 60°.",
+   "topic": "Mathematics — Vector Algebra"
+  },
+  {
+   "q": "The distance of the point (1, 2, 3) from the plane x + y + z = 9 is:",
+   "options": [
+    "3",
+    "1",
+    "√3",
+    "3√3"
+   ],
+   "answer": 2,
+   "explain": "Distance = |1 + 2 + 3 − 9| / √(1² + 1² + 1²) = |−3|/√3 = 3/√3 = √3.",
+   "topic": "Mathematics — Three-Dimensional Geometry"
+  },
+  {
+   "q": "The radius of the circle x² + y² − 4x + 6y − 12 = 0 is:",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "25"
+   ],
+   "answer": 1,
+   "explain": "Completing the square: (x − 2)² + (y + 3)² = 4 + 9 + 12 = 25, so the centre is (2, −3) and the radius is √25 = 5.",
+   "topic": "Mathematics — Conic Sections (Circle)"
+  },
+  {
+   "q": "The eccentricity of the ellipse x²/16 + y²/9 = 1 is:",
+   "options": [
+    "3/4",
+    "4/5",
+    "5/4",
+    "√7/4"
+   ],
+   "answer": 3,
+   "explain": "Here a² = 16 and b² = 9 with a > b. e = √(1 − b²/a²) = √(1 − 9/16) = √(7/16) = √7/4.",
+   "topic": "Mathematics — Conic Sections (Ellipse)"
+  },
+  {
+   "q": "The number of solutions of 2cos²x − 1 = 0 in the interval [0, 2π] is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "cos²x = 1/2, so cos x = ±1/√2, giving x = π/4, 3π/4, 5π/4 and 7π/4 in [0, 2π] — four solutions.",
+   "topic": "Mathematics — Trigonometric Equations"
+  },
+  {
+   "q": "The variance of the first five natural numbers 1, 2, 3, 4, 5 is:",
+   "options": [
+    "4",
+    "2",
+    "10",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "Mean = 3. Squared deviations: 4, 1, 0, 1, 4, summing to 10. Variance = 10/5 = 2.",
+   "topic": "Mathematics — Statistics"
+  },
+  {
+   "q": "If f(x) = (x − 1)/(x − 2), then the inverse function f⁻¹(x) is:",
+   "options": [
+    "(2x − 1)/(x − 1)",
+    "(x − 2)/(x − 1)",
+    "(2x + 1)/(x + 1)",
+    "(x − 1)/(x − 2)"
+   ],
+   "answer": 0,
+   "explain": "Set y = (x − 1)/(x − 2). Then yx − 2y = x − 1, so x(y − 1) = 2y − 1 and x = (2y − 1)/(y − 1). Hence f⁻¹(x) = (2x − 1)/(x − 1).",
+   "topic": "Mathematics — Relations and Functions"
+  }
+ ]
+}

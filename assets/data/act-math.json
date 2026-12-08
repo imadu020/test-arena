@@ -1,0 +1,489 @@
+{
+ "slug": "act-math",
+ "title": "ACT Math",
+ "intro": "Original practice questions written to the official Enhanced ACT blueprint for Mathematics: the real section has 45 four-option questions in 50 minutes (Number & Quantity, Algebra, Functions, Geometry, and Statistics & Probability, plus Integrating Essential Skills), with a calculator allowed. This static, non-adaptive set has 40 questions in 44 minutes, keeping the real test's pace of about 67 seconds per question and its topic mix. Because the official 1–36 section score comes from ACT's own equating across test forms, a raw score on this set cannot be converted to the official 1–36 scale — use it to judge accuracy and timing, not to predict a scaled score.",
+ "minutes": 44,
+ "negative": 0,
+ "questions": [
+  {
+   "q": "What is the value of |−7| + 3²?",
+   "options": [
+    "2",
+    "63",
+    "13",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "|−7| = 7 and 3² = 9, so the sum is 7 + 9 = 16. (2 comes from dropping the absolute-value bars: −7 + 9 = 2; 63 comes from multiplying 7 × 9 instead of adding; 13 comes from computing 3² as 3 × 2 = 6, giving 7 + 6.)",
+   "topic": "Number & Quantity"
+  },
+  {
+   "q": "Which of the following is equal to (2.4 × 10⁵)(3 × 10⁻²)?",
+   "options": [
+    "7.2 × 10⁷",
+    "7.2 × 10³",
+    "7.2 × 10⁻¹⁰",
+    "5.4 × 10³"
+   ],
+   "answer": 1,
+   "explain": "Multiply the coefficients: 2.4 × 3 = 7.2. Add the exponents: 5 + (−2) = 3. The product is 7.2 × 10³. (7.2 × 10⁷ adds the exponents as 5 + 2; 5.4 × 10³ adds the coefficients instead of multiplying.)",
+   "topic": "Number & Quantity"
+  },
+  {
+   "q": "Which of the following is equal to √50?",
+   "options": [
+    "2√5",
+    "10√5",
+    "25√2",
+    "5√2"
+   ],
+   "answer": 3,
+   "explain": "50 = 25 × 2, and √25 = 5, so √50 = 5√2. Check: (5√2)² = 25 × 2 = 50. (2√5 squares to 20, and 10√5 squares to 500.)",
+   "topic": "Number & Quantity"
+  },
+  {
+   "q": "For the imaginary unit i, what is the value of i²³?",
+   "options": [
+    "−1",
+    "−i",
+    "1",
+    "i"
+   ],
+   "answer": 1,
+   "explain": "Powers of i cycle every 4: i¹ = i, i² = −1, i³ = −i, i⁴ = 1. Since 23 = 4 × 5 + 3, i²³ = i³ = −i.",
+   "topic": "Number & Quantity"
+  },
+  {
+   "q": "If 5x − 3 = 2x + 12, what is the value of x?",
+   "options": [
+    "5",
+    "3",
+    "15",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "Subtract 2x from both sides: 3x − 3 = 12. Add 3: 3x = 15. Divide by 3: x = 5. Check: 5(5) − 3 = 22 and 2(5) + 12 = 22. ✓",
+   "topic": "Algebra"
+  },
+  {
+   "q": "If x + y = 10 and x − y = 4, what is the value of x?",
+   "options": [
+    "3",
+    "14",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "Add the two equations: (x + y) + (x − y) = 10 + 4, so 2x = 14 and x = 7. (Then y = 3; 3 is the value of y, not x.)",
+   "topic": "Algebra"
+  },
+  {
+   "q": "In the expansion of (x + 3)(x − 5), what is the coefficient of x?",
+   "options": [
+    "2",
+    "−15",
+    "−2",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "(x + 3)(x − 5) = x² − 5x + 3x − 15 = x² − 2x − 15, so the coefficient of x is −2. (−15 is the constant term.)",
+   "topic": "Algebra"
+  },
+  {
+   "q": "What is the greatest integer that satisfies the inequality 3x + 4 < 19?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "3x + 4 < 19 gives 3x < 15, so x < 5. The greatest integer strictly less than 5 is 4. (5 itself fails because the inequality is strict: 3(5) + 4 = 19 is not less than 19.)",
+   "topic": "Algebra"
+  },
+  {
+   "q": "What is the slope of the line through the points (2, 3) and (6, 11)?",
+   "options": [
+    "8/3",
+    "4",
+    "2",
+    "1/2"
+   ],
+   "answer": 2,
+   "explain": "Slope = (11 − 3)/(6 − 2) = 8/4 = 2. (1/2 inverts the ratio; 8/3 divides the run into the wrong difference.)",
+   "topic": "Algebra"
+  },
+  {
+   "q": "A line in the xy-plane has equation y = −3x + 4. What is the value of y when x = 2?",
+   "options": [
+    "10",
+    "2",
+    "−2",
+    "−6"
+   ],
+   "answer": 2,
+   "explain": "Substitute x = 2: y = −3(2) + 4 = −6 + 4 = −2. (10 comes from using +3x; −6 forgets to add the intercept 4.)",
+   "topic": "Algebra"
+  },
+  {
+   "q": "Which of the following is a factor of x² − 9?",
+   "options": [
+    "x − 9",
+    "x − 3",
+    "x + 9",
+    "x² + 3"
+   ],
+   "answer": 1,
+   "explain": "x² − 9 is a difference of squares: x² − 9 = (x − 3)(x + 3), so x − 3 is a factor. Check: (x − 3)(x + 3) = x² + 3x − 3x − 9 = x² − 9. ✓",
+   "topic": "Algebra"
+  },
+  {
+   "q": "After a 20% discount, a jacket costs $64. What was the original price of the jacket?",
+   "options": [
+    "$84",
+    "$76.80",
+    "$80",
+    "$51.20"
+   ],
+   "answer": 2,
+   "explain": "A 20% discount means the sale price is 80% of the original: 0.80p = 64, so p = 64 / 0.80 = $80. Check: 20% of 80 is 16, and 80 − 16 = 64. ✓ ($76.80 wrongly adds 20% of 64.)",
+   "topic": "Algebra"
+  },
+  {
+   "q": "If f(x) = 2x² − 3x + 1, what is f(3)?",
+   "options": [
+    "4",
+    "10",
+    "28",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "f(3) = 2(3²) − 3(3) + 1 = 2(9) − 9 + 1 = 18 − 9 + 1 = 10. (28 comes from reading 2x² as (2x)² = 36.)",
+   "topic": "Functions"
+  },
+  {
+   "q": "If g(x) = |x − 4|, what is g(−2)?",
+   "options": [
+    "−6",
+    "6",
+    "2",
+    "−2"
+   ],
+   "answer": 1,
+   "explain": "g(−2) = |−2 − 4| = |−6| = 6. An absolute value is never negative, which rules out −6 and −2.",
+   "topic": "Functions"
+  },
+  {
+   "q": "For the function h(x) = 1/(x − 5), the domain is all real numbers EXCEPT:",
+   "options": [
+    "5",
+    "0",
+    "1",
+    "−5"
+   ],
+   "answer": 0,
+   "explain": "The expression is undefined when the denominator is 0: x − 5 = 0 gives x = 5. Every other real number gives a defined value.",
+   "topic": "Functions"
+  },
+  {
+   "q": "If f(x) = 3x + 2 and f(a) = 17, what is the value of a?",
+   "options": [
+    "53",
+    "7",
+    "5",
+    "15"
+   ],
+   "answer": 2,
+   "explain": "Set 3a + 2 = 17, so 3a = 15 and a = 5. Check: f(5) = 3(5) + 2 = 17. ✓ (53 is f(17), the composition in the wrong direction.)",
+   "topic": "Functions"
+  },
+  {
+   "q": "If f(x) = x + 1 and g(x) = x², what is (g ∘ f)(2)?",
+   "options": [
+    "9",
+    "25",
+    "6",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "Work from the inside out: f(2) = 2 + 1 = 3, then g(3) = 3² = 9. (5 is f(g(2)) = g(2) + 1, the reverse order.)",
+   "topic": "Functions"
+  },
+  {
+   "q": "What is the x-coordinate of the vertex of the parabola y = x² − 6x + 5?",
+   "options": [
+    "−3",
+    "6",
+    "−4",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "For y = ax² + bx + c, the vertex has x = −b/(2a) = −(−6)/(2 × 1) = 3. Check by completing the square: y = (x − 3)² − 4, whose vertex is at x = 3.",
+   "topic": "Functions"
+  },
+  {
+   "q": "A bacterial colony starts with 100 cells and doubles every hour. How many cells are in the colony after 3 hours?",
+   "options": [
+    "800",
+    "300",
+    "600",
+    "400"
+   ],
+   "answer": 0,
+   "explain": "After 3 doublings the count is 100 × 2³ = 100 × 8 = 800. (600 wrongly adds 100 × 2 three separate times as simple growth; doubling compounds.)",
+   "topic": "Functions"
+  },
+  {
+   "q": "The first three terms of an arithmetic sequence are 4, 9, 14. What is the 10th term?",
+   "options": [
+    "50",
+    "45",
+    "54",
+    "49"
+   ],
+   "answer": 3,
+   "explain": "The common difference is 9 − 4 = 5. The 10th term is 4 + (10 − 1)(5) = 4 + 45 = 49. (54 uses 10 steps of 5 instead of 9.)",
+   "topic": "Functions"
+  },
+  {
+   "q": "Two angles of a triangle measure 35° and 65°. What is the measure of the third angle?",
+   "options": [
+    "90°",
+    "70°",
+    "100°",
+    "80°"
+   ],
+   "answer": 3,
+   "explain": "The angles of a triangle sum to 180°, so the third angle is 180 − 35 − 65 = 80°. (100° is just 35 + 65, the amount to subtract, not the result.)",
+   "topic": "Geometry"
+  },
+  {
+   "q": "What is the circumference of a circle with radius 6?",
+   "options": [
+    "6π",
+    "18π",
+    "12π",
+    "36π"
+   ],
+   "answer": 2,
+   "explain": "Circumference = 2πr = 2π(6) = 12π. (36π is the area, πr²; the question asks for circumference.)",
+   "topic": "Geometry"
+  },
+  {
+   "q": "A rectangle has length 8 and width 6. What is the length of its diagonal?",
+   "options": [
+    "14",
+    "12",
+    "10",
+    "48"
+   ],
+   "answer": 2,
+   "explain": "By the Pythagorean theorem, the diagonal is √(6² + 8²) = √(36 + 64) = √100 = 10. (14 adds the sides; 48 is the area.)",
+   "topic": "Geometry"
+  },
+  {
+   "q": "A vertical stick 2 meters tall casts a shadow 3 meters long. At the same time, a tree casts a shadow 12 meters long. How tall is the tree?",
+   "options": [
+    "6 meters",
+    "24 meters",
+    "18 meters",
+    "8 meters"
+   ],
+   "answer": 3,
+   "explain": "The sun's angle is the same, so height/shadow is constant: 2/3 = h/12, giving h = 2 × 12 / 3 = 8 meters. (18 meters flips the ratio.)",
+   "topic": "Geometry"
+  },
+  {
+   "q": "A trapezoid has bases of length 6 and 10 and a height of 4. What is its area?",
+   "options": [
+    "32",
+    "40",
+    "80",
+    "64"
+   ],
+   "answer": 0,
+   "explain": "Area = ½ × (sum of bases) × height = ½ × (6 + 10) × 4 = ½ × 16 × 4 = 32. (64 forgets the ½; 40 uses only the longer base, 10 × 4.)",
+   "topic": "Geometry"
+  },
+  {
+   "q": "A line in the xy-plane has equation y = 2x + 1. What is the slope of a line perpendicular to it?",
+   "options": [
+    "−1/2",
+    "−2",
+    "1/2",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "Perpendicular slopes are negative reciprocals. The given slope is 2, whose negative reciprocal is −1/2. Check: 2 × (−1/2) = −1, the required product for perpendicular lines.",
+   "topic": "Geometry"
+  },
+  {
+   "q": "What is the midpoint of the segment with endpoints (−2, 4) and (6, −2)?",
+   "options": [
+    "(−4, 1)",
+    "(2, 1)",
+    "(2, 3)",
+    "(4, 2)"
+   ],
+   "answer": 1,
+   "explain": "Midpoint = ((−2 + 6)/2, (4 + (−2))/2) = (4/2, 2/2) = (2, 1). ((4, 2) forgets to halve; (2, 3) averages 4 and −2 incorrectly.)",
+   "topic": "Geometry"
+  },
+  {
+   "q": "What is the mean (arithmetic average) of 4, 8, 9, 11, and 13?",
+   "options": [
+    "9",
+    "8",
+    "11",
+    "9.5"
+   ],
+   "answer": 0,
+   "explain": "The sum is 4 + 8 + 9 + 11 + 13 = 45, and there are 5 numbers, so the mean is 45 / 5 = 9.",
+   "topic": "Statistics & Probability"
+  },
+  {
+   "q": "What is the median of 3, 7, 7, 10, 12, 15?",
+   "options": [
+    "10",
+    "8.5",
+    "9",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "The list is already in order and has 6 values, so the median is the average of the 3rd and 4th values: (7 + 10)/2 = 8.5. (7 is the mode, not the median.)",
+   "topic": "Statistics & Probability"
+  },
+  {
+   "q": "A bag contains 3 red, 5 blue, and 2 green marbles. If one marble is chosen at random, what is the probability that it is red?",
+   "options": [
+    "3/10",
+    "3/5",
+    "1/3",
+    "3/7"
+   ],
+   "answer": 0,
+   "explain": "There are 3 + 5 + 2 = 10 marbles, of which 3 are red, so the probability is 3/10. (3/7 wrongly excludes the red marbles from the total.)",
+   "topic": "Statistics & Probability"
+  },
+  {
+   "q": "Two fair six-sided dice are rolled. What is the probability that the sum of the numbers rolled is 7?",
+   "options": [
+    "1/7",
+    "7/36",
+    "5/36",
+    "1/6"
+   ],
+   "answer": 3,
+   "explain": "There are 36 equally likely outcomes. The pairs summing to 7 are (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) — 6 outcomes — so the probability is 6/36 = 1/6.",
+   "topic": "Statistics & Probability"
+  },
+  {
+   "q": "In a survey of 240 students, 60 said mathematics was their favorite subject. What percent of the students surveyed said mathematics?",
+   "options": [
+    "40%",
+    "25%",
+    "20%",
+    "60%"
+   ],
+   "answer": 1,
+   "explain": "60/240 = 1/4 = 0.25, which is 25%. (40% would be 96 students; 60% confuses the count 60 with a percent.)",
+   "topic": "Statistics & Probability"
+  },
+  {
+   "q": "A recipe that makes 12 cookies uses 2 cups of flour. How many cups of flour are needed to make 30 cookies with the same recipe?",
+   "options": [
+    "2.5 cups",
+    "4 cups",
+    "5 cups",
+    "6 cups"
+   ],
+   "answer": 2,
+   "explain": "Flour per cookie is constant: 2/12 = c/30, so c = 2 × 30 / 12 = 5 cups. Check: 30 cookies is 2.5 batches, and 2.5 × 2 = 5. ✓",
+   "topic": "Integrating Essential Skills"
+  },
+  {
+   "q": "A car travels 150 kilometers in 2.5 hours at a constant speed. What is the car's average speed, in kilometers per hour?",
+   "options": [
+    "375",
+    "75",
+    "60",
+    "50"
+   ],
+   "answer": 2,
+   "explain": "Average speed = distance / time = 150 / 2.5 = 60 km/h. Check: 60 × 2.5 = 150. ✓ (375 multiplies distance by time.)",
+   "topic": "Integrating Essential Skills"
+  },
+  {
+   "q": "How much simple interest is earned on a deposit of $500 at an annual rate of 4% over 3 years?",
+   "options": [
+    "$60",
+    "$80",
+    "$20",
+    "$560"
+   ],
+   "answer": 0,
+   "explain": "Simple interest = principal × rate × time = 500 × 0.04 × 3 = $60. ($20 is one year's interest only; $560 adds the interest to the principal, which is the final balance, not the interest.)",
+   "topic": "Integrating Essential Skills"
+  },
+  {
+   "q": "A town's population grew from 80,000 to 92,000 in one decade. By what percent did the population increase?",
+   "options": [
+    "13%",
+    "15%",
+    "10%",
+    "12%"
+   ],
+   "answer": 1,
+   "explain": "The increase is 92,000 − 80,000 = 12,000, measured against the starting value: 12,000 / 80,000 = 0.15 = 15%. (12% comes from dividing by 100,000 or misreading 12,000 as a percent directly.)",
+   "topic": "Integrating Essential Skills"
+  },
+  {
+   "q": "On a map, 1 inch represents 25 miles. Two cities are 3.2 inches apart on the map. What is the actual distance between them?",
+   "options": [
+    "78.2 miles",
+    "80 miles",
+    "64 miles",
+    "72.5 miles"
+   ],
+   "answer": 1,
+   "explain": "Actual distance = 3.2 × 25 = 80 miles. Check: 3 × 25 = 75 and 0.2 × 25 = 5, totaling 80. ✓",
+   "topic": "Integrating Essential Skills"
+  },
+  {
+   "q": "Three shirts cost $18 each. If an 8% sales tax is added to the total, what is the total amount paid?",
+   "options": [
+    "$62.32",
+    "$54.00",
+    "$55.44",
+    "$58.32"
+   ],
+   "answer": 3,
+   "explain": "The shirts cost 3 × 18 = $54. Tax is 0.08 × 54 = $4.32, so the total is 54 + 4.32 = $58.32. ($55.44 applies the 8% tax to only one shirt.)",
+   "topic": "Integrating Essential Skills"
+  },
+  {
+   "q": "A printer prints 240 pages in 8 minutes at a constant rate. At this rate, how many minutes will it take to print 450 pages?",
+   "options": [
+    "15",
+    "20",
+    "12",
+    "18"
+   ],
+   "answer": 0,
+   "explain": "The rate is 240 / 8 = 30 pages per minute, so 450 pages take 450 / 30 = 15 minutes. Check: 30 × 15 = 450. ✓",
+   "topic": "Integrating Essential Skills"
+  },
+  {
+   "q": "A car uses 8 liters of fuel for every 100 kilometers driven. How many liters of fuel does it use on a 350-kilometer trip?",
+   "options": [
+    "32 liters",
+    "24 liters",
+    "43.75 liters",
+    "28 liters"
+   ],
+   "answer": 3,
+   "explain": "Fuel use is proportional: 8 × (350/100) = 8 × 3.5 = 28 liters. (43.75 divides 350 by 8, the wrong operation.)",
+   "topic": "Integrating Essential Skills"
+  }
+ ]
+}

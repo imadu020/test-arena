@@ -1,0 +1,399 @@
+{
+ "slug": "gre-verbal",
+ "title": "GRE Verbal Reasoning Practice (GRE Pattern)",
+ "intro": "Thirty original Verbal Reasoning questions in the style of the GRE General Test: reading comprehension on four short passages, single-blank text completion, and critical-reasoning questions about short arguments. On the current GRE (ETS format since September 2023) the Verbal Reasoning measure has 27 questions in two timed sections (12 questions in 18 minutes, then 15 in 23 minutes), and this bank is paced to match, at about 1½ minutes per question. Honest limits: this bank covers only the single-answer multiple-choice item types, because the Test Arena engine is single-answer MCQ. Sentence Equivalence — a real GRE question type in which you must choose TWO answers that produce equivalent sentences — is therefore excluded, as are select-in-passage reading questions; the real test also has a separately scored Analytical Writing essay, which a static MCQ bank cannot reproduce. GRE scores are reported on a 130–170 scale produced by section-level adaptive equating, so your raw score here cannot be converted into an official scaled GRE score.",
+ "minutes": 46,
+ "negative": 0,
+ "questions": [
+  {
+   "q": "Passage: City planners once treated street trees as decoration, but research over the past two decades has recast them as infrastructure. A mature tree canopy can lower summer air temperatures in a neighborhood by several degrees, because leaves both shade surfaces and release water vapor. The effect is not evenly distributed: neighborhoods with the fewest trees are often the poorest, and they experience the highest rates of heat-related illness. Some cities have therefore begun allocating planting budgets according to heat vulnerability rather than distributing trees equally across districts. Critics object that such targeting can leave wealthier districts — whose residents pay more in taxes — with a deteriorating canopy. Yet even in well-treed districts, the marginal benefit of an additional tree is small compared with its benefit in a bare, heat-stressed neighborhood, where a single row of trees can measurably reduce emergency-room visits during a heat wave.\nThe primary purpose of the passage is to",
+   "options": [
+    "trace the history of city planning over the past two decades",
+    "explain why wealthy districts should receive most of a city's planting budget",
+    "prove that heat-related illness is caused mainly by poverty rather than by temperature",
+    "argue that street trees are merely decorative and should be planted equally in every district",
+    "describe how trees cool neighborhoods and discuss a debate over where new trees should be planted"
+   ],
+   "answer": 4,
+   "topic": "Reading Comprehension",
+   "explain": "The passage explains the cooling mechanism (shade and water vapor), notes the unequal distribution of trees, and presents both the vulnerability-based planting policy and the critics' objection — a description of the phenomenon plus the debate about planting policy."
+  },
+  {
+   "q": "Passage: City planners once treated street trees as decoration, but research over the past two decades has recast them as infrastructure. A mature tree canopy can lower summer air temperatures in a neighborhood by several degrees, because leaves both shade surfaces and release water vapor. The effect is not evenly distributed: neighborhoods with the fewest trees are often the poorest, and they experience the highest rates of heat-related illness. Some cities have therefore begun allocating planting budgets according to heat vulnerability rather than distributing trees equally across districts. Critics object that such targeting can leave wealthier districts — whose residents pay more in taxes — with a deteriorating canopy. Yet even in well-treed districts, the marginal benefit of an additional tree is small compared with its benefit in a bare, heat-stressed neighborhood, where a single row of trees can measurably reduce emergency-room visits during a heat wave.\nAccording to the passage, a mature tree canopy lowers summer air temperatures in part because leaves",
+   "options": [
+    "encourage residents to use less air conditioning",
+    "block the wind that would otherwise carry heat away",
+    "draw heat out of the soil through their roots",
+    "reflect sunlight back into the atmosphere before it reaches the ground",
+    "shade surfaces and release water vapor"
+   ],
+   "answer": 4,
+   "topic": "Reading Comprehension",
+   "explain": "The passage states the two mechanisms directly: leaves 'both shade surfaces and release water vapor.' No other option is mentioned."
+  },
+  {
+   "q": "Passage: City planners once treated street trees as decoration, but research over the past two decades has recast them as infrastructure. A mature tree canopy can lower summer air temperatures in a neighborhood by several degrees, because leaves both shade surfaces and release water vapor. The effect is not evenly distributed: neighborhoods with the fewest trees are often the poorest, and they experience the highest rates of heat-related illness. Some cities have therefore begun allocating planting budgets according to heat vulnerability rather than distributing trees equally across districts. Critics object that such targeting can leave wealthier districts — whose residents pay more in taxes — with a deteriorating canopy. Yet even in well-treed districts, the marginal benefit of an additional tree is small compared with its benefit in a bare, heat-stressed neighborhood, where a single row of trees can measurably reduce emergency-room visits during a heat wave.\nThe passage suggests that an additional tree planted in a well-treed district would",
+   "options": [
+    "produce a greater reduction in emergency-room visits than one planted in a bare neighborhood",
+    "be opposed by residents of poorer neighborhoods",
+    "have no effect on temperatures at all",
+    "yield a smaller benefit than an additional tree planted in a heat-stressed neighborhood",
+    "lower temperatures more than a tree planted in a poor neighborhood"
+   ],
+   "answer": 3,
+   "topic": "Reading Comprehension",
+   "explain": "The passage says the marginal benefit of an additional tree in well-treed districts is 'small compared with its benefit in a bare, heat-stressed neighborhood.'"
+  },
+  {
+   "q": "Passage: City planners once treated street trees as decoration, but research over the past two decades has recast them as infrastructure. A mature tree canopy can lower summer air temperatures in a neighborhood by several degrees, because leaves both shade surfaces and release water vapor. The effect is not evenly distributed: neighborhoods with the fewest trees are often the poorest, and they experience the highest rates of heat-related illness. Some cities have therefore begun allocating planting budgets according to heat vulnerability rather than distributing trees equally across districts. Critics object that such targeting can leave wealthier districts — whose residents pay more in taxes — with a deteriorating canopy. Yet even in well-treed districts, the marginal benefit of an additional tree is small compared with its benefit in a bare, heat-stressed neighborhood, where a single row of trees can measurably reduce emergency-room visits during a heat wave.\nThe critics mentioned in the passage object to vulnerability-based planting primarily on the grounds that it",
+   "options": [
+    "is based on research that is only two decades old",
+    "increases emergency-room visits during heat waves",
+    "may leave higher-taxpaying districts with a worsening tree canopy",
+    "costs more than distributing trees equally",
+    "does not actually lower temperatures in poor neighborhoods"
+   ],
+   "answer": 2,
+   "topic": "Reading Comprehension",
+   "explain": "The critics' objection as stated: targeting 'can leave wealthier districts — whose residents pay more in taxes — with a deteriorating canopy.'"
+  },
+  {
+   "q": "Passage: In the early nineteenth century, sending a letter in Britain was expensive and complicated: postage was charged by distance and by the number of sheets, and it was usually paid by the recipient, who could refuse the letter and leave the post office unpaid. Rowland Hill proposed a radical simplification — a low, uniform charge based on weight alone, prepaid by the sender using an adhesive stamp. Critics predicted the Post Office would lose revenue, since the new penny rate was a fraction of the old average charge. Instead, letter volume soared; within a decade the number of letters sent had more than doubled, and the cheaper system, though it earned less per letter, served a far larger public. Hill's reform is now cited as an early demonstration that lowering the price of a network service can expand its use enough to offset the lower margin — though historians caution that rising literacy and railway expansion also contributed to the growth in mail.\nThe primary purpose of the passage is to",
+   "options": [
+    "explain how adhesive stamps are manufactured",
+    "show that Rowland Hill's critics were correct about revenue",
+    "describe a pricing reform and the unexpected growth in use that followed it",
+    "argue that railways were the main cause of the growth in mail",
+    "argue that the old postal system was fairer than the reformed one"
+   ],
+   "answer": 2,
+   "topic": "Reading Comprehension",
+   "explain": "The passage lays out the old system, Hill's simplified prepaid penny rate, the critics' prediction, and the opposite outcome — volume more than doubled."
+  },
+  {
+   "q": "Passage: In the early nineteenth century, sending a letter in Britain was expensive and complicated: postage was charged by distance and by the number of sheets, and it was usually paid by the recipient, who could refuse the letter and leave the post office unpaid. Rowland Hill proposed a radical simplification — a low, uniform charge based on weight alone, prepaid by the sender using an adhesive stamp. Critics predicted the Post Office would lose revenue, since the new penny rate was a fraction of the old average charge. Instead, letter volume soared; within a decade the number of letters sent had more than doubled, and the cheaper system, though it earned less per letter, served a far larger public. Hill's reform is now cited as an early demonstration that lowering the price of a network service can expand its use enough to offset the lower margin — though historians caution that rising literacy and railway expansion also contributed to the growth in mail.\nWhich of the following was true of the British postal system before Hill's reform, according to the passage?",
+   "options": [
+    "Postage was a low, uniform charge based on weight alone",
+    "Postage was usually paid by the recipient and depended on distance and the number of sheets",
+    "Recipients were required by law to accept every letter sent to them",
+    "The Post Office earned more per letter than it did after the reform was reversed",
+    "Senders prepaid postage using adhesive stamps"
+   ],
+   "answer": 1,
+   "topic": "Reading Comprehension",
+   "explain": "Stated directly: charges were 'by distance and by the number of sheets' and 'usually paid by the recipient.' Options A and E describe Hill's new system, not the old one."
+  },
+  {
+   "q": "Passage: In the early nineteenth century, sending a letter in Britain was expensive and complicated: postage was charged by distance and by the number of sheets, and it was usually paid by the recipient, who could refuse the letter and leave the post office unpaid. Rowland Hill proposed a radical simplification — a low, uniform charge based on weight alone, prepaid by the sender using an adhesive stamp. Critics predicted the Post Office would lose revenue, since the new penny rate was a fraction of the old average charge. Instead, letter volume soared; within a decade the number of letters sent had more than doubled, and the cheaper system, though it earned less per letter, served a far larger public. Hill's reform is now cited as an early demonstration that lowering the price of a network service can expand its use enough to offset the lower margin — though historians caution that rising literacy and railway expansion also contributed to the growth in mail.\nCritics of Hill's proposal predicted a loss of revenue primarily because",
+   "options": [
+    "railway expansion would compete with the mail",
+    "they believed recipients would refuse more letters under the new system",
+    "adhesive stamps were expensive to produce",
+    "the proposed penny rate was far below the old average charge",
+    "rising literacy would reduce the need for letters"
+   ],
+   "answer": 3,
+   "topic": "Reading Comprehension",
+   "explain": "The passage gives the reason explicitly: the critics predicted losses 'since the new penny rate was a fraction of the old average charge.'"
+  },
+  {
+   "q": "Passage: In the early nineteenth century, sending a letter in Britain was expensive and complicated: postage was charged by distance and by the number of sheets, and it was usually paid by the recipient, who could refuse the letter and leave the post office unpaid. Rowland Hill proposed a radical simplification — a low, uniform charge based on weight alone, prepaid by the sender using an adhesive stamp. Critics predicted the Post Office would lose revenue, since the new penny rate was a fraction of the old average charge. Instead, letter volume soared; within a decade the number of letters sent had more than doubled, and the cheaper system, though it earned less per letter, served a far larger public. Hill's reform is now cited as an early demonstration that lowering the price of a network service can expand its use enough to offset the lower margin — though historians caution that rising literacy and railway expansion also contributed to the growth in mail.\nThe historians' caution mentioned at the end of the passage serves to",
+   "options": [
+    "argue that the Post Office actually lost money",
+    "deny that letter volume increased after the reform",
+    "suggest that the penny rate was not the only cause of the growth in mail",
+    "prove that railway expansion mattered more than price",
+    "show that Hill's reform was reversed within a decade"
+   ],
+   "answer": 2,
+   "topic": "Reading Comprehension",
+   "explain": "The caution names two other contributing factors — rising literacy and railway expansion — so it qualifies, without denying, the claim that the price cut drove the growth."
+  },
+  {
+   "q": "Passage: A translator of poetry faces a choice that a translator of prose can often avoid. A poem's meaning is carried not only by what its words denote but by sound, rhythm, and the spaces between lines; a version that reproduces the dictionary sense of every line may still fail as a poem. Some translators therefore practice what might be called compensation: unable to reproduce a pun in line three, they introduce a comparable wordplay in line nine, preserving the poem's overall texture at the cost of local fidelity. Purists object that compensation licenses invention. But the objection assumes that fidelity is measured line by line. If fidelity is instead owed to the whole work — its tone, energy, and effect on a reader — then a locally free rendering may be the most faithful one available.\nAs used in the passage, 'compensation' refers to the practice of",
+   "options": [
+    "translating every line as literally as possible",
+    "introducing an effect at one point in a translation to make up for an effect that could not be reproduced at another point",
+    "omitting lines that cannot be translated",
+    "paying a translator extra for difficult lines",
+    "adding explanatory footnotes about untranslatable words"
+   ],
+   "answer": 1,
+   "topic": "Reading Comprehension",
+   "explain": "The example defines it: unable to reproduce a pun in line three, the translator adds a comparable wordplay in line nine, preserving the overall texture."
+  },
+  {
+   "q": "Passage: A translator of poetry faces a choice that a translator of prose can often avoid. A poem's meaning is carried not only by what its words denote but by sound, rhythm, and the spaces between lines; a version that reproduces the dictionary sense of every line may still fail as a poem. Some translators therefore practice what might be called compensation: unable to reproduce a pun in line three, they introduce a comparable wordplay in line nine, preserving the poem's overall texture at the cost of local fidelity. Purists object that compensation licenses invention. But the objection assumes that fidelity is measured line by line. If fidelity is instead owed to the whole work — its tone, energy, and effect on a reader — then a locally free rendering may be the most faithful one available.\nThe purists' objection to compensation rests on the assumption that",
+   "options": [
+    "fidelity in translation is properly judged line by line",
+    "wordplay is the most important feature of any poem",
+    "readers do not notice a poem's tone or energy",
+    "translators are generally careless",
+    "poems have no meaning beyond what their words denote"
+   ],
+   "answer": 0,
+   "topic": "Reading Comprehension",
+   "explain": "The passage states it directly: 'the objection assumes that fidelity is measured line by line.'"
+  },
+  {
+   "q": "Passage: A translator of poetry faces a choice that a translator of prose can often avoid. A poem's meaning is carried not only by what its words denote but by sound, rhythm, and the spaces between lines; a version that reproduces the dictionary sense of every line may still fail as a poem. Some translators therefore practice what might be called compensation: unable to reproduce a pun in line three, they introduce a comparable wordplay in line nine, preserving the poem's overall texture at the cost of local fidelity. Purists object that compensation licenses invention. But the objection assumes that fidelity is measured line by line. If fidelity is instead owed to the whole work — its tone, energy, and effect on a reader — then a locally free rendering may be the most faithful one available.\nThe author suggests that a translation which departs from the literal wording in places may nonetheless",
+   "options": [
+    "be the most faithful rendering available, if faithfulness is owed to the whole work",
+    "reproduce the dictionary sense of every line",
+    "be judged a failure as a poem",
+    "please purists more than a literal translation would",
+    "abandon the poem's tone and energy"
+   ],
+   "answer": 0,
+   "topic": "Reading Comprehension",
+   "explain": "The closing sentence: if fidelity is owed to the whole work, 'a locally free rendering may be the most faithful one available.'"
+  },
+  {
+   "q": "Passage: Before 1977, biologists assumed that nearly all life depended, directly or indirectly, on sunlight: plants and algae captured solar energy, and everything else ate them or ate what ate them. The discovery of dense communities of organisms around hydrothermal vents on the deep ocean floor overturned that assumption. In total darkness, more than two miles below the surface, giant tube worms and clams thrived, sustained not by photosynthesis but by bacteria that harvest chemical energy from hydrogen sulfide in the vent water. The vent communities showed that an ecosystem could rest on chemosynthesis instead. Yet the discovery should not be overstated: vent ecosystems are local exceptions, dependent on unusual geology, and the overwhelming majority of Earth's biomass still traces its energy to the sun.\nThe passage presents the discovery of the hydrothermal vent communities primarily as evidence that",
+   "options": [
+    "tube worms are more common than previously believed",
+    "sunlight is unimportant to life on Earth",
+    "photosynthesis also occurs in total darkness",
+    "an ecosystem can be based on chemical energy rather than on sunlight",
+    "the deep ocean floor contains no life dependent on sunlight"
+   ],
+   "answer": 3,
+   "topic": "Reading Comprehension",
+   "explain": "The passage's own conclusion: 'The vent communities showed that an ecosystem could rest on chemosynthesis instead.' The claim that sunlight is unimportant overstates the finding — the passage explicitly warns against that."
+  },
+  {
+   "q": "Passage: Before 1977, biologists assumed that nearly all life depended, directly or indirectly, on sunlight: plants and algae captured solar energy, and everything else ate them or ate what ate them. The discovery of dense communities of organisms around hydrothermal vents on the deep ocean floor overturned that assumption. In total darkness, more than two miles below the surface, giant tube worms and clams thrived, sustained not by photosynthesis but by bacteria that harvest chemical energy from hydrogen sulfide in the vent water. The vent communities showed that an ecosystem could rest on chemosynthesis instead. Yet the discovery should not be overstated: vent ecosystems are local exceptions, dependent on unusual geology, and the overwhelming majority of Earth's biomass still traces its energy to the sun.\nAccording to the passage, the tube worms at the vents are sustained by",
+   "options": [
+    "sunlight penetrating to the ocean floor",
+    "bacteria that obtain energy from hydrogen sulfide in the vent water",
+    "algae that drift down from the sunlit surface",
+    "clams that filter food from the water",
+    "plants growing around the vents"
+   ],
+   "answer": 1,
+   "topic": "Reading Comprehension",
+   "explain": "Stated directly: the worms are 'sustained not by photosynthesis but by bacteria that harvest chemical energy from hydrogen sulfide in the vent water.'"
+  },
+  {
+   "q": "Passage: Before 1977, biologists assumed that nearly all life depended, directly or indirectly, on sunlight: plants and algae captured solar energy, and everything else ate them or ate what ate them. The discovery of dense communities of organisms around hydrothermal vents on the deep ocean floor overturned that assumption. In total darkness, more than two miles below the surface, giant tube worms and clams thrived, sustained not by photosynthesis but by bacteria that harvest chemical energy from hydrogen sulfide in the vent water. The vent communities showed that an ecosystem could rest on chemosynthesis instead. Yet the discovery should not be overstated: vent ecosystems are local exceptions, dependent on unusual geology, and the overwhelming majority of Earth's biomass still traces its energy to the sun.\nThe author cautions against overstating the discovery because",
+   "options": [
+    "the vent communities turned out to be less dense than first reported",
+    "chemosynthesis has since been shown to be a form of photosynthesis",
+    "vent ecosystems are unusual local cases, while most of Earth's biomass still depends on solar energy",
+    "biologists no longer accept that the communities exist",
+    "hydrogen sulfide is too rare to support most ecosystems near cities"
+   ],
+   "answer": 2,
+   "topic": "Reading Comprehension",
+   "explain": "The final sentence: vent ecosystems 'are local exceptions, dependent on unusual geology, and the overwhelming majority of Earth's biomass still traces its energy to the sun.'"
+  },
+  {
+   "q": "Far from being ______, the committee's report was a model of clarity: every recommendation was stated plainly and supported with evidence.",
+   "options": [
+    "expensive",
+    "lengthy",
+    "hasty",
+    "controversial",
+    "obscure"
+   ],
+   "answer": 4,
+   "topic": "Text Completion",
+   "explain": "'Far from being X' plus 'a model of clarity' requires the opposite of clear: obscure. A report can be lengthy, controversial, or hasty and still be clearly written, so only 'obscure' is ruled out by the clarity clause."
+  },
+  {
+   "q": "The novelist's early work was dismissed as derivative, but her later novels were praised for their ______ handling of time, weaving past and present into a single narrative.",
+   "options": [
+    "clumsy",
+    "innovative",
+    "conventional",
+    "timid",
+    "careless"
+   ],
+   "answer": 1,
+   "topic": "Text Completion",
+   "explain": "The contrast with 'derivative' and the praise require a word meaning original and inventive: innovative. 'Conventional' repeats the fault of the early work rather than contrasting with it."
+  },
+  {
+   "q": "Although the medicine is ______ in most patients, a small number experience severe side effects, so doctors must weigh its benefits against its risks.",
+   "options": [
+    "ineffective",
+    "costly",
+    "experimental",
+    "effective",
+    "rare"
+   ],
+   "answer": 3,
+   "topic": "Text Completion",
+   "explain": "'Although' plus 'weigh its benefits against its risks' requires a benefit in the blank: effective. 'Ineffective' would leave no benefit to weigh."
+  },
+  {
+   "q": "The diplomat's remarks were deliberately ______: each side in the negotiation could interpret them as support for its own position.",
+   "options": [
+    "ambiguous",
+    "hostile",
+    "brief",
+    "candid",
+    "eloquent"
+   ],
+   "answer": 0,
+   "topic": "Text Completion",
+   "explain": "Remarks that each side can read as supporting its own position are open to more than one interpretation: ambiguous. 'Candid' (frank and clear) is the opposite of what the clue describes."
+  },
+  {
+   "q": "He was a ______ host, anticipating his guests' needs before they had even expressed them.",
+   "options": [
+    "solicitous",
+    "reluctant",
+    "frugal",
+    "negligent",
+    "distant"
+   ],
+   "answer": 0,
+   "topic": "Text Completion",
+   "explain": "Anticipating guests' needs before they are expressed is attentive, caring concern for others: solicitous. The other options describe indifference or unrelated traits."
+  },
+  {
+   "q": "The experiment's results were ______: the same procedure, repeated three times, produced the same measurements on each occasion.",
+   "options": [
+    "ambiguous",
+    "negligible",
+    "anomalous",
+    "reproducible",
+    "preliminary"
+   ],
+   "answer": 3,
+   "topic": "Text Completion",
+   "explain": "Results that the same procedure reproduces identically on repetition are reproducible. 'Anomalous' would mean deviating from what is expected, the reverse of the clue."
+  },
+  {
+   "q": "Once hailed as a visionary, the director grew ______ in her later career, refusing to consider any approach she had not herself devised.",
+   "options": [
+    "dogmatic",
+    "humble",
+    "versatile",
+    "cautious",
+    "prolific"
+   ],
+   "answer": 0,
+   "topic": "Text Completion",
+   "explain": "Refusing to consider any approach but one's own is rigid adherence to one's own ideas: dogmatic. 'Versatile' and 'humble' contradict the clue."
+  },
+  {
+   "q": "The archaeologist's theory, though initially met with ______, is now accepted by nearly all specialists in the field.",
+   "options": [
+    "praise",
+    "skepticism",
+    "acclaim",
+    "curiosity",
+    "publicity"
+   ],
+   "answer": 1,
+   "topic": "Text Completion",
+   "explain": "'Though' requires an initial reception that contrasts with present acceptance: skepticism. 'Acclaim' and 'praise' would not contrast with being accepted now."
+  },
+  {
+   "q": "City X installed red-light cameras at several intersections, and accidents at those intersections fell by 20 percent in the following year. The city council concluded that the cameras caused the decline in accidents.\nWhich of the following, if true, most seriously weakens the council's conclusion?",
+   "options": [
+    "The cameras were installed at the intersections with the highest accident rates",
+    "Some drivers in City X dislike being photographed at intersections",
+    "Accidents at intersections without cameras in City X also fell slightly that year, by 2 percent",
+    "During the same year, the city also resurfaced the roads and installed brighter lighting at those intersections",
+    "Red-light cameras have been installed in many other cities"
+   ],
+   "answer": 3,
+   "topic": "Critical Reasoning",
+   "explain": "The resurfacing and brighter lighting provide an alternative cause for the same decline at the same intersections, undercutting the claim that the cameras caused it. A small citywide dip in accidents is far too small to explain a 20 percent fall at the camera intersections."
+  },
+  {
+   "q": "Employees who take a short walk after lunch report higher afternoon concentration than employees who remain at their desks. A manager concludes that taking a walk after lunch improves concentration.\nWhich of the following, if true, most strengthens the manager's conclusion?",
+   "options": [
+    "Employees who walk after lunch also tend to drink more water",
+    "The two groups of employees were similar in age, type of work, and morning workload",
+    "Afternoon concentration is important for job performance",
+    "Some employees who remain at their desks also report high concentration",
+    "Most employees say they enjoy walking after lunch"
+   ],
+   "answer": 1,
+   "topic": "Critical Reasoning",
+   "explain": "If the walkers and non-walkers were alike in other respects, differences in those other respects are unlikely to explain the concentration gap, leaving the walk itself as the plausible cause."
+  },
+  {
+   "q": "A company plans to increase its profits by lowering the prices of its products, reasoning that lower prices will attract more customers.\nThe plan rests on which of the following assumptions?",
+   "options": [
+    "The increase in the number of units sold will be large enough to offset the lower price per unit",
+    "Lower prices always increase profits",
+    "The company's competitors will also lower their prices",
+    "The company's products are currently the most expensive in their market",
+    "Customers prefer lower prices to higher quality"
+   ],
+   "answer": 0,
+   "topic": "Critical Reasoning",
+   "explain": "Lowering price cuts the profit on each unit; profit rises only if the extra volume more than makes up for it. That is exactly the assumption stated. Without it the plan's reasoning collapses."
+  },
+  {
+   "q": "All of the engineers at Firm F who speak German also speak French. Some of the engineers at Firm F who speak French also speak Spanish. Marta is an engineer at Firm F and she speaks German.\nIf the statements above are true, which of the following must also be true?",
+   "options": [
+    "Marta speaks Spanish",
+    "Marta is the only engineer at Firm F who speaks German",
+    "Every engineer at Firm F who speaks Spanish also speaks German",
+    "Some engineers at Firm F speak German but not French",
+    "Marta speaks French"
+   ],
+   "answer": 4,
+   "topic": "Critical Reasoning",
+   "explain": "Marta speaks German, and every German-speaking engineer at F also speaks French, so Marta speaks French. Spanish is guaranteed only for 'some' French speakers, not necessarily Marta."
+  },
+  {
+   "q": "Mayor: 'We must either raise taxes or close the public library. Clearly, then, we must raise taxes, since closing the library is out of the question.'\nThe mayor's argument is most vulnerable to criticism on the grounds that it",
+   "options": [
+    "attacks the character of its opponents instead of their arguments",
+    "relies on a sample that is too small to support a general claim",
+    "assumes that what is true of the city as a whole is true of each resident",
+    "appeals to emotion rather than to evidence",
+    "treats two options as if they were the only possibilities, when other possibilities may exist"
+   ],
+   "answer": 4,
+   "topic": "Critical Reasoning",
+   "explain": "The argument presents an either/or choice without establishing that no third option exists (for example, cutting other spending or finding new revenue) — a false dilemma."
+  },
+  {
+   "q": "Last year a popular restaurant raised its prices by 15 percent. Surprisingly, the number of customers it served each week increased rather than decreased.\nWhich of the following, if true, most helps to explain the increase in customers?",
+   "options": [
+    "Several competing restaurants in the same neighborhood closed during the year before last",
+    "The restaurant increased the size of its dining room five years ago",
+    "Shortly before the price increase, the restaurant was featured in a widely watched television program, bringing it to the attention of many new diners",
+    "The restaurant's food costs also rose during the year",
+    "Most of the restaurant's regular customers did not notice the price increase"
+   ],
+   "answer": 2,
+   "topic": "Critical Reasoning",
+   "explain": "The television feature supplies a new source of customers large enough to outweigh any customers lost to higher prices. Competing restaurants that closed the year before last cannot explain a change that followed last year's price rise."
+  },
+  {
+   "q": "Advertisement: 'Nine out of ten dentists surveyed recommend BrightSmile toothpaste. BrightSmile must therefore be the best toothpaste for your teeth.'\nWhich of the following, if true, most seriously weakens the advertisement's argument?",
+   "options": [
+    "The survey was conducted last year",
+    "BrightSmile is more expensive than most other toothpastes",
+    "In the survey, dentists were asked to choose among three brands, all of which are made by the company that makes BrightSmile",
+    "Many people choose toothpaste based on flavor",
+    "Some dentists recommend more than one brand of toothpaste"
+   ],
+   "answer": 2,
+   "topic": "Critical Reasoning",
+   "explain": "If the 'survey' only offered brands from the same maker, the nine-out-of-ten figure does not compare BrightSmile with the wider market at all, so it cannot support the claim that BrightSmile is the best toothpaste."
+  },
+  {
+   "q": "Farmers who switched to a new seed variety last season reported higher yields than in previous seasons. A seed company concludes that the new variety itself causes higher yields.\nThe conclusion depends on the assumption that",
+   "options": [
+    "higher yields always lead to higher profits for farmers",
+    "the new seed variety is more expensive than the old one",
+    "the farmers reported their yields honestly to their neighbors",
+    "all farmers will eventually switch to the new variety",
+    "the farmers who switched did not also change other practices, such as irrigation or fertilizer use, that could account for the higher yields"
+   ],
+   "answer": 4,
+   "topic": "Critical Reasoning",
+   "explain": "For the variety itself to be the cause, rival explanations must be excluded; the argument assumes the switchers changed nothing else that affects yield. If they also irrigated more, the conclusion would not follow."
+  }
+ ]
+}

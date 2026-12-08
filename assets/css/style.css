@@ -403,3 +403,17 @@ button.bookmark-item:hover,a.bookmark-item:hover{border-color:var(--brand);backg
 @media (prefers-reduced-motion:reduce){
   .js .reveal{opacity:1;transform:none}
 }
+
+/* ---- Downloads & materials (exam hubs + type pages) ---- */
+.dl-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin:var(--s3) 0}
+.dl-item{background:#fff;border:1px solid var(--line);border-radius:var(--r-m);box-shadow:var(--sh-1);padding:24px;display:flex;flex-direction:column}
+.dl-item .dl-kind{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-ink)}
+.dl-item .dl-title{font-weight:800;font-size:1.08rem;margin:6px 0;color:var(--brand-ink)}
+.dl-item .dl-ex{color:#43303c;font-size:.95rem;flex:1}
+.dl-item .dl-meta{font-size:.85rem;color:#6b5560;margin-top:8px}
+.dl-btn{display:inline-block;margin-top:14px;background:var(--brand,#DC143C);color:#fff;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:var(--r-s,8px);text-align:center;min-height:44px}
+.dl-btn:hover{filter:brightness(.92)}
+.ext-list{margin:var(--s3) 0;padding:0;list-style:none}
+.ext-list li{background:#fff;border:1px solid var(--line);border-radius:var(--r-m);padding:16px 20px;margin-bottom:12px}
+.ext-list a{font-weight:700;color:var(--brand-ink)}
+.ext-list .ext-note{display:block;font-size:.9rem;color:#43303c;margin-top:4px}

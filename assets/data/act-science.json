@@ -1,0 +1,429 @@
+{
+ "slug": "act-science",
+ "title": "ACT Science",
+ "intro": "Original practice questions written to the official Enhanced ACT blueprint for Science, which is now an optional section: the real section has 40 questions in 40 minutes across data-representation, research-summary, and conflicting-viewpoints passages, testing Interpretation of Data, Scientific Investigation, and Evaluation of Models, Inferences, and Experimental Results. This static, non-adaptive set has 35 questions in 35 minutes, keeping the real test's pace of one minute per question and its passage mix; all data needed are given in the passages. Because the official 1–36 section score comes from ACT's own equating across test forms, a raw score on this set cannot be converted to the official 1–36 scale — use it to judge accuracy and timing, not to predict a scaled score.",
+ "minutes": 35,
+ "negative": 0,
+ "questions": [
+  {
+   "q": "Passage: A student grew tomato seedlings under lamps fitted with filters of four different colors. All groups received the same soil, the same amount of water, the same lamp wattage, and 12 hours of light per day. Each group contained 50 seeds. After 3 weeks, the student recorded the results shown in Table 1.\n\nTable 1\nLight color | Germination (%) | Average height (cm) | Average number of leaves per plant\nWhite | 92 | 18.2 | 14\nRed | 88 | 15.6 | 12\nBlue | 85 | 12.4 | 11\nGreen | 70 | 7.9 | 6\n\nAccording to Table 1, the seedlings that grew tallest were those grown under:",
+   "options": [
+    "white light",
+    "red light",
+    "blue light",
+    "green light"
+   ],
+   "answer": 0,
+   "explain": "Table 1 gives average heights of 18.2 cm (white), 15.6 cm (red), 12.4 cm (blue), and 7.9 cm (green). The greatest height, 18.2 cm, occurred under white light.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: A student grew tomato seedlings under lamps fitted with filters of four different colors. All groups received the same soil, the same amount of water, the same lamp wattage, and 12 hours of light per day. Each group contained 50 seeds. After 3 weeks, the student recorded the results shown in Table 1.\n\nTable 1\nLight color | Germination (%) | Average height (cm) | Average number of leaves per plant\nWhite | 92 | 18.2 | 14\nRed | 88 | 15.6 | 12\nBlue | 85 | 12.4 | 11\nGreen | 70 | 7.9 | 6\n\nAccording to Table 1, the average height of the seedlings grown under white light exceeded the average height of those grown under green light by:",
+   "options": [
+    "7.9 cm",
+    "26.1 cm",
+    "10.3 cm",
+    "18.2 cm"
+   ],
+   "answer": 2,
+   "explain": "Subtract the two table values: 18.2 cm − 7.9 cm = 10.3 cm. (26.1 cm is their sum, not their difference.)",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: A student grew tomato seedlings under lamps fitted with filters of four different colors. All groups received the same soil, the same amount of water, the same lamp wattage, and 12 hours of light per day. Each group contained 50 seeds. After 3 weeks, the student recorded the results shown in Table 1.\n\nTable 1\nLight color | Germination (%) | Average height (cm) | Average number of leaves per plant\nWhite | 92 | 18.2 | 14\nRed | 88 | 15.6 | 12\nBlue | 85 | 12.4 | 11\nGreen | 70 | 7.9 | 6\n\nIn this experiment, which of the following was a variable that the student held constant across all four groups?",
+   "options": [
+    "The number of hours of light per day",
+    "The germination percentage",
+    "The color of the light",
+    "The average height of the seedlings"
+   ],
+   "answer": 0,
+   "explain": "The passage states every group received 12 hours of light per day, along with the same soil, water, and wattage — those were controlled. Light color was the variable deliberately changed, and height and germination were outcomes that were measured, not held constant.",
+   "topic": "Scientific Investigation"
+  },
+  {
+   "q": "Passage: A student grew tomato seedlings under lamps fitted with filters of four different colors. All groups received the same soil, the same amount of water, the same lamp wattage, and 12 hours of light per day. Each group contained 50 seeds. After 3 weeks, the student recorded the results shown in Table 1.\n\nTable 1\nLight color | Germination (%) | Average height (cm) | Average number of leaves per plant\nWhite | 92 | 18.2 | 14\nRed | 88 | 15.6 | 12\nBlue | 85 | 12.4 | 11\nGreen | 70 | 7.9 | 6\n\nOf the 50 seeds planted under red light, the number that germinated was most likely:",
+   "options": [
+    "38",
+    "12",
+    "44",
+    "88"
+   ],
+   "answer": 2,
+   "explain": "The germination rate under red light was 88%, and 88% of 50 seeds is 0.88 × 50 = 44 seeds. (88 is the percentage itself, not a count of seeds.)",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: A student grew tomato seedlings under lamps fitted with filters of four different colors. All groups received the same soil, the same amount of water, the same lamp wattage, and 12 hours of light per day. Each group contained 50 seeds. After 3 weeks, the student recorded the results shown in Table 1.\n\nTable 1\nLight color | Germination (%) | Average height (cm) | Average number of leaves per plant\nWhite | 92 | 18.2 | 14\nRed | 88 | 15.6 | 12\nBlue | 85 | 12.4 | 11\nGreen | 70 | 7.9 | 6\n\nA classmate claims that, in Table 1, the ranking of the light colors by average height is the same as their ranking by average number of leaves. Is this claim supported by the data?",
+   "options": [
+    "No; green ranks last in height but second in leaves.",
+    "Yes; both rankings are white, red, blue, green, in that order.",
+    "No; blue ranks second in height but third in leaves.",
+    "Yes; both rankings are green, red, blue, white, in that order."
+   ],
+   "answer": 1,
+   "explain": "By height: white 18.2 > red 15.6 > blue 12.4 > green 7.9. By leaves: white 14 > red 12 > blue 11 > green 6. The two orders are identical, so the claim is supported. Each \"No\" option misstates a table value. The remaining \"Yes\" option (green, red, blue, white) matches neither ranking in either direction — it swaps red and blue.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: A student grew tomato seedlings under lamps fitted with filters of four different colors. All groups received the same soil, the same amount of water, the same lamp wattage, and 12 hours of light per day. Each group contained 50 seeds. After 3 weeks, the student recorded the results shown in Table 1.\n\nTable 1\nLight color | Germination (%) | Average height (cm) | Average number of leaves per plant\nWhite | 92 | 18.2 | 14\nRed | 88 | 15.6 | 12\nBlue | 85 | 12.4 | 11\nGreen | 70 | 7.9 | 6\n\nThe student is concerned that the filters might also change how much heat reaches the seedlings, which could affect growth. Which change to the experiment would best address this concern?",
+   "options": [
+    "Repeat the experiment using 100 seeds per group instead of 50.",
+    "Measure the temperature at the seedlings in each group and adjust the lamps so all groups receive equal heat.",
+    "Remove the green filter group from the experiment.",
+    "Measure the seedlings after 6 weeks instead of 3 weeks."
+   ],
+   "answer": 1,
+   "explain": "The concern is a confounding variable — heat differing between groups. Only measuring and equalizing the heat removes that confound. More seeds, fewer groups, or a longer growing period leave any heat differences in place.",
+   "topic": "Scientific Investigation"
+  },
+  {
+   "q": "Passage: The solubility of a substance is the maximum mass of it, in grams, that will dissolve in 100 g of water at a given temperature. Table 1 shows the solubilities of potassium nitrate (KNO3) and of sucrose (table sugar) at five temperatures.\n\nTable 1\nTemperature (°C) | KNO3 solubility (g/100 g water) | Sucrose solubility (g/100 g water)\n0 | 13 | 179\n20 | 32 | 204\n40 | 64 | 238\n60 | 110 | 287\n80 | 169 | 360\n\nAccording to Table 1, the solubility of KNO3 at 40 °C is:",
+   "options": [
+    "110 g per 100 g of water",
+    "238 g per 100 g of water",
+    "32 g per 100 g of water",
+    "64 g per 100 g of water"
+   ],
+   "answer": 3,
+   "explain": "In the KNO3 column, the row for 40 °C reads 64. (238 is sucrose's solubility at 40 °C; 32 and 110 are KNO3's values at 20 °C and 60 °C.)",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: The solubility of a substance is the maximum mass of it, in grams, that will dissolve in 100 g of water at a given temperature. Table 1 shows the solubilities of potassium nitrate (KNO3) and of sucrose (table sugar) at five temperatures.\n\nTable 1\nTemperature (°C) | KNO3 solubility (g/100 g water) | Sucrose solubility (g/100 g water)\n0 | 13 | 179\n20 | 32 | 204\n40 | 64 | 238\n60 | 110 | 287\n80 | 169 | 360\n\nAccording to Table 1, as the temperature increases from 0 °C to 80 °C, the solubility of sucrose:",
+   "options": [
+    "decreases at every step shown",
+    "increases, then decreases after 60 °C",
+    "increases at every step shown",
+    "stays the same until 40 °C, then increases"
+   ],
+   "answer": 2,
+   "explain": "Sucrose's values rise at each step: 179, 204, 238, 287, 360. There is no decrease or plateau anywhere in the table.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: The solubility of a substance is the maximum mass of it, in grams, that will dissolve in 100 g of water at a given temperature. Table 1 shows the solubilities of potassium nitrate (KNO3) and of sucrose (table sugar) at five temperatures.\n\nTable 1\nTemperature (°C) | KNO3 solubility (g/100 g water) | Sucrose solubility (g/100 g water)\n0 | 13 | 179\n20 | 32 | 204\n40 | 64 | 238\n60 | 110 | 287\n80 | 169 | 360\n\nBetween 20 °C and 60 °C, the solubility of KNO3 increased by:",
+   "options": [
+    "110 g per 100 g of water",
+    "142 g per 100 g of water",
+    "78 g per 100 g of water",
+    "46 g per 100 g of water"
+   ],
+   "answer": 2,
+   "explain": "At 60 °C the solubility is 110 and at 20 °C it is 32, so the increase is 110 − 32 = 78 g per 100 g of water. (142 adds the two values instead of subtracting.)",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: The solubility of a substance is the maximum mass of it, in grams, that will dissolve in 100 g of water at a given temperature. Table 1 shows the solubilities of potassium nitrate (KNO3) and of sucrose (table sugar) at five temperatures.\n\nTable 1\nTemperature (°C) | KNO3 solubility (g/100 g water) | Sucrose solubility (g/100 g water)\n0 | 13 | 179\n20 | 32 | 204\n40 | 64 | 238\n60 | 110 | 287\n80 | 169 | 360\n\nAt 80 °C, how much more sucrose than KNO3 can dissolve in 100 g of water?",
+   "options": [
+    "360 g",
+    "191 g",
+    "529 g",
+    "169 g"
+   ],
+   "answer": 1,
+   "explain": "At 80 °C, sucrose's solubility is 360 g and KNO3's is 169 g; the difference is 360 − 169 = 191 g. (529 g is their sum.)",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: The solubility of a substance is the maximum mass of it, in grams, that will dissolve in 100 g of water at a given temperature. Table 1 shows the solubilities of potassium nitrate (KNO3) and of sucrose (table sugar) at five temperatures.\n\nTable 1\nTemperature (°C) | KNO3 solubility (g/100 g water) | Sucrose solubility (g/100 g water)\n0 | 13 | 179\n20 | 32 | 204\n40 | 64 | 238\n60 | 110 | 287\n80 | 169 | 360\n\nA student claims that the solubility of KNO3 exactly doubles for every 20 °C increase in temperature. Do the data in Table 1 support this claim?",
+   "options": [
+    "No; the increases are 19, 32, 46, and 59 g, so the solubility more than doubles from 0 °C to 20 °C but less than doubles from 40 °C to 60 °C.",
+    "Yes; each value in the KNO3 column is exactly twice the previous value.",
+    "No; the solubility of KNO3 decreases as temperature rises.",
+    "Yes; the solubility rises by the same amount at each step."
+   ],
+   "answer": 0,
+   "explain": "Check the ratios: 13 → 32 is more than double, 32 → 64 is exactly double, 64 → 110 is less than double, and 110 → 169 is less than double. The step increases (19, 32, 46, 59) are not constant either, so neither \"exactly doubles\" nor \"rises by the same amount\" holds.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: The solubility of a substance is the maximum mass of it, in grams, that will dissolve in 100 g of water at a given temperature. Table 1 shows the solubilities of potassium nitrate (KNO3) and of sucrose (table sugar) at five temperatures.\n\nTable 1\nTemperature (°C) | KNO3 solubility (g/100 g water) | Sucrose solubility (g/100 g water)\n0 | 13 | 179\n20 | 32 | 204\n40 | 64 | 238\n60 | 110 | 287\n80 | 169 | 360\n\nBased on Table 1, each successive 20 °C increase in temperature raises the solubility of KNO3 by an amount that:",
+   "options": [
+    "alternates between large and small",
+    "grows larger at each step",
+    "grows smaller at each step",
+    "stays exactly the same at each step"
+   ],
+   "answer": 1,
+   "explain": "The successive increases are 32 − 13 = 19, 64 − 32 = 32, 110 − 64 = 46, and 169 − 110 = 59 g. Each increase is larger than the one before it.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Students investigated what affects the period of a pendulum — the time for one complete back-and-forth swing.\n\nStudy 1: A pendulum bob with a mass of 0.20 kg was hung from strings of different lengths. For each length, the bob was released from the same small angle, and the period was measured three times and averaged.\n\nTable 1 (Study 1)\nString length (m) | Period (s)\n0.25 | 1.00\n0.50 | 1.42\n1.00 | 2.01\n1.50 | 2.46\n\nStudy 2: The string length was fixed at 1.00 m, and bobs of different masses were used. The release angle was the same as in Study 1.\n\nTable 2 (Study 2)\nBob mass (kg) | Period (s)\n0.10 | 2.00\n0.20 | 2.01\n0.40 | 1.99\n0.80 | 2.02\n\nAccording to Table 1, the period of the pendulum with a string length of 0.50 m was:",
+   "options": [
+    "2.01 s",
+    "2.46 s",
+    "1.00 s",
+    "1.42 s"
+   ],
+   "answer": 3,
+   "explain": "Table 1 pairs the 0.50 m length with a period of 1.42 s. The other values belong to the 0.25 m, 1.00 m, and 1.50 m rows.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: Students investigated what affects the period of a pendulum — the time for one complete back-and-forth swing.\n\nStudy 1: A pendulum bob with a mass of 0.20 kg was hung from strings of different lengths. For each length, the bob was released from the same small angle, and the period was measured three times and averaged.\n\nTable 1 (Study 1)\nString length (m) | Period (s)\n0.25 | 1.00\n0.50 | 1.42\n1.00 | 2.01\n1.50 | 2.46\n\nStudy 2: The string length was fixed at 1.00 m, and bobs of different masses were used. The release angle was the same as in Study 1.\n\nTable 2 (Study 2)\nBob mass (kg) | Period (s)\n0.10 | 2.00\n0.20 | 2.01\n0.40 | 1.99\n0.80 | 2.02\n\nAccording to the results of Study 1, as the string length increased, the period of the pendulum:",
+   "options": [
+    "decreased",
+    "stayed exactly the same",
+    "increased",
+    "increased, then decreased"
+   ],
+   "answer": 2,
+   "explain": "The periods in Table 1 rise steadily with length: 1.00, 1.42, 2.01, 2.46 s. There is no decrease or plateau.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: Students investigated what affects the period of a pendulum — the time for one complete back-and-forth swing.\n\nStudy 1: A pendulum bob with a mass of 0.20 kg was hung from strings of different lengths. For each length, the bob was released from the same small angle, and the period was measured three times and averaged.\n\nTable 1 (Study 1)\nString length (m) | Period (s)\n0.25 | 1.00\n0.50 | 1.42\n1.00 | 2.01\n1.50 | 2.46\n\nStudy 2: The string length was fixed at 1.00 m, and bobs of different masses were used. The release angle was the same as in Study 1.\n\nTable 2 (Study 2)\nBob mass (kg) | Period (s)\n0.10 | 2.00\n0.20 | 2.01\n0.40 | 1.99\n0.80 | 2.02\n\nIn Study 2, which variables were held constant?",
+   "options": [
+    "String length and release angle",
+    "Period and bob mass",
+    "Bob mass and string length",
+    "String length and period"
+   ],
+   "answer": 0,
+   "explain": "Study 2 fixed the string at 1.00 m and used the same release angle as Study 1, while bob mass was the variable changed. The period was the outcome measured, so it cannot have been held constant.",
+   "topic": "Scientific Investigation"
+  },
+  {
+   "q": "Passage: Students investigated what affects the period of a pendulum — the time for one complete back-and-forth swing.\n\nStudy 1: A pendulum bob with a mass of 0.20 kg was hung from strings of different lengths. For each length, the bob was released from the same small angle, and the period was measured three times and averaged.\n\nTable 1 (Study 1)\nString length (m) | Period (s)\n0.25 | 1.00\n0.50 | 1.42\n1.00 | 2.01\n1.50 | 2.46\n\nStudy 2: The string length was fixed at 1.00 m, and bobs of different masses were used. The release angle was the same as in Study 1.\n\nTable 2 (Study 2)\nBob mass (kg) | Period (s)\n0.10 | 2.00\n0.20 | 2.01\n0.40 | 1.99\n0.80 | 2.02\n\nA student concludes from Study 2 that increasing a pendulum's mass increases its period. Do the data support this conclusion?",
+   "options": [
+    "Yes; the period rose from 2.00 s to 2.02 s as the mass increased.",
+    "Yes; heavier bobs always swing more slowly.",
+    "No; the period decreased steadily as mass increased.",
+    "No; the period stayed at about 2.00 s even though the mass increased eightfold."
+   ],
+   "answer": 3,
+   "explain": "Across an eightfold mass increase (0.10 to 0.80 kg), the periods were 2.00, 2.01, 1.99, and 2.02 s — essentially unchanged, with differences of ±0.02 s consistent with measurement variation rather than a trend. There is no steady rise or fall to support the conclusion.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Students investigated what affects the period of a pendulum — the time for one complete back-and-forth swing.\n\nStudy 1: A pendulum bob with a mass of 0.20 kg was hung from strings of different lengths. For each length, the bob was released from the same small angle, and the period was measured three times and averaged.\n\nTable 1 (Study 1)\nString length (m) | Period (s)\n0.25 | 1.00\n0.50 | 1.42\n1.00 | 2.01\n1.50 | 2.46\n\nStudy 2: The string length was fixed at 1.00 m, and bobs of different masses were used. The release angle was the same as in Study 1.\n\nTable 2 (Study 2)\nBob mass (kg) | Period (s)\n0.10 | 2.00\n0.20 | 2.01\n0.40 | 1.99\n0.80 | 2.02\n\nIn Study 1, when the string length was multiplied by 4 (from 0.25 m to 1.00 m), the period was multiplied by approximately:",
+   "options": [
+    "2",
+    "16",
+    "4",
+    "1.5"
+   ],
+   "answer": 0,
+   "explain": "The period changed from 1.00 s to 2.01 s, a factor of 2.01/1.00 ≈ 2. This is consistent with the period depending on the square root of the length (√4 = 2), not on the length itself (which would give a factor of 4).",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: Students investigated what affects the period of a pendulum — the time for one complete back-and-forth swing.\n\nStudy 1: A pendulum bob with a mass of 0.20 kg was hung from strings of different lengths. For each length, the bob was released from the same small angle, and the period was measured three times and averaged.\n\nTable 1 (Study 1)\nString length (m) | Period (s)\n0.25 | 1.00\n0.50 | 1.42\n1.00 | 2.01\n1.50 | 2.46\n\nStudy 2: The string length was fixed at 1.00 m, and bobs of different masses were used. The release angle was the same as in Study 1.\n\nTable 2 (Study 2)\nBob mass (kg) | Period (s)\n0.10 | 2.00\n0.20 | 2.01\n0.40 | 1.99\n0.80 | 2.02\n\nWhy did the students measure the period three times for each string length and average the results?",
+   "options": [
+    "To reduce the effect of random timing errors on the reported period",
+    "To test three different release angles",
+    "To make the pendulum swing faster",
+    "To change the mass of the bob between trials"
+   ],
+   "answer": 0,
+   "explain": "Repeated measurements averaged together cancel out small random errors in starting and stopping the timer. Repetition does not change the swing speed, and the release angle and mass were deliberately kept the same within Study 1.",
+   "topic": "Scientific Investigation"
+  },
+  {
+   "q": "Passage: Catalase is an enzyme found in living cells that speeds the breakdown of hydrogen peroxide, releasing oxygen gas. Students measured catalase activity as the volume of oxygen produced per minute (mL/min).\n\nStudy 1: The temperature was held at 37 °C while the pH of the solution was varied.\n\nTable 1 (Study 1)\npH | Activity (mL/min)\n3 | 2\n5 | 8\n7 | 15\n9 | 9\n11 | 3\n\nStudy 2: The pH was held at 7 while the temperature was varied.\n\nTable 2 (Study 2)\nTemperature (°C) | Activity (mL/min)\n10 | 6\n25 | 12\n37 | 15\n50 | 7\n65 | 1\n\nAccording to Study 1, catalase activity was greatest at a pH of:",
+   "options": [
+    "7",
+    "11",
+    "3",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "Table 1 lists activities of 2, 8, 15, 9, and 3 mL/min for pH 3, 5, 7, 9, and 11. The maximum, 15 mL/min, occurs at pH 7.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: Catalase is an enzyme found in living cells that speeds the breakdown of hydrogen peroxide, releasing oxygen gas. Students measured catalase activity as the volume of oxygen produced per minute (mL/min).\n\nStudy 1: The temperature was held at 37 °C while the pH of the solution was varied.\n\nTable 1 (Study 1)\npH | Activity (mL/min)\n3 | 2\n5 | 8\n7 | 15\n9 | 9\n11 | 3\n\nStudy 2: The pH was held at 7 while the temperature was varied.\n\nTable 2 (Study 2)\nTemperature (°C) | Activity (mL/min)\n10 | 6\n25 | 12\n37 | 15\n50 | 7\n65 | 1\n\nA student predicts that at pH 8, catalase activity (at 37 °C) would be between the values measured at pH 7 and pH 9. Is this prediction consistent with Table 1?",
+   "options": [
+    "Yes; activity falls from 15 mL/min at pH 7 to 9 mL/min at pH 9, so a value between them at pH 8 fits the trend.",
+    "No; activity rises steadily as pH increases, so pH 8 should exceed 15 mL/min.",
+    "No; Table 1 shows activity is 0 at every pH except 7.",
+    "Yes; activity at pH 8 must equal exactly 15 mL/min."
+   ],
+   "answer": 0,
+   "explain": "Activity peaks at pH 7 (15) and declines by pH 9 (9), so an intermediate value at pH 8 is consistent with the trend. Activity does not rise steadily with pH (it falls after 7), it is not zero at other pH values, and interpolation suggests a value between 9 and 15, not exactly 15.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Catalase is an enzyme found in living cells that speeds the breakdown of hydrogen peroxide, releasing oxygen gas. Students measured catalase activity as the volume of oxygen produced per minute (mL/min).\n\nStudy 1: The temperature was held at 37 °C while the pH of the solution was varied.\n\nTable 1 (Study 1)\npH | Activity (mL/min)\n3 | 2\n5 | 8\n7 | 15\n9 | 9\n11 | 3\n\nStudy 2: The pH was held at 7 while the temperature was varied.\n\nTable 2 (Study 2)\nTemperature (°C) | Activity (mL/min)\n10 | 6\n25 | 12\n37 | 15\n50 | 7\n65 | 1\n\nAccording to Study 2, at which temperature was catalase activity lowest?",
+   "options": [
+    "50 °C",
+    "10 °C",
+    "65 °C",
+    "37 °C"
+   ],
+   "answer": 2,
+   "explain": "Table 2 gives activities of 6, 12, 15, 7, and 1 mL/min at 10, 25, 37, 50, and 65 °C. The lowest value, 1 mL/min, is at 65 °C.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: Catalase is an enzyme found in living cells that speeds the breakdown of hydrogen peroxide, releasing oxygen gas. Students measured catalase activity as the volume of oxygen produced per minute (mL/min).\n\nStudy 1: The temperature was held at 37 °C while the pH of the solution was varied.\n\nTable 1 (Study 1)\npH | Activity (mL/min)\n3 | 2\n5 | 8\n7 | 15\n9 | 9\n11 | 3\n\nStudy 2: The pH was held at 7 while the temperature was varied.\n\nTable 2 (Study 2)\nTemperature (°C) | Activity (mL/min)\n10 | 6\n25 | 12\n37 | 15\n50 | 7\n65 | 1\n\nA researcher claims, based on Study 2, that catalase activity always increases as temperature increases. Do the data support this claim?",
+   "options": [
+    "Yes; activity rose at every temperature tested.",
+    "Yes; the highest activity occurred at the highest temperature.",
+    "No; activity decreased at every temperature tested.",
+    "No; activity increased up to 37 °C but then decreased at 50 °C and 65 °C."
+   ],
+   "answer": 3,
+   "explain": "Activity rose from 6 (10 °C) to 12 (25 °C) to 15 (37 °C), then fell to 7 (50 °C) and 1 (65 °C). The claim of an always-increasing relationship is contradicted by the two highest temperatures, and the maximum activity was at 37 °C, not at 65 °C.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Catalase is an enzyme found in living cells that speeds the breakdown of hydrogen peroxide, releasing oxygen gas. Students measured catalase activity as the volume of oxygen produced per minute (mL/min).\n\nStudy 1: The temperature was held at 37 °C while the pH of the solution was varied.\n\nTable 1 (Study 1)\npH | Activity (mL/min)\n3 | 2\n5 | 8\n7 | 15\n9 | 9\n11 | 3\n\nStudy 2: The pH was held at 7 while the temperature was varied.\n\nTable 2 (Study 2)\nTemperature (°C) | Activity (mL/min)\n10 | 6\n25 | 12\n37 | 15\n50 | 7\n65 | 1\n\nIn Study 1, the independent variable (the variable deliberately changed by the students) was:",
+   "options": [
+    "temperature",
+    "pH",
+    "volume of oxygen",
+    "activity"
+   ],
+   "answer": 1,
+   "explain": "In Study 1 the students varied the pH while holding temperature at 37 °C, so pH is the independent variable. Activity (measured as oxygen volume per minute) is the dependent outcome.",
+   "topic": "Scientific Investigation"
+  },
+  {
+   "q": "Passage: Catalase is an enzyme found in living cells that speeds the breakdown of hydrogen peroxide, releasing oxygen gas. Students measured catalase activity as the volume of oxygen produced per minute (mL/min).\n\nStudy 1: The temperature was held at 37 °C while the pH of the solution was varied.\n\nTable 1 (Study 1)\npH | Activity (mL/min)\n3 | 2\n5 | 8\n7 | 15\n9 | 9\n11 | 3\n\nStudy 2: The pH was held at 7 while the temperature was varied.\n\nTable 2 (Study 2)\nTemperature (°C) | Activity (mL/min)\n10 | 6\n25 | 12\n37 | 15\n50 | 7\n65 | 1\n\nBased on the results of both studies, catalase activity at pH 5 and 50 °C would most likely be:",
+   "options": [
+    "greater than 15 mL/min",
+    "less than 7 mL/min",
+    "exactly 15 mL/min",
+    "equal to 8 mL/min"
+   ],
+   "answer": 1,
+   "explain": "Each condition alone lowers activity from the optimum of 15: pH 5 (at 37 °C) gives 8, and 50 °C (at pH 7) gives 7. Combining two conditions that each move away from the optimum (pH 7, 37 °C) would be expected to reduce activity below either single change — so below 7 mL/min is the best-supported prediction.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Between 2010 and 2024, the population of perch in Lake Sorrel fell by about 60 percent. Two scientists offer different explanations.\n\nScientist 1: The cause is warming water. Over the past 20 years, the lake's average summer surface temperature has risen by 2 °C. Warm water holds less dissolved oxygen than cold water, and the lake's measured oxygen levels in late summer have fallen steadily over the same period. Perch are active fish with high oxygen needs. The worst fish kills on record occurred in the hottest summers, 2016 and 2021, when oxygen near the surface dropped sharply. As the climate continues to warm, the perch will be squeezed further unless oxygen levels recover.\n\nScientist 2: The cause is the quagga mussel, an invasive species first detected in the lake in 2012. Quagga mussels filter enormous volumes of water and consume the microscopic plankton that young perch depend on for food. The perch decline began in 2013, the year after the mussels appeared, and surveys show plankton levels have fallen by half since then. Samples of young perch show emptier stomachs than in records from before 2012. Oxygen levels, while lower in the hottest weeks, remain within the range perch tolerated for decades before the decline began.\n\nScientist 1's explanation of the perch decline is based primarily on the idea that:",
+   "options": [
+    "overfishing has removed too many adult perch",
+    "invasive mussels have eaten the plankton the perch feed on",
+    "the lake's plankton levels have fallen by half",
+    "warmer water holds less dissolved oxygen, which the perch need"
+   ],
+   "answer": 3,
+   "explain": "Scientist 1's chain is: temperature up → dissolved oxygen down → perch, which have high oxygen needs, suffer. The mussel-and-plankton account is Scientist 2's, overfishing is mentioned by neither scientist, and the halved plankton figure is Scientist 2's evidence.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Between 2010 and 2024, the population of perch in Lake Sorrel fell by about 60 percent. Two scientists offer different explanations.\n\nScientist 1: The cause is warming water. Over the past 20 years, the lake's average summer surface temperature has risen by 2 °C. Warm water holds less dissolved oxygen than cold water, and the lake's measured oxygen levels in late summer have fallen steadily over the same period. Perch are active fish with high oxygen needs. The worst fish kills on record occurred in the hottest summers, 2016 and 2021, when oxygen near the surface dropped sharply. As the climate continues to warm, the perch will be squeezed further unless oxygen levels recover.\n\nScientist 2: The cause is the quagga mussel, an invasive species first detected in the lake in 2012. Quagga mussels filter enormous volumes of water and consume the microscopic plankton that young perch depend on for food. The perch decline began in 2013, the year after the mussels appeared, and surveys show plankton levels have fallen by half since then. Samples of young perch show emptier stomachs than in records from before 2012. Oxygen levels, while lower in the hottest weeks, remain within the range perch tolerated for decades before the decline began.\n\nScientist 2's explanation depends most directly on which sequence of events?",
+   "options": [
+    "Water warmed; oxygen fell; fish kills occurred in 2016 and 2021.",
+    "Mussels arrived in 2012; plankton fell; young perch, deprived of food, declined starting in 2013.",
+    "Oxygen fell; plankton fell; mussels arrived to eat the remaining plankton.",
+    "Perch declined; this allowed mussels to spread through the lake."
+   ],
+   "answer": 1,
+   "explain": "Scientist 2's account is chronological: mussels detected in 2012, decline beginning in 2013, plankton halved, young perch with emptier stomachs. The warming sequence is Scientist 1's, the third option invents a causal order neither scientist states, and the fourth reverses Scientist 2's cause and effect.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Between 2010 and 2024, the population of perch in Lake Sorrel fell by about 60 percent. Two scientists offer different explanations.\n\nScientist 1: The cause is warming water. Over the past 20 years, the lake's average summer surface temperature has risen by 2 °C. Warm water holds less dissolved oxygen than cold water, and the lake's measured oxygen levels in late summer have fallen steadily over the same period. Perch are active fish with high oxygen needs. The worst fish kills on record occurred in the hottest summers, 2016 and 2021, when oxygen near the surface dropped sharply. As the climate continues to warm, the perch will be squeezed further unless oxygen levels recover.\n\nScientist 2: The cause is the quagga mussel, an invasive species first detected in the lake in 2012. Quagga mussels filter enormous volumes of water and consume the microscopic plankton that young perch depend on for food. The perch decline began in 2013, the year after the mussels appeared, and surveys show plankton levels have fallen by half since then. Samples of young perch show emptier stomachs than in records from before 2012. Oxygen levels, while lower in the hottest weeks, remain within the range perch tolerated for decades before the decline began.\n\nWhich of the following facts is accepted by both scientists?",
+   "options": [
+    "The perch population of Lake Sorrel has declined substantially.",
+    "The perch decline began in 2013.",
+    "Quagga mussels consume the plankton that young perch eat.",
+    "The lake's oxygen levels are too low for perch to tolerate."
+   ],
+   "answer": 0,
+   "explain": "Both scientists are explaining the same agreed fact — the roughly 60 percent decline. Whether oxygen is intolerably low is exactly what they dispute (Scientist 2 says it remains within the tolerated range), the 2013 start date is Scientist 2's claim, and the mussel feeding behavior is asserted by Scientist 2 alone.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: Between 2010 and 2024, the population of perch in Lake Sorrel fell by about 60 percent. Two scientists offer different explanations.\n\nScientist 1: The cause is warming water. Over the past 20 years, the lake's average summer surface temperature has risen by 2 °C. Warm water holds less dissolved oxygen than cold water, and the lake's measured oxygen levels in late summer have fallen steadily over the same period. Perch are active fish with high oxygen needs. The worst fish kills on record occurred in the hottest summers, 2016 and 2021, when oxygen near the surface dropped sharply. As the climate continues to warm, the perch will be squeezed further unless oxygen levels recover.\n\nScientist 2: The cause is the quagga mussel, an invasive species first detected in the lake in 2012. Quagga mussels filter enormous volumes of water and consume the microscopic plankton that young perch depend on for food. The perch decline began in 2013, the year after the mussels appeared, and surveys show plankton levels have fallen by half since then. Samples of young perch show emptier stomachs than in records from before 2012. Oxygen levels, while lower in the hottest weeks, remain within the range perch tolerated for decades before the decline began.\n\nWhich observation, if true, would most weaken Scientist 1's explanation?",
+   "options": [
+    "The summer of 2021 was the second-hottest on record.",
+    "Perch in other warm lakes also have high oxygen needs.",
+    "In the hottest summer on record, oxygen levels stayed high and the perch population grew.",
+    "Quagga mussels were found in a neighboring lake in 2010."
+   ],
+   "answer": 2,
+   "explain": "Scientist 1's explanation requires heat to lower oxygen and harm perch. A record-hot summer with high oxygen and a growing perch population breaks both links of that chain. Mussels in another lake do not bear on this lake's oxygen, high oxygen needs support rather than weaken Scientist 1, and 2021's heat is part of Scientist 1's own evidence.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Between 2010 and 2024, the population of perch in Lake Sorrel fell by about 60 percent. Two scientists offer different explanations.\n\nScientist 1: The cause is warming water. Over the past 20 years, the lake's average summer surface temperature has risen by 2 °C. Warm water holds less dissolved oxygen than cold water, and the lake's measured oxygen levels in late summer have fallen steadily over the same period. Perch are active fish with high oxygen needs. The worst fish kills on record occurred in the hottest summers, 2016 and 2021, when oxygen near the surface dropped sharply. As the climate continues to warm, the perch will be squeezed further unless oxygen levels recover.\n\nScientist 2: The cause is the quagga mussel, an invasive species first detected in the lake in 2012. Quagga mussels filter enormous volumes of water and consume the microscopic plankton that young perch depend on for food. The perch decline began in 2013, the year after the mussels appeared, and surveys show plankton levels have fallen by half since then. Samples of young perch show emptier stomachs than in records from before 2012. Oxygen levels, while lower in the hottest weeks, remain within the range perch tolerated for decades before the decline began.\n\nWhich observation, if true, would most strengthen Scientist 2's explanation?",
+   "options": [
+    "Oxygen levels in Lake Sorrel fell to their lowest recorded value in 2024.",
+    "Perch stomachs sampled in 2024 contained large amounts of plankton.",
+    "A nearby lake with no mussels but similar warming kept a stable perch population, while plankton there stayed plentiful.",
+    "Quagga mussels were found to filter less water than previously thought."
+   ],
+   "answer": 2,
+   "explain": "A comparable lake that warmed (Scientist 1's factor) but has no mussels — and kept its perch and plankton — isolates mussels as the differing factor, supporting Scientist 2. Full stomachs and weaker mussel filtering undercut Scientist 2, and record-low oxygen supports Scientist 1 instead.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Between 2010 and 2024, the population of perch in Lake Sorrel fell by about 60 percent. Two scientists offer different explanations.\n\nScientist 1: The cause is warming water. Over the past 20 years, the lake's average summer surface temperature has risen by 2 °C. Warm water holds less dissolved oxygen than cold water, and the lake's measured oxygen levels in late summer have fallen steadily over the same period. Perch are active fish with high oxygen needs. The worst fish kills on record occurred in the hottest summers, 2016 and 2021, when oxygen near the surface dropped sharply. As the climate continues to warm, the perch will be squeezed further unless oxygen levels recover.\n\nScientist 2: The cause is the quagga mussel, an invasive species first detected in the lake in 2012. Quagga mussels filter enormous volumes of water and consume the microscopic plankton that young perch depend on for food. The perch decline began in 2013, the year after the mussels appeared, and surveys show plankton levels have fallen by half since then. Samples of young perch show emptier stomachs than in records from before 2012. Oxygen levels, while lower in the hottest weeks, remain within the range perch tolerated for decades before the decline began.\n\nThe two scientists' explanations differ most fundamentally in that Scientist 1 attributes the decline to a change in the lake's physical conditions, while Scientist 2 attributes it to:",
+   "options": [
+    "a disease carried by migrating birds",
+    "a change in the lake's depth caused by drought",
+    "an increase in fishing by local anglers",
+    "a change in the lake's food web caused by a new species"
+   ],
+   "answer": 3,
+   "explain": "Scientist 1's mechanism is physical (temperature and oxygen); Scientist 2's is biological — a new species consuming the food of young perch, a food-web change. Drought, anglers, and disease appear in neither account.",
+   "topic": "Evaluation of Models, Inferences, and Experimental Results"
+  },
+  {
+   "q": "Passage: Between 2010 and 2024, the population of perch in Lake Sorrel fell by about 60 percent. Two scientists offer different explanations.\n\nScientist 1: The cause is warming water. Over the past 20 years, the lake's average summer surface temperature has risen by 2 °C. Warm water holds less dissolved oxygen than cold water, and the lake's measured oxygen levels in late summer have fallen steadily over the same period. Perch are active fish with high oxygen needs. The worst fish kills on record occurred in the hottest summers, 2016 and 2021, when oxygen near the surface dropped sharply. As the climate continues to warm, the perch will be squeezed further unless oxygen levels recover.\n\nScientist 2: The cause is the quagga mussel, an invasive species first detected in the lake in 2012. Quagga mussels filter enormous volumes of water and consume the microscopic plankton that young perch depend on for food. The perch decline began in 2013, the year after the mussels appeared, and surveys show plankton levels have fallen by half since then. Samples of young perch show emptier stomachs than in records from before 2012. Oxygen levels, while lower in the hottest weeks, remain within the range perch tolerated for decades before the decline began.\n\nWhich further study would best help determine which scientist's explanation is correct?",
+   "options": [
+    "Measure Lake Sorrel's temperature every day for one summer.",
+    "Compare perch populations across many lakes that differ in whether they have mussels and whether they have warmed, while measuring oxygen and plankton in each.",
+    "Survey anglers about how many perch they caught in 2010.",
+    "Count the quagga mussels in Lake Sorrel more precisely."
+   ],
+   "answer": 1,
+   "explain": "Only a comparison across lakes that separates the two factors — some warmed without mussels, some with mussels without warming — can show which factor tracks the decline. More precise measurements within Lake Sorrel alone cannot separate the two explanations, since both factors are present there, and angler recollections measure neither.",
+   "topic": "Scientific Investigation"
+  },
+  {
+   "q": "Passage: The boiling point of a liquid depends on the pressure of the gas above it. Table 1 gives the boiling points of water and of ethanol at three different pressures.\n\nTable 1\nPressure (atm) | Boiling point of water (°C) | Boiling point of ethanol (°C)\n0.5 | 81 | 60\n1.0 | 100 | 78\n2.0 | 120 | 95\n\nAccording to Table 1, the boiling point of water at a pressure of 2.0 atm is:",
+   "options": [
+    "95 °C",
+    "120 °C",
+    "100 °C",
+    "81 °C"
+   ],
+   "answer": 1,
+   "explain": "The water column at 2.0 atm reads 120 °C. (95 °C is ethanol's boiling point at 2.0 atm; 81 °C and 100 °C are water's values at 0.5 and 1.0 atm.)",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: The boiling point of a liquid depends on the pressure of the gas above it. Table 1 gives the boiling points of water and of ethanol at three different pressures.\n\nTable 1\nPressure (atm) | Boiling point of water (°C) | Boiling point of ethanol (°C)\n0.5 | 81 | 60\n1.0 | 100 | 78\n2.0 | 120 | 95\n\nAccording to Table 1, at a pressure of 1.0 atm, the boiling point of water is higher than the boiling point of ethanol by:",
+   "options": [
+    "40 °C",
+    "178 °C",
+    "22 °C",
+    "18 °C"
+   ],
+   "answer": 2,
+   "explain": "At 1.0 atm, water boils at 100 °C and ethanol at 78 °C; the difference is 100 − 78 = 22 °C. (178 °C is their sum.)",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: The boiling point of a liquid depends on the pressure of the gas above it. Table 1 gives the boiling points of water and of ethanol at three different pressures.\n\nTable 1\nPressure (atm) | Boiling point of water (°C) | Boiling point of ethanol (°C)\n0.5 | 81 | 60\n1.0 | 100 | 78\n2.0 | 120 | 95\n\nBased on Table 1, which statement correctly describes how boiling point changes with pressure for the liquids shown?",
+   "options": [
+    "Water's boiling point increases with pressure, but ethanol's decreases.",
+    "Neither liquid's boiling point changes with pressure.",
+    "For both liquids, the boiling point decreases as pressure increases.",
+    "For both liquids, the boiling point increases as pressure increases."
+   ],
+   "answer": 3,
+   "explain": "Water rises 81 → 100 → 120 °C and ethanol rises 60 → 78 → 95 °C as pressure goes from 0.5 to 2.0 atm. Both increase; no row shows a decrease or a constant value.",
+   "topic": "Interpretation of Data"
+  },
+  {
+   "q": "Passage: The boiling point of a liquid depends on the pressure of the gas above it. Table 1 gives the boiling points of water and of ethanol at three different pressures.\n\nTable 1\nPressure (atm) | Boiling point of water (°C) | Boiling point of ethanol (°C)\n0.5 | 81 | 60\n1.0 | 100 | 78\n2.0 | 120 | 95\n\nA pressure cooker traps steam so that the pressure inside reaches about 2.0 atm. Based on Table 1, food in the cooker cooks faster than in an open pot mainly because:",
+   "options": [
+    "the cooker prevents any water from boiling",
+    "the pressure squeezes the food, forcing heat into it",
+    "ethanol in the food boils at a lower temperature",
+    "the water and steam inside reach about 120 °C, hotter than the 100 °C maximum in an open pot at 1.0 atm"
+   ],
+   "answer": 3,
+   "explain": "At 2.0 atm, water boils at 120 °C instead of 100 °C, so the food is exposed to a higher temperature and cooks faster — the only explanation the table supports. The table says nothing about squeezing food, the food's ethanol is irrelevant, and the water in a cooker does boil (at the higher temperature).",
+   "topic": "Scientific Investigation"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "slug": "net-business-mock",
+ "title": "NET Business Studies & Social Sciences Mock Test (NUST pattern)",
+ "minutes": 45,
+ "negative": 0,
+ "intro": "Fifty original MCQs in the NET-Business Studies & Social Sciences pattern — Quantitative Mathematics 25 and English 25 — at the HSSC level the paper draws on. This paper is the one used for admission to NUST's business and social sciences programmes, including BBA and the BS programmes of NBS and S3H. The real paper has 200 MCQs in 180 minutes with no negative marking, split 50% Quantitative Mathematics and 50% English; this shorter set keeps the same 50/50 section weights and the same no-penalty marking so you can practise pacing and accuracy. Every question is written by Test Arena in the style of NUST's official CBNET demo — none is copied from any paper, and NUST publishes no past papers.",
+ "questions": [
+  {
+   "q": "15% of 240 is:",
+   "options": [
+    "36",
+    "32",
+    "40",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "15% of 240 = 0.15 × 240 = 36.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A jacket priced at Rs 500 is sold at a discount of 20%. The price paid by the customer is:",
+   "options": [
+    "Rs 450",
+    "Rs 400",
+    "Rs 420",
+    "Rs 380"
+   ],
+   "answer": 1,
+   "explain": "Discount = 20% of 500 = Rs 100. Price paid = 500 − 100 = Rs 400.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "Two partners share Rs 72,000 in the ratio 3 : 5. The larger share is:",
+   "options": [
+    "Rs 27,000",
+    "Rs 36,000",
+    "Rs 45,000",
+    "Rs 40,000"
+   ],
+   "answer": 2,
+   "explain": "Total parts = 3 + 5 = 8. The larger share is 5/8 × 72,000 = Rs 45,000.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "If x : y = 2 : 3 and y : z = 4 : 5, then x : z is:",
+   "options": [
+    "2 : 5",
+    "3 : 5",
+    "5 : 8",
+    "8 : 15"
+   ],
+   "answer": 3,
+   "explain": "Make y the same in both ratios: x : y = 8 : 12 and y : z = 12 : 15, so x : z = 8 : 15.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The average of 12, 18, 25 and 29 is:",
+   "options": [
+    "21",
+    "20",
+    "22",
+    "19"
+   ],
+   "answer": 0,
+   "explain": "Sum = 12 + 18 + 25 + 29 = 84. Average = 84 ÷ 4 = 21.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The median of 7, 3, 9, 5 and 11 is:",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "In order the values are 3, 5, 7, 9, 11. The middle (third) value is 7.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "If 3x − 7 = 14, then x equals:",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "3x = 14 + 7 = 21, so x = 21 ÷ 3 = 7.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "If x + y = 10 and x − y = 4, then x equals:",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "Adding the equations: 2x = 14, so x = 7. (Then y = 3, which checks: 7 + 3 = 10 and 7 − 3 = 4.)",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A trader buys a phone for Rs 800 and sells it for Rs 1,000. His percentage profit is:",
+   "options": [
+    "25%",
+    "20%",
+    "10%",
+    "30%"
+   ],
+   "answer": 0,
+   "explain": "Profit = 1,000 − 800 = Rs 200. Percentage profit = 200/800 × 100 = 25%.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The simple interest on Rs 10,000 at 8% per year for 2 years is:",
+   "options": [
+    "Rs 800",
+    "Rs 1,600",
+    "Rs 1,800",
+    "Rs 16,000"
+   ],
+   "answer": 1,
+   "explain": "Simple interest = P × r × t = 10,000 × 0.08 × 2 = Rs 1,600.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A student scores 45 marks out of 60 in a test. Her score as a percentage is:",
+   "options": [
+    "60%",
+    "80%",
+    "75%",
+    "70%"
+   ],
+   "answer": 2,
+   "explain": "45/60 = 0.75, which as a percentage is 75%.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A shop's daily sales (in rupees) for five days were: Monday 1,200, Tuesday 1,500, Wednesday 900, Thursday 1,800, Friday 1,600. The total sales for the five days were:",
+   "options": [
+    "Rs 6,500",
+    "Rs 7,200",
+    "Rs 6,800",
+    "Rs 7,000"
+   ],
+   "answer": 3,
+   "explain": "Total = 1,200 + 1,500 + 900 + 1,800 + 1,600 = Rs 7,000.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A company has 200 employees, of whom 30% work in the sales department. The number of employees in sales is:",
+   "options": [
+    "60",
+    "30",
+    "70",
+    "50"
+   ],
+   "answer": 0,
+   "explain": "30% of 200 = 0.30 × 200 = 60 employees.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "In the expansion of (x + 3)(x − 2), the coefficient of x is:",
+   "options": [
+    "−6",
+    "1",
+    "5",
+    "−1"
+   ],
+   "answer": 1,
+   "explain": "(x + 3)(x − 2) = x² + 3x − 2x − 6 = x² + x − 6, so the coefficient of x is 1.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The 15th term of the arithmetic sequence 5, 9, 13, 17, … is:",
+   "options": [
+    "57",
+    "65",
+    "61",
+    "53"
+   ],
+   "answer": 2,
+   "explain": "a = 5 and d = 4. a₁₅ = 5 + (15 − 1) × 4 = 5 + 56 = 61.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The mean of five numbers is 20. Four of the numbers add up to 84. The fifth number is:",
+   "options": [
+    "20",
+    "24",
+    "12",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "The five numbers total 5 × 20 = 100. The fifth number is 100 − 84 = 16.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A bag contains 3 red pens and 5 blue pens. One pen is picked at random. The probability that it is red is:",
+   "options": [
+    "3/8",
+    "3/5",
+    "5/8",
+    "1/3"
+   ],
+   "answer": 0,
+   "explain": "There are 3 red pens out of 3 + 5 = 8 pens in total, so the probability is 3/8.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "Six workers can pack an order in 10 days, working at the same rate. How long would 10 workers take to pack the same order?",
+   "options": [
+    "16 days",
+    "6 days",
+    "8 days",
+    "5 days"
+   ],
+   "answer": 1,
+   "explain": "The job needs 6 × 10 = 60 worker-days. With 10 workers it takes 60 ÷ 10 = 6 days.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "Ahmed and Bilal invest Rs 40,000 and Rs 60,000 respectively in a business. A profit of Rs 5,000 is shared in the ratio of their investments. Bilal's share is:",
+   "options": [
+    "Rs 2,000",
+    "Rs 2,500",
+    "Rs 3,000",
+    "Rs 3,500"
+   ],
+   "answer": 2,
+   "explain": "The investment ratio is 40,000 : 60,000 = 2 : 3. Bilal's share is 3/5 × 5,000 = Rs 3,000.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The larger root of the equation x² − 5x + 6 = 0 is:",
+   "options": [
+    "2",
+    "6",
+    "1",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "x² − 5x + 6 = (x − 2)(x − 3), so the roots are 2 and 3. The larger root is 3.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A firm's monthly sales rise from 200 units to 250 units. The percentage increase is:",
+   "options": [
+    "25%",
+    "20%",
+    "50%",
+    "10%"
+   ],
+   "answer": 0,
+   "explain": "Increase = 250 − 200 = 50 units. Percentage increase = 50/200 × 100 = 25%.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The price of an article is first increased by 10% and the new price is then decreased by 10%. Compared with the original price, the final price is:",
+   "options": [
+    "Exactly the same",
+    "1% lower",
+    "1% higher",
+    "10% lower"
+   ],
+   "answer": 1,
+   "explain": "Take the original price as 100: a 10% increase gives 110, and 10% off 110 is 11, leaving 99 — that is 1% lower than the original 100.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "The mode of the data 4, 7, 7, 9, 7, 12 is:",
+   "options": [
+    "9",
+    "4",
+    "7",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "The value 7 occurs three times, more often than any other value, so the mode is 7.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "If f(x) = 2x² − 3x, then f(3) equals:",
+   "options": [
+    "27",
+    "18",
+    "12",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "f(3) = 2(3²) − 3(3) = 18 − 9 = 9.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "A company's quarterly profits (in thousands of rupees) were: Q1 40, Q2 55, Q3 45, Q4 60. By what percentage was the Q4 profit higher than the Q1 profit?",
+   "options": [
+    "50%",
+    "20%",
+    "33⅓%",
+    "25%"
+   ],
+   "answer": 0,
+   "explain": "Increase = 60 − 40 = 20 (thousand). Percentage increase on Q1 = 20/40 × 100 = 50%.",
+   "topic": "Quantitative Mathematics"
+  },
+  {
+   "q": "Read the sentence: \"Before signing the contract, the cautious manager read every clause twice.\" The word \"cautious\" is closest in meaning to:",
+   "options": [
+    "hurried",
+    "careful",
+    "careless",
+    "confident"
+   ],
+   "answer": 1,
+   "explain": "Reading every clause twice before signing shows the manager was careful — cautious means taking care to avoid risk or mistakes.",
+   "topic": "English"
+  },
+  {
+   "q": "Read the sentence: \"Although the new job offered a higher salary, Ali was reluctant to leave the team he had worked with for six years.\" The word \"reluctant\" is closest in meaning to:",
+   "options": [
+    "eager",
+    "delighted",
+    "unwilling",
+    "certain"
+   ],
+   "answer": 2,
+   "explain": "The contrast with the higher salary, and his attachment to his team, show he was unwilling — reluctant means hesitant and not wanting to do something.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the word most nearly OPPOSITE in meaning to SCARCE:",
+   "options": [
+    "rare",
+    "limited",
+    "valuable",
+    "abundant"
+   ],
+   "answer": 3,
+   "explain": "Scarce means present only in small amounts; its opposite is abundant, meaning present in large amounts.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the word closest in meaning to ESSENTIAL:",
+   "options": [
+    "vital",
+    "extra",
+    "unimportant",
+    "optional"
+   ],
+   "answer": 0,
+   "explain": "Essential means absolutely necessary, which is the meaning of vital in this sense.",
+   "topic": "English"
+  },
+  {
+   "q": "Read the sentence: \"After months of delay, the opening of the new bridge became inevitable once the final section was lowered into place.\" The word \"inevitable\" is closest in meaning to:",
+   "options": [
+    "unlikely",
+    "certain to happen",
+    "avoidable",
+    "unexpected and sudden"
+   ],
+   "answer": 1,
+   "explain": "With the final section in place, nothing could stop the opening: inevitable means certain to happen and unavoidable.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the grammatically correct sentence:",
+   "options": [
+    "The number of applicants have increased this year.",
+    "The number of applicants are increased this year.",
+    "The number of applicants has increased this year.",
+    "The number of applicants were increased this year."
+   ],
+   "answer": 2,
+   "explain": "The subject is \"the number\", which is singular, so it takes the singular verb \"has\".",
+   "topic": "English"
+  },
+  {
+   "q": "Which of the following sentences is grammatically correct?",
+   "options": [
+    "By the time we reached the station, the train already left.",
+    "By the time we reached the station, the train has already left.",
+    "By the time we reached the station, the train already leaves.",
+    "By the time we reached the station, the train had already left."
+   ],
+   "answer": 3,
+   "explain": "The leaving happened before another past event (reaching the station), so the past perfect \"had already left\" is required.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the option that keeps the sentence parallel: \"Her new job involves writing reports, attending meetings, and ___.\"",
+   "options": [
+    "presenting findings",
+    "presents findings",
+    "she presents findings",
+    "to present findings"
+   ],
+   "answer": 0,
+   "explain": "The list uses gerunds (writing, attending), so the third item must also be a gerund: presenting findings.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the option that correctly completes the sentence without a dangling modifier: \"After reviewing the annual report, ___.\"",
+   "options": [
+    "the budget was approved by the manager",
+    "the manager approved the budget",
+    "the figures seemed satisfactory",
+    "approval was given to the budget"
+   ],
+   "answer": 1,
+   "explain": "The introductory phrase \"After reviewing the annual report\" must describe the subject of the main clause. Only \"the manager\" can review the report.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the correct word to complete the sentence: \"The confidential file was shared only between you and ___.\"",
+   "options": [
+    "I",
+    "myself",
+    "me",
+    "mine"
+   ],
+   "answer": 2,
+   "explain": "After the preposition \"between\", the object pronoun is required: \"between you and me\" is correct.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the correct word to complete the sentence: \"This year's model is far ___ than the one it replaced.\"",
+   "options": [
+    "efficient",
+    "most efficient",
+    "efficiency",
+    "more efficient"
+   ],
+   "answer": 3,
+   "explain": "The comparison with one other model (\"than the one it replaced\") requires the comparative form: more efficient.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the word that best completes the sentence: \"___ the heavy rain, the outdoor ceremony went ahead as planned.\"",
+   "options": [
+    "Despite",
+    "Unless",
+    "Because of",
+    "Since"
+   ],
+   "answer": 0,
+   "explain": "The ceremony went ahead in contrast to the rain, not because of it, so the concessive word \"Despite\" is correct.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the word that best completes the sentence: \"If orders continue to grow at this rate, the company ___ more staff next year.\"",
+   "options": [
+    "hires",
+    "will hire",
+    "would hire",
+    "hired"
+   ],
+   "answer": 1,
+   "explain": "This is a first conditional about a real future possibility: \"If orders continue…, the company will hire…\".",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the word that best completes the sentence: \"The committee postponed its decision because the evidence presented was ___.\"",
+   "options": [
+    "conclusive",
+    "decisive",
+    "inconclusive",
+    "final"
+   ],
+   "answer": 2,
+   "explain": "A decision is postponed when the evidence settles nothing: inconclusive means not leading to a definite conclusion. The other options would give a reason to decide, not to postpone.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the word that best completes the sentence: \"Hardly had the shop opened ___ the first customers arrived.\"",
+   "options": [
+    "than",
+    "then",
+    "after",
+    "when"
+   ],
+   "answer": 3,
+   "explain": "The fixed pattern is \"Hardly had … when …\" for two events that happen one immediately after the other.",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the word that best completes the sentence: \"If he had saved part of his salary each month, he ___ enough money to buy the motorcycle.\"",
+   "options": [
+    "would have had",
+    "has",
+    "will have",
+    "would has"
+   ],
+   "answer": 0,
+   "explain": "This is a third conditional about an unreal past: \"If he had saved…, he would have had…\".",
+   "topic": "English"
+  },
+  {
+   "q": "Choose the correct word to complete the sentence: \"Each of the company's branches ___ its own manager.\"",
+   "options": [
+    "have",
+    "has",
+    "are having",
+    "were"
+   ],
+   "answer": 1,
+   "explain": "\"Each\" is singular, so it takes the singular verb \"has\" (with the singular possessive \"its\").",
+   "topic": "English"
+  },
+  {
+   "q": "Pen is to write as knife is to ___:",
+   "options": [
+    "kitchen",
+    "sharp",
+    "cut",
+    "fork"
+   ],
+   "answer": 2,
+   "explain": "The relationship is tool to its function: a pen is used to write, and a knife is used to cut.",
+   "topic": "English"
+  },
+  {
+   "q": "Doctor is to hospital as teacher is to ___:",
+   "options": [
+    "student",
+    "lesson",
+    "book",
+    "school"
+   ],
+   "answer": 3,
+   "explain": "The relationship is a person to their main place of work: a doctor works in a hospital, and a teacher works in a school.",
+   "topic": "English"
+  },
+  {
+   "q": "Chapter is to book as scene is to ___:",
+   "options": [
+    "play",
+    "stage",
+    "audience",
+    "actor"
+   ],
+   "answer": 0,
+   "explain": "The relationship is part to whole: a chapter is part of a book, and a scene is part of a play.",
+   "topic": "English"
+  },
+  {
+   "q": "Read the passage: \"When Nadia opened a small clothing shop in 2021, most of her customers came from her own neighbourhood and paid in cash. In 2023 she began taking orders through a social media page and offering delivery across the city. Within a year, online orders accounted for half of her sales, but they also brought new costs: courier charges, returned parcels, and fees for online advertising. Nadia responded by keeping careful weekly records of these costs. She found that a design which sold well in the shop sometimes lost money online once delivery and returns were included, so she now offers a few heavy or fragile items only in the shop. Her experience shows that expanding a business into a new channel can raise revenue while also changing which products are actually profitable.\" The passage is mainly about:",
+   "options": [
+    "how to advertise a clothing shop on social media",
+    "how expanding into a new sales channel can raise revenue while changing which products are profitable",
+    "why customers prefer to pay in cash",
+    "how courier companies set their delivery charges"
+   ],
+   "answer": 1,
+   "explain": "The passage follows Nadia's move online: sales rose, but new costs changed which items made a profit — the closing sentence states this main idea directly.",
+   "topic": "English"
+  },
+  {
+   "q": "Read the passage: \"When Nadia opened a small clothing shop in 2021, most of her customers came from her own neighbourhood and paid in cash. In 2023 she began taking orders through a social media page and offering delivery across the city. Within a year, online orders accounted for half of her sales, but they also brought new costs: courier charges, returned parcels, and fees for online advertising. Nadia responded by keeping careful weekly records of these costs. She found that a design which sold well in the shop sometimes lost money online once delivery and returns were included, so she now offers a few heavy or fragile items only in the shop. Her experience shows that expanding a business into a new channel can raise revenue while also changing which products are actually profitable.\" According to the passage, within a year of Nadia starting online orders, those orders accounted for:",
+   "options": [
+    "all of her sales",
+    "one quarter of her sales",
+    "half of her sales",
+    "none of her sales"
+   ],
+   "answer": 2,
+   "explain": "The passage states directly that \"online orders accounted for half of her sales\" within a year.",
+   "topic": "English"
+  },
+  {
+   "q": "Read the passage: \"When Nadia opened a small clothing shop in 2021, most of her customers came from her own neighbourhood and paid in cash. In 2023 she began taking orders through a social media page and offering delivery across the city. Within a year, online orders accounted for half of her sales, but they also brought new costs: courier charges, returned parcels, and fees for online advertising. Nadia responded by keeping careful weekly records of these costs. She found that a design which sold well in the shop sometimes lost money online once delivery and returns were included, so she now offers a few heavy or fragile items only in the shop. Her experience shows that expanding a business into a new channel can raise revenue while also changing which products are actually profitable.\" According to the passage, Nadia now offers a few heavy or fragile items only in her shop because such items:",
+   "options": [
+    "cannot be photographed for a social media page",
+    "are too expensive to stock in large quantities",
+    "are not popular with neighbourhood customers",
+    "sometimes lost money online once delivery and returns were included"
+   ],
+   "answer": 3,
+   "explain": "The passage says a design that sold well in the shop \"sometimes lost money online once delivery and returns were included\", and that this is why those items are shop-only.",
+   "topic": "English"
+  },
+  {
+   "q": "Read the passage: \"When Nadia opened a small clothing shop in 2021, most of her customers came from her own neighbourhood and paid in cash. In 2023 she began taking orders through a social media page and offering delivery across the city. Within a year, online orders accounted for half of her sales, but they also brought new costs: courier charges, returned parcels, and fees for online advertising. Nadia responded by keeping careful weekly records of these costs. She found that a design which sold well in the shop sometimes lost money online once delivery and returns were included, so she now offers a few heavy or fragile items only in the shop. Her experience shows that expanding a business into a new channel can raise revenue while also changing which products are actually profitable.\" According to the passage, how did Nadia respond to the new costs of selling online?",
+   "options": [
+    "She kept careful weekly records of the costs.",
+    "She raised all her prices by half.",
+    "She closed the physical shop.",
+    "She stopped offering delivery across the city."
+   ],
+   "answer": 0,
+   "explain": "The passage states: \"Nadia responded by keeping careful weekly records of these costs.\"",
+   "topic": "English"
+  },
+  {
+   "q": "Read the passage: \"When Nadia opened a small clothing shop in 2021, most of her customers came from her own neighbourhood and paid in cash. In 2023 she began taking orders through a social media page and offering delivery across the city. Within a year, online orders accounted for half of her sales, but they also brought new costs: courier charges, returned parcels, and fees for online advertising. Nadia responded by keeping careful weekly records of these costs. She found that a design which sold well in the shop sometimes lost money online once delivery and returns were included, so she now offers a few heavy or fragile items only in the shop. Her experience shows that expanding a business into a new channel can raise revenue while also changing which products are actually profitable.\" It can be inferred from the passage that Nadia judges a product's success by:",
+   "options": [
+    "the number of followers it attracts online",
+    "its profit after all costs, not by its sales alone",
+    "how quickly it sells out in the shop",
+    "the price charged by rival shops"
+   ],
+   "answer": 1,
+   "explain": "Nadia keeps cost records and withdraws items that sell well but lose money online — so she judges products by profit after costs, not by sales volume alone. Nothing in the passage supports the other options.",
+   "topic": "English"
+  }
+ ]
+}

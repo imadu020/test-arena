@@ -1,0 +1,489 @@
+{
+ "slug": "act-english",
+ "title": "ACT English",
+ "intro": "Original practice questions written to the official Enhanced ACT blueprint for English: the real section has 50 questions in 35 minutes across several passages, split among Production of Writing, Knowledge of Language, and Conventions of Standard English. This static, non-adaptive set has 40 questions in 28 minutes, keeping the real test's pace of about 42 seconds per question and its category mix, with short passages in the same style. Because the official 1–36 section score comes from ACT's own equating across test forms, a raw score on this set cannot be converted to the official 1–36 scale — use it to judge accuracy and timing, not to predict a scaled score.",
+ "minutes": 28,
+ "negative": 0,
+ "questions": [
+  {
+   "q": "Passage: Every Friday evening, the parking lot behind the community center transforms into a night market. Vendors arrange their stalls in neat rows, and the smell of grilled corn and cinnamon drift through the cooling air.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "the smell of grilled corn and cinnamon have drifted through the cooling air",
+    "the smell of grilled corn and cinnamon drifts through the cooling air",
+    "the smell of grilled corn and cinnamon drifting through the cooling air",
+    "the smell of grilled corn and cinnamon drift through the cooling air"
+   ],
+   "answer": 1,
+   "explain": "The subject of the verb is the singular noun \"smell\" (the long phrase \"of grilled corn and cinnamon\" does not change it), so the verb must be the singular \"drifts.\" \"Drift\" and \"have drifted\" are plural forms, and \"drifting\" leaves the clause without a main verb.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: The market opens at six, by eight the lot is packed with families.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "The market opens at six by eight the lot is packed with families.",
+    "The market opens at six; by eight, the lot is packed with families.",
+    "The market opens at six, by eight, the lot is packed with families.",
+    "The market opens at six, by eight the lot is packed with families."
+   ],
+   "answer": 1,
+   "explain": "The original joins two independent clauses with only a comma — a comma splice. A semicolon correctly separates the clauses: \"The market opens at six; by eight, the lot is packed.\" Removing the comma creates a run-on, and adding more commas still leaves the splice in place.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: Most visitors arrive planning to buy dinner and head home. _______, many are still there at closing time, dancing in front of the plywood stage where local bands play.\n\nWhich choice most effectively signals the relationship between the two sentences?",
+   "options": [
+    "Instead",
+    "For instance",
+    "Consequently",
+    "Similarly"
+   ],
+   "answer": 0,
+   "explain": "The second sentence contradicts the plan stated in the first — visitors meant to leave but stayed — so a contrast word is required. \"Instead\" marks that reversal. \"Similarly\" claims likeness, \"For instance\" introduces an example, and \"Consequently\" claims a cause-and-effect link that the sentences do not state.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: Due to the fact that admission is free, the market draws visitors from every neighborhood in the city.\n\nWhich choice is the most concise way to express the underlined idea while keeping the sentence's meaning?",
+   "options": [
+    "Because admission is free",
+    "Owing to the fact that admission is free of charge",
+    "In light of the fact that admission costs nothing at all",
+    "Due to the fact that admission is free"
+   ],
+   "answer": 0,
+   "explain": "\"Due to the fact that\" is a wordy substitute for \"Because,\" and the other options are wordier still (\"free of charge\" and \"costs nothing at all\" add redundant words). \"Because admission is free\" says the same thing in three words.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: Each vendor decorates their stall with string lights and a hand-painted sign.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "Each vendor decorates his or her stall with string lights and a hand-painted sign.",
+    "Each vendor decorates their stall with string lights and a hand-painted sign.",
+    "Each vendor decorates one's stall with string lights and a hand-painted sign.",
+    "Each vendor decorates its stall with string lights and a hand-painted sign."
+   ],
+   "answer": 0,
+   "explain": "\"Each vendor\" is singular, so the possessive pronoun must be singular: \"his or her.\" \"Their\" is plural, \"its\" refers to things rather than people, and \"one's\" does not agree with the subject \"each vendor.\"",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage (paragraph about the market's effect on the neighborhood): The writer wants to add a sentence that supports the paragraph's claim that the market helps small businesses grow. Which choice best accomplishes that goal?",
+   "options": [
+    "Night markets have been popular in many countries for centuries.",
+    "Parking near the community center can be difficult on Fridays.",
+    "The market's parking lot was repaved two summers ago.",
+    "Three food vendors who started with market stalls have since opened permanent restaurants nearby."
+   ],
+   "answer": 3,
+   "explain": "Only the first choice gives evidence for the claim: vendors literally grew from stalls into restaurants. The repaving and parking sentences are off-topic details, and the history of night markets abroad says nothing about these local businesses growing.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The childrens area, a corner with face painting and a bubble machine, closes an hour before the rest of the market.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "The children's area",
+    "The childrens area",
+    "The children area",
+    "The childrens' area"
+   ],
+   "answer": 0,
+   "explain": "\"Children\" is already plural, and its possessive form is \"children's\" (apostrophe + s). \"Childrens\" is not a word, \"childrens'\" misplaces the apostrophe, and \"children area\" lacks the required possessive.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: The paragraph describes the market's food, music, and crowds, and the writer must choose a closing sentence. Which choice best concludes the paragraph by reinforcing its main point that the market brings the neighborhood together?",
+   "options": [
+    "The community center also hosts a popular yoga class on Tuesday mornings.",
+    "Grilled corn, it turns out, is the market's best-selling item.",
+    "By the time the stalls come down, strangers have become neighbors, and the lot feels less like a parking lot than a town square.",
+    "Vendors must reserve their stalls at least two weeks in advance."
+   ],
+   "answer": 2,
+   "explain": "The paragraph's point is community, and only the first choice returns to it, summing up the food, music, and crowds as neighbor-making. The yoga class and reservation sentences introduce new topics, and the corn sentence narrows the ending to a single detail.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The program began with two hives on the library roof in 2019 and has since grew to twelve hives.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "has since grew to twelve hives",
+    "had since grows to twelve hives",
+    "has since grown to twelve hives",
+    "since grows to twelve hives"
+   ],
+   "answer": 2,
+   "explain": "With the auxiliary \"has,\" the verb must be the past participle \"grown\": \"has since grown.\" \"Grew\" is the simple past and cannot follow \"has\"; \"grows\" is a present-tense form that fits neither auxiliary.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: Wearing a white suit and veil, the top cover of the hive was lifted carefully by Dana.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "Dana, wearing a white suit and veil, the top cover of the hive was lifted carefully.",
+    "Wearing a white suit and veil, the hive's top cover was carefully lifted by Dana.",
+    "Wearing a white suit and veil, the top cover of the hive was lifted carefully by Dana.",
+    "Wearing a white suit and veil, Dana carefully lifted the top cover of the hive."
+   ],
+   "answer": 3,
+   "explain": "The opening phrase \"Wearing a white suit and veil\" must modify the person who follows it. Only the correct choice puts Dana — the wearer — right after the phrase and gives her the action. In the others, the cover or the hive absurdly \"wears\" the suit.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage (a paragraph explaining why the rooftop hives matter to the surrounding city): Which choice is the most effective opening sentence for the paragraph?",
+   "options": [
+    "This paragraph will discuss several benefits of urban beekeeping.",
+    "Honey has been used as a sweetener since ancient times.",
+    "Dana checks the library's roof for leaks every spring.",
+    "The hives do more than produce honey: they pollinate gardens and street trees for blocks around, raising yields in the community plots below."
+   ],
+   "answer": 3,
+   "explain": "The paragraph is about the hives' value to the surrounding city, and the first choice states exactly that — pollination benefits beyond the roof — giving the paragraph a claim to develop. The honey-history sentence is a tangent, the roof-leak sentence is about maintenance, and the last choice announces the topic instead of making a point.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The writer is beginning a new paragraph about the difficulties of keeping bees in a city. Which choice best introduces that paragraph?",
+   "options": [
+    "City beekeeping is not without its difficulties, however, and the first of them is winter.",
+    "Twelve hives now sit on the library roof.",
+    "The honey from the spring harvest is light in color and mild in flavor.",
+    "Bees communicate the location of flowers by dancing."
+   ],
+   "answer": 0,
+   "explain": "The new paragraph is about difficulties, so its opening must pivot to problems; only the first choice does that, naming winter as the first difficulty. The other choices continue earlier topics (honey, hive count, bee behavior) and give the reader no signal of the shift.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: Bees are very important pollinators for the city's gardens.\n\nWhich choice replaces \"very important\" with the most precise and effective wording?",
+   "options": [
+    "really important",
+    "super important",
+    "essential",
+    "kind of important"
+   ],
+   "answer": 2,
+   "explain": "\"Essential\" states the strength of the claim precisely in one word and matches the informative tone. \"Really\" and \"super\" are vague intensifiers (\"super\" is also too informal), and \"kind of\" weakens the claim to the opposite of what the passage argues.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: The writer is considering deleting the following sentence from the passage: \"A one-pound jar of honey sells for about nine dollars at the grocery store across the street.\" Should the sentence be kept or deleted?",
+   "options": [
+    "Deleted, because the price of honey is a secret the program should not reveal.",
+    "Deleted, because it shifts the focus from the beekeeping program to retail prices, which the passage never discusses again.",
+    "Kept, because it tells readers exactly how much the program earns from each jar.",
+    "Kept, because readers need to know grocery prices to understand the program."
+   ],
+   "answer": 1,
+   "explain": "The passage is about how the program works and why it matters; a grocery store's shelf price is never mentioned again and supports no point in the passage, so it should be deleted. The program's own earnings are not stated (the price is a store's, not the program's), and nothing suggests the price is secret.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The program teaches students how to inspect frames, recording honey yields, and to harvest wax safely.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "inspecting frames, record honey yields, and to harvest wax safely",
+    "how to inspect frames, to record honey yields, and harvesting wax safely",
+    "how to inspect frames, recording honey yields, and to harvest wax safely",
+    "how to inspect frames, record honey yields, and harvest wax safely"
+   ],
+   "answer": 3,
+   "explain": "Items in a series must take the same grammatical form. The first item is the infinitive phrase \"how to inspect,\" so the others must be parallel infinitives: \"record\" and \"harvest.\" Each wrong choice mixes gerunds (\"recording,\" \"inspecting,\" \"harvesting\") with infinitives.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage (from a formal report on the program): The data from the first season was kind of surprising to everyone involved.\n\nWhich choice best maintains the formal style and tone of the report?",
+   "options": [
+    "The first season's results were unexpected.",
+    "The data from the first season was kind of surprising to everyone involved.",
+    "The first season's results were a real eye-opener, to say the least.",
+    "The first season's numbers totally shocked us all."
+   ],
+   "answer": 0,
+   "explain": "\"Kind of,\" \"totally shocked us,\" and \"a real eye-opener\" are conversational. \"The first season's results were unexpected\" conveys the same information in the neutral, precise diction of a formal report.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: The lighthouse was completed in 1874, its lamp could be seen from twenty miles out at sea.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "The lighthouse was completed in 1874; its lamp could be seen from twenty miles out at sea.",
+    "The lighthouse was completed in 1874 its lamp could be seen from twenty miles out at sea.",
+    "The lighthouse was completed in 1874, and its lamp, could be seen from twenty miles out at sea.",
+    "The lighthouse was completed in 1874, its lamp could be seen from twenty miles out at sea."
+   ],
+   "answer": 0,
+   "explain": "Two independent clauses joined by a comma alone form a comma splice; a semicolon joins them correctly. The run-on version has no punctuation at all, and the third option keeps the splice while adding a stray comma after \"lamp.\"",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: For decades the light warned ships away from the rocks with it's steady beam.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "with its' steady beam",
+    "with it's steady beam",
+    "with it is steady beam",
+    "with its steady beam"
+   ],
+   "answer": 3,
+   "explain": "The sentence needs the possessive \"its\" (the beam belonging to the light). \"It's\" is the contraction of \"it is,\" which makes no sense here (\"with it is steady beam\"), and \"its'\" is not a word.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: [1] Keepers tended the lamp by hand for nearly ninety years. [2] A diesel generator replaced the oil lamp in 1931. [3] The light was automated in 1962, and the last keeper moved out. [4] Today the tower is a museum. The writer wants to add a sentence about the Fresnel lens, which was installed in 1889, between two existing sentences. Where should it go?",
+   "options": [
+    "Before Sentence 1",
+    "Between Sentences 1 and 2",
+    "Between Sentences 3 and 4",
+    "Between Sentences 2 and 3"
+   ],
+   "answer": 1,
+   "explain": "The passage proceeds chronologically: hand-tending (from 1874), then 1931, then 1962, then today. An 1889 event belongs after the opening era of hand-tending and before the 1931 generator — between Sentences 1 and 2. Placing it later breaks the time order.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The group of volunteers that maintains the grounds meet every Saturday morning.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "The group of volunteers that maintains the grounds meet every Saturday morning.",
+    "The group of volunteers that maintains the grounds meets every Saturday morning.",
+    "The group of volunteers that maintains the grounds meeting every Saturday morning.",
+    "The group of volunteers that maintain the grounds meets every Saturday morning."
+   ],
+   "answer": 1,
+   "explain": "\"Group\" is a singular collective noun here — the group acts as one unit — so both verbs must be singular: \"maintains\" and \"meets.\" The plural \"meet\" and \"maintain\" wrongly agree with the nearby plural \"volunteers,\" and \"meeting\" leaves the sentence without a main verb.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: In the year 1906, an earthquake shook the coast in 1906 and cracked the tower's base.\n\nWhich choice most effectively revises the sentence to eliminate redundancy?",
+   "options": [
+    "In 1906, an earthquake in that year shook the coast and cracked the tower's base.",
+    "An earthquake shook the coast and cracked the tower's base in the year of 1906.",
+    "In 1906, an earthquake shook the coast and cracked the tower's base.",
+    "In the year 1906, an earthquake shook the coast in 1906 and cracked the tower's base."
+   ],
+   "answer": 2,
+   "explain": "The original states the year twice (\"In the year 1906\" and \"in 1906\"). The correct revision keeps one mention. The last option still repeats the date (\"In 1906\" / \"in that year\"), and \"in the year of 1906\" is wordier than the original phrase it replaces.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: The writer wants to add a sentence after the description of the lamp room that emphasizes how isolated the keepers' lives were. Which choice best accomplishes that goal?",
+   "options": [
+    "The lamp room sits at the top of a spiral staircase of ninety-eight steps.",
+    "The tower was repainted in its original colors in 1988.",
+    "Keepers were required to keep a daily log of weather conditions.",
+    "In winter, weeks could pass without a single visitor, and the keepers' only conversation was with each other and the gulls."
+   ],
+   "answer": 3,
+   "explain": "Isolation means being cut off from other people, and only the first choice shows it: weeks without visitors and no one to talk to. The staircase and repainting sentences are physical details, and the log requirement describes duties, not loneliness.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The keeper's cottage which was built of the same gray stone now serves as a small museum.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "The keeper's cottage which was built of the same gray stone now serves as a small museum.",
+    "The keeper's cottage, which was built of the same gray stone, now serves as a small museum.",
+    "The keeper's cottage, which was built of the same gray stone now serves as a small museum.",
+    "The keeper's cottage which was built, of the same gray stone, now serves as a small museum."
+   ],
+   "answer": 1,
+   "explain": "The clause \"which was built of the same gray stone\" is nonrestrictive — extra information about an already-identified cottage — so it must be set off with a pair of commas. One comma alone (or commas in the wrong places) unbalances the sentence.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: On clear nights, the lamp could be seen from a long way off.\n\nWhich choice most precisely replaces \"could be seen from a long way off\"?",
+   "options": [
+    "was visible for twenty miles",
+    "could be seen from a long way off",
+    "was able to be viewed from quite a distance away",
+    "could kind of be seen from far away"
+   ],
+   "answer": 0,
+   "explain": "\"Was visible for twenty miles\" replaces a vague phrase with an exact distance — the precision the passage uses elsewhere. The other options are equally or more vague (\"quite a distance away\"), and \"kind of\" hedges the claim.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: Our school garden started as a bare patch of dirt behind the gym. The writer wants to add an opening sentence that tells readers why the garden was created. Which choice best accomplishes that goal?",
+   "options": [
+    "Gardens have existed since ancient times.",
+    "The gym was built in 1974 and seats four hundred people.",
+    "It was planted to give students a place to learn where food actually comes from.",
+    "A shovel, a rake, and a wheelbarrow were stored in the shed nearby."
+   ],
+   "answer": 2,
+   "explain": "The writer's goal is to state the garden's purpose, and only the first choice does so. The tools and gym sentences are unrelated details, and the history of gardens in general never says why this garden was created.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The first paragraph describes planting and tending the garden. The second paragraph begins: \"_______ the garden also changes what happens inside the classroom, where science teachers use it for lessons on soil and seasons.\" Which choice best fills the blank?",
+   "options": [
+    "On the other hand,",
+    "In conclusion,",
+    "Beyond its beauty,",
+    "Nevertheless,"
+   ],
+   "answer": 2,
+   "explain": "The essay is adding a new benefit, not concluding, contrasting, or conceding, so a phrase that extends the topic — \"Beyond its beauty\" — fits the move from the garden itself to its classroom effects. \"In conclusion\" would end the essay prematurely, and the other two signal a contrast that never comes.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The teacher whom started the garden program retired last spring.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "The teacher which started the garden program retired last spring.",
+    "The teacher whom she started the garden program retired last spring.",
+    "The teacher whom started the garden program retired last spring.",
+    "The teacher who started the garden program retired last spring."
+   ],
+   "answer": 3,
+   "explain": "The pronoun is the subject of the verb \"started\" (the teacher did the starting), so the subject form \"who\" is required. \"Whom\" is used for objects, \"which\" refers to things rather than people, and the last option inserts a second, unnecessary subject (\"she\").",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: Once the beds were built, the tomatoes grew quick, and by August we were picking them every day.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "the tomatoes grew more quick",
+    "the tomatoes grew quickerly",
+    "the tomatoes grew quick",
+    "the tomatoes grew quickly"
+   ],
+   "answer": 3,
+   "explain": "The verb \"grew\" must be modified by an adverb, and the adverb form of \"quick\" is \"quickly.\" \"Quick\" and \"more quick\" are adjective forms, and \"quickerly\" is not a standard word.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: The essay claims that the garden teaches students responsibility. Which choice gives the most specific support for that claim?",
+   "options": [
+    "The garden teaches students a great many valuable lessons.",
+    "Many students say they enjoy spending time in the garden.",
+    "Every student in the program signs up for a weekly watering shift and is trusted to show up, hose in hand, even during exam week.",
+    "Responsibility is an important quality for young people to develop."
+   ],
+   "answer": 2,
+   "explain": "A claim about responsibility is supported by evidence of students being trusted with a duty — the watering shifts. The other choices merely restate the claim in general terms or support a different claim (enjoyment).",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The harvest was gathered in September. It filled forty crates. Which choice most effectively combines the two sentences?",
+   "options": [
+    "Gathered in September, forty crates were filled by the harvest.",
+    "The harvest, gathered in September, filled forty crates.",
+    "The harvest was gathered in September, it filled forty crates.",
+    "The harvest was gathered in September and filling forty crates."
+   ],
+   "answer": 1,
+   "explain": "The correct choice folds the first sentence into a phrase inside the second, keeping one clear main clause. The first wrong option is a comma splice, the second breaks parallelism (\"was gathered\" / \"filling\"), and the third misplaces the modifier so the crates seem to have been gathered.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: Working outdoors left us feeling full of energy rather than tired.\n\nWhich choice most precisely replaces \"full of energy\" to match the essay's tone and meaning?",
+   "options": [
+    "not tired at all, really",
+    "invigorated",
+    "kind of awake",
+    "super pumped"
+   ],
+   "answer": 1,
+   "explain": "\"Invigorated\" means filled with energy and matches the essay's earnest tone in a single precise word. \"Super pumped\" is slang, \"kind of awake\" is weaker than the original and vague, and \"not tired at all, really\" merely negates the opposite instead of naming the feeling.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: Suppose the writer's primary goal was to persuade the school board to fund an expansion of the garden. The essay ends: \"And that is how our garden came to be, one spring three years ago.\" Does this ending effectively accomplish the writer's goal?",
+   "options": [
+    "Yes, because a persuasive essay should always end with a summary of the past.",
+    "No, because it looks backward at the garden's history instead of urging the board to act.",
+    "No, because it fails to mention the names of the board members.",
+    "Yes, because it reminds the board how long the garden has existed."
+   ],
+   "answer": 1,
+   "explain": "A persuasive ending must press for the requested action — funding the expansion. Looking back at how the garden began asks for nothing. Longevity alone does not argue for funding, persuasion does not require a history summary, and naming board members is irrelevant to whether the ending persuades.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: Her studio, a converted garage behind her house—smells of clay dust and cedar.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "Her studio—a converted garage, behind her house smells of clay dust and cedar.",
+    "Her studio a converted garage behind her house, smells of clay dust and cedar.",
+    "Her studio—a converted garage behind her house—smells of clay dust and cedar.",
+    "Her studio, a converted garage behind her house—smells of clay dust and cedar."
+   ],
+   "answer": 2,
+   "explain": "An interrupting phrase must be set off with a matched pair of marks — two commas or two dashes. Only the correct choice uses two dashes; the others mix a comma with a dash or strand the punctuation so the sentence breaks apart.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: Marta begun throwing pots at the age of sixteen, learning first on a borrowed wheel.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "Marta began throwing pots at the age of sixteen",
+    "Marta begin throwing pots at the age of sixteen",
+    "Marta begun throwing pots at the age of sixteen",
+    "Marta had began throwing pots at the age of sixteen"
+   ],
+   "answer": 0,
+   "explain": "The sentence needs the simple past tense, \"began.\" \"Begun\" is the past participle and requires an auxiliary (\"had begun\"); pairing it with \"had\" still needs \"begun,\" not \"began\" — so \"had began\" is also wrong — and \"begin\" is present tense, contradicting \"at the age of sixteen\" in a life history.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: At the market, regulars often ask about her newest glaze, a deep blue she calls \"midnight.\" Marta answers their questions happily and at great length about chemistry.\n\nWhich choice most effectively maintains the passage's clear, straightforward style?",
+   "options": [
+    "Marta, like, totally geeks out about glaze chemistry whenever anyone asks.",
+    "Marta answers their questions happily and at great length about chemistry.",
+    "Marta answers their questions patiently, explaining the chemistry behind each color.",
+    "Marta holds forth, loquaciously and with tremendous enthusiasm, upon the chemical composition of her glazes."
+   ],
+   "answer": 2,
+   "explain": "The passage elsewhere uses plain, direct prose. The correct choice matches it. The original is tangled (\"happily and at great length about chemistry\" dangles awkwardly), the second option is inflated and archaic, and the third drops into slang.",
+   "topic": "Knowledge of Language"
+  },
+  {
+   "q": "Passage: The paragraph explains how Marta glazes her pots: she dips each piece, wipes the base, and lets it dry. The writer wants to insert a sentence at this point that adds a relevant, specific detail about the glazing process. Which choice best accomplishes that goal?",
+   "options": [
+    "Her studio's garage door is painted green.",
+    "Many potters prefer to buy their glazes ready-made.",
+    "Before dipping, she stirs the glaze bucket for a full minute so the minerals stay evenly suspended.",
+    "Glazing has been used on pottery for thousands of years."
+   ],
+   "answer": 2,
+   "explain": "The paragraph is about the steps of her process, and stirring the glaze is another specific step that fits between them. The history sentence is general background, the door color is irrelevant, and the ready-made glaze sentence is about other potters, not her process.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: Neither the wheels nor the kiln were working on the morning of the sale.\n\nWhich choice makes the sentence conform to the conventions of standard English?",
+   "options": [
+    "Neither the wheels nor the kiln are working on the morning of the sale.",
+    "Neither the wheels nor the kiln be working on the morning of the sale.",
+    "Neither the wheels nor the kiln were working on the morning of the sale.",
+    "Neither the wheels nor the kiln was working on the morning of the sale."
+   ],
+   "answer": 3,
+   "explain": "With \"neither … nor,\" the verb agrees with the nearer subject. The nearer subject is \"kiln,\" which is singular, so the verb must be \"was.\" \"Were\" and \"are\" are plural, and \"be\" is not a finite verb form here.",
+   "topic": "Conventions of Standard English"
+  },
+  {
+   "q": "Passage: [1] Marta sells most of her work at the Saturday market. [2] She first mixes her glazes on Monday mornings. [3] She wedges and throws the clay on Tuesdays. [4] The pots are fired on Thursdays. For the paragraph to describe her weekly routine in the order it happens, Sentence 1 should be placed:",
+   "options": [
+    "after Sentence 3",
+    "after Sentence 4",
+    "where it is now",
+    "after Sentence 2"
+   ],
+   "answer": 1,
+   "explain": "Her week runs: glazes mixed Monday (Sentence 2), clay thrown Tuesday (Sentence 3), firing Thursday (Sentence 4), selling Saturday (Sentence 1). Sentences 2, 3 and 4 are already in order — only Sentence 1 is out of place, and moving it after Sentence 4 puts the Saturday sale last, where it happens. Every other placement leaves the sale before steps that must precede it.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: The essay closes: \"Marta still keeps the first pot she ever threw, a lopsided little bowl, on the shelf above her wheel.\" Which choice best explains why this is an effective closing sentence for the profile?",
+   "options": [
+    "It warns readers that beginners' pots will be lopsided.",
+    "It ends the profile by connecting her present mastery to her beginnings, echoing the essay's portrait of a craft learned over a lifetime.",
+    "It introduces a new fact about her shelf that readers need to know.",
+    "It summarizes every stage of the glazing process described earlier."
+   ],
+   "answer": 1,
+   "explain": "The profile traces Marta from a borrowed wheel at sixteen to mastery; ending on the first pot she ever made brings that arc full circle. The sentence's power is not the shelf fact itself, it summarizes nothing about glazing, and it is not a warning.",
+   "topic": "Production of Writing"
+  },
+  {
+   "q": "Passage: She plans to in the future open a second studio across town.\n\nWhich choice is the most concise and clear revision of the underlined portion?",
+   "options": [
+    "In the future, she plans to open a second studio across town at a later date.",
+    "She plans at some future point to open a second studio across town.",
+    "She plans to in the future open a second studio across town.",
+    "She plans to open a second studio across town."
+   ],
+   "answer": 3,
+   "explain": "\"Plans\" already points to the future, so \"in the future\" (and \"at a later date\") is redundant. The shortest choice keeps every fact — the plan, the second studio, the location — with no repeated idea. The other options keep or add the redundancy.",
+   "topic": "Knowledge of Language"
+  }
+ ]
+}

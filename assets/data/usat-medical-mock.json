@@ -1,0 +1,609 @@
+{
+ "slug": "usat-medical-mock",
+ "title": "USAT Mock Test — Pre-Medical (USAT-M)",
+ "intro": "This is an original 50-question practice bank for USAT-M (Pre-Medical), scaled from Part I of the real Undergraduate Studies Admission Test run by HEC's Education Testing Council (ETC): 13 Verbal Reasoning, 17 Quantitative Reasoning and 20 subject questions (Biology, Chemistry and Physics) at HSSC (FSc Pre-Medical) level. It covers the MCQ Part I only — the real USAT also has a Part II of two written essays worth 25 of the 100 marks, which no auto-marked mock can reproduce; in the real test Part I carries 75 MCQs in 100 minutes (140 minutes for the whole test), and this set keeps a similar pace at 65 minutes. No negative marking is applied in this mock, and HEC publishes no negative-marking rule for USAT.",
+ "minutes": 65,
+ "negative": 0,
+ "questions": [
+  {
+   "q": "Doctor is to Patient as Teacher is to:",
+   "options": [
+    "Student",
+    "School",
+    "Book",
+    "Lesson"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "A doctor treats a patient; a teacher teaches a student. The relation is professional-to-the-person-served."
+  },
+  {
+   "q": "Leaf is to Tree as Petal is to:",
+   "options": [
+    "Stem",
+    "Garden",
+    "Flower",
+    "Root"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "A leaf is a part of a tree; a petal is a part of a flower. The relation is part-to-whole."
+  },
+  {
+   "q": "Eye is to See as Ear is to:",
+   "options": [
+    "Speak",
+    "Hear",
+    "Smell",
+    "Taste"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "The eye is the organ used to see; the ear is the organ used to hear. The relation is organ-to-its-sense."
+  },
+  {
+   "q": "Fish is to Water as Bird is to:",
+   "options": [
+    "Nest",
+    "Feather",
+    "Egg",
+    "Air"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "A fish lives and moves in water; a bird lives and moves through the air. The relation is creature-to-its-medium."
+  },
+  {
+   "q": "Choose the word closest in meaning to ANXIOUS:",
+   "options": [
+    "Worried",
+    "Calm",
+    "Angry",
+    "Proud"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "Anxious means worried and uneasy about something. Calm is its opposite in feeling."
+  },
+  {
+   "q": "Choose the word closest in meaning to CAUTIOUS:",
+   "options": [
+    "Careless",
+    "Bold",
+    "Careful",
+    "Hasty"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "A cautious person acts with care to avoid danger — careful. Careless is the opposite."
+  },
+  {
+   "q": "Choose the word opposite in meaning to DIMINISH:",
+   "options": [
+    "Decrease",
+    "Increase",
+    "Shrink",
+    "Reduce"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "Diminish means to become smaller or less; its opposite is increase. Decrease, shrink and reduce are synonyms of diminish."
+  },
+  {
+   "q": "Choose the word opposite in meaning to PERMANENT:",
+   "options": [
+    "Lasting",
+    "Fixed",
+    "Constant",
+    "Temporary"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "Permanent means lasting forever; temporary means lasting only for a limited time — the exact opposite."
+  },
+  {
+   "q": "Neither the teacher nor the students _____ aware of the changed timetable.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "has been"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "With 'neither…nor' the verb agrees with the nearer subject. 'Students' is plural and the sense is past, so 'were' is correct."
+  },
+  {
+   "q": "By the time we reached the hospital, the doctor _____ for the day.",
+   "options": [
+    "leaves",
+    "leave",
+    "had left",
+    "will leave"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "The leaving happened before another past event (we reached), so the past perfect 'had left' is required."
+  },
+  {
+   "q": "He insisted _____ paying for everyone's tea.",
+   "options": [
+    "for",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "The correct collocation is 'insist on' doing something: he insisted on paying."
+  },
+  {
+   "q": "Passage: Honey bees do far more than make honey. As a bee visits a flower to collect nectar, grains of pollen stick to its body and are carried to the next flower. This transfer of pollen, called pollination, allows many plants to form seeds and fruit. Farmers therefore depend on bees: crops such as apples, almonds and sunflowers set far more fruit when bees are active nearby. — According to the passage, pollination is:",
+   "options": [
+    "The making of honey inside a hive",
+    "The collection of nectar for food",
+    "The planting of seeds by farmers",
+    "The transfer of pollen from flower to flower by bees"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage defines pollination directly as the transfer of pollen, carried on the bee's body from one flower to the next."
+  },
+  {
+   "q": "Passage: Honey bees do far more than make honey. As a bee visits a flower to collect nectar, grains of pollen stick to its body and are carried to the next flower. This transfer of pollen, called pollination, allows many plants to form seeds and fruit. Farmers therefore depend on bees: crops such as apples, almonds and sunflowers set far more fruit when bees are active nearby. — Farmers depend on bees because:",
+   "options": [
+    "Many crops set far more fruit when bees pollinate them",
+    "Bees protect crops from insects",
+    "Bees make honey for the farmers",
+    "Bees water the crops in dry weather"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage states that crops such as apples, almonds and sunflowers set far more fruit when bees are active nearby."
+  },
+  {
+   "q": "What is 20% of 450?",
+   "options": [
+    "45",
+    "80",
+    "90",
+    "100"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "20% of 450 = 0.20 × 450 = 90. (45 is 10% — the common half-value slip.)"
+  },
+  {
+   "q": "The average of 8, 12, 16, 20 and 24 is:",
+   "options": [
+    "15",
+    "16",
+    "18",
+    "20"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Sum = 8 + 12 + 16 + 20 + 24 = 80. Average = 80 ÷ 5 = 16 (also the middle value of this evenly spaced list)."
+  },
+  {
+   "q": "Two numbers are in the ratio 2 : 3 and their sum is 50. The smaller number is:",
+   "options": [
+    "25",
+    "30",
+    "15",
+    "20"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Total parts = 2 + 3 = 5. Smaller number = 2/5 × 50 = 20. (30 is the larger number.)"
+  },
+  {
+   "q": "If 5x − 9 = 26, then x =",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "5x = 26 + 9 = 35, so x = 35 ÷ 5 = 7."
+  },
+  {
+   "q": "A cyclist covers 45 km in 3 hours at a constant speed. His speed is:",
+   "options": [
+    "12 km/h",
+    "18 km/h",
+    "15 km/h",
+    "45 km/h"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "Speed = distance ÷ time = 45 ÷ 3 = 15 km/h."
+  },
+  {
+   "q": "The area of a circle with radius 7 cm is: (Take π = 22/7)",
+   "options": [
+    "44 cm²",
+    "154 cm²",
+    "49 cm²",
+    "616 cm²"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Area = πr² = (22/7) × 7² = (22/7) × 49 = 154 cm². (44 cm is the circumference, 2πr — the common slip.)"
+  },
+  {
+   "q": "After a 15% discount, what is the price of an article marked Rs 4,000?",
+   "options": [
+    "Rs 3,000",
+    "Rs 3,500",
+    "Rs 3,850",
+    "Rs 3,400"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Discount = 15% of 4,000 = Rs 600. Price paid = 4,000 − 600 = Rs 3,400."
+  },
+  {
+   "q": "What comes next in the series: 3, 9, 27, 81, …?",
+   "options": [
+    "243",
+    "108",
+    "162",
+    "729"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Each term is 3 times the previous one: 81 × 3 = 243."
+  },
+  {
+   "q": "A bag contains 3 green and 7 white marbles. One marble is drawn at random. The probability it is green is:",
+   "options": [
+    "3/7",
+    "7/10",
+    "3/10",
+    "1/3"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "Probability = green marbles ÷ total marbles = 3 ÷ (3 + 7) = 3/10."
+  },
+  {
+   "q": "The simple interest on Rs 8,000 at 5% per year for 3 years is:",
+   "options": [
+    "Rs 400",
+    "Rs 1,200",
+    "Rs 800",
+    "Rs 1,500"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "SI = P × r × t = 8,000 × 0.05 × 3 = Rs 1,200. (Rs 400 is the interest for only one year.)"
+  },
+  {
+   "q": "If x + y = 14 and x − y = 4, then x =",
+   "options": [
+    "5",
+    "10",
+    "7",
+    "9"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Adding the equations: 2x = 18, so x = 9. Check: y = 14 − 9 = 5, and 9 − 5 = 4. ✓"
+  },
+  {
+   "q": "A price rises from Rs 50 to Rs 65. The percentage increase is:",
+   "options": [
+    "30%",
+    "15%",
+    "25%",
+    "35%"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Increase = 65 − 50 = 15. Percentage increase = 15/50 × 100 = 30%. (Dividing by the new price, 15/65, is the common error.)"
+  },
+  {
+   "q": "8 machines can complete an order in 15 days working at the same rate. How long will 10 machines take?",
+   "options": [
+    "10 days",
+    "18 days",
+    "12 days",
+    "20 days"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "The job needs 8 × 15 = 120 machine-days. With 10 machines: 120 ÷ 10 = 12 days."
+  },
+  {
+   "q": "If f(x) = x² + 3, then f(3) =",
+   "options": [
+    "6",
+    "12",
+    "9",
+    "18"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "f(3) = 3² + 3 = 9 + 3 = 12."
+  },
+  {
+   "q": "Three-quarters of 96 is:",
+   "options": [
+    "24",
+    "64",
+    "84",
+    "72"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "96 ÷ 4 = 24, and 3 × 24 = 72. (24 is one quarter.)"
+  },
+  {
+   "q": "5 pens cost Rs 250. At the same rate, 8 pens cost:",
+   "options": [
+    "Rs 400",
+    "Rs 320",
+    "Rs 450",
+    "Rs 500"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "One pen costs 250 ÷ 5 = Rs 50. Eight pens cost 8 × 50 = Rs 400."
+  },
+  {
+   "q": "One exterior angle of a regular hexagon is:",
+   "options": [
+    "30°",
+    "90°",
+    "60°",
+    "120°"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "Exterior angles of any polygon sum to 360°. A regular hexagon has 6 equal exterior angles: 360 ÷ 6 = 60°. (120° is the interior angle.)"
+  },
+  {
+   "q": "Which organelle is known as the powerhouse of the cell because it releases energy as ATP?",
+   "options": [
+    "Ribosome",
+    "Mitochondrion",
+    "Nucleus",
+    "Golgi apparatus"
+   ],
+   "answer": 1,
+   "topic": "Biology",
+   "explain": "The mitochondrion carries out aerobic respiration and releases energy stored as ATP. Ribosomes make proteins and the nucleus controls the cell."
+  },
+  {
+   "q": "The hormone insulin, which lowers blood glucose, is secreted by the:",
+   "options": [
+    "Liver",
+    "Thyroid gland",
+    "Adrenal gland",
+    "Pancreas"
+   ],
+   "answer": 3,
+   "topic": "Biology",
+   "explain": "Insulin is secreted by the beta cells of the islets of Langerhans in the pancreas. The liver stores glucose as glycogen but does not make insulin."
+  },
+  {
+   "q": "In a DNA molecule, the base adenine (A) always pairs with:",
+   "options": [
+    "Thymine (T)",
+    "Guanine (G)",
+    "Cytosine (C)",
+    "Uracil (U)"
+   ],
+   "answer": 0,
+   "topic": "Biology",
+   "explain": "Base pairing in DNA is A–T and G–C. Uracil replaces thymine only in RNA."
+  },
+  {
+   "q": "In plants, the tissue that transports water and mineral salts from the roots to the leaves is the:",
+   "options": [
+    "Phloem",
+    "Cambium",
+    "Xylem",
+    "Epidermis"
+   ],
+   "answer": 2,
+   "topic": "Biology",
+   "explain": "Xylem vessels carry water and dissolved minerals upward from roots to leaves. Phloem transports prepared food (translocation)."
+  },
+  {
+   "q": "The number of chambers in the normal human heart is:",
+   "options": [
+    "Two",
+    "Four",
+    "Three",
+    "Five"
+   ],
+   "answer": 1,
+   "topic": "Biology",
+   "explain": "The human heart has four chambers: two atria and two ventricles, keeping oxygenated and deoxygenated blood separate."
+  },
+  {
+   "q": "Which blood group is called the universal donor for red blood cells?",
+   "options": [
+    "AB positive",
+    "A positive",
+    "B negative",
+    "O negative"
+   ],
+   "answer": 3,
+   "topic": "Biology",
+   "explain": "O negative red cells carry no A, B or Rh(D) antigens, so they can be given to patients of any group in an emergency. AB positive is the universal recipient."
+  },
+  {
+   "q": "The enzyme in saliva that begins the digestion of starch is:",
+   "options": [
+    "Amylase",
+    "Pepsin",
+    "Lipase",
+    "Trypsin"
+   ],
+   "answer": 0,
+   "topic": "Biology",
+   "explain": "Salivary amylase (ptyalin) starts breaking starch into sugars in the mouth. Pepsin digests protein in the stomach and lipase digests fats."
+  },
+  {
+   "q": "The green pigment in plants that traps light energy for photosynthesis is:",
+   "options": [
+    "Haemoglobin",
+    "Carotene",
+    "Chlorophyll",
+    "Melanin"
+   ],
+   "answer": 2,
+   "topic": "Biology",
+   "explain": "Chlorophyll, found in chloroplasts, absorbs light energy for photosynthesis. Haemoglobin carries oxygen in blood and melanin pigments the skin."
+  },
+  {
+   "q": "The molar mass of carbon dioxide, CO₂, is: (Relative atomic masses: C = 12, O = 16)",
+   "options": [
+    "28 g/mol",
+    "44 g/mol",
+    "32 g/mol",
+    "40 g/mol"
+   ],
+   "answer": 1,
+   "topic": "Chemistry",
+   "explain": "CO₂ = 12 + 2(16) = 12 + 32 = 44 g/mol. (28 g/mol would be CO, carbon monoxide.)"
+  },
+  {
+   "q": "How many moles are there in 40 g of sodium hydroxide, NaOH? (Relative atomic masses: Na = 23, O = 16, H = 1)",
+   "options": [
+    "0.5 mol",
+    "2 mol",
+    "4 mol",
+    "1 mol"
+   ],
+   "answer": 3,
+   "topic": "Chemistry",
+   "explain": "Molar mass of NaOH = 23 + 16 + 1 = 40 g/mol. Moles = 40 ÷ 40 = 1 mol."
+  },
+  {
+   "q": "A covalent bond is formed by the:",
+   "options": [
+    "Sharing of electrons between atoms",
+    "Transfer of electrons between atoms",
+    "Loss of protons from the nucleus",
+    "Attraction between free electrons only"
+   ],
+   "answer": 0,
+   "topic": "Chemistry",
+   "explain": "In covalent bonding, atoms share pairs of electrons. Transfer of electrons forms an ionic bond."
+  },
+  {
+   "q": "In a chemical reaction, oxidation is the:",
+   "options": [
+    "Gain of electrons",
+    "Gain of protons",
+    "Loss of electrons",
+    "Loss of neutrons"
+   ],
+   "answer": 2,
+   "topic": "Chemistry",
+   "explain": "Oxidation is loss of electrons (OIL); reduction is gain of electrons. The numbers of protons and neutrons in the nucleus do not change in ordinary reactions."
+  },
+  {
+   "q": "The correct chemical formula of calcium chloride is:",
+   "options": [
+    "CaCl",
+    "CaCl₂",
+    "Ca₂Cl",
+    "CaCl₃"
+   ],
+   "answer": 1,
+   "topic": "Chemistry",
+   "explain": "Calcium forms Ca²⁺ ions and chlorine forms Cl⁻ ions, so two chloride ions are needed per calcium ion: CaCl₂."
+  },
+  {
+   "q": "Which of the following is an alkane?",
+   "options": [
+    "Ethene, C₂H₄",
+    "Ethyne, C₂H₂",
+    "Benzene, C₆H₆",
+    "Methane, CH₄"
+   ],
+   "answer": 3,
+   "topic": "Chemistry",
+   "explain": "Alkanes are saturated hydrocarbons with single bonds only, general formula CₙH₂ₙ₊₂ — methane CH₄ fits. Ethene and ethyne are unsaturated, and benzene is an aromatic ring compound."
+  },
+  {
+   "q": "A force of 10 N moves a box 5 m in the direction of the force. The work done is:",
+   "options": [
+    "50 J",
+    "2 J",
+    "15 J",
+    "500 J"
+   ],
+   "answer": 0,
+   "topic": "Physics",
+   "explain": "Work = force × distance = 10 × 5 = 50 J. (2 J comes from dividing 10 by 5.)"
+  },
+  {
+   "q": "A solid has a mass of 200 g and a volume of 50 cm³. Its density is:",
+   "options": [
+    "0.25 g/cm³",
+    "10 g/cm³",
+    "4 g/cm³",
+    "10,000 g/cm³"
+   ],
+   "answer": 2,
+   "topic": "Physics",
+   "explain": "Density = mass ÷ volume = 200 ÷ 50 = 4 g/cm³. (10,000 comes from multiplying mass by volume.)"
+  },
+  {
+   "q": "A wave of frequency 10 Hz has a wavelength of 2 m. Its speed is:",
+   "options": [
+    "5 m/s",
+    "20 m/s",
+    "12 m/s",
+    "0.2 m/s"
+   ],
+   "answer": 1,
+   "topic": "Physics",
+   "explain": "Wave speed v = fλ = 10 × 2 = 20 m/s."
+  },
+  {
+   "q": "A car accelerates uniformly from rest to 30 m/s in 6 s. Its acceleration is:",
+   "options": [
+    "3 m/s²",
+    "6 m/s²",
+    "180 m/s²",
+    "5 m/s²"
+   ],
+   "answer": 3,
+   "topic": "Physics",
+   "explain": "a = Δv ÷ t = (30 − 0) ÷ 6 = 5 m/s². (180 m/s² comes from multiplying 30 × 6.)"
+  },
+  {
+   "q": "An electric lamp is connected to a 12 V supply and draws a current of 3 A. Its power is:",
+   "options": [
+    "36 W",
+    "4 W",
+    "15 W",
+    "0.25 W"
+   ],
+   "answer": 0,
+   "topic": "Physics",
+   "explain": "Power P = V × I = 12 × 3 = 36 W. (4 W is V ÷ I — the common inversion error.)"
+  },
+  {
+   "q": "Light bends when it passes from air into glass because:",
+   "options": [
+    "Its colour changes in glass",
+    "Glass attracts the light rays",
+    "Its speed changes in the new medium",
+    "Its frequency doubles in glass"
+   ],
+   "answer": 2,
+   "topic": "Physics",
+   "explain": "Refraction happens because light travels at a different speed in glass than in air, so its direction changes at the boundary. Its frequency stays the same."
+  }
+ ]
+}
