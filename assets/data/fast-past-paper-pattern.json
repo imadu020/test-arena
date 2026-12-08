@@ -1,0 +1,369 @@
+{
+ "slug": "fast-past-paper-pattern",
+ "title": "FAST-NUCES Past-Paper Pattern Set (Computing)",
+ "minutes": 30,
+ "negative": 0,
+ "intro": "Thirty original questions modelled on the style and topic mix of past FAST-NUCES admission papers for Computing programmes — calculus and algebra dominate the Advanced Mathematics section, in line with the official weights (Advanced Mathematics 50%, Basic Mathematics 20%, Analytical Skills & IQ 20%, English 10%). FAST does not publish its past papers, so this set is an original reconstruction of the pattern, not a reproduced paper, and no calculators are needed. Note on marking: the real FAST test deducts marks for wrong answers (the amount is not published by FAST), so this mock does not deduct — treat your score as an upper bound.",
+ "questions": [
+  {
+   "q": "If f(x) = x² sin x, then f′(x) equals:",
+   "options": [
+    "2x cos x",
+    "x² cos x − 2x sin x",
+    "2x sin x + x² cos x",
+    "2x sin x − x² cos x"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "Product rule: derivative of x² is 2x, derivative of sin x is cos x. f′(x) = 2x sin x + x² cos x."
+  },
+  {
+   "q": "lim (x→0) of sin(3x)/x equals:",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "1/3"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "Write sin(3x)/x = 3 · [sin(3x)/(3x)]. As x → 0, sin(3x)/(3x) → 1, so the limit is 3 × 1 = 3."
+  },
+  {
+   "q": "∫ from 0 to 2 of x³ dx equals:",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "16"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "Antiderivative is x⁴/4. [x⁴/4] from 0 to 2 = 16/4 − 0 = 4. (16 is the error of forgetting to divide by 4.)"
+  },
+  {
+   "q": "∫ sec²x dx equals:",
+   "options": [
+    "sec x tan x + C",
+    "tan x + C",
+    "−cot x + C",
+    "tan²x + C"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "Since d/dx (tan x) = sec²x, the integral of sec²x is tan x + C."
+  },
+  {
+   "q": "The determinant of the matrix [[1, 2, 3], [0, 1, 4], [5, 6, 0]] is:",
+   "options": [
+    "1",
+    "−1",
+    "21",
+    "0"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "Expand along the first row: 1(1·0 − 4·6) − 2(0·0 − 4·5) + 3(0·6 − 1·5) = 1(−24) − 2(−20) + 3(−5) = −24 + 40 − 15 = 1."
+  },
+  {
+   "q": "(2 + 3i)(2 − 3i) equals:",
+   "options": [
+    "−5",
+    "5",
+    "4 − 9i",
+    "13"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "A number times its conjugate gives a² + b² = 2² + 3² = 4 + 9 = 13. (−5 comes from wrongly computing 4 − 9.)"
+  },
+  {
+   "q": "If cos θ = 5/13 and θ lies in the fourth quadrant, then sin θ equals:",
+   "options": [
+    "12/13",
+    "−5/13",
+    "−12/13",
+    "13/12"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "sin²θ = 1 − 25/169 = 144/169, so sin θ = ±12/13. In the fourth quadrant sine is negative, so sin θ = −12/13."
+  },
+  {
+   "q": "The length of the transverse axis of the hyperbola x²/16 − y²/9 = 1 is:",
+   "options": [
+    "6",
+    "4",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "Here a² = 16, so a = 4. The transverse axis has length 2a = 8. (6 = 2b is the conjugate axis.)"
+  },
+  {
+   "q": "The centre of the circle x² + y² + 8x − 6y + 9 = 0 is:",
+   "options": [
+    "(4, −3)",
+    "(−4, −3)",
+    "(4, 3)",
+    "(−4, 3)"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "For x² + y² + 2gx + 2fy + c = 0 the centre is (−g, −f). Here 2g = 8 and 2f = −6, so the centre is (−4, 3)."
+  },
+  {
+   "q": "If f(x) = x² − 4x + 3, then f(−1) equals:",
+   "options": [
+    "8",
+    "0",
+    "−2",
+    "6"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "f(−1) = (−1)² − 4(−1) + 3 = 1 + 4 + 3 = 8. (The sign of −4(−1) = +4 is where errors occur.)"
+  },
+  {
+   "q": "The 10th term of the arithmetic sequence 5, 9, 13, … is:",
+   "options": [
+    "40",
+    "41",
+    "45",
+    "37"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "a = 5, d = 4. a₁₀ = a + 9d = 5 + 36 = 41."
+  },
+  {
+   "q": "The sum of the first 5 terms of the geometric sequence 2, 6, 18, … is:",
+   "options": [
+    "240",
+    "244",
+    "242",
+    "162"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "Terms: 2 + 6 + 18 + 54 + 162 = 242. By formula: 2(3⁵ − 1)/(3 − 1) = 2 × 242/2 = 242."
+  },
+  {
+   "q": "How many different 3-letter arrangements can be formed from 6 distinct letters, with no letter repeated?",
+   "options": [
+    "20",
+    "216",
+    "18",
+    "120"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "Order matters, so this is a permutation: P(6, 3) = 6 × 5 × 4 = 120. (20 = C(6, 3) ignores order; 216 = 6³ allows repetition.)"
+  },
+  {
+   "q": "d/dx of e^(3x) equals:",
+   "options": [
+    "e^(3x)",
+    "3e^(3x)",
+    "3e^(2x)",
+    "e^(3x)/3"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "By the chain rule, d/dx e^(3x) = e^(3x) × 3 = 3e^(3x)."
+  },
+  {
+   "q": "The maximum value of f(x) = −x² + 6x − 5 is:",
+   "options": [
+    "9",
+    "−5",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "The parabola opens downward; its vertex is at x = −b/2a = 6/2 = 3. f(3) = −9 + 18 − 5 = 4, the maximum value. (3 is the x-coordinate, not the value.)"
+  },
+  {
+   "q": "35% of 300 is:",
+   "options": [
+    "95",
+    "115",
+    "105",
+    "100"
+   ],
+   "answer": 2,
+   "topic": "Basic Mathematics",
+   "explain": "35% of 300 = (35/100) × 300 = 35 × 3 = 105."
+  },
+  {
+   "q": "The average of the first 10 natural numbers (1 to 10) is:",
+   "options": [
+    "5",
+    "6",
+    "10",
+    "5.5"
+   ],
+   "answer": 3,
+   "topic": "Basic Mathematics",
+   "explain": "Sum = 1 + 2 + … + 10 = 55. Average = 55/10 = 5.5."
+  },
+  {
+   "q": "If 2(x − 3) = 10, then x equals:",
+   "options": [
+    "5",
+    "6.5",
+    "8",
+    "7"
+   ],
+   "answer": 2,
+   "topic": "Basic Mathematics",
+   "explain": "Divide by 2: x − 3 = 5, so x = 8."
+  },
+  {
+   "q": "An article bought for Rs 500 is sold for Rs 450. The loss percentage is:",
+   "options": [
+    "11.1%",
+    "9%",
+    "10%",
+    "12%"
+   ],
+   "answer": 2,
+   "topic": "Basic Mathematics",
+   "explain": "Loss = 500 − 450 = Rs 50. Loss % = (50/500) × 100 = 10%, reckoned on the cost price. (11.1% wrongly uses the selling price as the base.)"
+  },
+  {
+   "q": "A square has area 144 cm². Its perimeter is:",
+   "options": [
+    "36 cm",
+    "48 cm",
+    "144 cm",
+    "24 cm"
+   ],
+   "answer": 1,
+   "topic": "Basic Mathematics",
+   "explain": "Side = √144 = 12 cm. Perimeter = 4 × 12 = 48 cm."
+  },
+  {
+   "q": "A father is 40 years old and his son is 10. In how many years will the father be exactly twice as old as the son?",
+   "options": [
+    "15 years",
+    "20 years",
+    "10 years",
+    "25 years"
+   ],
+   "answer": 1,
+   "topic": "Basic Mathematics",
+   "explain": "Let the time be x years: 40 + x = 2(10 + x) → 40 + x = 20 + 2x → x = 20. Check: father 60, son 30 — exactly double. ✓"
+  },
+  {
+   "q": "What comes next in the series: 3, 6, 18, 72, 360, …?",
+   "options": [
+    "2160",
+    "1800",
+    "1440",
+    "2520"
+   ],
+   "answer": 0,
+   "topic": "Analytical Skills & IQ",
+   "explain": "The multipliers grow: ×2, ×3, ×4, ×5. The next multiplier is ×6: 360 × 6 = 2160."
+  },
+  {
+   "q": "What comes next in the series: Z, X, V, T, …?",
+   "options": [
+    "S",
+    "R",
+    "Q",
+    "U"
+   ],
+   "answer": 1,
+   "topic": "Analytical Skills & IQ",
+   "explain": "Each letter steps back 2 in the alphabet: Z(26), X(24), V(22), T(20). Next is 18, the letter R."
+  },
+  {
+   "q": "Which number is the odd one out: 8, 27, 64, 100?",
+   "options": [
+    "8",
+    "100",
+    "27",
+    "64"
+   ],
+   "answer": 1,
+   "topic": "Analytical Skills & IQ",
+   "explain": "8 = 2³, 27 = 3³ and 64 = 4³ are perfect cubes. 100 is not a cube (4³ = 64, 5³ = 125), so it is the odd one out."
+  },
+  {
+   "q": "Book is to Pages as Wall is to:",
+   "options": [
+    "Cement",
+    "Roof",
+    "Bricks",
+    "House"
+   ],
+   "answer": 2,
+   "topic": "Analytical Skills & IQ",
+   "explain": "A book is built up of pages; a wall is built up of bricks — the part that forms the whole."
+  },
+  {
+   "q": "Five students P, Q, R, S and T are ranked 1st to 5th in a test. R is ranked exactly in the middle (3rd). S is ranked last (5th). T is ranked immediately above S. P is ranked above Q. Who is ranked 2nd?",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "T"
+   ],
+   "answer": 1,
+   "topic": "Analytical Skills & IQ",
+   "explain": "R is 3rd and S is 5th; T immediately above S takes 4th. The only places left for P and Q are 1st and 2nd, and P is above Q, so P is 1st and Q is 2nd. Every clue forces this single arrangement, so the answer is unique."
+  },
+  {
+   "q": "In a certain code, CAT is written as DBU. In the same code, DOG is written as:",
+   "options": [
+    "EQH",
+    "FQI",
+    "DPH",
+    "EPH"
+   ],
+   "answer": 3,
+   "topic": "Analytical Skills & IQ",
+   "explain": "Each letter shifts one step forward: C→D, A→B, T→U. Applying the same shift: D→E, O→P, G→H, giving EPH."
+  },
+  {
+   "q": "Choose the word closest in meaning to RELUCTANT:",
+   "options": [
+    "Unwilling",
+    "Eager",
+    "Ready",
+    "Happy"
+   ],
+   "answer": 0,
+   "topic": "English",
+   "explain": "Reluctant means not wanting to do something — unwilling."
+  },
+  {
+   "q": "The committee ___ submitted its report.",
+   "options": [
+    "has",
+    "have",
+    "are",
+    "were"
+   ],
+   "answer": 0,
+   "topic": "English",
+   "explain": "'Committee' here acts as a single unit (note 'its report'), so it takes the singular verb 'has'."
+  },
+  {
+   "q": "She is very good ___ mathematics.",
+   "options": [
+    "at",
+    "in",
+    "for",
+    "on"
+   ],
+   "answer": 0,
+   "topic": "English",
+   "explain": "The fixed phrase is 'good at' a subject or skill."
+  }
+ ]
+}

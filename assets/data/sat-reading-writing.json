@@ -1,0 +1,657 @@
+{
+ "slug": "sat-reading-writing",
+ "title": "SAT Reading & Writing Mock (Digital SAT Pattern)",
+ "minutes": 64,
+ "negative": 0,
+ "intro": "A full-length Reading and Writing section built on the College Board blueprint for the digital SAT: 54 four-option questions in 64 minutes, with one short passage per question, spanning Craft and Structure, Information and Ideas, Standard English Conventions, and Expression of Ideas. The real digital SAT is module-adaptive — the difficulty of Module 2 depends on your Module 1 performance — while this static practice set mixes difficulties throughout, much like Module 1. Because the official 200–800 section score comes from College Board's adaptive equating, a raw score on this set cannot be converted into an official scaled score. Like the real test, there is no negative marking, so answer every question. All passages and questions are original to Test Arena.",
+ "questions": [
+  {
+   "q": "Visitors to the conservatory often walked past the rows of ferns without a second glance, but the rare black orchid stopped them mid-step. Its petals were so dark that they seemed to absorb the light around them, an arresting sight in a hall full of green.\n\nAs used in the text, \"arresting\" most nearly means",
+   "options": [
+    "striking",
+    "halting",
+    "illegal",
+    "fragile"
+   ],
+   "answer": 0,
+   "topic": "Craft and Structure",
+   "explain": "The orchid is called \"an arresting sight\" because it makes visitors stop \"mid-step\" and look — it seizes their attention. \"Striking\" (impressive, attention-commanding) is the only option that describes a sight with that effect; \"halting\" describes faltering movement, not a flower's appearance."
+  },
+  {
+   "q": "For thirty years, school librarian Rosa Delgado championed the town's summer reading program. She spoke at council meetings, raised funds from local businesses, and persuaded skeptical officials that the program deserved a permanent place in the budget.\n\nAs used in the text, \"championed\" most nearly means",
+   "options": [
+    "won",
+    "advocated for",
+    "competed in",
+    "celebrated"
+   ],
+   "answer": 1,
+   "topic": "Craft and Structure",
+   "explain": "Delgado \"spoke at council meetings\" and \"persuaded skeptical officials\" — she publicly argued in support of the program, which is what \"advocated for\" means. She did not win a contest or compete in the program."
+  },
+  {
+   "q": "Reviewers have sometimes described the economist's theory as established fact, but her own writing is far more cautious. She presents the theory as ______: a plausible account supported by suggestive patterns, though the available data, she admits, \"cannot settle the question.\"\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+   "options": [
+    "erroneous",
+    "comprehensive",
+    "speculative",
+    "reluctant"
+   ],
+   "answer": 2,
+   "topic": "Craft and Structure",
+   "explain": "The theory is called \"a plausible account\" whose data \"cannot settle the question\" — it is a reasoned conjecture, i.e. \"speculative.\" It is not \"erroneous\" (she still advances it as plausible) and not \"comprehensive\" (she concedes the evidence is incomplete)."
+  },
+  {
+   "q": "When the dam inspection report arrived, the town council understood that it faced a grave decision: approve costly repairs immediately, or risk a structural failure that could flood the valley below.\n\nAs used in the text, \"grave\" most nearly means",
+   "options": [
+    "formal",
+    "somber",
+    "quiet",
+    "serious"
+   ],
+   "answer": 3,
+   "topic": "Craft and Structure",
+   "explain": "The decision is \"grave\" because of its stakes — a wrong choice could cause a flood that endangers \"the valley below.\" \"Serious\" (weighty, consequential) fits; \"somber\" and \"quiet\" describe mood or sound, not the decision's importance."
+  },
+  {
+   "q": "Unlike the magazine's previous editor, who favored bold, sweeping changes, Chen's approach to editing was ______: she adjusted a comma here and a word there, trusting that small refinements would accumulate into a stronger text.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+   "options": [
+    "radical",
+    "incremental",
+    "hasty",
+    "ceremonial"
+   ],
+   "answer": 1,
+   "topic": "Craft and Structure",
+   "explain": "Chen makes changes \"a comma here and a word there\" so that \"small refinements would accumulate\" — change by small steps is \"incremental,\" the opposite of the previous editor's \"bold, sweeping changes\" (which rules out \"radical\")."
+  },
+  {
+   "q": "In wet years, the valley's fields yield nearly twice as much wheat as they do in dry ones, a difference that determines whether the farming cooperatives end the season with a surplus or a shortfall.\n\nAs used in the text, \"yield\" most nearly means",
+   "options": [
+    "surrender",
+    "bend",
+    "produce",
+    "merge"
+   ],
+   "answer": 2,
+   "topic": "Craft and Structure",
+   "explain": "The fields \"yield nearly twice as much wheat\" — the word measures what the fields bring forth, so \"produce\" is correct. Nothing in the text involves giving up, bending, or combining."
+  },
+  {
+   "q": "For decades, the city of Branton endured streets that flooded after every heavy rain, with shopkeepers sandbagging their doorways several times a year. In 2018, engineers began replacing the downtown pavement with a porous material that lets rainwater drain straight through it. Within three years, flooding on the treated streets had fallen by half.\n\nWhich choice best describes the overall structure of the text?",
+   "options": [
+    "It describes a persistent problem and then explains a measure taken to address it and the result of that measure.",
+    "It traces the founding and growth of a city over several decades.",
+    "It compares two cities' approaches to managing rainfall.",
+    "It argues that an engineering proposal should be rejected."
+   ],
+   "answer": 0,
+   "topic": "Craft and Structure",
+   "explain": "The text opens with a long-standing problem (\"streets that flooded after every heavy rain\"), then describes the response (porous pavement, 2018) and its outcome (\"flooding... had fallen by half\"). Only one city is discussed, and the measure is presented favorably, not rejected."
+  },
+  {
+   "q": "Linguist Adaeze Okonkwo spends six months of every year in the highlands of Papua New Guinea, recording folktales told in Tok Pisin dialects that are spoken by fewer and fewer young people. Her archive, now holding over nine hundred hours of recordings, is being transcribed with the help of local speakers so that the stories can be taught in village schools.\n\nThe primary purpose of the text is to",
+   "options": [
+    "argue that a language should be taught in schools",
+    "compare two methods of recording oral traditions",
+    "introduce a researcher and describe the work she does",
+    "explain why young people are abandoning a language"
+   ],
+   "answer": 2,
+   "topic": "Craft and Structure",
+   "explain": "The text presents Okonkwo and summarizes her project — recording folktales and building an archive for schools. It introduces a person and her work; it never compares methods, argues a position, or explains why young people speak the dialects less."
+  },
+  {
+   "q": "Honeybees communicate the location of food to their nestmates through a \"waggle dance\" performed inside the hive. A returning forager, for instance, may trace a figure-eight pattern on the comb, with the angle of the central run indicating the direction of a flower patch relative to the sun.\n\nThe second sentence primarily serves to",
+   "options": [
+    "introduce a disagreement among researchers",
+    "provide a specific example that illustrates the phenomenon described in the first sentence",
+    "describe an experiment that tested the first sentence's claim",
+    "present a drawback of the behavior described in the first sentence"
+   ],
+   "answer": 1,
+   "topic": "Craft and Structure",
+   "explain": "The phrase \"for instance\" signals an example: the figure-eight pattern is one concrete case of the \"waggle dance\" communication named in the first sentence. No experiment, disagreement, or drawback is mentioned."
+  },
+  {
+   "q": "Scientists have proposed two explanations for the sharp decline of the mountain yellow-legged frog. The first blames a fungal disease that has devastated frog populations elsewhere; the second blames the loss of wetland habitat to development. However, frog numbers have fallen just as steeply inside protected reserves, where wetlands remain intact and no development is permitted.\n\nWhich choice best describes the overall structure of the text?",
+   "options": [
+    "It summarizes a scientific controversy and then declares it unresolved.",
+    "It lists the stages of a frog's life cycle in order.",
+    "It explains why a habitat was converted into a nature reserve.",
+    "It presents two possible explanations for a phenomenon and describes evidence that favors one of them."
+   ],
+   "answer": 3,
+   "topic": "Craft and Structure",
+   "explain": "Two explanations are offered (fungus; habitat loss), and the final sentence supplies evidence — declines \"inside protected reserves, where wetlands remain intact\" — that undermines the habitat explanation and so favors the fungus explanation."
+  },
+  {
+   "q": "Text 1\nWhen a software company trialed a four-day week for six months, its output rose by 8 percent, and employees reported markedly lower stress than they had before the trial.\n\nText 2\nThe four-day-week trial's results are encouraging: participants did report lower stress. But the firms that joined the trial volunteered for it, and companies eager for change may respond to a new schedule in ways that typical companies would not.\n\nBased on the texts, both authors would most likely agree that",
+   "options": [
+    "a four-day week raises output in every company that adopts it",
+    "employees who took part in the trial reported lower stress",
+    "four-day weeks should be made mandatory for all firms",
+    "companies that volunteer for trials are generally more productive than other companies"
+   ],
+   "answer": 1,
+   "topic": "Craft and Structure",
+   "explain": "Text 1 says employees \"reported markedly lower stress,\" and Text 2 concedes that \"participants did report lower stress.\" That shared point is the only one both texts support; Text 2 explicitly doubts that the results generalize to \"every company.\""
+  },
+  {
+   "q": "Text 1\nCity officials predict that the new ferry service across the harbor will eliminate the traffic congestion that has plagued the Harbor Bridge for years, since thousands of commuters will be able to cross by water instead of by car.\n\nText 2\nThe new ferry can carry only 300 passengers per trip, and its docks sit far from the suburbs where most bridge commuters live. For those drivers, reaching the ferry would take longer than sitting in bridge traffic.\n\nHow would the author of Text 2 most likely respond to the prediction in Text 1?",
+   "options": [
+    "By agreeing that congestion will disappear once the ferry opens",
+    "By arguing that the ferry should also carry cars",
+    "By pointing out practical limits that mean many commuters will keep driving over the bridge",
+    "By claiming that the bridge should be closed to cars entirely"
+   ],
+   "answer": 2,
+   "topic": "Craft and Structure",
+   "explain": "Text 2 cites the ferry's small capacity (\"only 300 passengers per trip\") and docks \"far from the suburbs where most bridge commuters live\" — practical limits implying most drivers will not switch, which directly undercuts Text 1's prediction that congestion will be \"eliminate[d].\""
+  },
+  {
+   "q": "Text 1\nTo cool overheated neighborhoods, cities should plant trees as quickly as possible. Any tree planted this year will begin shading sidewalks and lowering street temperatures within a few seasons, so speed matters more than species selection.\n\nText 2\nUrban foresters caution that tree choice cannot be an afterthought. Some fast-growing species develop shallow roots that crack sidewalks, while others demand far more water than dry cities can spare. A tree that fails in five years provides no shade at all.\n\nText 2 suggests that the approach advocated in Text 1",
+   "options": [
+    "may create problems if trees are planted without regard to how well each species suits local conditions",
+    "would be more effective if cities planted trees more slowly for ceremonial reasons",
+    "has already been adopted successfully by most dry cities",
+    "underestimates how quickly trees begin to shade sidewalks"
+   ],
+   "answer": 0,
+   "topic": "Craft and Structure",
+   "explain": "Text 1 says \"speed matters more than species selection\"; Text 2 warns that ill-suited species crack sidewalks, need too much water, and may die — i.e., planting without regard to local suitability \"may create problems.\""
+  },
+  {
+   "q": "Text 1\nNapping is a habit best avoided. In a study of office workers, those who napped for an hour or more in the afternoon took significantly longer to fall asleep at night and reported poorer sleep quality overall.\n\nText 2\nA short nap can be a genuine aid to alertness. Workers who napped for twenty minutes early in the afternoon performed better on attention tests afterward, and — provided the nap was brief and early — showed no change in their nighttime sleep.\n\nUnlike the author of Text 1, the author of Text 2",
+   "options": [
+    "denies that naps have any effect on nighttime sleep",
+    "claims that napping improves performance on attention tests for all workers at all times",
+    "argues that afternoon naps should last at least an hour",
+    "distinguishes between naps on the basis of their length and timing"
+   ],
+   "answer": 3,
+   "topic": "Craft and Structure",
+   "explain": "Text 2 separates \"twenty minutes early in the afternoon\" (beneficial) from longer or later naps (\"provided the nap was brief and early\") — a distinction by length and timing that Text 1, which treats napping as a single habit, does not make."
+  },
+  {
+   "q": "Before firing, the potter prized her clay for how plastic it remained even after hours of work: she could press it, stretch it, and reshape it repeatedly without its cracking or stiffening.\n\nAs used in the text, \"plastic\" most nearly means",
+   "options": [
+    "synthetic",
+    "moldable",
+    "glossy",
+    "inexpensive"
+   ],
+   "answer": 1,
+   "topic": "Craft and Structure",
+   "explain": "The clay can be \"press[ed], stretch[ed], and reshape[d]... without cracking\" — it is easily shaped, i.e. \"moldable.\" The everyday sense of plastic as a synthetic material does not fit a potter's clay."
+  },
+  {
+   "q": "An octopus's arms contain roughly two-thirds of all its neurons — more than its brain holds. This arrangement has practical consequences: an arm can taste what it touches and pull away from a noxious stimulus on its own, and experiments show that arms continue to explore and grasp objects even when the animal is paying them no attention. The octopus, in a sense, thinks with its arms as much as with its head.\n\nWhich choice best states the main idea of the text?",
+   "options": [
+    "Octopuses have more neurons than most other sea animals.",
+    "Octopus arms are stronger than the arms of other mollusks.",
+    "Much of an octopus's sensory processing takes place in its arms rather than in its brain.",
+    "Experiments on octopuses are difficult because the animals are inattentive."
+   ],
+   "answer": 2,
+   "topic": "Information and Ideas",
+   "explain": "Every detail supports one point: arms hold \"two-thirds of all its neurons,\" taste and react independently, and keep working unattended — processing is distributed into the arms, so the octopus \"thinks with its arms as much as with its head.\""
+  },
+  {
+   "q": "Construction crews in Hong Kong still raise scaffolding from bamboo poles lashed together with nylon strips, even around skyscrapers. Steel scaffolding exists, but bamboo is far lighter, so poles can be carried up by hand; it is inexpensive; and crucially, a bamboo frame flexes in the powerful winds of a typhoon rather than snapping, then springs back when the gust passes.\n\nAccording to the text, one reason bamboo is used for scaffolding is that it",
+   "options": [
+    "is lightweight and bends in strong winds instead of breaking",
+    "is stronger than steel in direct compression tests",
+    "can be reused indefinitely without inspection",
+    "grows faster than any other building material in the world"
+   ],
+   "answer": 0,
+   "topic": "Information and Ideas",
+   "explain": "The text states bamboo is \"far lighter\" and that a bamboo frame \"flexes in the powerful winds of a typhoon rather than snapping.\" No claims are made about compression strength, indefinite reuse, or world growth records."
+  },
+  {
+   "q": "When meltwater collects in a lake at the edge of a glacier, the ice front gradually weakens. Eventually a slab of ice breaks away from the glacier's face — a process called calving. The falling slab displaces an enormous volume of water, sending a wave rolling across the lake, and the newly formed iceberg then drifts slowly toward the lake's outlet.\n\nAccording to the text, what happens immediately after a slab of ice calves from the glacier?",
+   "options": [
+    "Meltwater begins to collect in a lake at the glacier's edge.",
+    "The displaced water sends a wave across the lake.",
+    "The iceberg drifts quickly out to sea.",
+    "The glacier's face is weakened by meltwater."
+   ],
+   "answer": 1,
+   "topic": "Information and Ideas",
+   "explain": "The sequence in the text is explicit: the slab breaks away, and \"the falling slab displaces an enormous volume of water, sending a wave rolling across the lake.\" Lake formation and weakening happen before calving; drifting comes after the wave."
+  },
+  {
+   "q": "A biologist studying marsh frogs hypothesizes that the frogs rely more on their sense of smell than on their sense of sight when locating food.\n\nWhich finding, if true, would most directly support the biologist's hypothesis?",
+   "options": [
+    "Frogs captured more insects at night than during the day.",
+    "Frogs located food equally quickly in bright light and in dim light.",
+    "Frogs oriented themselves toward the recorded calls of other frogs.",
+    "Frogs whose nostrils were temporarily blocked failed to find food, while frogs whose eyes were covered found it at normal rates."
+   ],
+   "answer": 3,
+   "topic": "Information and Ideas",
+   "explain": "Only the last finding isolates the two senses: blocking smell (\"nostrils... blocked\") destroys performance while blocking sight (\"eyes were covered\") leaves it normal — direct evidence that smell, not sight, does the work. The other findings concern light levels or hearing, not a smell-versus-sight comparison."
+  },
+  {
+   "q": "The proposal to build a covered market hall split the town sharply. \"This hall will save our market,\" said grocer Ana Ruiz, noting that rain kept customers away for weeks each year. \"It will price out the very vendors it claims to help,\" countered potter James Okafor, who feared higher stall rents. After the council meeting, one resident remarked, \"Half the town is celebrating, and half is furious.\"\n\nWhich quotation from the text best illustrates the claim that the town was divided over the proposal?",
+   "options": [
+    "\"This hall will save our market,\" said grocer Ana Ruiz.",
+    "\"It will price out the very vendors it claims to help,\" countered potter James Okafor.",
+    "\"Rain kept customers away for weeks each year.\"",
+    "\"Half the town is celebrating, and half is furious.\""
+   ],
+   "answer": 3,
+   "topic": "Information and Ideas",
+   "explain": "Division means the town is split into opposed camps. Only the resident's remark — \"Half the town is celebrating, and half is furious\" — states the split itself. The Ruiz and Okafor quotations each give only one side of the argument."
+  },
+  {
+   "q": "A natural history museum recorded its annual attendance over four years, as shown in the table.\n\nYear — Visitors\n2019 — 12,400\n2020 — 9,800\n2021 — 15,300\n2022 — 18,100\n\nAccording to the table, attendance increased by the largest amount between which two consecutive years?",
+   "options": [
+    "Between 2019 and 2020",
+    "Between 2021 and 2022",
+    "Between 2020 and 2021",
+    "Between 2019 and 2021"
+   ],
+   "answer": 2,
+   "topic": "Information and Ideas",
+   "explain": "Compute each change: 2019→2020 fell by 2,600; 2020→2021 rose by 15,300 − 9,800 = 5,500; 2021→2022 rose by 18,100 − 15,300 = 2,800. The largest increase, 5,500, occurred between 2020 and 2021. (2019→2021 is not a pair of consecutive years.)"
+  },
+  {
+   "q": "A city transportation survey tracked how residents commuted over two decades. The percentage of commuters who traveled to work by bicycle was 4 percent in 2000, 7 percent in 2005, 11 percent in 2010, 10 percent in 2015, and 16 percent in 2020.\n\nAccording to the data described in the text, in which year did the percentage of bicycle commuters first exceed 10 percent?",
+   "options": [
+    "2010",
+    "2005",
+    "2015",
+    "2020"
+   ],
+   "answer": 0,
+   "topic": "Information and Ideas",
+   "explain": "Reading the series in order: 4% (2000), 7% (2005), then 11% in 2010 — the first value above 10 percent. The 2015 figure (10%) does not exceed 10, and 2020 comes later."
+  },
+  {
+   "q": "A student hypothesized that bean seedlings grown in greater sunlight would grow taller than seedlings grown in shade. After three weeks, the average heights were as follows: full sunlight, 18 centimeters; partial shade, 11 centimeters; full shade, 6 centimeters.\n\nWhich choice best describes data from the text that support the student's hypothesis?",
+   "options": [
+    "Seedlings in full shade grew taller on average than seedlings in full sunlight.",
+    "Seedlings grew to the same average height regardless of sunlight.",
+    "Seedlings in partial shade grew taller on average than seedlings in full sunlight.",
+    "Seedlings in full sunlight grew taller on average than seedlings in partial shade or full shade."
+   ],
+   "answer": 3,
+   "topic": "Information and Ideas",
+   "explain": "The hypothesis predicts taller growth with more sun, and the data run exactly that way: 18 cm (full sunlight) > 11 cm (partial shade) > 6 cm (full shade). Only the last option reports the figures in the direction the hypothesis requires."
+  },
+  {
+   "q": "Although her novels sold steadily for forty years, the author known as \"E. Marlowe\" refused every interview request and never sat for a photograph. When a scholar finally uncovered letters proving that Marlowe was a retired schoolteacher named Grace Bell, Bell issued a single statement: \"The books were the point.\"\n\nWhich choice best describes what can reasonably be inferred from the text about Bell?",
+   "options": [
+    "Bell disliked the readers who bought her novels.",
+    "Bell wanted attention to remain on her books rather than on herself.",
+    "Bell wrote the letters in order to mislead scholars.",
+    "Bell regretted having published under a pseudonym."
+   ],
+   "answer": 1,
+   "topic": "Information and Ideas",
+   "explain": "Bell avoided interviews and photographs for forty years and, when identified, said only \"The books were the point\" — a consistent effort to keep attention on the work, not the person. Nothing suggests dislike of readers, deception, or regret."
+  },
+  {
+   "q": "A research team studying a desert plant predicted that, like other desert species, it would close the pores (stomata) on its leaves at midday to conserve water. Their sensors showed the opposite: the pores remained wide open at midday, and the plant's leaves stayed several degrees cooler than the surrounding air.\n\nBased on the text, the researchers had expected the plant to",
+   "options": [
+    "grow faster in the shade than in direct sun",
+    "fail to survive the desert summer",
+    "close its leaf pores at midday",
+    "require more water than other desert species"
+   ],
+   "answer": 2,
+   "topic": "Information and Ideas",
+   "explain": "The text states the prediction directly: the team \"predicted that... it would close the pores (stomata) on its leaves at midday.\" The surprise was that the pores \"remained wide open.\""
+  },
+  {
+   "q": "On Saturday mornings, the community radio station in the village of San Roque broadcasts entirely in Quechua, the language of the region's Indigenous people. Elderly storytellers recount traditional tales, and young people — many of whom grew up speaking mostly Spanish — tune in in growing numbers. Since the broadcasts began, enrollment in the village's Quechua evening classes has tripled, and teenagers have started recording their grandparents' stories on their phones.\n\nWhich choice best states the main idea of the text?",
+   "options": [
+    "A community radio station's broadcasts are helping to revive interest in an endangered language.",
+    "Teenagers prefer recording stories on phones to listening to the radio.",
+    "Spanish is replacing Quechua in most villages in the region.",
+    "Evening language classes are more effective than radio broadcasts."
+   ],
+   "answer": 0,
+   "topic": "Information and Ideas",
+   "explain": "The broadcasts lead to measurable revival: young listeners are growing, class enrollment \"has tripled,\" and teenagers are recording stories themselves. The main idea is the station's role in reviving Quechua; the other options are side details or claims the text never makes."
+  },
+  {
+   "q": "San Francisco's Golden Gate Bridge is painted a distinctive orange-red color known as \"international orange.\" The color was not chosen merely for appearance. The bay is frequently wrapped in dense fog, and the bridge's consulting architects determined that the orange-red hue would remain visible to passing ships and aircraft in foggy conditions when gray or silver paint would blend into the mist.\n\nAccording to the text, the primary reason the bridge was painted international orange was that the color",
+   "options": [
+    "was the cheapest paint available at the time of construction",
+    "matched the color of the surrounding hills",
+    "had been used on other famous bridges around the world",
+    "stays visible in fog when other colors would blend into the mist"
+   ],
+   "answer": 3,
+   "topic": "Information and Ideas",
+   "explain": "The text says the color \"was not chosen merely for appearance\" and that it \"would remain visible to passing ships and aircraft in foggy conditions when gray or silver paint would blend into the mist.\" Cost, hills, and other bridges are never mentioned."
+  },
+  {
+   "q": "A beekeeper association claims that the recent decline of honeybee colonies in the region was caused by the introduction of pesticide X, a chemical first sprayed on local farms a decade ago.\n\nWhich finding, if true, would most directly weaken the association's claim?",
+   "options": [
+    "Use of pesticide X doubled during the decade in which bee populations fell.",
+    "Traces of pesticide X were found in the hives of several affected colonies.",
+    "Honeybee colonies declined at the same rate in neighboring regions where pesticide X had been banned for years.",
+    "Bees exposed to pesticide X in laboratory tests showed impaired navigation."
+   ],
+   "answer": 2,
+   "topic": "Information and Ideas",
+   "explain": "If colonies \"declined at the same rate\" where X \"had been banned for years,\" the decline occurs without the alleged cause, which undercuts causation. The other findings all link X to the decline and so support, not weaken, the claim."
+  },
+  {
+   "q": "Chef Ito never measures the spices for her signature broth. Instead, she tastes the broth after each addition and adjusts it in small pinches, explaining that \"a recipe is a record of one good day, not a rule.\"\n\nThe text most strongly suggests that Ito believes cooking should",
+   "options": [
+    "be learned only from written recipes",
+    "respond to how a dish is developing rather than follow fixed quantities",
+    "avoid tasting until a dish is fully finished",
+    "rely on precise measurements above all else"
+   ],
+   "answer": 1,
+   "topic": "Information and Ideas",
+   "explain": "Ito \"never measures\" and instead tastes and adjusts as she goes, calling a recipe \"a record of one good day, not a rule\" — she treats cooking as responsive adjustment, the opposite of fixed quantities and precise measurement."
+  },
+  {
+   "q": "The museum's new wing, which opened to the public last spring, ______ thousands of visitors each month, many of them first-time guests.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "attracts",
+    "attract",
+    "attracting",
+    "have attracted"
+   ],
+   "answer": 0,
+   "topic": "Standard English Conventions",
+   "explain": "The subject is \"wing,\" a singular noun, so the verb must be singular: \"attracts.\" \"Attract\" and \"have attracted\" are plural forms, and \"attracting\" alone cannot serve as the main verb of the sentence."
+  },
+  {
+   "q": "The field kit that each geology student receives contains exactly three items ______ a notebook, a hand lens, and a sample jar.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "items; a notebook,",
+    "items: a notebook,",
+    "items, a notebook,",
+    "items a notebook,"
+   ],
+   "answer": 1,
+   "topic": "Standard English Conventions",
+   "explain": "A colon introduces a list after a complete independent clause (\"the kit contains exactly three items\"). A semicolon cannot introduce a list, a comma alone is too weak to set off the list formally, and no punctuation leaves a run-on."
+  },
+  {
+   "q": "The collection of rare maps, assembled over forty years by a single donor, ______ on permanent display at the public library.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "are",
+    "were",
+    "is",
+    "have been"
+   ],
+   "answer": 2,
+   "topic": "Standard English Conventions",
+   "explain": "The subject is \"collection,\" which is singular; the phrase \"of rare maps\" does not change its number. Present-tense singular \"is\" agrees with it and matches the ongoing state (\"on permanent display\")."
+  },
+  {
+   "q": "The festival organizers presented the lifetime achievement award to Dr. Chen and ______ during the closing ceremony, to warm applause from the audience.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "I",
+    "myself",
+    "me",
+    "mine"
+   ],
+   "answer": 2,
+   "topic": "Standard English Conventions",
+   "explain": "The award was presented \"to Dr. Chen and ___\" — the pronoun is the object of the preposition \"to,\" so the object form \"me\" is required. \"I\" is a subject form, \"myself\" is reflexive (no reflexive action here), and \"mine\" is possessive."
+  },
+  {
+   "q": "By the time the night train finally pulled into the station, the passengers ______ on the platform for more than an hour.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "waited",
+    "wait",
+    "will wait",
+    "had waited"
+   ],
+   "answer": 3,
+   "topic": "Standard English Conventions",
+   "explain": "The waiting happened before another past event (\"the train finally pulled in\"), so the past perfect \"had waited\" is required to show the earlier of the two past actions. Simple past \"waited\" would wrongly place the waiting at the same time as the arrival."
+  },
+  {
+   "q": "The spice market opens before sunrise, as farmers unload sacks of chilies, turmeric, and dried herbs from their carts. Walking through the market at dawn, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "the smell of spices filled the air.",
+    "we were greeted by the smell of spices.",
+    "the stalls were piled high with spices.",
+    "the air was thick with the smell of spices."
+   ],
+   "answer": 1,
+   "topic": "Standard English Conventions",
+   "explain": "The introductory phrase \"Walking through the market\" must modify the subject that follows it. Only \"we\" can walk through the market; the smell, the stalls, and the air cannot — those choices create dangling modifiers."
+  },
+  {
+   "q": "The orchestra announced ______ program for the spring season on Monday, and ticket sales opened the following week.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "its",
+    "it's",
+    "their",
+    "its'"
+   ],
+   "answer": 0,
+   "topic": "Standard English Conventions",
+   "explain": "The program belongs to the orchestra, so a possessive is needed: \"its.\" \"It's\" means \"it is,\" \"its'\" is not a word, and \"their\" does not agree with the singular \"orchestra\" as used here."
+  },
+  {
+   "q": "Dr. Lena Ortiz, a marine biologist at the coastal ______ will lead this summer's expedition to the kelp forests off the northern coast.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "university will lead",
+    "university; will lead",
+    "university, will lead,",
+    "university, will lead"
+   ],
+   "answer": 3,
+   "topic": "Standard English Conventions",
+   "explain": "The phrase \"a marine biologist at the coastal university\" is a nonrestrictive appositive set off by commas: the first comma appears before \"a marine biologist,\" so a matching comma must close the phrase after \"university.\" Only the last option supplies that closing comma without adding errors."
+  },
+  {
+   "q": "The internship demands patience, precision, and ______ from every participant, especially during the final month of fieldwork.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "being consistent",
+    "to be consistent",
+    "consistency",
+    "consistent"
+   ],
+   "answer": 2,
+   "topic": "Standard English Conventions",
+   "explain": "The list \"patience, precision, and ___\" consists of nouns, so the third item must also be a noun: \"consistency.\" The verb forms and the adjective \"consistent\" break the parallel structure."
+  },
+  {
+   "q": "The first draft of the report was far too long ______ the revised version cut it by nearly a third while keeping all the key findings.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "long; however,",
+    "long, however,",
+    "long however,",
+    "long; however"
+   ],
+   "answer": 0,
+   "topic": "Standard English Conventions",
+   "explain": "Two independent clauses joined by the conjunctive adverb \"however\" require a semicolon before \"however\" and a comma after it: \"long; however, the revised version...\" A comma alone creates a comma splice."
+  },
+  {
+   "q": "If the hikers ______ the earlier trail at the fork, they would have reached the summit well before the storm arrived.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "choose",
+    "had chosen",
+    "would choose",
+    "will choose"
+   ],
+   "answer": 1,
+   "topic": "Standard English Conventions",
+   "explain": "The main clause \"would have reached\" marks a hypothetical past outcome, so the if-clause needs the past perfect: \"If the hikers had chosen.\" The other forms do not match this counterfactual past construction."
+  },
+  {
+   "q": "The quality of the early recordings, despite extensive restoration work on the tapes, ______ noticeably improved in the new remastered release.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "answer": 3,
+   "topic": "Standard English Conventions",
+   "explain": "The subject is \"quality,\" a singular noun; the intervening phrases (\"of the early recordings,\" \"despite... work\") do not affect agreement. Singular present \"has\" is correct."
+  },
+  {
+   "q": "Neither the coach nor the players ______ aware that the championship match had been moved from Saturday to Sunday.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "was",
+    "were",
+    "is",
+    "has been"
+   ],
+   "answer": 1,
+   "topic": "Standard English Conventions",
+   "explain": "With \"neither... nor,\" the verb agrees with the nearer subject. The nearer subject is \"players,\" which is plural, so the plural verb \"were\" is required."
+  },
+  {
+   "q": "After a night of gentle rain, the whole garden had been washed clean. Covered in morning dew, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+   "options": [
+    "the spiderweb glistened in the light.",
+    "we photographed the spiderweb as it glistened in the light.",
+    "the light made the spiderweb glisten.",
+    "photographs were taken of the glistening spiderweb."
+   ],
+   "answer": 0,
+   "topic": "Standard English Conventions",
+   "explain": "The opening phrase \"Covered in morning dew\" must describe the subject that immediately follows. Only the spiderweb is covered in dew; \"we,\" \"the light,\" and \"photographs\" cannot be, so those choices dangle."
+  },
+  {
+   "q": "The new treatment relieved pain in most patients who received it. ______ it caused severe side effects in a small minority of patients, so doctors now screen candidates carefully before prescribing it.\n\nWhich choice completes the text with the most logical transition?",
+   "options": [
+    "However,",
+    "Similarly,",
+    "Therefore,",
+    "For example,"
+   ],
+   "answer": 0,
+   "topic": "Expression of Ideas",
+   "explain": "The second sentence contrasts with the first: benefit for most patients versus harm to \"a small minority.\" \"However\" marks that contrast; \"Therefore\" would claim the side effects result from the relief, and \"Similarly\"/\"For example\" do not fit the opposing relationship."
+  },
+  {
+   "q": "The city planted shade trees along the avenue last spring. ______ it installed benches and drinking fountains, turning the street into a place to linger rather than merely pass through.\n\nWhich choice completes the text with the most logical transition?",
+   "options": [
+    "Nevertheless,",
+    "In addition,",
+    "Otherwise,",
+    "In contrast,"
+   ],
+   "answer": 1,
+   "topic": "Expression of Ideas",
+   "explain": "The benches and fountains are a second, further improvement added to the trees — an additive relationship, marked by \"In addition.\" \"Nevertheless\" and \"In contrast\" require opposition that is not present."
+  },
+  {
+   "q": "______ the rain that had fallen steadily all morning, the outdoor graduation ceremony proceeded exactly as planned, and by noon the sky had cleared completely.\n\nWhich choice completes the text with the most logical transition?",
+   "options": [
+    "Because of",
+    "Unless",
+    "Despite",
+    "Until"
+   ],
+   "answer": 2,
+   "topic": "Expression of Ideas",
+   "explain": "The ceremony happened in spite of an obstacle (all-morning rain), which is the concessive relationship \"Despite\" expresses. \"Because of\" would make the rain the cause of the ceremony proceeding, which reverses the logic."
+  },
+  {
+   "q": "The redesign cut the museum website's loading time in half, and online ticket sales doubled within a month. ______ the museum expanded its web team and applied the same approach to its other digital services.\n\nWhich choice completes the text with the most logical transition?",
+   "options": [
+    "Nevertheless",
+    "Meanwhile",
+    "In other words",
+    "Consequently"
+   ],
+   "answer": 3,
+   "topic": "Expression of Ideas",
+   "explain": "The expansion was a result of the redesign's success (\"sales doubled\"), so the consequence transition \"Consequently\" is correct. \"In other words\" would require a restatement, and \"Nevertheless\" would require a contrast."
+  },
+  {
+   "q": "Many fruits continue to ripen after they are picked. ______ a green banana sealed in a paper bag will soften and turn sweet within a few days.\n\nWhich choice completes the text with the most logical transition?",
+   "options": [
+    "In contrast,",
+    "For instance,",
+    "Still,",
+    "Admittedly,"
+   ],
+   "answer": 1,
+   "topic": "Expression of Ideas",
+   "explain": "The banana is a specific example of the general claim that \"many fruits continue to ripen after they are picked,\" so \"For instance\" is the logical transition."
+  },
+  {
+   "q": "While researching a topic, a student has taken the following notes:\n- Botanist Priya Nair catalogued plant species in the Western Ghats for 22 years.\n- Her field guide documents 1,400 species.\n- 38 of the species she documented were previously unknown to science.\n- The guide is now used by forest departments in three states.\n- Nair trained more than 200 local field assistants.\n\nThe student wants to emphasize the scale of Nair's contribution to science. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "options": [
+    "Nair's field guide, which is now used by forest departments in three states, documents the plants of the Western Ghats.",
+    "Priya Nair trained more than 200 local field assistants during her career as a botanist.",
+    "Over 22 years in the Western Ghats, Priya Nair documented 1,400 plant species, 38 of them previously unknown to science.",
+    "Nair spent 22 years cataloguing plants in the Western Ghats region of India."
+   ],
+   "answer": 2,
+   "topic": "Expression of Ideas",
+   "explain": "Scale is conveyed by magnitude: \"1,400 plant species, 38 of them previously unknown to science\" quantifies the size of the contribution. The other choices mention use, training, or duration without the numbers that establish scale."
+  },
+  {
+   "q": "While researching a topic, a student has taken the following notes:\n- A tidal lagoon is planned for the Seabrook estuary.\n- The lagoon would generate electricity from the rise and fall of the tides.\n- It would power about 15,000 homes.\n- Its construction would also create a new habitat for wading birds.\n\nThe student wants to introduce the Seabrook project to readers who are unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "options": [
+    "At the Seabrook estuary, a proposed tidal lagoon would harness the rise and fall of the tides to generate electricity for about 15,000 homes.",
+    "The Seabrook tidal lagoon would create a new habitat for wading birds.",
+    "Tidal power is a form of energy generated from the rise and fall of the tides.",
+    "About 15,000 homes could be powered by the proposed Seabrook project."
+   ],
+   "answer": 0,
+   "topic": "Expression of Ideas",
+   "explain": "An introduction for unfamiliar readers must say what the project is, where it is, and what it does: the lagoon at \"the Seabrook estuary\" generating tidal electricity \"for about 15,000 homes.\" The other choices give only a side benefit, a bare definition, or a detail without context."
+  },
+  {
+   "q": "While researching a topic, a student has taken the following notes:\n- Terraced farming uses stepped plots cut into hillsides.\n- Terraced plots require little irrigation water but many hours of manual labor.\n- Sprinkler farming uses flat fields watered by rotating sprinklers.\n- Sprinkler fields require large amounts of water but very little manual labor.\n\nThe student wants to emphasize a contrast between the two farming methods. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "options": [
+    "Terraced farming uses stepped plots cut into hillsides, while sprinkler farming uses flat fields.",
+    "Terraced plots require little irrigation water, and sprinkler fields require very little manual labor.",
+    "Both terraced farming and sprinkler farming are used to grow crops on farms.",
+    "Whereas terraced plots demand many hours of labor while using little water, sprinkler fields need large amounts of water but very little labor."
+   ],
+   "answer": 3,
+   "topic": "Expression of Ideas",
+   "explain": "Only the last choice sets the two methods against each other on the same two dimensions — labor and water — with the contrast marker \"Whereas.\" The first choice contrasts only field shape, the second lists facts without opposing them, and the third stresses a similarity."
+  },
+  {
+   "q": "While researching a topic, a student has taken the following notes:\n- Beavers were reintroduced to the River Alwen in 2019.\n- Beavers build dams that slow the flow of river water.\n- Slower water reduces downstream flooding during heavy rain.\n- Wetlands created by the dams support frogs and dragonflies.\n\nThe student wants to emphasize a benefit of the reintroduction for nearby communities. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "options": [
+    "The wetlands created by beaver dams on the River Alwen support frogs and dragonflies.",
+    "Beavers were reintroduced to the River Alwen in 2019.",
+    "Beaver dams slow the flow of water in the River Alwen.",
+    "Since beavers were reintroduced to the River Alwen, their dams have slowed the river's flow, reducing the downstream flooding that once threatened nearby communities during heavy rain."
+   ],
+   "answer": 3,
+   "topic": "Expression of Ideas",
+   "explain": "The goal specifies a benefit \"for nearby communities.\" Only the last choice names one: reduced \"downstream flooding that once threatened nearby communities.\" The wetland benefit is for wildlife, and the other choices state facts with no community benefit."
+  },
+  {
+   "q": "The novel received mixed reviews when it appeared in 1985, and its first printing sold poorly. ______ it was rediscovered by a new generation of readers and became an enduring bestseller.\n\nWhich choice completes the text with the most logical transition?",
+   "options": [
+    "Eventually,",
+    "Likewise,",
+    "Accordingly,",
+    "In the same way,"
+   ],
+   "answer": 0,
+   "topic": "Expression of Ideas",
+   "explain": "The rediscovery happened at a later point in time after the poor initial reception, so the time transition \"Eventually\" fits. \"Likewise\" and \"In the same way\" require similarity, and \"Accordingly\" requires a consequence — the later success was neither similar to nor caused by the early failure."
+  },
+  {
+   "q": "While researching a topic, a student has taken the following notes:\n- Urban gardens can improve residents' access to fresh produce.\n- The Maple Street garden in the city of Norwood supplies vegetables to 60 families.\n- Community gardens also provide green space in dense neighborhoods.\n- Norwood has 14 community gardens in total.\n\nThe student wants to provide a specific example that supports the claim that urban gardens improve access to fresh produce. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "options": [
+    "Community gardens also provide green space in dense neighborhoods, as in the city of Norwood.",
+    "The city of Norwood has 14 community gardens in total.",
+    "In Norwood, for example, the Maple Street garden supplies vegetables to 60 families, improving their access to fresh produce.",
+    "Urban gardens can improve residents' access to fresh produce in cities like Norwood."
+   ],
+   "answer": 2,
+   "topic": "Expression of Ideas",
+   "explain": "A supporting example must be specific and on-claim: the \"Maple Street garden supplies vegetables to 60 families\" is a concrete case of improved produce access. The count of 14 gardens shows quantity, not produce access; the green-space point supports a different claim; the last choice merely restates the claim."
+  }
+ ]
+}

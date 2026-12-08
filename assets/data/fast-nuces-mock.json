@@ -1,0 +1,609 @@
+{
+ "slug": "fast-nuces-mock",
+ "title": "FAST-NUCES Admission Test Mock (Computing)",
+ "minutes": 50,
+ "negative": 0,
+ "intro": "Fifty original questions in the official FAST-NUCES weight pattern for Computing programmes (BS CS, SE, AI, Data Science and Cyber Security): Advanced Mathematics 50%, Basic Mathematics 20%, Analytical Skills & IQ 20% and English 10% — a maths-heavy paper with no physics or chemistry, and no calculators, just as in the real test. Note on marking: the real FAST test deducts marks for wrong answers (the amount is not published by FAST), so this mock does not deduct — treat your score as an upper bound. FAST publishes no sample paper, so every question here is written by Test Arena in the widely reported past-paper style; this 50-question set is a scaled practice version, not the full test.",
+ "questions": [
+  {
+   "q": "If f(x) = x³eˣ, then f′(1) equals:",
+   "options": [
+    "3e",
+    "e",
+    "5e",
+    "4e"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "Product rule: f′(x) = 3x²eˣ + x³eˣ = eˣx²(x + 3). At x = 1: f′(1) = e·1·4 = 4e."
+  },
+  {
+   "q": "lim (x→2) of (x² − 4)/(x − 2) equals:",
+   "options": [
+    "2",
+    "6",
+    "0",
+    "4"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "Factor the numerator: (x − 2)(x + 2)/(x − 2) = x + 2 for x ≠ 2. As x → 2 this tends to 2 + 2 = 4."
+  },
+  {
+   "q": "∫ from 0 to 1 of (3x² + 2x) dx equals:",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "5/2"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "Antiderivative: x³ + x². Evaluating from 0 to 1: (1 + 1) − 0 = 2."
+  },
+  {
+   "q": "∫ from 0 to π/2 of sin x dx equals:",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "−1"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "Antiderivative of sin x is −cos x. [−cos x] from 0 to π/2 = (−cos π/2) − (−cos 0) = 0 + 1 = 1."
+  },
+  {
+   "q": "The determinant of the matrix [[3, 1], [2, 4]] is:",
+   "options": [
+    "14",
+    "10",
+    "6",
+    "12"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "For [[a, b], [c, d]] the determinant is ad − bc = (3)(4) − (1)(2) = 12 − 2 = 10."
+  },
+  {
+   "q": "If z = 3 + 4i, then |z| equals:",
+   "options": [
+    "7",
+    "25",
+    "5",
+    "√7"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "|z| = √(3² + 4²) = √25 = 5. (25 is the common error of forgetting the square root.)"
+  },
+  {
+   "q": "(1 + i)² equals:",
+   "options": [
+    "2",
+    "2 + 2i",
+    "1 + 2i",
+    "2i"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "(1 + i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i, since i² = −1."
+  },
+  {
+   "q": "If sin θ = 3/5 and θ is acute, then tan θ equals:",
+   "options": [
+    "4/3",
+    "3/5",
+    "4/5",
+    "3/4"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "cos θ = √(1 − 9/25) = 4/5 (positive, θ acute). tan θ = sin θ / cos θ = (3/5)/(4/5) = 3/4."
+  },
+  {
+   "q": "cos(π/3) + sin(π/6) equals:",
+   "options": [
+    "√3/2",
+    "1/2",
+    "1",
+    "√3"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "cos(π/3) = 1/2 and sin(π/6) = 1/2, so the sum is 1/2 + 1/2 = 1."
+  },
+  {
+   "q": "The radius of the circle x² + y² − 6x + 4y − 12 = 0 is:",
+   "options": [
+    "25",
+    "5",
+    "√13",
+    "7"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "Complete the square: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25, so the centre is (3, −2) and r² = 25, giving r = 5."
+  },
+  {
+   "q": "The focus of the parabola y² = 8x is:",
+   "options": [
+    "(0, 2)",
+    "(4, 0)",
+    "(2, 0)",
+    "(−2, 0)"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "For y² = 4ax, 4a = 8 so a = 2. The focus is (a, 0) = (2, 0)."
+  },
+  {
+   "q": "The eccentricity of the ellipse x²/25 + y²/9 = 1 is:",
+   "options": [
+    "3/5",
+    "4/5",
+    "5/4",
+    "16/25"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "a² = 25, b² = 9, so c² = a² − b² = 16 and c = 4. e = c/a = 4/5."
+  },
+  {
+   "q": "If f(x) = 2x + 3 and g(x) = x², then (f ∘ g)(2) equals:",
+   "options": [
+    "11",
+    "14",
+    "19",
+    "7"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "g(2) = 4, then f(4) = 2(4) + 3 = 11."
+  },
+  {
+   "q": "The inverse of f(x) = (x − 1)/2 is:",
+   "options": [
+    "(x + 1)/2",
+    "2x + 1",
+    "2x − 1",
+    "x/2 + 1"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "Set y = (x − 1)/2, swap x and y: x = (y − 1)/2, so y = 2x + 1. Check: f(2x + 1) = (2x + 1 − 1)/2 = x. ✓"
+  },
+  {
+   "q": "The sum of the first 20 terms of the arithmetic sequence 3, 7, 11, … is:",
+   "options": [
+    "800",
+    "840",
+    "780",
+    "820"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "a = 3, d = 4. S₂₀ = (20/2)[2(3) + 19(4)] = 10 × (6 + 76) = 10 × 82 = 820."
+  },
+  {
+   "q": "The sum to infinity of 1 + 1/3 + 1/9 + 1/27 + … is:",
+   "options": [
+    "3/2",
+    "2",
+    "4/3",
+    "3"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "Geometric series with a = 1, r = 1/3. Sum = a/(1 − r) = 1/(2/3) = 3/2."
+  },
+  {
+   "q": "The coefficient of x³ in the expansion of (1 + x)⁶ is:",
+   "options": [
+    "15",
+    "20",
+    "6",
+    "36"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "The x³ term carries coefficient C(6, 3) = 6!/(3!·3!) = 20."
+  },
+  {
+   "q": "In how many ways can a committee of 3 be chosen from 8 people?",
+   "options": [
+    "336",
+    "24",
+    "48",
+    "56"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "Order does not matter: C(8, 3) = 8!/(3!·5!) = 56. (336 = 8 × 7 × 6 is the permutation count, the common error.)"
+  },
+  {
+   "q": "The derivative of tan x at x = π/4 is:",
+   "options": [
+    "2",
+    "1",
+    "√2",
+    "1/2"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "d/dx (tan x) = sec²x. At x = π/4, sec(π/4) = √2, so sec²(π/4) = 2."
+  },
+  {
+   "q": "The function f(x) = x³ − 3x has a local maximum at:",
+   "options": [
+    "x = 1",
+    "x = −1",
+    "x = 0",
+    "x = 3"
+   ],
+   "answer": 1,
+   "topic": "Advanced Mathematics",
+   "explain": "f′(x) = 3x² − 3 = 0 gives x = ±1. f″(x) = 6x, and f″(−1) = −6 < 0, so x = −1 is a local maximum (x = 1 is the local minimum)."
+  },
+  {
+   "q": "∫ from 1 to 2 of (1/x) dx equals:",
+   "options": [
+    "ln 2",
+    "1",
+    "1/2",
+    "2"
+   ],
+   "answer": 0,
+   "topic": "Advanced Mathematics",
+   "explain": "Antiderivative of 1/x is ln|x|. [ln x] from 1 to 2 = ln 2 − ln 1 = ln 2 − 0 = ln 2."
+  },
+  {
+   "q": "lim (x→∞) of (3x² + 2x)/(x² − 5) equals:",
+   "options": [
+    "0",
+    "1",
+    "−2/5",
+    "3"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "Divide numerator and denominator by x²: (3 + 2/x)/(1 − 5/x²). As x → ∞ the small terms vanish, leaving 3/1 = 3."
+  },
+  {
+   "q": "If A is a 2 × 3 matrix and B is a 3 × 4 matrix, the product AB has order:",
+   "options": [
+    "3 × 3",
+    "2 × 3",
+    "2 × 4",
+    "4 × 2"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "The inner dimensions (3 and 3) must match; the product takes the outer dimensions: 2 × 4."
+  },
+  {
+   "q": "tan(π/4) + cot(π/4) equals:",
+   "options": [
+    "1",
+    "0",
+    "√2",
+    "2"
+   ],
+   "answer": 3,
+   "topic": "Advanced Mathematics",
+   "explain": "tan(π/4) = 1 and cot(π/4) = 1/tan(π/4) = 1, so the sum is 1 + 1 = 2."
+  },
+  {
+   "q": "If a = (1, 2, 3) and b = (4, −5, 6), then a · b equals:",
+   "options": [
+    "32",
+    "8",
+    "12",
+    "0"
+   ],
+   "answer": 2,
+   "topic": "Advanced Mathematics",
+   "explain": "a · b = (1)(4) + (2)(−5) + (3)(6) = 4 − 10 + 18 = 12. (32 comes from ignoring the negative sign.)"
+  },
+  {
+   "q": "15% of 240 is:",
+   "options": [
+    "34",
+    "38",
+    "24",
+    "36"
+   ],
+   "answer": 3,
+   "topic": "Basic Mathematics",
+   "explain": "15% of 240 = (15/100) × 240 = 15 × 2.4 = 36."
+  },
+  {
+   "q": "Rs 600 is divided between two people in the ratio 2 : 3. The larger share is:",
+   "options": [
+    "Rs 240",
+    "Rs 360",
+    "Rs 300",
+    "Rs 400"
+   ],
+   "answer": 1,
+   "topic": "Basic Mathematics",
+   "explain": "Total parts = 2 + 3 = 5, so one part = 600/5 = Rs 120. The larger share = 3 × 120 = Rs 360."
+  },
+  {
+   "q": "The average of 12, 18, 25, 35 and 40 is:",
+   "options": [
+    "26",
+    "25",
+    "27",
+    "24"
+   ],
+   "answer": 0,
+   "topic": "Basic Mathematics",
+   "explain": "Sum = 12 + 18 + 25 + 35 + 40 = 130. Average = 130/5 = 26."
+  },
+  {
+   "q": "A shopkeeper buys an item for Rs 800 and sells it for Rs 920. His profit percentage is:",
+   "options": [
+    "12%",
+    "13%",
+    "20%",
+    "15%"
+   ],
+   "answer": 3,
+   "topic": "Basic Mathematics",
+   "explain": "Profit = 920 − 800 = Rs 120. Profit % = (120/800) × 100 = 15%. (Percentage is always reckoned on the cost price.)"
+  },
+  {
+   "q": "If 3x − 7 = 11, then x equals:",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "topic": "Basic Mathematics",
+   "explain": "3x = 11 + 7 = 18, so x = 18/3 = 6."
+  },
+  {
+   "q": "The simple interest on Rs 5,000 at 6% per annum for 2 years is:",
+   "options": [
+    "Rs 300",
+    "Rs 600",
+    "Rs 660",
+    "Rs 560"
+   ],
+   "answer": 1,
+   "topic": "Basic Mathematics",
+   "explain": "SI = PRT/100 = (5000 × 6 × 2)/100 = Rs 600. (Rs 300 is the interest for only one year.)"
+  },
+  {
+   "q": "The area of a triangle with base 10 cm and height 7 cm is:",
+   "options": [
+    "35 cm²",
+    "70 cm²",
+    "17.5 cm²",
+    "40 cm²"
+   ],
+   "answer": 0,
+   "topic": "Basic Mathematics",
+   "explain": "Area = ½ × base × height = ½ × 10 × 7 = 35 cm². (70 forgets the ½.)"
+  },
+  {
+   "q": "After a discount of 20%, an article priced at Rs 1,500 sells for:",
+   "options": [
+    "Rs 1,200",
+    "Rs 1,250",
+    "Rs 1,300",
+    "Rs 1,100"
+   ],
+   "answer": 0,
+   "topic": "Basic Mathematics",
+   "explain": "Discount = 20% of 1500 = Rs 300. Sale price = 1500 − 300 = Rs 1,200."
+  },
+  {
+   "q": "The LCM of 12 and 18 is:",
+   "options": [
+    "36",
+    "6",
+    "72",
+    "24"
+   ],
+   "answer": 0,
+   "topic": "Basic Mathematics",
+   "explain": "12 = 2² × 3 and 18 = 2 × 3². LCM = 2² × 3² = 36. (6 is the HCF, the common mix-up.)"
+  },
+  {
+   "q": "A can finish a job in 6 days and B in 12 days. Working together, they finish it in:",
+   "options": [
+    "4 days",
+    "9 days",
+    "3 days",
+    "8 days"
+   ],
+   "answer": 0,
+   "topic": "Basic Mathematics",
+   "explain": "Combined rate = 1/6 + 1/12 = 3/12 = 1/4 of the job per day, so together they need 4 days. (9 is the wrong 'average of 6 and 12'.)"
+  },
+  {
+   "q": "What comes next in the series: 2, 5, 11, 23, 47, …?",
+   "options": [
+    "94",
+    "95",
+    "93",
+    "96"
+   ],
+   "answer": 1,
+   "topic": "Analytical Skills & IQ",
+   "explain": "Each term is double the previous plus 1: 2→5→11→23→47. Next = 47 × 2 + 1 = 95."
+  },
+  {
+   "q": "What comes next in the series: 1, 1, 2, 3, 5, 8, …?",
+   "options": [
+    "11",
+    "13",
+    "12",
+    "10"
+   ],
+   "answer": 1,
+   "topic": "Analytical Skills & IQ",
+   "explain": "Each term is the sum of the two before it (Fibonacci pattern): 5 + 8 = 13."
+  },
+  {
+   "q": "What comes next in the series: A, C, F, J, O, …?",
+   "options": [
+    "T",
+    "S",
+    "V",
+    "U"
+   ],
+   "answer": 3,
+   "topic": "Analytical Skills & IQ",
+   "explain": "Letter positions are 1, 3, 6, 10, 15 — gaps of 2, 3, 4, 5. The next gap is 6: 15 + 6 = 21, the 21st letter, U."
+  },
+  {
+   "q": "Which number is the odd one out: 121, 144, 169, 190?",
+   "options": [
+    "121",
+    "144",
+    "190",
+    "169"
+   ],
+   "answer": 2,
+   "topic": "Analytical Skills & IQ",
+   "explain": "121 = 11², 144 = 12² and 169 = 13² are perfect squares. 190 is not a perfect square (13² = 169, 14² = 196), so it is the odd one out."
+  },
+  {
+   "q": "In a code, CAT is written as 3120 (the positions of the letters in the alphabet, joined together). In the same code, DOG is written as:",
+   "options": [
+    "4715",
+    "4158",
+    "4157",
+    "5157"
+   ],
+   "answer": 2,
+   "topic": "Analytical Skills & IQ",
+   "explain": "C = 3, A = 1, T = 20 gives 3120. For DOG: D = 4, O = 15, G = 7, giving 4157."
+  },
+  {
+   "q": "A is B's brother. B is C's mother. How is A related to C?",
+   "options": [
+    "Father",
+    "Grandfather",
+    "Maternal uncle",
+    "Brother"
+   ],
+   "answer": 2,
+   "topic": "Analytical Skills & IQ",
+   "explain": "A is the brother of C's mother B, so A is C's maternal uncle (mother's brother)."
+  },
+  {
+   "q": "A man walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far is he from his starting point?",
+   "options": [
+    "8 km",
+    "3 km",
+    "5 km",
+    "13 km"
+   ],
+   "answer": 1,
+   "topic": "Analytical Skills & IQ",
+   "explain": "The two 5 km legs cancel (north then south). Only the 3 km eastward leg remains, so he is 3 km from the start."
+  },
+  {
+   "q": "Five friends A, B, C, D and E sit in a row of five seats. C sits in the middle seat. A sits at one end of the row. B sits immediately next to A. D sits somewhere to the right of C. E sits at the right-hand end of the row. Who sits in the second seat?",
+   "options": [
+    "B",
+    "A",
+    "D",
+    "E"
+   ],
+   "answer": 0,
+   "topic": "Analytical Skills & IQ",
+   "explain": "C is in seat 3 and E in seat 5. If A were at the right end (seat 5) it would clash with E, so A is in seat 1. B sits immediately next to A, so B is in seat 2, and D takes the remaining seat 4 (right of C, as required). Every clue forces this single arrangement, so the answer is unique."
+  },
+  {
+   "q": "P is taller than Q. R is taller than P. S is shorter than Q. Who is the shortest?",
+   "options": [
+    "Q",
+    "P",
+    "S",
+    "R"
+   ],
+   "answer": 2,
+   "topic": "Analytical Skills & IQ",
+   "explain": "Chain the facts: R > P > Q > S. S is below everyone else, so S is the shortest."
+  },
+  {
+   "q": "Statements: All engineers are graduates. Some graduates are teachers. Which conclusion definitely follows?",
+   "options": [
+    "Some engineers are teachers",
+    "All teachers are graduates",
+    "No engineer is a graduate",
+    "Some graduates are engineers"
+   ],
+   "answer": 3,
+   "topic": "Analytical Skills & IQ",
+   "explain": "'All engineers are graduates' converts validly to 'Some graduates are engineers'. The teachers might all be graduates who are not engineers, so 'some engineers are teachers' does not follow; and nothing says every teacher is a graduate."
+  },
+  {
+   "q": "Choose the word closest in meaning to CANDID:",
+   "options": [
+    "Rude",
+    "Frank",
+    "Secretive",
+    "Proud"
+   ],
+   "answer": 1,
+   "topic": "English",
+   "explain": "Candid means truthful and straightforward in speech — frank."
+  },
+  {
+   "q": "Choose the word opposite in meaning to SCARCE:",
+   "options": [
+    "Rare",
+    "Costly",
+    "Abundant",
+    "Limited"
+   ],
+   "answer": 2,
+   "topic": "English",
+   "explain": "Scarce means in short supply; its opposite is abundant — plentiful."
+  },
+  {
+   "q": "Neither of the students ___ submitted the assignment.",
+   "options": [
+    "have",
+    "are",
+    "has",
+    "were"
+   ],
+   "answer": 2,
+   "topic": "English",
+   "explain": "'Neither' is singular, so it takes the singular verb 'has'."
+  },
+  {
+   "q": "He has been suffering from fever ___ Monday.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "by"
+   ],
+   "answer": 0,
+   "topic": "English",
+   "explain": "With the present perfect continuous, a starting point in time takes 'since' (Monday is a point, not a duration — 'for' would need a length of time)."
+  },
+  {
+   "q": "Which sentence is grammatically correct?",
+   "options": [
+    "She is more smarter than her sister.",
+    "She is smarter than her sister.",
+    "She is smartest than her sister.",
+    "She is most smarter than her sister."
+   ],
+   "answer": 1,
+   "topic": "English",
+   "explain": "'Smarter' is already the comparative form; adding 'more' or 'most' double-marks it, and 'smartest' (superlative) cannot be used with 'than' for a two-person comparison."
+  }
+ ]
+}

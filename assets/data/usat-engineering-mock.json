@@ -1,0 +1,609 @@
+{
+ "slug": "usat-engineering-mock",
+ "title": "USAT Mock Test — Pre-Engineering (USAT-E)",
+ "minutes": 65,
+ "negative": 0,
+ "intro": "This is an original 50-question practice bank for USAT-E (Pre-Engineering), scaled from Part I of the real Undergraduate Studies Admission Test run by HEC's Education Testing Council (ETC): 13 Verbal Reasoning, 17 Quantitative Reasoning and 20 subject questions (Physics, Chemistry and Mathematics) at HSSC level. It covers the MCQ Part I only — the real USAT also has a Part II of two written essays worth 25 of the 100 marks, which no auto-marked mock can reproduce; in the real test Part I carries 75 MCQs in 100 minutes, and this set keeps a similar pace at 65 minutes. No negative marking is applied in this mock, and HEC publishes no negative-marking rule for USAT.",
+ "questions": [
+  {
+   "q": "Finger is to Hand as Toe is to:",
+   "options": [
+    "Palm",
+    "Foot",
+    "Nail",
+    "Leg"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "A finger is a part of the hand; a toe is a part of the foot. The relation is part-to-whole in both pairs."
+  },
+  {
+   "q": "Water is to Thirst as Food is to:",
+   "options": [
+    "Taste",
+    "Cooking",
+    "Hunger",
+    "Plate"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "Water removes thirst; food removes hunger. In both pairs the first thing satisfies or ends the second."
+  },
+  {
+   "q": "Painter is to Brush as Writer is to:",
+   "options": [
+    "Book",
+    "Reader",
+    "Ink",
+    "Pen"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "A brush is the painter's working tool; a pen is the writer's working tool."
+  },
+  {
+   "q": "Summer is to Winter as Begin is to:",
+   "options": [
+    "End",
+    "Start",
+    "Middle",
+    "Continue"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "Summer and winter are opposites in the year, just as begin and end are opposites for an action."
+  },
+  {
+   "q": "Choose the word closest in meaning to TRANSPARENT:",
+   "options": [
+    "Opaque",
+    "Fragile",
+    "Clear",
+    "Bright"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "Transparent means allowing light through so that things can be seen clearly — clear. Opaque is its opposite."
+  },
+  {
+   "q": "Choose the word closest in meaning to RELUCTANT:",
+   "options": [
+    "Eager",
+    "Unwilling",
+    "Ready",
+    "Cheerful"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "A reluctant person does something unwillingly, without wanting to do it."
+  },
+  {
+   "q": "Choose the word opposite in meaning to ANCIENT:",
+   "options": [
+    "Antique",
+    "Historic",
+    "Old",
+    "Modern"
+   ],
+   "answer": 3,
+   "topic": "Verbal Reasoning",
+   "explain": "Ancient means very old; its opposite is modern, meaning of the present time."
+  },
+  {
+   "q": "Choose the word opposite in meaning to GENEROUS:",
+   "options": [
+    "Stingy",
+    "Kind",
+    "Wealthy",
+    "Noble"
+   ],
+   "answer": 0,
+   "topic": "Verbal Reasoning",
+   "explain": "A generous person gives freely; a stingy person avoids giving — the exact opposite."
+  },
+  {
+   "q": "Despite the heavy rain, the match _____ on as scheduled.",
+   "options": [
+    "gone",
+    "goes",
+    "went",
+    "going"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "The sentence reports a past event, so the past tense 'went' is required: the match went on as scheduled."
+  },
+  {
+   "q": "She is very good _____ solving difficult problems.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "for"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "The correct collocation is 'good at' a skill or activity: good at solving problems."
+  },
+  {
+   "q": "The committee has decided to _____ the meeting until next week.",
+   "options": [
+    "cancel",
+    "attend",
+    "postpone",
+    "announce"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "Only 'postpone' fits 'until next week': to postpone is to delay something to a later time. A cancelled meeting is not held later."
+  },
+  {
+   "q": "Passage: In many villages of Pakistan, small solar panels now light homes that were once dark after sunset. A single panel can power two bulbs and charge a mobile phone. Because sunlight is free and plentiful, families save the money they once spent on kerosene lamps, and children can study at night. — According to the passage, one solar panel can power:",
+   "options": [
+    "A television and a fan",
+    "Two bulbs and a mobile phone",
+    "An entire village",
+    "A water pump and a refrigerator"
+   ],
+   "answer": 1,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage states directly that a single panel can power two bulbs and charge a mobile phone."
+  },
+  {
+   "q": "Passage: In many villages of Pakistan, small solar panels now light homes that were once dark after sunset. A single panel can power two bulbs and charge a mobile phone. Because sunlight is free and plentiful, families save the money they once spent on kerosene lamps, and children can study at night. — Families save money because:",
+   "options": [
+    "Panels are sold free of cost",
+    "Kerosene has become cheaper",
+    "Sunlight is free, so they no longer buy kerosene",
+    "Children study at night"
+   ],
+   "answer": 2,
+   "topic": "Verbal Reasoning",
+   "explain": "The passage says sunlight is free and plentiful, so families save the money they once spent on kerosene lamps."
+  },
+  {
+   "q": "What is 15% of 240?",
+   "options": [
+    "24",
+    "30",
+    "36",
+    "42"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "15% of 240 = 0.15 × 240 = 36. (24 is 10% and 48 would be 20% — the common slip values.)"
+  },
+  {
+   "q": "A shopkeeper buys an article for Rs 800 and sells it for Rs 1,000. His profit percentage is:",
+   "options": [
+    "20%",
+    "25%",
+    "30%",
+    "15%"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Profit = 1,000 − 800 = Rs 200. Profit % = 200/800 × 100 = 25%. (Dividing by the selling price, 200/1,000 = 20%, is the common error.)"
+  },
+  {
+   "q": "The average of 12, 18, 24 and 30 is:",
+   "options": [
+    "20",
+    "22",
+    "24",
+    "21"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Sum = 12 + 18 + 24 + 30 = 84. Average = 84 ÷ 4 = 21."
+  },
+  {
+   "q": "If 3x + 7 = 22, then x =",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "3x = 22 − 7 = 15, so x = 15 ÷ 3 = 5."
+  },
+  {
+   "q": "The sum of the first 10 natural numbers (1 + 2 + … + 10) is:",
+   "options": [
+    "45",
+    "55",
+    "50",
+    "60"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Sum = n(n+1)/2 = 10 × 11 / 2 = 55."
+  },
+  {
+   "q": "A train covers 180 km in 3 hours at a constant speed. Its speed is:",
+   "options": [
+    "50 km/h",
+    "55 km/h",
+    "65 km/h",
+    "60 km/h"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Speed = distance ÷ time = 180 ÷ 3 = 60 km/h."
+  },
+  {
+   "q": "The area of a rectangle 12 cm long and 5 cm wide is:",
+   "options": [
+    "34 cm²",
+    "60 cm²",
+    "50 cm²",
+    "70 cm²"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Area = length × width = 12 × 5 = 60 cm². (34 cm is the perimeter, 2 × (12 + 5) — the common slip.)"
+  },
+  {
+   "q": "One angle of a right-angled triangle is 35°. The third angle is:",
+   "options": [
+    "45°",
+    "65°",
+    "55°",
+    "90°"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "Angles sum to 180°: 180 − 90 − 35 = 55°."
+  },
+  {
+   "q": "Solve for x: 2(x − 3) = 10",
+   "options": [
+    "5",
+    "8",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "x − 3 = 10 ÷ 2 = 5, so x = 5 + 3 = 8."
+  },
+  {
+   "q": "If f(x) = 3x − 2, then f(4) =",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "14"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "f(4) = 3(4) − 2 = 12 − 2 = 10."
+  },
+  {
+   "q": "The median of 3, 7, 9, 12, 15 is:",
+   "options": [
+    "7",
+    "12",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "The values are already in order; the middle (3rd of 5) value is 9."
+  },
+  {
+   "q": "A bag contains 4 red and 6 blue balls. One ball is drawn at random. The probability it is red is:",
+   "options": [
+    "1/2",
+    "2/5",
+    "3/5",
+    "1/5"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Probability = red balls ÷ total balls = 4/10 = 2/5."
+  },
+  {
+   "q": "The simple interest on Rs 5,000 at 6% per year for 2 years is:",
+   "options": [
+    "Rs 300",
+    "Rs 500",
+    "Rs 600",
+    "Rs 660"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "SI = P × r × t = 5,000 × 0.06 × 2 = Rs 600. (Rs 300 is the interest for only one year.)"
+  },
+  {
+   "q": "A number is increased by 20% and becomes 96. The original number was:",
+   "options": [
+    "76",
+    "80",
+    "84",
+    "78"
+   ],
+   "answer": 1,
+   "topic": "Quantitative Reasoning",
+   "explain": "Original × 1.20 = 96, so original = 96 ÷ 1.2 = 80. Check: 20% of 80 = 16, and 80 + 16 = 96."
+  },
+  {
+   "q": "In a class of 40 students, 60% are girls. How many boys are there?",
+   "options": [
+    "24",
+    "20",
+    "16",
+    "14"
+   ],
+   "answer": 2,
+   "topic": "Quantitative Reasoning",
+   "explain": "Boys are 100% − 60% = 40% of the class: 0.40 × 40 = 16. (24 is the number of girls.)"
+  },
+  {
+   "q": "What comes next in the series: 2, 6, 12, 20, 30, …?",
+   "options": [
+    "36",
+    "40",
+    "44",
+    "42"
+   ],
+   "answer": 3,
+   "topic": "Quantitative Reasoning",
+   "explain": "Differences are 4, 6, 8, 10 — increasing by 2 each time — so the next difference is 12: 30 + 12 = 42."
+  },
+  {
+   "q": "A car uses 8 litres of petrol to travel 120 km. At the same rate, how many litres will it need for 300 km?",
+   "options": [
+    "20 litres",
+    "16 litres",
+    "18 litres",
+    "24 litres"
+   ],
+   "answer": 0,
+   "topic": "Quantitative Reasoning",
+   "explain": "Fuel per km = 8/120 litres. For 300 km: 8 × 300/120 = 8 × 2.5 = 20 litres."
+  },
+  {
+   "q": "The SI unit of force is the:",
+   "options": [
+    "Joule",
+    "Watt",
+    "Newton",
+    "Pascal"
+   ],
+   "answer": 2,
+   "topic": "Physics",
+   "explain": "Force is measured in newtons (N). The joule measures energy, the watt power, and the pascal pressure."
+  },
+  {
+   "q": "A body moves 100 m in 5 s at constant speed. Its speed is:",
+   "options": [
+    "20 m/s",
+    "10 m/s",
+    "15 m/s",
+    "25 m/s"
+   ],
+   "answer": 0,
+   "topic": "Physics",
+   "explain": "Speed = distance ÷ time = 100 ÷ 5 = 20 m/s."
+  },
+  {
+   "q": "The acceleration due to gravity near the Earth's surface is approximately:",
+   "options": [
+    "1.6 m/s²",
+    "98 m/s²",
+    "0.98 m/s²",
+    "9.8 m/s²"
+   ],
+   "answer": 3,
+   "topic": "Physics",
+   "explain": "g ≈ 9.8 m/s² on Earth. (1.6 m/s² is the Moon's surface gravity.)"
+  },
+  {
+   "q": "The kinetic energy of a 2 kg mass moving at 3 m/s is:",
+   "options": [
+    "3 J",
+    "9 J",
+    "6 J",
+    "12 J"
+   ],
+   "answer": 1,
+   "topic": "Physics",
+   "explain": "KE = ½mv² = ½ × 2 × 3² = ½ × 2 × 9 = 9 J. (6 J comes from using mv without the ½ and the square.)"
+  },
+  {
+   "q": "Which of the following waves needs a material medium to travel?",
+   "options": [
+    "Light waves",
+    "Radio waves",
+    "Sound waves",
+    "X-rays"
+   ],
+   "answer": 2,
+   "topic": "Physics",
+   "explain": "Sound is a mechanical wave and needs a medium (air, water, solids). Light, radio waves and X-rays are electromagnetic and travel through vacuum."
+  },
+  {
+   "q": "A current of 2 A flows through a 5 Ω resistor. The potential difference across it is:",
+   "options": [
+    "2.5 V",
+    "10 V",
+    "7 V",
+    "25 V"
+   ],
+   "answer": 1,
+   "topic": "Physics",
+   "explain": "Ohm's law: V = IR = 2 × 5 = 10 V. (2.5 V is R ÷ I — the common inversion error.)"
+  },
+  {
+   "q": "The momentum of a 5 kg body moving at 4 m/s is:",
+   "options": [
+    "9 kg·m/s",
+    "1.25 kg·m/s",
+    "40 kg·m/s",
+    "20 kg·m/s"
+   ],
+   "answer": 3,
+   "topic": "Physics",
+   "explain": "Momentum p = mv = 5 × 4 = 20 kg·m/s."
+  },
+  {
+   "q": "The chemical symbol for sodium is:",
+   "options": [
+    "Na",
+    "S",
+    "N",
+    "K"
+   ],
+   "answer": 0,
+   "topic": "Chemistry",
+   "explain": "Sodium's symbol Na comes from its Latin name 'natrium'. S is sulphur, N is nitrogen and K is potassium."
+  },
+  {
+   "q": "The pH of a neutral solution at 25 °C is:",
+   "options": [
+    "0",
+    "1",
+    "7",
+    "14"
+   ],
+   "answer": 2,
+   "topic": "Chemistry",
+   "explain": "On the pH scale, 7 is neutral at 25 °C; below 7 is acidic and above 7 is alkaline."
+  },
+  {
+   "q": "The atomic number of carbon is:",
+   "options": [
+    "6",
+    "12",
+    "14",
+    "4"
+   ],
+   "answer": 0,
+   "topic": "Chemistry",
+   "explain": "Carbon has 6 protons, so its atomic number is 6. (12 is its relative atomic mass — the common confusion.)"
+  },
+  {
+   "q": "H₂SO₄ is the formula of:",
+   "options": [
+    "Hydrochloric acid",
+    "Nitric acid",
+    "Acetic acid",
+    "Sulphuric acid"
+   ],
+   "answer": 3,
+   "topic": "Chemistry",
+   "explain": "H₂SO₄ is sulphuric acid. HCl is hydrochloric acid, HNO₃ is nitric acid and CH₃COOH is acetic acid."
+  },
+  {
+   "q": "How many moles are there in 36 g of water (H₂O)? (Relative atomic masses: H = 1, O = 16)",
+   "options": [
+    "2 mol",
+    "1 mol",
+    "3 mol",
+    "0.5 mol"
+   ],
+   "answer": 0,
+   "topic": "Chemistry",
+   "explain": "Molar mass of H₂O = 2(1) + 16 = 18 g/mol. Moles = 36 ÷ 18 = 2 mol."
+  },
+  {
+   "q": "Which of the following is a noble gas?",
+   "options": [
+    "Neon",
+    "Oxygen",
+    "Nitrogen",
+    "Chlorine"
+   ],
+   "answer": 0,
+   "topic": "Chemistry",
+   "explain": "Neon is a Group 18 noble gas with a complete outer shell; oxygen, nitrogen and chlorine are reactive non-metals."
+  },
+  {
+   "q": "Avogadro's number is approximately:",
+   "options": [
+    "6.02 × 10²²",
+    "3.01 × 10²³",
+    "1.6 × 10⁻¹⁹",
+    "6.02 × 10²³"
+   ],
+   "answer": 3,
+   "topic": "Chemistry",
+   "explain": "One mole contains 6.02 × 10²³ particles. (1.6 × 10⁻¹⁹ C is the charge on an electron.)"
+  },
+  {
+   "q": "If log₁₀ x = 2, then x =",
+   "options": [
+    "100",
+    "10",
+    "20",
+    "1000"
+   ],
+   "answer": 0,
+   "topic": "Mathematics",
+   "explain": "log₁₀ x = 2 means x = 10² = 100."
+  },
+  {
+   "q": "The derivative of x³ with respect to x is:",
+   "options": [
+    "x²",
+    "3x",
+    "x³/3",
+    "3x²"
+   ],
+   "answer": 3,
+   "topic": "Mathematics",
+   "explain": "By the power rule, d/dx (xⁿ) = n·xⁿ⁻¹, so d/dx (x³) = 3x². (The integral of x³ would be x⁴/4 — a common mix-up.)"
+  },
+  {
+   "q": "sin 30° equals:",
+   "options": [
+    "√3/2",
+    "1",
+    "0",
+    "1/2"
+   ],
+   "answer": 3,
+   "topic": "Mathematics",
+   "explain": "From the standard 30°-60°-90° triangle, sin 30° = opposite/hypotenuse = 1/2. (√3/2 is sin 60°.)"
+  },
+  {
+   "q": "The sum of the interior angles of a pentagon is:",
+   "options": [
+    "540°",
+    "360°",
+    "450°",
+    "720°"
+   ],
+   "answer": 0,
+   "topic": "Mathematics",
+   "explain": "Sum = (n − 2) × 180° = (5 − 2) × 180° = 540°."
+  },
+  {
+   "q": "If A = {1, 2, 3}, the number of subsets of A is:",
+   "options": [
+    "8",
+    "3",
+    "6",
+    "9"
+   ],
+   "answer": 0,
+   "topic": "Mathematics",
+   "explain": "A set with n elements has 2ⁿ subsets: 2³ = 8 (including the empty set and A itself)."
+  },
+  {
+   "q": "The roots of x² − 5x + 6 = 0 are:",
+   "options": [
+    "1 and 6",
+    "−2 and −3",
+    "2 and 3",
+    "5 and 6"
+   ],
+   "answer": 2,
+   "topic": "Mathematics",
+   "explain": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3. Check: 2 + 3 = 5 and 2 × 3 = 6."
+  }
+ ]
+}

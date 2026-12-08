@@ -1,0 +1,369 @@
+{
+ "intro": "A 30-question pattern set that mirrors ETC's free official HAT sample papers, which use a flat mix of 10 Verbal, 10 Analytical and 10 Quantitative MCQs to demonstrate the style of the real test. Note that the sample's flat split is a style sampler only: the real HAT (HEC's Higher Education Aptitude Test, run by the Education Testing Council for MS/MPhil/PhD admission and HEC postgraduate scholarships) has 100 MCQs in 120 minutes, weighted by category — for example HAT-I is 30/30/40. HEC publishes no negative-marking rule for HAT, so this set deducts nothing for a wrong answer (negative 0). Every question here is original to Test Arena, written in the sample papers' style — no published question is reproduced.",
+ "minutes": 36,
+ "negative": 0,
+ "questions": [
+  {
+   "answer": 0,
+   "explain": "To forsake is to give up or renounce something — to abandon it. Keep and hold are opposites in sense, and build means to construct.",
+   "options": [
+    "forsake",
+    "keep",
+    "hold",
+    "build"
+   ],
+   "q": "Choose the word closest in meaning to ABANDON.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Ancient means very old; its opposite is modern — of the present time. Old and antique are near-synonyms of ancient, and historic means famous in history, not necessarily new.",
+   "options": [
+    "old",
+    "antique",
+    "modern",
+    "historic"
+   ],
+   "q": "Choose the word most opposite in meaning to ANCIENT.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Only 'tedious' (dull and monotonous) explains why an audience would walk out before the end. An engaging lecture holds attention; a brief lecture ends sooner, so nobody needs to leave early; loudness alone is not the natural cause stated.",
+   "options": [
+    "tedious",
+    "engaging",
+    "brief",
+    "colourful"
+   ],
+   "q": "The lecture was so ______ that half the audience left before it ended.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "'Each' is singular, so the verb must be singular: 'Each of the players has a locker.' The plural noun 'players' inside the of-phrase does not change this.",
+   "options": [
+    "have",
+    "were having",
+    "are having",
+    "has"
+   ],
+   "q": "Each of the players ______ a locker in the dressing room.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "A book is made up of pages joined together; a wall is made up of bricks joined together. A roof sits on a wall and paint covers it — neither is the building unit the wall is composed of.",
+   "options": [
+    "roof",
+    "bricks",
+    "paint",
+    "window"
+   ],
+   "q": "Book is to pages as wall is to ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "After 'did not', the base form of the verb is used: 'did not know'. 'Did not knew/knows' wrongly keep an inflected form after the auxiliary.",
+   "options": [
+    "He did not know the answer.",
+    "He did not knew the answer.",
+    "He did not knows the answer.",
+    "He does not knew the answer."
+   ],
+   "q": "Choose the sentence that is grammatically correct.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "The passage says: 'adult borrowing has grown only slightly, mainly for farming guides.' So the increase in adult borrowing was mainly in farming guides.",
+   "options": [
+    "children's picture books",
+    "newspapers and magazines",
+    "novels",
+    "farming guides"
+   ],
+   "q": "Read the passage and answer: In 2019 the district library began sending a converted bus, stocked with about 2,000 books, to villages that had no library building. The bus visits each village once a fortnight and stays for three hours. Librarians report that children's borrowing has risen sharply, while adult borrowing has grown only slightly, mainly for farming guides. Encouraged by the response, the district plans a second bus, but only for the most distant villages. — According to the passage, adult borrowing has grown mainly for ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The final sentence states the plan directly: a second bus 'only for the most distant villages'.",
+   "options": [
+    "villages nearest the district library",
+    "villages with the most children",
+    "the most distant villages",
+    "villages that already have a library building"
+   ],
+   "q": "According to the passage above, the planned second bus will serve ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "The idiom comes from accidentally releasing a cat hidden in a bag at a market: to let the cat out of the bag is to reveal a secret, usually by mistake.",
+   "options": [
+    "reveal a secret",
+    "buy something cheaply",
+    "free a trapped animal",
+    "start an argument"
+   ],
+   "q": "To 'let the cat out of the bag' means to ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Illegible means not clear enough to be read. Illegal means against the law, illiterate describes a person who cannot read, and invisible means unable to be seen.",
+   "options": [
+    "illegal",
+    "illegible",
+    "illiterate",
+    "invisible"
+   ],
+   "q": "One word: handwriting that cannot be read is ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Qasim is fixed at position 1; Pia immediately to his right is 2; Rida immediately to Pia's right is 3. The only stall left for Sami is position 4. The chain leaves no freedom, so the arrangement is unique (verified by enumeration).",
+   "options": [
+    "Pia",
+    "Qasim",
+    "Rida",
+    "Sami"
+   ],
+   "q": "Four friends — Pia, Qasim, Rida and Sami — run stalls in a row at positions 1 to 4, one person per stall. Qasim is at position 1. Pia is immediately to the right of Qasim. Rida is immediately to the right of Pia. Who is at position 4?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The forced order is Qasim 1, Pia 2, Rida 3, Sami 4. Between Qasim (1) and Sami (4) stand both Pia and Rida.",
+   "options": [
+    "Pia only",
+    "Rida only",
+    "Both Pia and Rida",
+    "Neither Pia nor Rida"
+   ],
+   "q": "Using the same stall clues as the previous question, who stands between Qasim and Sami?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Veena presents the day immediately after Tara, and Umar is fixed on Thursday. If Tara were Monday, Veena would be Tuesday and nobody could present before Tara — invalid. If Tara were Wednesday, Veena would clash with Umar on Thursday. So Tara is Tuesday, Veena Wednesday, and Waleed — who must be before Tara — takes Monday. (Enumeration of all 24 orders confirms this is the only arrangement.)",
+   "options": [
+    "Waleed",
+    "Tara",
+    "Veena",
+    "Umar"
+   ],
+   "q": "Four students — Tara, Umar, Veena and Waleed — present on four different days, Monday to Thursday, one per day. Veena presents on the day immediately after Tara. Waleed presents on an earlier day than Tara. Umar presents on Thursday. Who presents on Monday?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "The unique schedule is Waleed Monday, Tara Tuesday, Veena Wednesday, Umar Thursday, so Veena presents on Wednesday.",
+   "options": [
+    "Tuesday",
+    "Monday",
+    "Thursday",
+    "Wednesday"
+   ],
+   "q": "Using the same presentation clues as the previous question, on which day does Veena present?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Every rose is a flower, and every flower fades, so every rose fades — conclusion I follows necessarily. Conclusion II contradicts I, so it cannot follow.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "q": "Statements: All roses are flowers. All flowers fade. Conclusions: I. All roses fade. II. Some roses do not fade. Which conclusion follows?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The claim assumes rest itself causes the higher scores. If well-organised students both sleep longer and score higher, organisation — not sleep — may explain both, which breaks the causal link. The other options do not offer a rival explanation.",
+   "options": [
+    "Some students score highly despite sleeping very little",
+    "Exams are usually held in the morning",
+    "Students who manage their time well both sleep longer and score higher",
+    "The study was conducted at a single university"
+   ],
+   "q": "A study found that students who sleep eight hours a night score higher in examinations than students who sleep less, and the researchers concluded that sleeping longer causes higher scores. Which of the following, if true, most weakens that conclusion?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "'May enter only if she has an admit card' makes the card a necessary condition for entry. Sana entered, so she must have had an admit card. Nothing follows about how she will perform.",
+   "options": [
+    "Sana will pass the test",
+    "Sana had an admit card",
+    "Sana arrived before the test began",
+    "Sana applied before all other candidates"
+   ],
+   "q": "A candidate may enter the examination hall only if she has an admit card. Sana entered the examination hall. What can be validly concluded?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The differences are 4, 6, 8, 10 — increasing by 2 each time. The next difference is 12, so the next term is 30 + 12 = 42.",
+   "options": [
+    "36",
+    "40",
+    "42",
+    "44"
+   ],
+   "q": "What comes next in the series 2, 6, 12, 20, 30, …?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "'My grandfather's only son' is the man's father (his grandfather has just one son). The father's daughter is the man's sister.",
+   "options": [
+    "his cousin",
+    "his niece",
+    "his aunt",
+    "his sister"
+   ],
+   "q": "Pointing to a photograph, a man says: 'She is the daughter of my grandfather's only son.' How is the woman related to the man?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "From 'All pens are books', some books are certainly pens (the ones that are pens), so II follows. But nothing connects pens to chairs — the 'some books' that are chairs need not include any pens — so I does not follow.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "q": "Statements: All pens are books. Some books are chairs. Conclusions: I. Some pens are chairs. II. Some books are pens. Which conclusion follows?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "15% of 240 = 240 × 15/100 = 36.",
+   "options": [
+    "24",
+    "30",
+    "36",
+    "40"
+   ],
+   "q": "15% of 240 equals:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "x + 4 = 3x − 6 → 4 + 6 = 3x − x → 10 = 2x → x = 5. Check: 5 + 4 = 9 and 3(5) − 6 = 9. ✓",
+   "options": [
+    "4",
+    "6",
+    "10",
+    "5"
+   ],
+   "q": "If x + 4 = 3x − 6, then x equals:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Sum = 8 + 12 + 15 + 21 = 56. Average = 56 ÷ 4 = 14.",
+   "options": [
+    "14",
+    "13",
+    "15",
+    "16"
+   ],
+   "q": "What is the average of 8, 12, 15 and 21?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "20 minutes is 1/3 of an hour. Distance = speed × time = 90 × 1/3 = 30 km.",
+   "options": [
+    "20 km",
+    "25 km",
+    "30 km",
+    "45 km"
+   ],
+   "q": "A bus travelling at 90 km/h covers how much distance in 20 minutes?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Total parts = 5 + 3 = 8, so one part = 40 ÷ 8 = 5 students. Girls = 3 parts = 15. (Boys = 25 — the planted distractor.)",
+   "options": [
+    "15",
+    "24",
+    "25",
+    "12"
+   ],
+   "q": "In a class of 40 students, the ratio of boys to girls is 5 : 3. How many girls are there?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The four equally likely outcomes are HH, HT, TH, TT. Only one is two heads, so the probability is 1/4.",
+   "options": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "3/4"
+   ],
+   "q": "A fair coin is tossed twice. What is the probability of getting heads both times?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Each term is double the previous one: 3, 6, 12, 24, so the next is 24 × 2 = 48.",
+   "options": [
+    "36",
+    "42",
+    "40",
+    "48"
+   ],
+   "q": "What is the next term of the sequence 3, 6, 12, 24, …?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Perimeter = 2 × (length + width) = 2 × (12 + 7) = 38 cm. (84 is the area, 12 × 7 — the planted trap.)",
+   "options": [
+    "84 cm",
+    "38 cm",
+    "19 cm",
+    "26 cm"
+   ],
+   "q": "What is the perimeter of a rectangle 12 cm long and 7 cm wide?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Discount = 15% of 2,000 = 300. Sale price = 2,000 − 300 = Rs 1,700. (Rs 300, the discount itself, is the planted trap.)",
+   "options": [
+    "Rs 1,500",
+    "Rs 1,850",
+    "Rs 300",
+    "Rs 1,700"
+   ],
+   "q": "An article priced at Rs 2,000 is sold at a 15% discount. The sale price is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "There are 6 values, so the median is the average of the 3rd and 4th values: (15 + 16) ÷ 2 = 15.5.",
+   "options": [
+    "15",
+    "15.5",
+    "16",
+    "23"
+   ],
+   "q": "What is the median of the data set 4, 8, 15, 16, 23, 42?",
+   "topic": "Quantitative Reasoning"
+  }
+ ],
+ "slug": "hat-past-paper-pattern",
+ "title": "HAT Past-Paper Pattern Set (Official Sample Style)"
+}

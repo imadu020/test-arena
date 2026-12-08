@@ -1,0 +1,537 @@
+{
+ "slug": "sat-math",
+ "title": "SAT Math Mock (Digital SAT Pattern)",
+ "minutes": 70,
+ "negative": 0,
+ "intro": "This is a full-length SAT Math practice set built on the College Board's digital SAT blueprint: 44 questions in 70 minutes across Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry and Trigonometry, with a calculator allowed throughout, just as on the real test. The real digital SAT is module-adaptive — your performance in the first Math module decides whether the second module is harder or easier — while this is a single static, non-adaptive set, so it practises the same content and timing but not the adaptive routing. About a quarter of real SAT Math questions are student-produced responses, where you type your own answer with no options; every question here is multiple choice instead. Because official section scores (200–800) come from adaptive equating, your raw score on this set cannot be converted into an official scaled SAT score.",
+ "questions": [
+  {
+   "q": "If 3x + 7 = 25, what is the value of x?",
+   "options": [
+    "6",
+    "4",
+    "9",
+    "18"
+   ],
+   "answer": 0,
+   "topic": "Algebra",
+   "explain": "Subtract 7 from both sides: 3x = 18. Divide by 3: x = 6. Check: 3(6) + 7 = 25. ✓"
+  },
+  {
+   "q": "Which of the following is the solution to the inequality 2x − 5 > 9 ?",
+   "options": [
+    "x > 2",
+    "x < 7",
+    "x > 7",
+    "x > 14"
+   ],
+   "answer": 2,
+   "topic": "Algebra",
+   "explain": "Add 5 to both sides: 2x > 14. Divide by 2: x > 7."
+  },
+  {
+   "q": "If x + y = 10 and x − y = 4, what is the value of x?",
+   "options": [
+    "7",
+    "3",
+    "6",
+    "14"
+   ],
+   "answer": 0,
+   "topic": "Algebra",
+   "explain": "Add the equations: 2x = 14, so x = 7. (Then y = 3, and indeed 7 − 3 = 4.)"
+  },
+  {
+   "q": "What is the slope of the line that passes through the points (2, 3) and (6, 11) ?",
+   "options": [
+    "1/2",
+    "4",
+    "8",
+    "2"
+   ],
+   "answer": 3,
+   "topic": "Algebra",
+   "explain": "Slope = (11 − 3)/(6 − 2) = 8/4 = 2."
+  },
+  {
+   "q": "A taxi service charges a fixed fee of $4 plus $2.50 for each mile driven. If a ride cost $29 in total, how many miles was the ride?",
+   "options": [
+    "8 miles",
+    "12 miles",
+    "11.6 miles",
+    "10 miles"
+   ],
+   "answer": 3,
+   "topic": "Algebra",
+   "explain": "Let m be the miles: 4 + 2.50m = 29, so 2.50m = 25 and m = 10 miles. Check: 4 + 2.50(10) = $29. ✓"
+  },
+  {
+   "q": "If f(x) = 5x − 3, what is the value of f(4) ?",
+   "options": [
+    "17",
+    "7",
+    "23",
+    "12"
+   ],
+   "answer": 0,
+   "topic": "Algebra",
+   "explain": "f(4) = 5(4) − 3 = 20 − 3 = 17."
+  },
+  {
+   "q": "If x/4 + 3 = 9, what is the value of x?",
+   "options": [
+    "6",
+    "12",
+    "36",
+    "24"
+   ],
+   "answer": 3,
+   "topic": "Algebra",
+   "explain": "Subtract 3: x/4 = 6. Multiply by 4: x = 24. Check: 24/4 + 3 = 9. ✓"
+  },
+  {
+   "q": "What is the solution to the inequality −3x ≤ 12 ?",
+   "options": [
+    "x ≤ −4",
+    "x ≥ 4",
+    "x ≥ −4",
+    "x ≤ 4"
+   ],
+   "answer": 2,
+   "topic": "Algebra",
+   "explain": "Divide both sides by −3 and reverse the inequality sign (dividing by a negative): x ≥ 12/(−3) = −4."
+  },
+  {
+   "q": "At a theater, adult tickets cost $12 and child tickets cost $8. A group bought 5 tickets in total and paid $52. How many adult tickets did the group buy?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "topic": "Algebra",
+   "explain": "Let a be adult tickets; then 5 − a are child tickets. 12a + 8(5 − a) = 52 gives 4a + 40 = 52, so 4a = 12 and a = 3. Check: 3($12) + 2($8) = 36 + 16 = $52. ✓"
+  },
+  {
+   "q": "Which equation represents a line with slope 3 that crosses the y-axis at −2 ?",
+   "options": [
+    "y = 3x − 2",
+    "y = −2x + 3",
+    "y = 3x + 2",
+    "y = −3x − 2"
+   ],
+   "answer": 0,
+   "topic": "Algebra",
+   "explain": "In slope-intercept form y = mx + b, m = 3 and the y-intercept b = −2, so y = 3x − 2."
+  },
+  {
+   "q": "If 2(x + 5) = 3x − 4, what is the value of x?",
+   "options": [
+    "6",
+    "9",
+    "14",
+    "1"
+   ],
+   "answer": 2,
+   "topic": "Algebra",
+   "explain": "Expand: 2x + 10 = 3x − 4. Subtract 2x and add 4: 14 = x. Check: 2(14 + 5) = 38 and 3(14) − 4 = 38. ✓"
+  },
+  {
+   "q": "A tank holds 120 liters of water and drains at a constant rate of 8 liters per minute. After how many minutes will exactly 40 liters remain in the tank?",
+   "options": [
+    "5 minutes",
+    "15 minutes",
+    "20 minutes",
+    "10 minutes"
+   ],
+   "answer": 3,
+   "topic": "Algebra",
+   "explain": "The amount drained must be 120 − 40 = 80 liters. At 8 liters per minute, 80 ÷ 8 = 10 minutes. Check: 120 − 8(10) = 40. ✓"
+  },
+  {
+   "q": "What is the y-intercept of the graph of 4x + 2y = 12 in the xy-plane?",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "12"
+   ],
+   "answer": 1,
+   "topic": "Algebra",
+   "explain": "At the y-intercept, x = 0, so 2y = 12 and y = 6. The intercept is the point (0, 6)."
+  },
+  {
+   "q": "In the xy-plane, line ℓ is parallel to the line y = −(2/3)x + 5. What is the slope of line ℓ ?",
+   "options": [
+    "2/3",
+    "−2/3",
+    "3/2",
+    "−3/2"
+   ],
+   "answer": 1,
+   "topic": "Algebra",
+   "explain": "Parallel lines have equal slopes. The given line is in slope-intercept form with slope −2/3, so line ℓ also has slope −2/3."
+  },
+  {
+   "q": "The sum of two numbers is 31 and their difference is 7. What is the larger of the two numbers?",
+   "options": [
+    "12",
+    "24",
+    "19",
+    "17"
+   ],
+   "answer": 2,
+   "topic": "Algebra",
+   "explain": "Let the numbers be a and b with a + b = 31 and a − b = 7. Adding: 2a = 38, so a = 19 (and b = 12; 19 + 12 = 31 and 19 − 12 = 7). ✓"
+  },
+  {
+   "q": "What are the solutions to the equation x² − 5x + 6 = 0 ?",
+   "options": [
+    "x = 1 and x = 6",
+    "x = −2 and x = −3",
+    "x = 2 and x = 3",
+    "x = −1 and x = −6"
+   ],
+   "answer": 2,
+   "topic": "Advanced Math",
+   "explain": "Factor: x² − 5x + 6 = (x − 2)(x − 3). Setting each factor to zero gives x = 2 and x = 3. Check: 4 − 10 + 6 = 0 and 9 − 15 + 6 = 0. ✓"
+  },
+  {
+   "q": "Which of the following is equivalent to (a³ · a⁵) / a², for a ≠ 0 ?",
+   "options": [
+    "a¹⁰",
+    "a⁶",
+    "a⁴",
+    "a³"
+   ],
+   "answer": 1,
+   "topic": "Advanced Math",
+   "explain": "Multiply powers: a³ · a⁵ = a⁸. Divide: a⁸ / a² = a⁸⁻² = a⁶."
+  },
+  {
+   "q": "Which of the following is equivalent to √50 ?",
+   "options": [
+    "5√2",
+    "2√5",
+    "10√5",
+    "25√2"
+   ],
+   "answer": 0,
+   "topic": "Advanced Math",
+   "explain": "50 = 25 × 2, so √50 = √25 × √2 = 5√2."
+  },
+  {
+   "q": "If f(x) = x² − 4x + 1, what is the value of f(−2) ?",
+   "options": [
+    "−11",
+    "5",
+    "9",
+    "13"
+   ],
+   "answer": 3,
+   "topic": "Advanced Math",
+   "explain": "f(−2) = (−2)² − 4(−2) + 1 = 4 + 8 + 1 = 13."
+  },
+  {
+   "q": "The graph of y = (x − 3)² + 4 is a parabola. What are the coordinates of its vertex?",
+   "options": [
+    "(−3, 4)",
+    "(3, 4)",
+    "(3, −4)",
+    "(−3, −4)"
+   ],
+   "answer": 1,
+   "topic": "Advanced Math",
+   "explain": "In vertex form y = (x − h)² + k the vertex is (h, k) = (3, 4). The squared term is smallest (0) at x = 3, giving y = 4."
+  },
+  {
+   "q": "A culture starts with 200 bacteria and the population doubles every hour. How many bacteria will there be after 3 hours?",
+   "options": [
+    "600",
+    "1,200",
+    "1,600",
+    "800"
+   ],
+   "answer": 2,
+   "topic": "Advanced Math",
+   "explain": "After 3 doublings: 200 × 2³ = 200 × 8 = 1,600."
+  },
+  {
+   "q": "If x² = 49 and x < 0, what is the value of x?",
+   "options": [
+    "7",
+    "−7",
+    "−24.5",
+    "24.5"
+   ],
+   "answer": 1,
+   "topic": "Advanced Math",
+   "explain": "x² = 49 gives x = 7 or x = −7. The condition x < 0 selects x = −7."
+  },
+  {
+   "q": "Which of the following is equivalent to (x + 4)(x − 5) ?",
+   "options": [
+    "x² − 20",
+    "x² + x − 20",
+    "x² − 9x − 20",
+    "x² − x − 20"
+   ],
+   "answer": 3,
+   "topic": "Advanced Math",
+   "explain": "Expand: (x + 4)(x − 5) = x² − 5x + 4x − 20 = x² − x − 20."
+  },
+  {
+   "q": "What is the value of 27^(2/3) ?",
+   "options": [
+    "9",
+    "18",
+    "3",
+    "81"
+   ],
+   "answer": 0,
+   "topic": "Advanced Math",
+   "explain": "27^(2/3) = (27^(1/3))² = 3² = 9, since the cube root of 27 is 3."
+  },
+  {
+   "q": "Which of the following is equivalent to (x² + 3x) − (2x² − 5x) ?",
+   "options": [
+    "−x² − 2x",
+    "3x² + 8x",
+    "−x² + 8x",
+    "x² + 8x"
+   ],
+   "answer": 2,
+   "topic": "Advanced Math",
+   "explain": "Distribute the minus sign: x² + 3x − 2x² + 5x = (x² − 2x²) + (3x + 5x) = −x² + 8x."
+  },
+  {
+   "q": "If 3^x = 81, what is the value of x?",
+   "options": [
+    "3",
+    "27",
+    "9",
+    "4"
+   ],
+   "answer": 3,
+   "topic": "Advanced Math",
+   "explain": "81 = 3 × 3 × 3 × 3 = 3⁴, so 3^x = 3⁴ and x = 4."
+  },
+  {
+   "q": "How many distinct real solutions does the equation x² + 4x + 4 = 0 have?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 1,
+   "topic": "Advanced Math",
+   "explain": "x² + 4x + 4 = (x + 2)², so the only solution is x = −2, repeated. Equivalently the discriminant is 4² − 4(1)(4) = 0, which means exactly one distinct real solution."
+  },
+  {
+   "q": "In the xy-plane, the graphs of y = x + 2 and y = x² intersect at how many points?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "topic": "Advanced Math",
+   "explain": "Set x² = x + 2, so x² − x − 2 = 0 = (x − 2)(x + 1), giving x = 2 and x = −1 — two different x-values, hence two intersection points, (2, 4) and (−1, 1)."
+  },
+  {
+   "q": "If √(x + 9) = 5, what is the value of x?",
+   "options": [
+    "16",
+    "4",
+    "34",
+    "2"
+   ],
+   "answer": 0,
+   "topic": "Advanced Math",
+   "explain": "Square both sides: x + 9 = 25, so x = 16. Check: √(16 + 9) = √25 = 5. ✓"
+  },
+  {
+   "q": "Which of the following is equivalent to (x − 2)² ?",
+   "options": [
+    "x² − 4",
+    "x² + 4x + 4",
+    "x² − 4x − 4",
+    "x² − 4x + 4"
+   ],
+   "answer": 3,
+   "topic": "Advanced Math",
+   "explain": "(x − 2)² = (x − 2)(x − 2) = x² − 2x − 2x + 4 = x² − 4x + 4."
+  },
+  {
+   "q": "A ball's height in meters after t seconds is given by h(t) = −5t² + 20t. What is the maximum height the ball reaches?",
+   "options": [
+    "10 meters",
+    "20 meters",
+    "40 meters",
+    "15 meters"
+   ],
+   "answer": 1,
+   "topic": "Advanced Math",
+   "explain": "The vertex is at t = −20/(2 × −5) = 2 seconds. h(2) = −5(4) + 20(2) = −20 + 40 = 20 meters."
+  },
+  {
+   "q": "On a map, 1 inch represents 20 miles. Two towns are 3.5 inches apart on the map. What is the actual distance between the towns?",
+   "options": [
+    "57 miles",
+    "70 miles",
+    "23.5 miles",
+    "7 miles"
+   ],
+   "answer": 1,
+   "topic": "Problem-Solving & Data Analysis",
+   "explain": "Multiply by the scale: 3.5 × 20 = 70 miles."
+  },
+  {
+   "q": "A jacket originally priced at $80 is on sale for 25% off. What is the sale price?",
+   "options": [
+    "$55",
+    "$20",
+    "$60",
+    "$75"
+   ],
+   "answer": 2,
+   "topic": "Problem-Solving & Data Analysis",
+   "explain": "25% of $80 is $20, so the sale price is 80 − 20 = $60. (Equivalently, the buyer pays 75% of 80 = $60.)"
+  },
+  {
+   "q": "A car travels at a constant speed of 90 kilometers per hour. What is this speed in meters per second?",
+   "options": [
+    "25 meters per second",
+    "324 meters per second",
+    "9 meters per second",
+    "15 meters per second"
+   ],
+   "answer": 0,
+   "topic": "Problem-Solving & Data Analysis",
+   "explain": "90 km/h = 90,000 meters per 3,600 seconds = 90,000 ÷ 3,600 = 25 meters per second."
+  },
+  {
+   "q": "A school surveyed 100 students. Of the 60 girls surveyed, 25 wear glasses; of the 40 boys surveyed, 15 wear glasses. If one of the 100 students is chosen at random, what is the probability that the student wears glasses?",
+   "options": [
+    "0.25",
+    "0.15",
+    "0.60",
+    "0.40"
+   ],
+   "answer": 3,
+   "topic": "Problem-Solving & Data Analysis",
+   "explain": "Students wearing glasses: 25 + 15 = 40 out of 100 surveyed, so the probability is 40/100 = 0.40."
+  },
+  {
+   "q": "What is the mean (average) of the numbers 4, 8, 6, 10, and 7 ?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "35"
+   ],
+   "answer": 1,
+   "topic": "Problem-Solving & Data Analysis",
+   "explain": "Sum = 4 + 8 + 6 + 10 + 7 = 35. Mean = 35 ÷ 5 = 7."
+  },
+  {
+   "q": "A scatterplot of study time and test score has a line of best fit given by y = 5x + 50, where x is hours studied and y is the predicted test score. According to the line of best fit, what score is predicted for a student who studied 6 hours?",
+   "options": [
+    "56",
+    "75",
+    "80",
+    "85"
+   ],
+   "answer": 2,
+   "topic": "Problem-Solving & Data Analysis",
+   "explain": "Substitute x = 6: y = 5(6) + 50 = 30 + 50 = 80."
+  },
+  {
+   "q": "In a poll of registered voters, 48% said they support a proposal, and the poll's margin of error is ±3 percentage points. Which of the following is the most plausible range for the true percentage of all registered voters who support the proposal?",
+   "options": [
+    "45% to 51%",
+    "48% to 51%",
+    "45% to 48%",
+    "42% to 54%"
+   ],
+   "answer": 0,
+   "topic": "Problem-Solving & Data Analysis",
+   "explain": "Apply the margin of error on both sides of the sample result: 48% − 3% = 45% and 48% + 3% = 51%, giving a plausible range of 45% to 51%."
+  },
+  {
+   "q": "A circle has a diameter of 10 units. What is the area of the circle, in square units?",
+   "options": [
+    "100π",
+    "25π",
+    "10π",
+    "50π"
+   ],
+   "answer": 1,
+   "topic": "Geometry & Trigonometry",
+   "explain": "The radius is half the diameter: r = 5. Area = πr² = π(5²) = 25π square units."
+  },
+  {
+   "q": "A cylinder has a radius of 3 units and a height of 4 units. What is the volume of the cylinder, in cubic units?",
+   "options": [
+    "12π",
+    "24π",
+    "36π",
+    "48π"
+   ],
+   "answer": 2,
+   "topic": "Geometry & Trigonometry",
+   "explain": "Volume = πr²h = π(3²)(4) = π × 9 × 4 = 36π cubic units."
+  },
+  {
+   "q": "A person 6 feet tall casts a shadow 4 feet long. At the same time, a tree casts a shadow 20 feet long. The person, the tree, and their shadows form similar triangles. How tall is the tree?",
+   "options": [
+    "24 feet",
+    "30 feet",
+    "26.7 feet",
+    "13.3 feet"
+   ],
+   "answer": 1,
+   "topic": "Geometry & Trigonometry",
+   "explain": "Similar triangles give height/shadow ratios that are equal: tree height / 20 = 6 / 4 = 1.5, so the tree height is 20 × 1.5 = 30 feet."
+  },
+  {
+   "q": "In a right triangle, angle A is an acute angle, the side opposite angle A has length 3, and the hypotenuse has length 5. What is the value of sin A ?",
+   "options": [
+    "4/5",
+    "3/4",
+    "5/3",
+    "3/5"
+   ],
+   "answer": 3,
+   "topic": "Geometry & Trigonometry",
+   "explain": "sin A = opposite/hypotenuse = 3/5."
+  },
+  {
+   "q": "The equation of a circle in the xy-plane is (x − 2)² + (y + 3)² = 25. What are the coordinates of the center of the circle?",
+   "options": [
+    "(2, −3)",
+    "(−2, 3)",
+    "(2, 3)",
+    "(−2, −3)"
+   ],
+   "answer": 0,
+   "topic": "Geometry & Trigonometry",
+   "explain": "In the standard form (x − h)² + (y − k)² = r² the center is (h, k). Here h = 2 and k = −3 (since y + 3 = y − (−3)), so the center is (2, −3). (The radius is √25 = 5.)"
+  },
+  {
+   "q": "Two angles of a triangle measure 50° and 60°. What is the measure of the third angle?",
+   "options": [
+    "60°",
+    "80°",
+    "90°",
+    "70°"
+   ],
+   "answer": 3,
+   "topic": "Geometry & Trigonometry",
+   "explain": "The angles of a triangle sum to 180°, so the third angle is 180° − 50° − 60° = 70°."
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+  "slug": "net-past-paper-pattern",
+  "title": "NET Past-Paper Pattern Set (NUST)",
+  "minutes": 27,
+  "negative": 0,
+  "intro": "Thirty original MCQs — Mathematics 15, Physics 9, English 6 — weighted towards the topics past NET papers emphasise most: algebra, trigonometry and calculus in mathematics, and mechanics and electricity in physics. NUST does not publish past papers, so this is not a leaked or recalled paper: every question is written by Test Arena to mirror the pattern, level and style of the real NET-Engineering paper (200 MCQs, 180 minutes, no negative marking), at a smaller practice scale. Use it to rehearse the topic mix under time pressure.",
+  "questions": [
+    {
+      "q": "The roots of the equation x² − 4x + 4 = 0 are:",
+      "options": [
+        "Two equal real roots",
+        "Two distinct real roots",
+        "No real roots",
+        "One real and one complex root"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "The discriminant is b² − 4ac = 16 − 16 = 0, so the equation has two equal real roots (x = 2, twice — indeed x² − 4x + 4 = (x − 2)²)."
+    },
+    {
+      "q": "The solution set of the inequality |x − 3| < 2 is:",
+      "options": [
+        "x > 1",
+        "−1 < x < 5",
+        "1 < x < 5",
+        "x < 1 or x > 5"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "|x − 3| < 2 means −2 < x − 3 < 2. Adding 3 throughout: 1 < x < 5."
+    },
+    {
+      "q": "The sum to infinity of the geometric series 9 + 3 + 1 + 1/3 + … is:",
+      "options": [
+        "27",
+        "13.5",
+        "18",
+        "9"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "a = 9 and r = 1/3. S∞ = a/(1 − r) = 9/(1 − 1/3) = 9/(2/3) = 13.5."
+    },
+    {
+      "q": "In an arithmetic sequence, the first term is 5 and the fifth term is 17. The common difference is:",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "12"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "a₅ = a + 4d, so 17 = 5 + 4d, giving 4d = 12 and d = 3."
+    },
+    {
+      "q": "cos²15° − sin²15° equals:",
+      "options": [
+        "1/2",
+        "√3/2",
+        "1",
+        "√2/2"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "cos²θ − sin²θ = cos 2θ. With θ = 15°, this is cos 30° = √3/2."
+    },
+    {
+      "q": "If A and B are acute angles with tan A = 1/2 and tan B = 1/3, then A + B equals:",
+      "options": [
+        "30°",
+        "60°",
+        "45°",
+        "90°"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "tan(A + B) = (tan A + tan B)/(1 − tan A tan B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1. Since A + B is between 0° and 180°, A + B = 45°."
+    },
+    {
+      "q": "lim (x → 0) of sin(5x)/x equals:",
+      "options": [
+        "1",
+        "5",
+        "0",
+        "1/5"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "sin(5x)/x = 5 × sin(5x)/(5x), and sin u/u → 1 as u → 0, so the limit is 5."
+    },
+    {
+      "q": "d/dx [x·eˣ] equals:",
+      "options": [
+        "eˣ",
+        "x·eˣ",
+        "eˣ(x + 1)",
+        "eˣ(x − 1)"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "By the product rule: d/dx[x·eˣ] = (1)(eˣ) + (x)(eˣ) = eˣ(x + 1)."
+    },
+    {
+      "q": "The maximum value of f(x) = −x² + 6x − 5 is:",
+      "options": [
+        "9",
+        "−5",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "f′(x) = −2x + 6 = 0 at x = 3. f(3) = −9 + 18 − 5 = 4. The parabola opens downward, so 4 is the maximum value."
+    },
+    {
+      "q": "∫ from 1 to 2 of x² dx equals:",
+      "options": [
+        "7/3",
+        "3",
+        "8/3",
+        "1"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "∫x² dx = x³/3. Evaluating from 1 to 2: 8/3 − 1/3 = 7/3."
+    },
+    {
+      "q": "∫ from 0 to π/2 of sin x dx equals:",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "−1"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "∫sin x dx = −cos x. Evaluating from 0 to π/2: (−cos π/2) − (−cos 0) = 0 + 1 = 1."
+    },
+    {
+      "q": "If A = [[2, 0], [0, 3]], then det(2A) equals:",
+      "options": [
+        "12",
+        "24",
+        "6",
+        "36"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "2A = [[4, 0], [0, 6]], so det(2A) = 4 × 6 − 0 = 24. (In general, for a 2×2 matrix, det(kA) = k² det A = 4 × 6 = 24.)"
+    },
+    {
+      "q": "A unit vector in the direction of 3i + 4j is:",
+      "options": [
+        "3i + 4j",
+        "(3i + 4j)/7",
+        "(4/5)i + (3/5)j",
+        "(3/5)i + (4/5)j"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "|3i + 4j| = √(9 + 16) = 5. Dividing the vector by its magnitude: (3/5)i + (4/5)j."
+    },
+    {
+      "q": "For the hyperbola x²/16 − y²/9 = 1, the length of the transverse axis is:",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "Here a² = 16, so a = 4. The transverse axis has length 2a = 8."
+    },
+    {
+      "q": "i²⁰²⁶ equals:",
+      "options": [
+        "1",
+        "i",
+        "−i",
+        "−1"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "The powers of i repeat every 4. 2026 = 4 × 506 + 2, so i²⁰²⁶ = i² = −1."
+    },
+    {
+      "q": "A stone is dropped from rest from a tower. Taking g = 10 m/s² and ignoring air resistance, its speed after 3 s is:",
+      "options": [
+        "30 m/s",
+        "10 m/s",
+        "45 m/s",
+        "15 m/s"
+      ],
+      "answer": 0,
+      "topic": "Physics",
+      "explain": "v = u + gt = 0 + 10 × 3 = 30 m/s."
+    },
+    {
+      "q": "A constant force of 10 N acts on a body for 0.5 s. The impulse delivered to the body is:",
+      "options": [
+        "20 N·s",
+        "5 N·s",
+        "0.05 N·s",
+        "15 N·s"
+      ],
+      "answer": 1,
+      "topic": "Physics",
+      "explain": "Impulse = F × t = 10 × 0.5 = 5 N·s."
+    },
+    {
+      "q": "The kinetic energy of a 2 kg mass moving at 10 m/s is:",
+      "options": [
+        "20 J",
+        "200 J",
+        "100 J",
+        "50 J"
+      ],
+      "answer": 2,
+      "topic": "Physics",
+      "explain": "KE = ½mv² = ½ × 2 × 10² = 100 J."
+    },
+    {
+      "q": "A force of 20 N is applied at the end of a 0.5 m spanner, perpendicular to its length. The torque produced is:",
+      "options": [
+        "40 N·m",
+        "20 N·m",
+        "0.025 N·m",
+        "10 N·m"
+      ],
+      "answer": 3,
+      "topic": "Physics",
+      "explain": "τ = F × r = 20 × 0.5 = 10 N·m (the force is perpendicular, so sin 90° = 1)."
+    },
+    {
+      "q": "A battery of EMF 12 V and internal resistance 1 Ω is connected to an external resistor of 5 Ω. The current in the circuit is:",
+      "options": [
+        "2 A",
+        "12 A",
+        "2.4 A",
+        "0.5 A"
+      ],
+      "answer": 0,
+      "topic": "Physics",
+      "explain": "I = EMF/(R + r) = 12/(5 + 1) = 12/6 = 2 A."
+    },
+    {
+      "q": "A wire of resistance 6 Ω is replaced by a wire of the same material whose length is doubled and whose cross-sectional area is halved. The new resistance is:",
+      "options": [
+        "6 Ω",
+        "12 Ω",
+        "24 Ω",
+        "3 Ω"
+      ],
+      "answer": 2,
+      "topic": "Physics",
+      "explain": "R = ρL/A. Doubling L doubles R, and halving A doubles it again, so R increases by a factor of 4: 6 × 4 = 24 Ω."
+    },
+    {
+      "q": "Two parallel plates are 0.02 m apart and the potential difference between them is 100 V. The magnitude of the uniform electric field between the plates is:",
+      "options": [
+        "2 N/C",
+        "5000 N/C",
+        "50 N/C",
+        "200 N/C"
+      ],
+      "answer": 1,
+      "topic": "Physics",
+      "explain": "E = V/d = 100/0.02 = 5000 N/C."
+    },
+    {
+      "q": "Two resistors of 4 Ω each are connected in parallel across an 8 V supply. The total current drawn from the supply is:",
+      "options": [
+        "1 A",
+        "2 A",
+        "4 A",
+        "8 A"
+      ],
+      "answer": 2,
+      "topic": "Physics",
+      "explain": "Each resistor draws V/R = 8/4 = 2 A. In parallel the currents add: 2 + 2 = 4 A. (Equivalently, R_eq = 2 Ω and I = 8/2 = 4 A.)"
+    },
+    {
+      "q": "A transformer can step up an alternating voltage but cannot step up a steady direct voltage, because a steady direct current:",
+      "options": [
+        "produces no changing magnetic flux in the core",
+        "always has too small a current",
+        "can only flow at high frequencies",
+        "makes the core melt instantly"
+      ],
+      "answer": 0,
+      "topic": "Physics",
+      "explain": "A transformer works by electromagnetic induction: the secondary EMF is induced only while the flux through the core is changing. A steady DC produces a constant flux, so after the initial switch-on moment no EMF is induced in the secondary."
+    },
+    {
+      "q": "Read the sentence: \"Ali is a diligent student who checks every calculation twice before submitting his work.\" The word \"diligent\" is closest in meaning to:",
+      "options": [
+        "hardworking and careful",
+        "lazy",
+        "intelligent but careless",
+        "quiet and shy"
+      ],
+      "answer": 0,
+      "topic": "English",
+      "explain": "Checking every calculation twice shows steady, careful effort: diligent means hardworking and careful."
+    },
+    {
+      "q": "Which of the following sentences is grammatically correct?",
+      "options": [
+        "The number of students in the class are increasing every year.",
+        "The number of students in the class is increasing every year.",
+        "The numbers of students in the class is increasing every year.",
+        "The number of students in the class have increased every year."
+      ],
+      "answer": 1,
+      "topic": "English",
+      "explain": "The subject is \"the number\", which is singular, so it takes the singular verb \"is\"."
+    },
+    {
+      "q": "Choose the sentence that is grammatically correct:",
+      "options": [
+        "She is more smarter than her sister.",
+        "She is smarter than her sister.",
+        "She is most smarter than her sister.",
+        "She is more smart than her sister."
+      ],
+      "answer": 1,
+      "topic": "English",
+      "explain": "\"Smarter\" is already the comparative form; adding \"more\" or \"most\" to it is incorrect."
+    },
+    {
+      "q": "Read the passage: \"City officials planted 500 trees along the main roads last spring. By autumn, residents reported that the shaded streets felt noticeably cooler, and shopkeepers said more customers were willing to walk rather than drive.\" According to the passage, one effect of planting the trees was that:",
+      "options": [
+        "traffic increased on the main roads",
+        "residents planted still more trees",
+        "shops began closing earlier",
+        "the streets felt cooler and more people walked"
+      ],
+      "answer": 3,
+      "topic": "English",
+      "explain": "The passage states both effects directly: the shaded streets felt cooler, and more customers were willing to walk rather than drive."
+    },
+    {
+      "q": "Read the sentence: \"Although the medicine was effective, many patients were reluctant to take it because of its bitter taste.\" The word \"reluctant\" is closest in meaning to:",
+      "options": [
+        "eager",
+        "unable",
+        "forbidden",
+        "unwilling"
+      ],
+      "answer": 3,
+      "topic": "English",
+      "explain": "The patients could take the medicine but did not want to because of the taste: reluctant means unwilling or hesitant."
+    },
+    {
+      "q": "Choose the word closest in meaning to COMMENCE:",
+      "options": [
+        "end",
+        "repeat",
+        "delay",
+        "begin"
+      ],
+      "answer": 3,
+      "topic": "English",
+      "explain": "Commence means to begin or start."
+    }
+  ]
+}

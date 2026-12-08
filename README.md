@@ -1,13 +1,20 @@
 # Test Arena
 
-Free timed mock tests for Pakistan's exams — every type of test, every level.
+Free timed mock tests for Pakistan's exams and the world's big admission tests — every
+type of test, every level, organised Country → Exam → sets.
 Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `robots.txt`.
 
 - **Colour:** hard crimson `#DC143C` on a pure white canvas.
-- **Live mocks (9 × 50 Qs = 450):** PPSC GK (−0.25), FPSC GK, MDCAT Biology, ECAT Mathematics
-  (−0.25, the +4/−1 ratio), CSS English, NTS GAT General, Armed Forces Initial Test,
-  Inter Class 12 Physics, Matric Class 10 Mathematics. Banks are original questions in
-  `assets/data/*.json`, each with an original explanation and a topic tag.
+- **Live sets (19 sets = 868 questions):** the original nine Pakistan banks (PPSC GK (−0.25),
+  FPSC GK, MDCAT Biology, ECAT Mathematics (−0.25, the +4/−1 ratio), CSS English, NTS GAT
+  General, Armed Forces Initial Test, Inter Class 12 Physics, Matric Class 10 Mathematics —
+  50 Qs each) plus the 8 Dec 2026 worldwide expansion: HEC USAT-E and HAT-I (Practice Bank +
+  Past-Paper Pattern set each), NUST NET-Engineering and FAST-NUCES Computing (Practice Bank +
+  Past-Paper Pattern set each), and the digital SAT at full section length (Reading & Writing
+  54 Qs, Math 44 Qs). Banks are original questions in `assets/data/*.json`, each with an
+  original explanation and a topic tag; every bank is labelled Practice Bank or Past-Paper
+  Pattern, and every new bank's keys were blind-verified 100% before shipping
+  (see EXPANSION_8DEC.md and the VERIFY_*.md files).
 - **Engine:** `assets/js/engine.js` — timer, auto-marking, per-topic results, weak-topic report,
   full explained review. Perfection pass (7 Dec 2026) added: per-topic untimed practice mode
   with instant feedback, results history + best score in the visitor's own browser, resume of
@@ -21,10 +28,13 @@ Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `
   are labelled honestly) and a trend (latest mock % vs previous). Linked from the nav, the
   homepage and every mock page; empty state says "Take a mock to see your progress here".
   Everything stays client-side, labelled "saved on this device only".
-- **Verify:** `node tests/engine-e2e.mjs` (jsdom harness, 38 checks: full PPSC mock through the
+- **Verify:** `node tests/engine-e2e.mjs` (jsdom harness, 96 checks: full PPSC mock through the
   real UI asserting 18.75/50; ECAT mock asserting 12.5/50; practice mode with instant feedback;
   history persistence incl. saved per-topic results; resume of a seeded interrupted attempt;
-  Urdu toggle; progress dashboard empty state + seeded-history state).
+  Urdu toggle; progress dashboard empty state + seeded-history state; flag/bookmark/palette
+  suite) and `node tests/ownresult-new-banks.mjs` (160 checks: every expansion bank driven
+  through the real UI in all-correct / all-wrong / half-skipped patterns with full review-truth
+  and per-topic audits).
 - **Rebuild:** `python3 build.py` after editing pages/banks.
 
 ## Launch chain still owed (owner's signed-in Chrome / consoles)

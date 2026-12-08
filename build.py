@@ -1,20 +1,29 @@
 #!/usr/bin/env python3
 """Test Arena — every type of test, every level, with mock sessions.
 Static build, fleet pattern. Colour #DC143C (hard crimson). Launched 7 December 2026.
+Worldwide expansion 8 December 2026: country hubs (Pakistan / United States),
+HEC USAT + HAT, NUST NET, FAST-NUCES and the digital SAT join the arena.
 Mock questions are ORIGINAL to Test Arena, written against the published
-syllabi and past-paper patterns of PPSC / PMDC / BISE; pattern facts are
-stated as published by the testing bodies and dated on each page."""
+syllabi and past-paper patterns of the conducting bodies (PPSC / PMDC / BISE /
+HEC-ETC / NUST / FAST-NUCES / College Board); pattern facts are stated as
+published by the testing bodies and dated on each page. Every bank carries an
+honest kind label: Practice Bank (original, to the official blueprint) or
+Past-Paper Pattern (original, modelled on the body's official free sample
+paper + past-paper patterns, credited on the exam page). Nothing here is an
+official paper unless a page explicitly says the body publishes it free and
+links it — Test Arena never reproduces official papers."""
 import json, os, re
 
 BASE = "https://test-arena-1nz.pages.dev"
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CHECKED = "7 December 2026"
+CHECKED = "8 December 2026"
 DISCLAIMER = ("Test Arena is a free practice site. Its mock tests are original practice material written "
               "against published syllabi and exam patterns — they are not official papers, and taking a mock "
               "here does not register you for any real test. Always confirm dates, fees and rules on the "
               "official site of the testing body before you apply.")
 
-NAV = [("Mock tests", "/#mocks"), ("Test types", "/#categories"), ("My Progress", "/progress/"),
+NAV = [("Mock tests", "/#mocks"), ("Test types", "/#categories"), ("By country", "/#countries"),
+       ("My Progress", "/progress/"),
        ("Exam-day plan", "/plan/"),
        ("PPSC mock", "/mock/ppsc-general-knowledge/"),
        ("MDCAT mock", "/mock/mdcat-biology/"), ("Matric mock", "/mock/matric-maths/"), ("About", "/about/")]
@@ -245,6 +254,48 @@ MOCKS = [
      "cat": "armed-forces", "catname": "Armed Forces",
      "blurb": "50 speed questions in the initial test's three blocks — verbal intelligence, non-verbal intelligence and academics — at the tight 35-minute pace the selection centres demand.",
      "meta": "50 questions · 35 minutes · no negative marking"},
+    {"slug": "usat-engineering-mock", "name": "USAT Mock Test — Pre-Engineering (USAT-E)",
+     "cat": "usat", "catname": "USAT",
+     "blurb": "50 original MCQs scaled from USAT Part I — 13 verbal, 17 quantitative, 20 HSSC subject questions (Physics, Chemistry, Mathematics) — with full working for every answer. Part I only: the real test's essay part cannot be auto-marked.",
+     "meta": "50 questions · 65 minutes · no negative marking"},
+    {"slug": "usat-past-paper-pattern", "name": "USAT Past-Paper Pattern Set (USAT-E)", "kind": "Past-Paper Pattern",
+     "cat": "usat", "catname": "USAT",
+     "blurb": "30 fresh MCQs in the style and mix of ETC's free official USAT-E sample paper — verbal, quantitative and the three engineering subjects — every question original and explained.",
+     "meta": "30 questions · 40 minutes · no negative marking"},
+    {"slug": "hat-i-mock", "name": "HAT Mock Test — HAT-I (Engineering & IT)",
+     "cat": "hat", "catname": "HAT",
+     "blurb": "50 original MCQs at HAT-I's official 30/30/40 weights — verbal, analytical and a heavier quantitative section for engineering, IT, maths, statistics and physics graduates, at the real test's pace.",
+     "meta": "50 questions · 60 minutes · no negative marking"},
+    {"slug": "hat-past-paper-pattern", "name": "HAT Past-Paper Pattern Set (Official Sample Style)", "kind": "Past-Paper Pattern",
+     "cat": "hat", "catname": "HAT",
+     "blurb": "30 original MCQs in the flat 10/10/10 mix of ETC's free official HAT sample papers — the fastest way to learn the question style before a full mock.",
+     "meta": "30 questions · 36 minutes · no negative marking"},
+    {"slug": "net-engineering-mock", "name": "NET Engineering & Computing Mock Test (NUST pattern)",
+     "cat": "net", "catname": "NET (NUST)",
+     "blurb": "A 50-question practice bank in the exact NET-Engineering section weights — the same paper NUST uses for Engineering and BS Computer Science admissions.",
+     "meta": "50 questions · 45 minutes · no negative marking"},
+    {"slug": "net-past-paper-pattern", "name": "NET Past-Paper Pattern Set (NUST)", "kind": "Past-Paper Pattern",
+     "cat": "net", "catname": "NET (NUST)",
+     "blurb": "A 30-question set weighted to the topics past NET papers emphasise — heavy algebra, trig and calculus, mechanics and electricity — all questions original (NUST publishes no past papers).",
+     "meta": "30 questions · 27 minutes · no negative marking",
+     "note": "NUST publishes no past papers. This original set follows the real NET's section weights and the style of NUST's free official CBNET demo (credited on the NET page) — it is not an official or leaked paper."},
+    {"slug": "fast-nuces-mock", "name": "FAST-NUCES Admission Test Mock (Computing)",
+     "cat": "fast", "catname": "FAST-NUCES",
+     "blurb": "50 original MCQs in FAST-NUCES' official weight pattern for Computing programmes — half the paper is FSc advanced mathematics, with basic maths, analytical IQ and English, and no calculators, just like the real test.",
+     "meta": "50 questions · 50 minutes · no negative marking in this mock (the real FAST test deducts — amount unpublished)"},
+    {"slug": "fast-past-paper-pattern", "name": "FAST-NUCES Past-Paper Pattern Set (Computing)", "kind": "Past-Paper Pattern",
+     "cat": "fast", "catname": "FAST-NUCES",
+     "blurb": "30 original MCQs modelled on the style of past FAST-NUCES papers — calculus and algebra dominate, in the official 50/20/20/10 section weights. FAST never publishes its papers, so this is an honest reconstruction of the pattern, not a leaked paper.",
+     "meta": "30 questions · 30 minutes · no negative marking in this mock (the real FAST test deducts — amount unpublished)",
+     "note": "FAST-NUCES publishes no sample paper and no past papers. This set is an original reconstruction of the reported past-paper pattern in FAST's official section weights — not an official or leaked paper."},
+    {"slug": "sat-reading-writing", "name": "SAT Reading & Writing Mock (Digital SAT Pattern)",
+     "cat": "sat", "catname": "SAT",
+     "blurb": "A full-length, original Reading and Writing section built on the College Board blueprint — 54 discrete questions across all four domains, from words in context and cross-text connections to punctuation, transitions, and rhetorical synthesis from notes. Every answer is explained with the rule or the textual evidence that decides it.",
+     "meta": "54 questions · 64 minutes · no negative marking"},
+    {"slug": "sat-math", "name": "SAT Math Mock (Digital SAT Pattern)",
+     "cat": "sat", "catname": "SAT",
+     "blurb": "A full-length, original 44-question SAT Math practice set built on the College Board digital SAT blueprint — Algebra, Advanced Math, Problem-Solving & Data Analysis, and Geometry & Trigonometry — at real-test timing. The real test is module-adaptive and includes type-the-answer questions; this mock is multiple choice throughout and cannot produce an official 200–800 score.",
+     "meta": "44 questions · 70 minutes · calculator allowed · no negative marking"},
 ]
 
 
@@ -257,10 +308,24 @@ def mock_ld(m):
     return '<script type="application/ld+json">' + json.dumps(data) + '</script>'
 
 
+def mock_kind(m):
+    return m.get("kind", "Practice Bank")
+
+
 def mock_page(m):
+    kind = mock_kind(m)
+    if m.get("note"):
+        note = m["note"]
+    elif kind == "Past-Paper Pattern":
+        note = ("This is an original practice set built to the pattern of the official sample paper "
+                "and past-paper patterns published by the conducting body (credited on the exam page) — "
+                "it is not itself an official paper.")
+    else:
+        note = ("Questions are original practice material written for Test Arena against the published "
+                "syllabus — not copies of any official paper.")
     body = f"""
 <section class="hero">
-  <p class="kicker">{m['catname']} · Mock test</p>
+  <p class="kicker">{m['catname']} · {kind}</p>
   <h1>{m['name']}</h1>
   <p class="lede">{m['blurb']}</p>
 </section>
@@ -278,7 +343,7 @@ def mock_page(m):
     <div class="step"><strong>5 · Practise by topic</strong>Untimed practice mode drills one topic at a time with instant feedback — the way to fix a weak topic the report names.</div>
     <div class="step"><strong>6 · Resume &amp; history</strong>Leave mid-test and resume on the same device; every attempt is kept in your own browser so you can watch the score climb.</div>
   </div>
-  <p class="small">Questions are original practice material written for Test Arena against the published syllabus — not copies of any official paper. Pattern facts: <a href="/{m['cat']}/">the {m['catname']} page</a>.</p>
+  <p class="small">{note} Pattern facts: <a href="/{m['cat']}/">the {m['catname']} page</a>.</p>
 </section>
 <script src="/assets/js/engine.js" defer></script>"""
     return page(f"{m['name']} — Free Timed Mock Test | Test Arena",
@@ -343,7 +408,7 @@ CATEGORIES = [
                ("HEC USAT", "Undergraduate Studies Assessment Test — HEC's standardised admission test for undergraduate programmes"),
                ("Own tests", "Institutes such as GIKI, PIEAS and many private universities run their own papers; each publishes its own pattern — always confirm on the university's admission page")],
      "syllabus": ["English, quantitative/mathematics and analytical reasoning appear in almost every university test, on top of subject papers for science programmes"],
-     "mock": None},
+     "mock": None, "mocks": ["usat-engineering-mock", "hat-i-mock", "net-engineering-mock", "fast-nuces-mock"]},
     {"slug": "css-pms", "name": "CSS & PMS",
      "title": "CSS & PMS Pattern — 12 Papers, FPSC Rules, Provincial PMS",
      "desc": "Pakistan's civil service examinations: CSS by FPSC (12 papers, 1,200 marks, six compulsory + six optional) and PMS by the provincial commissions — pattern, eligibility and structure.",
@@ -422,22 +487,124 @@ CATEGORIES = [
                   "Pedagogy: lesson planning, learning theories, classroom assessment",
                   "General: English, Pakistan studies, basic mathematics and IQ"],
      "mock": None},
+    {"slug": "usat", "name": "USAT",
+     "title": "USAT Pattern & Syllabus — HEC Undergraduate Studies Admission Test, 75 MCQs + Essays",
+     "desc": "HEC's Undergraduate Studies Admission Test (USAT), run by the Education Testing Council: 100 marks — 75 MCQs in Part I plus two written essays in Part II — across six categories, with a 50/100 qualifying score, plus free USAT-E mocks.",
+     "lede": "USAT is HEC's standardised admission test for undergraduate programmes, run by the Education Testing Council (ETC) for students with 12 years of education — and it is also the test HEC undergraduate scholarship applicants must qualify in at 50 out of 100. Unusually, it is not all multiple choice: Part II is two written essays worth a quarter of the marks, so our mocks train Part I honestly and say so.",
+     "facts": [("Conducted by", "Education Testing Council (ETC), Higher Education Commission (HEC), Pakistan — registration at etc.hec.gov.pk"),
+               ("Who it is for", "Students with 12 years of education (HSSC or equivalent) seeking undergraduate admission, and applicants for HEC undergraduate scholarships"),
+               ("Total marks", "100 — Part I: 75 MCQs (75 marks); Part II: two written essays (25 marks)"),
+               ("Pattern", "Part I (100 minutes): Verbal Reasoning 20 · Quantitative Reasoning 25 · Subject 30 by category. Part II (40 minutes): one argument-based essay (15 marks, 1 of 3 topics) and one narrative-based essay (10 marks, 1 of 3), in English or Urdu"),
+               ("Categories (6)", "USAT-E Pre-Engineering (Physics 10 · Chemistry 10 · Mathematics 10) · USAT-M Pre-Medical (Physics 8 · Chemistry 8 · Biology 14) · USAT-CS Computer Science (Physics 8 · Computer Science 14 · Mathematics 8) · USAT-A Arts & Humanities (Islamiat/Ethics 10 · Pakistan Studies 10 · General Knowledge 10) · USAT-GS General Science (Mathematics 10 · Statistics 10 · Economics 10) · USAT-COM Commerce (Accounting 10 · Commerce 10 · Economics 10)"),
+               ("Qualifying marks", "50 out of 100 (published on HEC scholarship pages; qualifying does not itself guarantee admission — universities apply their own merit criteria)"),
+               ("Negative marking", "HEC publishes no negative-marking rule for USAT; our mocks apply none"),
+               ("Official sample papers", "ETC publishes one free sample paper per category at hec.gov.pk (Services → ETC → HAT Sample Papers) — a shortened style sample (23 MCQs + the two essay prompts + key), not a full paper. HEC/ETC publishes no past-paper archive; our pattern set is original questions in the sample's style, not recalled questions")],
+     "syllabus": ["Verbal Reasoning: analogy, synonym/antonym, sentence completion, reading comprehension",
+                  "Quantitative Reasoning: arithmetic, algebra & functions, geometry, equations, statistics, scenario-based / mental mathematics",
+                  "Subject MCQs at intermediate (HSSC) level for the candidate's category — USAT-E: Physics, Chemistry, Mathematics",
+                  "Part II essays (written, not MCQ): one argument-based and one narrative-based essay, in English or Urdu"],
+     "mocks": ["usat-engineering-mock", "usat-past-paper-pattern"]},
+    {"slug": "hat", "name": "HAT",
+     "title": "HAT Pattern & Syllabus — HEC Higher Education Aptitude Test, 100 MCQs",
+     "desc": "HEC's Higher Education Aptitude Test (HAT) by ETC: 100 MCQs in 120 minutes for MS/MPhil/PhD admission and HEC scholarships — all five category weights, qualifying 50/100, validity 2 years, plus a free HAT-I mock and sample-style practice.",
+     "lede": "HAT is the gate HEC puts in front of graduate study: MS/MPhil and PhD admissions and HEC's own postgraduate scholarships all screen through it. One paper, 100 MCQs, three reasoning sections — but the section weights change with your field, so the first preparation step is knowing your category's split. The HAT-I mock below (Engineering & IT) runs at that category's real 30/30/40 weights.",
+     "facts": [("Conducted by", "Education Testing Council (ETC), Higher Education Commission (HEC), Pakistan"),
+               ("Who it is for", "Graduates with 16 years of education seeking MS/MPhil/PhD admission and HEC postgraduate scholarships"),
+               ("Pattern", "100 MCQs · 100 marks · 120 minutes — all multiple choice, in three sections: English / Verbal Reasoning, Analytical Reasoning, Quantitative Reasoning"),
+               ("Category weights (Verbal / Analytical / Quantitative)", "HAT-I Engineering & IT 30/30/40 · HAT-II Management Sciences 30/40/30 · HAT-III Arts & Social Sciences 40/35/25 · HAT-IV Agriculture, Biological & Medical Sciences 40/30/30 · HAT-General 40/30/30"),
+               ("Qualifying marks", "50 out of 100"),
+               ("Validity", "2 years"),
+               ("Negative marking", "HEC publishes no deduction rule for HAT; our mocks apply none and say so"),
+               ("Official sample papers", "ETC publishes free official HAT sample papers at hec.gov.pk (Services → ETC → HAT Sample Papers) — a flat 10/10/10 style sampler that does not follow category weights. Our pattern set mirrors that sample's style; every question is original"),
+               ("Announced change", "HEC has announced that from Fall 2027, MS/MPhil admission will use HAT-General and PhD admission a new HAAT-Subject test. Current sittings still use the five-category HAT above")],
+     "syllabus": ["English / Verbal Reasoning: vocabulary, grammar, sentence completion, reading comprehension",
+                  "Analytical Reasoning: logic sets and arrangement puzzles, assumptions, conclusions, cause and effect",
+                  "Quantitative Reasoning: arithmetic, algebra, percentages, ratios, data interpretation, basic statistics and probability"],
+     "mocks": ["hat-i-mock", "hat-past-paper-pattern"]},
+    {"slug": "net", "name": "NET (NUST Entry Test)",
+     "title": "NET Pattern — NUST Entry Test, 200 MCQs, Section Weights & Free Mocks",
+     "desc": "The NUST Entry Test (NET-Engineering): 200 MCQs in 180 minutes — Mathematics 50%, Physics 30%, English 20%, no negative marking — the same paper for Engineering and BS Computer Science, plus free pattern-true mocks.",
+     "lede": "NET is NUST's own admission test, held in four series a year, and your best score counts. One paper serves every Engineering programme AND Computing — there is no separate computer-science paper — and its weights are lopsided: half the paper is mathematics. The mocks below are built in exactly those weights, at practice length.",
+     "facts": [("Conducted by", "National University of Sciences & Technology (NUST), Islamabad — conducted by NUST itself"),
+               ("Who it is for", "Applicants to NUST undergraduate programmes. The NET-Engineering paper serves all Engineering & Technology and Computing & IT admissions, including BS Computer Science, BS Software Engineering, BS AI and BS Data Science"),
+               ("Paper pattern", "200 MCQs · 200 marks · 180 minutes. NET-Engineering weights: Mathematics 50% (100 questions) · Physics 30% (60) · English 20% (40). Syllabus = SSC + HSSC (Matric/FSc) textbooks; English follows the SAT pattern"),
+               ("Negative marking", "None — confirmed in NUST's official undergraduate brochure and FAQ"),
+               ("Merit formula", "NET 75% + HSSC 15% + SSC 10%; your best score across attempts counts"),
+               ("Sessions", "Four series per admission cycle (Series-1 to Series-4); one attempt per discipline per series, repeat attempts allowed. Computer-based (CBNET) at Islamabad & Quetta; paper-based (PBNET) at Karachi & Gilgit"),
+               ("Official sample", "NUST's free official CBNET demo (ugadmissions.nust.edu.pk/demo) shows the interface and question style — it is a demo, not a full paper. NUST publishes no past papers")],
+     "syllabus": ["Mathematics (FSc): algebra, functions, trigonometry, calculus (limits, derivatives, integrals), matrices, vectors, conic sections, sequences & series",
+                  "Physics (FSc): mechanics, waves & oscillations, electricity & magnetism, thermodynamics, modern physics",
+                  "English (SAT pattern): vocabulary in context, sentence correction, reading comprehension"],
+     "mocks": ["net-engineering-mock", "net-past-paper-pattern"]},
+    {"slug": "fast", "name": "FAST-NUCES Admission Test",
+     "title": "FAST-NUCES Admission Test Pattern — 70% Mathematics, Sections & Free Mocks",
+     "desc": "The FAST-NUCES (National University of Computer and Emerging Sciences) admission test for Computing: Advanced Mathematics 50%, Basic Mathematics 20%, Analytical Skills & IQ 20%, English 10% — plus free original mocks in the official weights.",
+     "lede": "FAST-NUCES built its name on computing, and its admission test is a mathematics test in disguise: 70% of the Computing paper is maths, there is no physics or chemistry section, and calculators are banned — speed with a pen is the skill being measured. The mocks below follow the official section weights exactly.",
+     "facts": [("Conducted by", "National University of Computer and Emerging Sciences (FAST-NUCES / FAST-NU), Pakistan"),
+               ("Who it is for", "Applicants to FAST-NUCES undergraduate programmes. The banks here serve Computing: BS Computer Science, BS Software Engineering, BS Artificial Intelligence, BS Data Science, BS Cyber Security (the same official weight pattern also serves FAST Engineering)"),
+               ("Official pattern (weights)", "Advanced Mathematics 50% · Basic Mathematics 20% · Analytical Skills & IQ 20% · English 10% — 70% mathematics, no Physics/Chemistry section. Business programmes (BBA etc.) use a different split with an essay component"),
+               ("Negative marking", "Yes — the real test deducts marks for wrong answers, but FAST does not publish the amount. Our mocks therefore do not deduct, and say so: treat a mock score as an upper bound"),
+               ("Calculators", "Not allowed in the real test"),
+               ("Total questions & duration", "Not published by FAST. Prep sites commonly report about 120 MCQs in about 120 minutes — reported, not official"),
+               ("Official sample paper", "None published by FAST, and FAST publishes no past papers. Our pattern set is an original reconstruction of the reported past-paper pattern in the official weights — not a leaked paper")],
+     "syllabus": ["Advanced Mathematics (FSc): functions, limits, derivatives, integrals, matrices & determinants, trigonometry, conic sections, complex numbers",
+                  "Basic Mathematics (Matric): percentages, ratios, averages, basic algebra, geometry",
+                  "Analytical Skills & IQ: number/letter series, logical reasoning, ordering and seating puzzles",
+                  "English: vocabulary, grammar correction, sentence completion"],
+     "mocks": ["fast-nuces-mock", "fast-past-paper-pattern"]},
+    {"slug": "sat", "name": "SAT (Digital)",
+     "country": "United States",
+     "title": "SAT Pattern & Syllabus — Digital SAT Sections, Timing, Scoring & Free Full-Length Mocks",
+     "desc": "The digital SAT on the College Board blueprint: Reading & Writing (54 questions, 64 minutes) and Math (44 questions, 70 minutes), scored 400–1600, no negative marking — plus free full-length original section mocks and the official free practice sources.",
+     "lede": "The SAT is the world's most-taken university admission test, run by the College Board and sat by students everywhere for US admissions. Since 2023 it is fully digital and adaptive: each section has two modules, and the second module's difficulty depends on how you did in the first. Both sections are here at full official length — with one honesty note: a static mock cannot adapt or produce the official 200–800 section scores, and ours says so rather than inventing a conversion.",
+     "facts": [("Conducted by", "College Board (United States) — taken worldwide for admission to US universities and many others"),
+               ("Format", "Digital and multistage-adaptive: two sections, each in two separately timed modules, with a 10-minute break between sections. Total 98 administered questions (90 scored + 8 unscored pretest), 134 minutes"),
+               ("Reading & Writing", "54 questions · 64 minutes (2 modules × 27 questions / 32 minutes). One discrete question per short passage (25–150 words). Domains: Craft and Structure ≈28% · Information and Ideas ≈26% · Standard English Conventions ≈26% · Expression of Ideas ≈20%"),
+               ("Math", "44 questions · 70 minutes (2 modules × 22 questions / 35 minutes). Domains: Algebra ≈35% · Advanced Math ≈35% · Problem-Solving & Data Analysis ≈15% · Geometry & Trigonometry ≈15%. About a quarter of real Math questions are student-produced responses (type the answer); the rest are multiple choice"),
+               ("Calculator", "Allowed on all Math questions — a built-in Desmos calculator in the testing app, or your own approved handheld. A formula reference sheet is on screen throughout Math"),
+               ("Scoring", "Each section 200–800; total 400–1600, from College Board's adaptive equating. No negative marking — a wrong answer scores the same as a blank, so answer everything"),
+               ("Our mocks, honestly", "Full-length static sections on the official blueprint. The real test adapts Module 2 to your Module 1 performance; this set mixes difficulties throughout, is multiple choice everywhere, and reports a raw score — which cannot be converted to the official scaled score"),
+               ("Official free practice (the real thing)", "College Board's Bluebook app carries free full-length adaptive practice tests; its official Student Question Bank holds thousands of real questions; Khan Academy hosts the official SAT preparation course. All free — start there for official material, and use Test Arena for explained, topic-reported practice"),
+               ("Trademark", "SAT is a trademark of the College Board, which does not endorse Test Arena. Every question here is original to Test Arena — College Board does not license its questions for reproduction")],
+     "syllabus": ["Reading & Writing: words in context, text structure & purpose, cross-text connections, central ideas & details, command of evidence (textual and quantitative), inferences, punctuation & grammar conventions, transitions, rhetorical synthesis from notes",
+                  "Math: linear equations, inequalities & systems; equivalent expressions, quadratics & polynomials, exponents & radicals; ratios, rates, percent, data analysis & probability; geometry, trigonometry and circle equations"],
+     "mocks": ["sat-reading-writing", "sat-math"]},
 ]
 
 
 MOCK_BY_SLUG = {m["slug"]: m for m in MOCKS}
+CAT_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
+
+
+def mock_country(m):
+    c = CAT_BY_SLUG.get(m["cat"], {})
+    return c.get("country", "Pakistan")
+
+
+def bank_qcount(slug):
+    with open(os.path.join(ROOT, "assets", "data", slug + ".json"), encoding="utf-8") as f:
+        return len(json.load(f)["questions"])
+
+
+TOTAL_QUESTIONS = sum(bank_qcount(m["slug"]) for m in MOCKS)
+
+
+def _mock_card(m):
+    return (f'<a class="card" href="/mock/{m["slug"]}/"><span class="badge">{mock_kind(m)}</span>'
+            f'<span class="card-title">{m["name"]}</span><span class="card-ex">{m["blurb"]}</span>'
+            f'<span class="card-go">{m["meta"]} — start →</span></a>')
 
 
 def category_page(c):
-    rows = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in c["facts"])
+    facts = [("Country", c.get("country", "Pakistan"))] + list(c["facts"])
+    rows = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in facts)
     syl = "".join(f"<li>{s}</li>" for s in c["syllabus"])
-    if c["mock"]:
-        m = MOCK_BY_SLUG[c["mock"]]
-        mock_block = f"""<h2>The free mock test</h2>
-<div class="cards"><a class="card" href="/mock/{m['slug']}/"><span class="badge">Live mock</span>
-<span class="card-title">{m['name']}</span><span class="card-ex">{m['blurb']}</span>
-<span class="card-go">Start the mock →</span></a></div>
-<p class="small">Scale note: the mock below is a 50-question practice paper — shorter than the real exam whose pattern is set out above. It follows the same pattern and marking in a shorter sitting, so the numbers above describe the real test, not this mock's length.</p>"""
+    mock_slugs = c.get("mocks") or ([c["mock"]] if c.get("mock") else [])
+    if mock_slugs:
+        cards = "".join(_mock_card(MOCK_BY_SLUG[s]) for s in mock_slugs)
+        mock_block = f"""<h2>The free practice sets</h2>
+<div class="cards">{cards}</div>
+<p class="small">Scale note: each set above is a practice paper built to the pattern set out above. Where a set is shorter than the real exam, it follows the same sections and marking in a shorter sitting — the numbers in the pattern table describe the real test. Every set is labelled honestly: <strong>Practice Bank</strong> (original questions to the official blueprint) or <strong>Past-Paper Pattern</strong> (original questions modelled on the body's official free sample paper and past-paper patterns).</p>"""
     else:
         live = " · ".join(f'<a href="/mock/{m["slug"]}/">{m["name"]}</a>' for m in MOCKS)
         mock_block = f"""<h2>Mock tests for this category</h2>
@@ -459,6 +626,55 @@ def category_page(c):
     return page(c["title"] + " | Test Arena", c["desc"], "/" + c["slug"] + "/", body)
 
 
+# ------------------------------------------------------------ countries
+# Country → Exam → sets. Pakistan is the deepest catalogue; the United States
+# hub opens with the digital SAT. Every exam page states its conducting body
+# and official pattern, checked and dated.
+COUNTRIES = [
+    {"slug": "pakistan", "name": "Pakistan",
+     "title": "Pakistan Test Prep — PPSC, MDCAT, NET, USAT, HAT, FAST, CSS & More",
+     "desc": "Every major test in Pakistan with its official pattern and free timed mocks: PPSC, FPSC, MDCAT, ECAT, CSS, NTS, NET (NUST), USAT, HAT (HEC), FAST-NUCES, armed forces, Matric and Inter.",
+     "lede": "Pakistan is Test Arena's home ground and its deepest catalogue: commission tests, medical and engineering entry tests, university admission tests and board patterns — each with the conducting body's real pattern stated up front, then timed mocks and practice sets built to that pattern.",
+     "blurb": "Commission, entry, university and board tests — PPSC, MDCAT, NET, USAT, HAT, FAST, CSS and more, each on its real pattern."},
+    {"slug": "usa", "name": "United States",
+     "title": "US Test Prep — Digital SAT Mocks on the College Board Pattern",
+     "desc": "United States test preparation starting with the digital SAT: full-length Reading & Writing and Math section mocks on the official College Board blueprint — timed, auto-marked, explained. Free, no sign-up.",
+     "lede": "Test Arena's worldwide catalogue opens with the test the whole world sits: the digital SAT. Both sections are here at full official length — Reading & Writing (54 questions, 64 minutes) and Math (44 questions, 70 minutes) — built to the College Board's published blueprint, with the official free practice sources credited on the SAT page. More US tests (ACT next) are on the published roadmap, not silently promised.",
+     "blurb": "The digital SAT at full section length on the College Board blueprint — Reading & Writing and Math mocks, free."},
+]
+
+
+def country_page(co):
+    cats = [c for c in CATEGORIES if c.get("country", "Pakistan") == co["name"]]
+    mocks = [m for m in MOCKS if mock_country(m) == co["name"]]
+    cat_cards = "".join(
+        f'<a class="card" href="/{c["slug"]}/">'
+        + (f'<span class="badge">Sets live</span>' if (c.get("mocks") or c.get("mock")) else '<span class="badge soon">Mocks in preparation</span>')
+        + f'<span class="card-title">{c["name"]}</span><span class="card-ex">{c["desc"]}</span>'
+        f'<span class="card-go">Pattern &amp; syllabus →</span></a>' for c in cats)
+    mock_cards = "".join(_mock_card(m) for m in mocks)
+    nq = sum(bank_qcount(m["slug"]) for m in mocks)
+    body = f"""
+<section class="hero">
+  <p class="kicker">Country · {co['name']}</p>
+  <h1>{co['name']}: <span>tests, patterns &amp; mocks</span></h1>
+  <p class="lede">{co['lede']}</p>
+  <div class="proof-row">
+    <div class="proof-stat"><span class="num">{len(cats)}</span><span class="lbl">exam types mapped</span></div>
+    <div class="proof-stat"><span class="num">{len(mocks)}</span><span class="lbl">live practice sets</span></div>
+    <div class="proof-stat"><span class="num">{nq}</span><span class="lbl">questions, every one explained</span></div>
+  </div>
+</section>
+<section>
+  <h2>Exams in {co['name']}</h2>
+  <div class="cards">{cat_cards}</div>
+  <h2>Live practice sets</h2>
+  <div class="cards">{mock_cards}</div>
+  <p class="small">Pattern facts checked {CHECKED} against each conducting body's published material. Confirm dates, fees and any change on the official site before applying.</p>
+</section>"""
+    return page(co["title"] + " | Test Arena", co["desc"], "/" + co["slug"] + "/", body)
+
+
 FAQ = [
     ("Are the mock tests really free?",
      "Yes. Every mock on Test Arena runs free in your browser — no account, no sign-up, no payment. The site is supported by ads."),
@@ -467,7 +683,8 @@ FAQ = [
     ("Where do the questions come from?",
      "They are written for Test Arena against the published syllabi and the style of past papers (2019–2026 patterns). They are original practice questions — not copies of official papers — and every one carries an explanation so you learn the point either way."),
     ("Which mock tests are live right now?",
-     "Nine: PPSC general knowledge, FPSC general knowledge, MDCAT biology, ECAT mathematics, CSS English, NTS GAT General, an armed forces initial test, Inter (Class 12) physics and Matric (Class 10) mathematics — 50 questions each, 450 in total. Every other category page says honestly that its mocks are in preparation; we never list a test that does not run."),
+     f"{len(MOCKS)} sets: " + "; ".join(m["name"] for m in MOCKS) +
+     f" — {TOTAL_QUESTIONS} questions in total, every one explained. Every other category page says honestly that its mocks are in preparation; we never list a test that does not run."),
     ("Does Test Arena store my answers or results?",
      "Only on your own device. The test runs entirely in your browser; your attempt history and any unfinished test are kept in your browser's local storage so you can resume and compare scores — nothing is uploaded anywhere."),
     ("Can a mock test register me for the real exam?",
@@ -481,14 +698,16 @@ FAQ_LD = ('<script type="application/ld+json">' + json.dumps({
 
 PAGES = {}
 
-_mock_cards = "".join(
-    f'<a class="card" href="/mock/{m["slug"]}/"><span class="badge">Live mock</span>'
-    f'<span class="card-title">{m["name"]}</span><span class="card-ex">{m["blurb"]}</span>'
-    f'<span class="card-go">{m["meta"]} — start →</span></a>' for m in MOCKS)
+_mock_cards = "".join(_mock_card(m) for m in MOCKS)
+
+_country_cards = "".join(
+    f'<a class="card" href="/{co["slug"]}/"><span class="badge">Country</span>'
+    f'<span class="card-title">{co["name"]}</span><span class="card-ex">{co["blurb"]}</span>'
+    f'<span class="card-go">Exams &amp; mocks →</span></a>' for co in COUNTRIES)
 
 _cat_cards = "".join(
     f'<a class="card" href="/{c["slug"]}/">'
-    + (f'<span class="badge">Mock live</span>' if c["mock"] else '<span class="badge soon">Mocks in preparation</span>')
+    + (f'<span class="badge">Mock live</span>' if (c.get("mocks") or c.get("mock")) else '<span class="badge soon">Mocks in preparation</span>')
     + f'<span class="card-title">{c["name"]}</span><span class="card-ex">{c["desc"]}</span>'
     f'<span class="card-go">Pattern &amp; syllabus →</span></a>' for c in CATEGORIES)
 
@@ -509,18 +728,18 @@ for _slug, _ix in _MINI_SRC:
 _MINI_JSON = json.dumps(_mini_samples)
 
 PAGES["index.html"] = page(
-    "Test Arena — Free Mock Tests for Every Exam in Pakistan: PPSC, MDCAT, Matric & More",
-    "Timed, auto-marked mock tests with explanations and weak-topic reports: PPSC, MDCAT, Matric, ECAT, CSS, FPSC, NTS, armed forces, bank and teaching tests. Free, in your browser, no sign-up.",
+    "Test Arena — Free Mock Tests for Every Exam: Pakistan & Worldwide (SAT, PPSC, MDCAT, NET)",
+    "Timed, auto-marked mock tests with explanations and weak-topic reports — Pakistan (PPSC, MDCAT, ECAT, CSS, FPSC, NTS, NET, USAT, HAT, FAST) and worldwide (digital SAT). Free, in your browser, no sign-up.",
     "/", f"""
 <section class="hero hero-home">
   <p class="eyebrow">Free mock tests · Timed · Auto-marked</p>
   <h1>Every test, every level, in one <span>arena.</span></h1>
-  <p class="lede">Timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks.</p>
+  <p class="lede">Timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks — from PPSC and MDCAT in Pakistan to the digital SAT sat around the world.</p>
   <p><a class="btn" href="#mocks">Start a free mock test</a> <a class="btn ghost" href="/progress/">My Progress</a></p>
   <div class="proof-row">
-    <div class="proof-stat"><span class="num">9</span><span class="lbl">live mock tests</span></div>
-    <div class="proof-stat"><span class="num">450</span><span class="lbl">questions, every one explained</span></div>
-    <div class="proof-stat"><span class="num">12</span><span class="lbl">test categories covered</span></div>
+    <div class="proof-stat"><span class="num">{len(MOCKS)}</span><span class="lbl">live practice sets</span></div>
+    <div class="proof-stat"><span class="num">{TOTAL_QUESTIONS}</span><span class="lbl">questions, every one explained</span></div>
+    <div class="proof-stat"><span class="num">{len(CATEGORIES)}</span><span class="lbl">exams mapped, by country</span></div>
   </div>
   <div class="hero-panel mini-test" id="mini-test">
     <div class="hp-top"><span class="hp-timer">Sample mini-test · untimed</span><span class="hp-count" id="mini-count">Question 1 of 3</span><span class="hp-topic" id="mini-topic"></span></div>
@@ -546,8 +765,14 @@ PAGES["index.html"] = page(
   <div class="cards">{_mock_cards}</div>
   <p class="small">Every mock is a complete, working test — timer, auto-marking, topic-by-topic report. If a test is listed here, it runs.</p>
 </section>
+<section id="countries" class="band reveal">
+  <p class="eyebrow">03 · By country</p>
+  <h2>Start from your country</h2>
+  <p>Every exam lives under its country: who conducts it, who it is for, and the official pattern — then the practice sets built to that pattern.</p>
+  <div class="cards">{_country_cards}</div>
+</section>
 <section class="band reveal">
-  <p class="eyebrow">03 · Why mocks</p>
+  <p class="eyebrow">04 · Why mocks</p>
   <h2>Why a mock beats a PDF</h2>
   <div class="steps">
     <div class="step"><strong>The clock is the test</strong>Most students fail on time, not knowledge. Mocks train the pace the real paper demands.</div>
@@ -557,12 +782,12 @@ PAGES["index.html"] = page(
   </div>
 </section>
 <section id="categories" class="band band-tint band-full reveal">
-  <p class="eyebrow">04 · Test types</p>
+  <p class="eyebrow">05 · Test types</p>
   <h2>Every type of test</h2>
   <div class="cards">{_cat_cards}</div>
 </section>
 <section class="band reveal">
-  <p class="eyebrow">05 · Honest answers</p>
+  <p class="eyebrow">06 · Honest answers</p>
   <h2>Questions, answered honestly</h2>
   {_faq_html}
 </section>
@@ -579,6 +804,9 @@ for _m in MOCKS:
 
 for _c in CATEGORIES:
     PAGES[f"{_c['slug']}/index.html"] = category_page(_c)
+
+for _co in COUNTRIES:
+    PAGES[f"{_co['slug']}/index.html"] = country_page(_co)
 
 _progress_cats = json.dumps([{"slug": m["slug"], "name": m["name"], "cat": m["cat"], "catname": m["catname"]}
                              for m in MOCKS])
@@ -716,11 +944,11 @@ PAGES["report/index.html"] = head(
 
 PAGES["about/index.html"] = page(
     "About Test Arena — Why We Build Working Mocks, Not PDFs",
-    "Test Arena is a free practice site for Pakistan's tests: timed, auto-marked mock tests with original questions and explanations, built against published syllabi.",
+    "Test Arena is a free practice site for Pakistan's tests and the world's big admission tests: timed, auto-marked mock tests with original questions and explanations, built against published syllabi and official blueprints.",
     "/about/", f"""
 <section class="hero"><p class="kicker">About</p><h1>About <span>Test Arena</span></h1></section>
 <section>
-<p>Test Arena exists because of a gap anyone who has prepared for a Pakistani test knows well: the internet is full of past-paper PDFs and dead answer keys, and almost empty of tests you can actually <em>sit</em> — against a clock, with marking and feedback at the end. Incumbents publish files. We build the exam hall.</p>
+<p>Test Arena exists because of a gap anyone who has prepared for a big test knows well: the internet is full of past-paper PDFs and dead answer keys, and almost empty of tests you can actually <em>sit</em> — against a clock, with marking and feedback at the end. Incumbents publish files. We build the exam hall. The arena started with Pakistan's tests and now covers the digital SAT for students everywhere; every exam is organised by country, with its conducting body's pattern stated and dated.</p>
 <h2>How we work</h2>
 <ul class="notes">
 <li><strong>Original questions.</strong> Every question is written for Test Arena against the published syllabus of the test it prepares you for, modelled on past-paper patterns (2019–2026). We never copy an official paper and sell it back to you as a "mock".</li>

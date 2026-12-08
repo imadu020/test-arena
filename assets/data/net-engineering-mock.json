@@ -1,0 +1,609 @@
+{
+  "slug": "net-engineering-mock",
+  "title": "NET Engineering & Computing Mock Test (NUST pattern)",
+  "minutes": 45,
+  "negative": 0,
+  "intro": "Fifty original MCQs in the NET-Engineering pattern — Mathematics 25, Physics 15, English 10 — at the SSC + HSSC (Matric/FSc) textbook level NUST draws on, with English in the SAT pattern. The real NET-Engineering paper has 200 MCQs in 180 minutes with no negative marking and serves all Engineering and Computing admissions, including BS Computer Science; this shorter set keeps the same 50/30/20 section weights and the same no-penalty marking so you can practise pacing and accuracy. Every question is written by Test Arena in the style of NUST's official CBNET demo — none is copied from any paper.",
+  "questions": [
+    {
+      "q": "The sum of the roots of the equation 2x² − 7x + 3 = 0 is:",
+      "options": [
+        "−7/2",
+        "7/2",
+        "3/2",
+        "−3/2"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "For ax² + bx + c = 0, the sum of the roots is −b/a. Here a = 2 and b = −7, so the sum is −(−7)/2 = 7/2. (The roots themselves are 3 and 1/2, which indeed add to 7/2.)"
+    },
+    {
+      "q": "The 15th term of the arithmetic sequence 3, 7, 11, 15, … is:",
+      "options": [
+        "59",
+        "55",
+        "63",
+        "47"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "Here a = 3 and d = 4. a₁₅ = a + (15 − 1)d = 3 + 14 × 4 = 3 + 56 = 59."
+    },
+    {
+      "q": "The sum of the first 6 terms of the geometric sequence 2, 6, 18, 54, … is:",
+      "options": [
+        "364",
+        "242",
+        "728",
+        "730"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "a = 2, r = 3. S₆ = a(r⁶ − 1)/(r − 1) = 2(729 − 1)/(3 − 1) = 2 × 728/2 = 728. Check by adding: 2 + 6 + 18 + 54 + 162 + 486 = 728."
+    },
+    {
+      "q": "The coefficient of x³ in the expansion of (2x + 1)⁵ is:",
+      "options": [
+        "80",
+        "40",
+        "120",
+        "160"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "The x³ term is C(5,3)(2x)³(1)² = 10 × 8x³ = 80x³, so the coefficient is 80."
+    },
+    {
+      "q": "log₂ 32 + log₃ 27 equals:",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "32 = 2⁵ so log₂ 32 = 5; 27 = 3³ so log₃ 27 = 3. Total = 5 + 3 = 8."
+    },
+    {
+      "q": "If tan θ = 3/4 and θ is acute, then sin θ equals:",
+      "options": [
+        "3/5",
+        "3/4",
+        "4/5",
+        "5/4"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "tan θ = opposite/adjacent = 3/4, so the hypotenuse is √(3² + 4²) = 5. sin θ = opposite/hypotenuse = 3/5."
+    },
+    {
+      "q": "sin 75° is equal to:",
+      "options": [
+        "(√6 − √2)/4",
+        "√3/2",
+        "(√3 + 1)/2",
+        "(√6 + √2)/4"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "sin 75° = sin(45° + 30°) = sin45°cos30° + cos45°sin30° = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4 ≈ 0.966."
+    },
+    {
+      "q": "lim (x → 2) of (x² − 4)/(x − 2) equals:",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "Does not exist"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "Factor the numerator: (x − 2)(x + 2)/(x − 2) = x + 2 for x ≠ 2. As x → 2 this tends to 4."
+    },
+    {
+      "q": "If f(x) = x³ − 4x² + 7, then f′(2) equals:",
+      "options": [
+        "4",
+        "0",
+        "−8",
+        "−4"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "f′(x) = 3x² − 8x. At x = 2: f′(2) = 3(4) − 8(2) = 12 − 16 = −4."
+    },
+    {
+      "q": "d/dx [sin(3x)] equals:",
+      "options": [
+        "cos(3x)",
+        "−3cos(3x)",
+        "3sin(3x)",
+        "3cos(3x)"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "By the chain rule, d/dx sin(3x) = cos(3x) × 3 = 3cos(3x)."
+    },
+    {
+      "q": "∫ from 0 to 1 of 3x² dx equals:",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "∫3x² dx = x³. Evaluating from 0 to 1: 1³ − 0³ = 1."
+    },
+    {
+      "q": "∫ (4x³ − 2x) dx equals:",
+      "options": [
+        "12x² − 2 + C",
+        "x⁴ − x² + C",
+        "x⁴ − 2x + C",
+        "4x⁴ − x² + C"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "Integrate term by term: ∫4x³ dx = x⁴ and ∫2x dx = x², giving x⁴ − x² + C."
+    },
+    {
+      "q": "The determinant of the matrix [[3, 2], [5, 4]] is:",
+      "options": [
+        "22",
+        "−2",
+        "2",
+        "12"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "det = (3)(4) − (2)(5) = 12 − 10 = 2."
+    },
+    {
+      "q": "If A = [[1, 2], [3, 4]], the entry in the first row and first column of A² is:",
+      "options": [
+        "5",
+        "10",
+        "11",
+        "7"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "The (1,1) entry of A² is row 1 of A dotted with column 1 of A: (1)(1) + (2)(3) = 1 + 6 = 7."
+    },
+    {
+      "q": "If |a| = 3, |b| = 4 and the angle between a and b is 60°, then a · b equals:",
+      "options": [
+        "12",
+        "6",
+        "3√3",
+        "24"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "a · b = |a||b| cos 60° = 3 × 4 × 1/2 = 6."
+    },
+    {
+      "q": "The angle between the vectors i + j and i − j is:",
+      "options": [
+        "0°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "Their dot product is (1)(1) + (1)(−1) = 0. A zero dot product means the vectors are perpendicular, so the angle is 90°."
+    },
+    {
+      "q": "The radius of the circle x² + y² − 6x + 4y − 12 = 0 is:",
+      "options": [
+        "5",
+        "3",
+        "√12",
+        "25"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "Completing the square: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25, so r² = 25 and r = 5."
+    },
+    {
+      "q": "The vertex of the parabola y = x² − 6x + 5 is:",
+      "options": [
+        "(3, −4)",
+        "(−3, 32)",
+        "(3, 5)",
+        "(−3, −4)"
+      ],
+      "answer": 0,
+      "topic": "Mathematics",
+      "explain": "The vertex is at x = −b/2a = 6/2 = 3. Then y = 9 − 18 + 5 = −4, so the vertex is (3, −4)."
+    },
+    {
+      "q": "The eccentricity of the ellipse x²/25 + y²/9 = 1 is:",
+      "options": [
+        "3/5",
+        "5/4",
+        "16/25",
+        "4/5"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "a² = 25, b² = 9. e = √(1 − b²/a²) = √(1 − 9/25) = √(16/25) = 4/5."
+    },
+    {
+      "q": "(3 + 2i)(1 − i) equals:",
+      "options": [
+        "5 + i",
+        "1 − i",
+        "5 − i",
+        "5 − 5i"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "Expand: 3 − 3i + 2i − 2i² = 3 − i + 2 (since i² = −1) = 5 − i."
+    },
+    {
+      "q": "The modulus |3 − 4i| equals:",
+      "options": [
+        "7",
+        "5",
+        "√7",
+        "25"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "|3 − 4i| = √(3² + (−4)²) = √25 = 5."
+    },
+    {
+      "q": "If f(x) = x² − 1 and g(x) = x + 2, then f(g(1)) equals:",
+      "options": [
+        "3",
+        "0",
+        "8",
+        "15"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "g(1) = 1 + 2 = 3. Then f(3) = 3² − 1 = 8."
+    },
+    {
+      "q": "The domain of f(x) = √(x − 2)/(x − 5) is:",
+      "options": [
+        "[2, ∞)",
+        "[2, 5) ∪ (5, ∞)",
+        "(5, ∞)",
+        "[2, 5]"
+      ],
+      "answer": 1,
+      "topic": "Mathematics",
+      "explain": "The square root needs x − 2 ≥ 0, i.e. x ≥ 2, and the denominator needs x ≠ 5. Combining: [2, 5) ∪ (5, ∞)."
+    },
+    {
+      "q": "In partial fractions, 1/[x(x + 1)] can be written as:",
+      "options": [
+        "1/x + 1/(x + 1)",
+        "1/(x + 1) − 1/x",
+        "1/x − 1/(x + 1)",
+        "x − (x + 1)"
+      ],
+      "answer": 2,
+      "topic": "Mathematics",
+      "explain": "Write 1/[x(x+1)] = A/x + B/(x+1). Then 1 = A(x+1) + Bx. Setting x = 0 gives A = 1; setting x = −1 gives B = −1. So the expression is 1/x − 1/(x + 1)."
+    },
+    {
+      "q": "The number of solutions of 2cos²x − 1 = 0 in the interval [0, 2π) is:",
+      "options": [
+        "2",
+        "3",
+        "8",
+        "4"
+      ],
+      "answer": 3,
+      "topic": "Mathematics",
+      "explain": "cos²x = 1/2, so cos x = ±1/√2. In [0, 2π) this gives x = π/4, 3π/4, 5π/4, 7π/4 — four solutions."
+    },
+    {
+      "q": "A projectile is launched at 20 m/s at 45° above the horizontal. Taking g = 10 m/s², its horizontal range is:",
+      "options": [
+        "40 m",
+        "20 m",
+        "28.3 m",
+        "80 m"
+      ],
+      "answer": 0,
+      "topic": "Physics",
+      "explain": "Range R = v² sin 2θ / g = (20² × sin 90°)/10 = 400 × 1/10 = 40 m."
+    },
+    {
+      "q": "A car starts from rest and accelerates uniformly at 2 m/s² for 5 s. The distance it covers is:",
+      "options": [
+        "10 m",
+        "50 m",
+        "25 m",
+        "20 m"
+      ],
+      "answer": 2,
+      "topic": "Physics",
+      "explain": "s = ut + ½at² = 0 + ½ × 2 × 5² = 25 m."
+    },
+    {
+      "q": "A net force of 20 N acts on a mass of 4 kg. The acceleration produced is:",
+      "options": [
+        "5 m/s²",
+        "80 m/s²",
+        "0.2 m/s²",
+        "24 m/s²"
+      ],
+      "answer": 0,
+      "topic": "Physics",
+      "explain": "a = F/m = 20/4 = 5 m/s²."
+    },
+    {
+      "q": "A force of 50 N pushes a box 8 m across the floor, the force acting at 60° to the direction of motion. The work done is:",
+      "options": [
+        "400 J",
+        "200 J",
+        "346 J",
+        "100 J"
+      ],
+      "answer": 1,
+      "topic": "Physics",
+      "explain": "W = F d cos θ = 50 × 8 × cos 60° = 400 × 0.5 = 200 J."
+    },
+    {
+      "q": "A 2 kg trolley moving at 6 m/s collides with a stationary 4 kg trolley and they stick together. Their common speed is:",
+      "options": [
+        "2 m/s",
+        "6 m/s",
+        "3 m/s",
+        "1.5 m/s"
+      ],
+      "answer": 0,
+      "topic": "Physics",
+      "explain": "Momentum before = 2 × 6 = 12 kg·m/s. After: (2 + 4)v = 6v. So v = 12/6 = 2 m/s."
+    },
+    {
+      "q": "A car moves in a circle of radius 5 m at a steady speed of 10 m/s. Its centripetal acceleration is:",
+      "options": [
+        "2 m/s²",
+        "50 m/s²",
+        "20 m/s²",
+        "10 m/s²"
+      ],
+      "answer": 2,
+      "topic": "Physics",
+      "explain": "a = v²/r = 10²/5 = 100/5 = 20 m/s²."
+    },
+    {
+      "q": "A wave of frequency 50 Hz has wavelength 0.4 m. The speed of the wave is:",
+      "options": [
+        "125 m/s",
+        "20 m/s",
+        "12.5 m/s",
+        "200 m/s"
+      ],
+      "answer": 1,
+      "topic": "Physics",
+      "explain": "v = fλ = 50 × 0.4 = 20 m/s."
+    },
+    {
+      "q": "An ambulance siren sounds a steady note as the ambulance drives towards a stationary listener. Compared with the note actually emitted, the listener hears a note that is:",
+      "options": [
+        "Lower in pitch",
+        "Higher in pitch",
+        "Exactly the same pitch",
+        "Quieter but the same pitch"
+      ],
+      "answer": 1,
+      "topic": "Physics",
+      "explain": "This is the Doppler effect: as the source approaches, the wavefronts are bunched closer together, so the observed frequency — and therefore the pitch — is higher than the emitted frequency."
+    },
+    {
+      "q": "A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Their equivalent resistance is:",
+      "options": [
+        "9 Ω",
+        "18 Ω",
+        "4.5 Ω",
+        "2 Ω"
+      ],
+      "answer": 3,
+      "topic": "Physics",
+      "explain": "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, so R = 2 Ω."
+    },
+    {
+      "q": "A resistor of 4 Ω is connected across a 12 V supply. The electrical power it dissipates is:",
+      "options": [
+        "3 W",
+        "48 W",
+        "36 W",
+        "144 W"
+      ],
+      "answer": 2,
+      "topic": "Physics",
+      "explain": "P = V²/R = 12²/4 = 144/4 = 36 W."
+    },
+    {
+      "q": "Capacitors of 2 µF and 4 µF are connected in series. Their combined capacitance is:",
+      "options": [
+        "6 µF",
+        "1.33 µF",
+        "2 µF",
+        "0.75 µF"
+      ],
+      "answer": 1,
+      "topic": "Physics",
+      "explain": "For series capacitors, C = (C₁C₂)/(C₁ + C₂) = (2 × 4)/(2 + 4) = 8/6 ≈ 1.33 µF."
+    },
+    {
+      "q": "An electron (charge 1.6 × 10⁻¹⁹ C) moves at 1.0 × 10⁶ m/s at right angles to a magnetic field of 0.50 T. The magnetic force on it is:",
+      "options": [
+        "8.0 × 10⁻¹⁴ N",
+        "1.6 × 10⁻¹³ N",
+        "8.0 × 10⁻²⁰ N",
+        "0 N"
+      ],
+      "answer": 0,
+      "topic": "Physics",
+      "explain": "F = qvB sin 90° = 1.6 × 10⁻¹⁹ × 1.0 × 10⁶ × 0.50 = 8.0 × 10⁻¹⁴ N."
+    },
+    {
+      "q": "The energy of a photon of frequency 6.0 × 10¹⁴ Hz is approximately (h = 6.63 × 10⁻³⁴ J·s):",
+      "options": [
+        "1.1 × 10⁻²⁷ J",
+        "4.0 × 10⁻¹⁹ J",
+        "9.1 × 10⁻¹⁹ J",
+        "4.0 × 10⁻¹³ J"
+      ],
+      "answer": 1,
+      "topic": "Physics",
+      "explain": "E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 3.98 × 10⁻¹⁹ J ≈ 4.0 × 10⁻¹⁹ J."
+    },
+    {
+      "q": "In the Bohr model, the energy of an electron in the n = 2 level of hydrogen is (ground level = −13.6 eV):",
+      "options": [
+        "−13.6 eV",
+        "−6.8 eV",
+        "−3.4 eV",
+        "−1.7 eV"
+      ],
+      "answer": 2,
+      "topic": "Physics",
+      "explain": "Eₙ = −13.6/n² eV. For n = 2: E₂ = −13.6/4 = −3.4 eV."
+    },
+    {
+      "q": "A planet has the same mass as Earth but half Earth's radius. The acceleration due to gravity at its surface, compared with Earth's g, is:",
+      "options": [
+        "2g",
+        "g/4",
+        "g/2",
+        "4g"
+      ],
+      "answer": 3,
+      "topic": "Physics",
+      "explain": "g = GM/R². With M unchanged and R halved, R² becomes one quarter, so g becomes 4 times larger: 4g."
+    },
+    {
+      "q": "Read the sentence: \"Despite his modest salary, Mr. Ahmed is remarkably frugal, and he has still managed to save enough to buy a small plot of land.\" The word \"frugal\" is closest in meaning to:",
+      "options": [
+        "careful in spending",
+        "wasteful",
+        "generous with money",
+        "extremely wealthy"
+      ],
+      "answer": 0,
+      "topic": "English",
+      "explain": "The context contrasts a modest salary with managing to save: frugal means economical and careful with money, which is why saving was possible."
+    },
+    {
+      "q": "Read the sentence: \"The witness gave a candid account of the accident, hiding nothing from the investigators.\" The word \"candid\" is closest in meaning to:",
+      "options": [
+        "frank and honest",
+        "prepared in advance",
+        "confusing",
+        "highly emotional"
+      ],
+      "answer": 0,
+      "topic": "English",
+      "explain": "\"Hiding nothing\" confirms the meaning: candid means frank, open and honest."
+    },
+    {
+      "q": "Choose the grammatically correct sentence:",
+      "options": [
+        "Neither of the two boys have submitted his homework.",
+        "Neither of the two boys has submitted his homework.",
+        "Neither of the two boys have submitted his homeworks.",
+        "Neither of the two boys has submitted their homeworks."
+      ],
+      "answer": 1,
+      "topic": "English",
+      "explain": "\"Neither\" is singular, so it takes the singular verb \"has\". \"Homework\" is uncountable and has no plural form."
+    },
+    {
+      "q": "Choose the option that keeps the sentence parallel: \"For her fitness routine, Sana enjoys swimming, cycling, and ___.\"",
+      "options": [
+        "to run",
+        "running",
+        "run",
+        "she runs"
+      ],
+      "answer": 1,
+      "topic": "English",
+      "explain": "The list uses gerunds (swimming, cycling), so the third item must also be a gerund: running."
+    },
+    {
+      "q": "Choose the correct word to complete the sentence: \"Each of the players ___ given a medal after the final.\"",
+      "options": [
+        "were",
+        "have been",
+        "are",
+        "was"
+      ],
+      "answer": 3,
+      "topic": "English",
+      "explain": "\"Each\" is singular, so the singular past verb \"was\" is required."
+    },
+    {
+      "q": "Read the passage: \"When the monsoon rains failed for the second year in a row, farmers in the district began digging deeper wells. Some sold their cattle to pay for the drilling, while others left for the city in search of work.\" The passage mainly describes:",
+      "options": [
+        "the techniques used to drill deep wells",
+        "the benefits of city life for farmers",
+        "why monsoon rains fail",
+        "how farmers responded to repeated drought"
+      ],
+      "answer": 3,
+      "topic": "English",
+      "explain": "Every detail — deeper wells, selling cattle, migrating for work — is a response by farmers to the failed rains, i.e. to repeated drought."
+    },
+    {
+      "q": "Read the passage: \"The library extended its opening hours during exam week, and within days every desk was occupied from morning until closing time.\" It can be inferred from the passage that:",
+      "options": [
+        "students welcomed the chance to study longer at the library",
+        "the library had bought new desks that week",
+        "the exams had been postponed",
+        "students dislike studying at home"
+      ],
+      "answer": 0,
+      "topic": "English",
+      "explain": "The desks filled up immediately once hours were extended, which shows students wanted and used the extra study time. Nothing in the passage supports the other options."
+    },
+    {
+      "q": "Read the sentence: \"His answer was so ambiguous that the examiners could not tell whether he agreed or disagreed with the statement.\" The word \"ambiguous\" is closest in meaning to:",
+      "options": [
+        "clear and precise",
+        "open to more than one interpretation",
+        "completely wrong",
+        "very brief"
+      ],
+      "answer": 1,
+      "topic": "English",
+      "explain": "Because the answer could be read two ways, the examiners could not tell his position: ambiguous means open to more than one interpretation."
+    },
+    {
+      "q": "Choose the option that correctly completes the sentence without a dangling modifier: \"Walking to school in the morning, ___.\"",
+      "options": [
+        "the rain began to fall heavily",
+        "his books were soaked by the rain",
+        "he was caught in a heavy shower",
+        "the road was muddy and slippery"
+      ],
+      "answer": 2,
+      "topic": "English",
+      "explain": "The introductory phrase \"Walking to school\" must describe the subject of the main clause. Only \"he\" can be walking, so \"he was caught in a heavy shower\" is correct."
+    },
+    {
+      "q": "Choose the word most nearly OPPOSITE in meaning to TRANSPARENT:",
+      "options": [
+        "fragile",
+        "obvious",
+        "smooth",
+        "opaque"
+      ],
+      "answer": 3,
+      "topic": "English",
+      "explain": "Transparent describes something light can pass through and that can be seen through; its opposite is opaque."
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+ "intro": "A 50-question practice bank for HAT-I, the HEC Higher Education Aptitude Test category for graduates in Engineering & Technology, Computer Science, Mathematics, Statistics and Physics, scaled to the official HAT-I weights (English/Verbal 30%, Analytical 30%, Quantitative 40%). The real HAT set by HEC's Education Testing Council has 100 MCQs in 120 minutes, so this bank runs at the same pace in half the size. HEC publishes no negative-marking rule for HAT, so this mock deducts nothing for a wrong answer (negative 0). Every question is original to Test Arena, written in the style of ETC's free official sample papers.",
+ "minutes": 60,
+ "negative": 0,
+ "questions": [
+  {
+   "answer": 1,
+   "explain": "Candid means open and honest in expression — frank. Deceptive is nearly the opposite, timid means shy, and rude means impolite; a candid person may be blunt but is defined by honesty, not rudeness.",
+   "options": [
+    "deceptive",
+    "frank",
+    "timid",
+    "rude"
+   ],
+   "q": "Choose the word closest in meaning to CANDID.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Scarce means in short supply. Its opposite is abundant — existing in large quantities. Rare and limited are near-synonyms of scarce, and costly describes price, not quantity.",
+   "options": [
+    "rare",
+    "limited",
+    "abundant",
+    "costly"
+   ],
+   "q": "Choose the word most opposite in meaning to SCARCE.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Evidence that contradicts a decision weakens it — the decision was undermined. Contradictory evidence cannot celebrate a decision, and the sentence says the evidence acted on the decision, so ignored and published do not fit.",
+   "options": [
+    "undermined",
+    "celebrated",
+    "ignored",
+    "published"
+   ],
+   "q": "The committee's decision was ______ by new evidence that flatly contradicted its earlier findings.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "With 'neither … nor', the verb agrees with the nearer subject. The nearer subject is 'engineers' (plural), so the plural verb 'were' is required.",
+   "options": [
+    "Neither the manager nor the engineers was responsible for the delay.",
+    "Neither the manager nor the engineers were responsible for the delay.",
+    "Neither the manager nor the engineers is being responsible for the delay.",
+    "Neither the manager nor the engineers has been being responsible for the delay."
+   ],
+   "q": "Choose the grammatically correct sentence.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "A thermometer is the instrument that measures temperature; a barometer is the instrument that measures atmospheric pressure. Wind is measured by an anemometer and humidity by a hygrometer.",
+   "options": [
+    "wind",
+    "humidity",
+    "pressure",
+    "altitude"
+   ],
+   "q": "Thermometer is to temperature as barometer is to ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The opening clause 'Had the bridge been inspected' is an inverted third conditional about an unreal past, so the main clause takes 'could have been' + past participle: the collapse could have been avoided.",
+   "options": [
+    "will be",
+    "could have been",
+    "is",
+    "has"
+   ],
+   "q": "Had the bridge been inspected regularly, the collapse ______ avoided.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "To mitigate is to make something less severe or serious — to lessen it. Worsen is the opposite, and postponing or publicising a problem does not reduce it.",
+   "options": [
+    "lessen",
+    "worsen",
+    "postpone",
+    "publicise"
+   ],
+   "q": "Choose the word closest in meaning to MITIGATE.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "The idiom dates from working by lamplight after dark: to burn the midnight oil is to work or study late into the night.",
+   "options": [
+    "celebrate late at night",
+    "light lamps during a power cut",
+    "waste resources carelessly",
+    "work or study late into the night"
+   ],
+   "q": "To 'burn the midnight oil' means to ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The relative pronoun 'who' refers to 'students' (plural), not to 'one', so the verb must be plural: 'who have won'.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "was being"
+   ],
+   "q": "She is one of the few students who ______ won a national scholarship this year.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "A polyglot knows or uses several languages. A bilingual person uses two languages, an orator is a skilled public speaker, and verbose means using too many words.",
+   "options": [
+    "orator",
+    "bilingual",
+    "polyglot",
+    "verbose"
+   ],
+   "q": "One word: a person who speaks many languages fluently is a ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The passage moves from the benefit of tube wells (reliability) to the problem they created (a falling water table) and ends with district responses (crop payments plus metering). It neither praises tube wells outright nor discusses canal construction or rain-fed farming.",
+   "options": [
+    "praising tube wells as a complete solution to water scarcity",
+    "explaining how canal irrigation was first built in the plains",
+    "describing how a dependable water source has created a new problem, and how some districts are responding",
+    "arguing that farmers should return to rain-fed agriculture"
+   ],
+   "q": "Read the passage and answer: Over the past three decades, farmers in the canal-irrigated plains have increasingly turned to tube wells as canal supplies became less reliable. Although tube wells guarantee water at sowing time, their unchecked spread has lowered the water table by roughly half a metre a year in several districts. Agronomists warn that the falling water table raises pumping costs for small farmers most, because they cannot afford to deepen their wells. Some districts have responded by paying farmers to shift from paddy to less thirsty crops such as maize, with early signs that the decline has slowed where the payments are combined with metering of tube wells. — The passage is mainly concerned with ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "The passage states the reason directly: the falling water table 'raises pumping costs for small farmers most, because they cannot afford to deepen their wells.' The other options are not stated.",
+   "options": [
+    "cannot afford to deepen their wells",
+    "grow only paddy and refuse to change crops",
+    "live furthest from the canals",
+    "are not offered the crop-shift payments"
+   ],
+   "q": "According to the passage above, the falling water table harms small farmers most because they ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "The passage says the decline 'has slowed where the payments are combined with metering' — the only place a slowdown is reported — so the supported inference is that the combination is what shows results. The fall is 'roughly' half a metre 'in several districts', metering is not said to be universal, and paddy is described as the thirstier crop (farmers are paid to shift away from it to 'less thirsty' maize).",
+   "options": [
+    "metering of tube wells has been introduced in every district",
+    "the water table falls by exactly half a metre everywhere",
+    "paddy requires less water than maize",
+    "crop-shift payments appear more effective when combined with metering than on the evidence given for payments alone"
+   ],
+   "q": "It can be inferred from the passage above that ______.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Diligent means showing steady, careful effort in one's work; its opposite is negligent — failing to take proper care. Careful and energetic are close to diligent, and punctual concerns timekeeping only.",
+   "options": [
+    "careful",
+    "negligent",
+    "energetic",
+    "punctual"
+   ],
+   "q": "Choose the word most opposite in meaning to DILIGENT.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Documenting even minor discrepancies in full detail shows extreme attention to detail — the report was meticulous. Careless and brief contradict the detail described, and bias concerns fairness, not thoroughness.",
+   "options": [
+    "careless",
+    "biased",
+    "meticulous",
+    "brief"
+   ],
+   "q": "The auditor's report was so ______ that even the most minor discrepancies were documented in full detail.",
+   "topic": "English / Verbal Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Chain the 'immediately ahead' clues: Mahnoor → Kamran → Lara → Omar → Nadia. That is a single unbroken chain of all five runners, so the order is forced: 1 Mahnoor, 2 Kamran, 3 Lara, 4 Omar, 5 Nadia. Third is Lara. (Verified by enumerating all 120 orders: only this one satisfies every clue.)",
+   "options": [
+    "Mahnoor",
+    "Kamran",
+    "Lara",
+    "Omar"
+   ],
+   "q": "Five runners — Mahnoor, Kamran, Lara, Omar and Nadia — finished a race in positions 1 to 5 with no ties. Kamran finished immediately ahead of Lara. Mahnoor finished immediately ahead of Kamran. Omar finished immediately ahead of Nadia. Lara finished immediately ahead of Omar. Who finished third?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The forced order is Mahnoor 1, Kamran 2, Lara 3, Omar 4, Nadia 5. Lara (3rd) sits between Kamran (2nd) and Omar (4th) — true. Nadia is behind Omar, Mahnoor is first not third, and Kamran is second, not last.",
+   "options": [
+    "Nadia finished ahead of Omar",
+    "Mahnoor finished third",
+    "Lara finished between Kamran and Omar",
+    "Kamran finished last"
+   ],
+   "q": "Using the same race clues as the previous question (Mahnoor immediately ahead of Kamran, Kamran immediately ahead of Lara, Lara immediately ahead of Omar, Omar immediately ahead of Nadia), which of the following statements is true?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Audit directly above Budget gives the pairs (1,2), (2,3), (4,5) — (2,3) clashes with Data on floor 3. If Budget 4 / Audit 5, the free floors 1 and 2 go to Credit and Export with Credit higher, forcing Export to floor 1 — forbidden. So Budget 1 / Audit 2, leaving floors 4 and 5 for Export and Credit with Credit higher: Export 4, Credit 5. Floor 5 is Credit. (Enumeration of all 120 assignments confirms this is the only arrangement.)",
+   "options": [
+    "Credit",
+    "Data",
+    "Export",
+    "Audit"
+   ],
+   "q": "Five departments — Audit, Budget, Credit, Data and Export — occupy floors 1 (lowest) to 5 of a building, one per floor. Data is on floor 3. Audit is on the floor immediately above Budget. Credit is on a higher floor than Export. Export is not on floor 1. Which department is on floor 5?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The unique arrangement is Budget 1, Audit 2, Data 3, Export 4, Credit 5 (see the deduction in the previous explanation), so Export is on the 4th floor.",
+   "options": [
+    "2nd floor",
+    "4th floor",
+    "3rd floor",
+    "5th floor"
+   ],
+   "q": "Using the same floor clues as the previous question, on which floor is Export?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Ivan owns the cat, so the dog belongs to Hira or Jia. Hira does not own the dog, so Jia owns the dog. (The full assignment is forced: the parrot owner is in the blue house; Jia is in green, so Jia has no parrot; with Ivan on the cat, Hira has the parrot and the blue house, leaving Ivan in red. Enumeration of all assignments confirms uniqueness.)",
+   "options": [
+    "Hira",
+    "Jia",
+    "Ivan",
+    "Cannot be determined"
+   ],
+   "q": "Three friends — Hira, Ivan and Jia — each own a different pet (cat, dog, parrot) and live in houses of different colours (red, blue, green). Ivan owns the cat. The parrot's owner lives in the blue house. Jia lives in the green house. Hira does not own the dog. Who owns the dog?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "From the previous deduction: Hira has the parrot and the blue house, Jia has the dog and the green house, so Ivan — with the cat — is left with the red house.",
+   "options": [
+    "Blue",
+    "Green",
+    "Red",
+    "Cannot be determined"
+   ],
+   "q": "Using the same pet-and-house clues as the previous question, what colour is Ivan's house?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "'Some devices are wireless' may refer only to devices that are not sensors, so I does not follow. But it is equally possible that some of the wireless devices are sensors, so the definite claim II ('no sensor is wireless') also does not follow. Neither conclusion is forced.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "q": "Statements: All sensors are devices. Some devices are wireless. Conclusions: I. Some sensors are wireless. II. No sensor is wireless. Which conclusion follows?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "The argument moves from a correlation (longer hours, more borrowing) to a causal prediction (more hours → still more borrowing). That step only works if the longer hours caused the rise — the unstated assumption. The other options may be plausible but the argument does not depend on them.",
+   "options": [
+    "students prefer borrowing books at night",
+    "the rise in borrowing was caused by the longer opening hours",
+    "the library can hire enough staff for longer hours",
+    "borrowing more books improves students' grades"
+   ],
+   "q": "Argument: 'Since the university library began staying open until midnight, student borrowing has risen by 20%. Extending the hours further will therefore raise borrowing still more.' The argument assumes that ______.",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "The main threat to the conclusion is that the course group was simply better to begin with. Showing the groups started with nearly identical error rates removes that rival explanation, strengthening the claim that the course caused the improvement. Popularity and repeat requests say nothing about accuracy.",
+   "options": [
+    "Before the course, the two groups had nearly identical error rates",
+    "The course was the most popular training the department has run",
+    "Spreadsheet errors are counted automatically by the software",
+    "Several employees asked for the course to be repeated"
+   ],
+   "q": "Employees who completed a four-week data-handling course made fewer spreadsheet errors afterwards than colleagues who did not take it, so the department concludes the course improves accuracy. Which of the following, if true, most strengthens the conclusion?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "If accidents fell just as much in a similar city with no cameras, the fall is likely due to some wider cause (weather, fuel prices, vehicle safety), not the cameras — directly undercutting the officials' causal claim. Cost and unpopularity do not bear on whether the cameras worked.",
+   "options": [
+    "Speed cameras are expensive to maintain",
+    "Most drivers say they dislike speed cameras",
+    "The cameras also recorded a rise in average traffic volume",
+    "Accidents fell by a similar amount in a comparable city that installed no cameras"
+   ],
+   "q": "A city installed speed cameras on its main roads and traffic accidents there fell by 15% the following year, which officials cite as proof the cameras worked. Which of the following, if true, most weakens that claim?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "'Only students who submit by Friday may sit' makes submitting by Friday a necessary condition for sitting. Ali sat the test, so the necessary condition must have been met: Ali submitted the form by Friday. Nothing follows about passing or about the examiner.",
+   "options": [
+    "Ali will pass the entrance test",
+    "Ali submitted the form after Friday",
+    "Ali submitted the form by Friday",
+    "Ali knows the test examiner"
+   ],
+   "q": "Only students who submit the registration form by Friday may sit the entrance test. Ali sat the entrance test. What can be validly concluded?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "TRAIN → USBJO shifts every letter one step forward (T→U, R→S, A→B, I→J, N→O). Applying +1 to PLANT: P→Q, L→M, A→B, N→O, T→U gives QMBOU.",
+   "options": [
+    "QMBOU",
+    "QMCOU",
+    "OKZMS",
+    "QMBUO"
+   ],
+   "q": "In a certain code, TRAIN is written as USBJO. In the same code, how is PLANT written?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Facing east, a left turn points her north: she walks 4 km north. Facing north, a left turn points her west: she walks 6 km west, exactly cancelling the 6 km east. She ends 4 km due north of the start, so her distance from the start is 4 km.",
+   "options": [
+    "6 km",
+    "4 km",
+    "10 km",
+    "0 km"
+   ],
+   "q": "Ayesha walks 6 km east, then turns left and walks 4 km, then turns left again and walks 6 km. How far is she from her starting point?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Chain the inequalities: Victor > Sara > Uma > Tom > Waqar. Every pair is ordered, so the ranking is fully determined and second place is Sara.",
+   "options": [
+    "Victor",
+    "Uma",
+    "Tom",
+    "Sara"
+   ],
+   "q": "In a quiz, Sara scored more than Tom. Uma scored less than Sara but more than Tom. Victor scored more than Sara. Waqar scored less than Tom. Who scored the second highest?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Argument I gives a relevant, substantive reason tied to learning, so it is strong. Argument II rests only on personal dislike, which is a weak ground for policy. Only Argument I is strong.",
+   "options": [
+    "Only Argument I is strong",
+    "Only Argument II is strong",
+    "Both arguments are strong",
+    "Neither argument is strong"
+   ],
+   "q": "Question: Should attendance be made compulsory in universities? Argument I: Yes — regular attendance exposes students to discussion and questioning that self-study alone cannot replace. Argument II: No — some students simply do not enjoy attending lectures. Which argument is strong?",
+   "topic": "Analytical Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Take the original price as 100. After +20% it is 120; 20% of 120 is 24, so the reduction gives 120 − 24 = 96. The final price is 96 against an original 100 — 4% less. (The two percentages act on different bases, so they do not cancel.)",
+   "options": [
+    "the same as the original",
+    "4% less than the original",
+    "4% more than the original",
+    "2% less than the original"
+   ],
+   "q": "A shopkeeper raises the price of an article by 20% and later reduces the new price by 20%. The final price is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Total parts = 3 + 4 + 5 = 12, so one part = 8,400 ÷ 12 = Rs 700. The largest share is 5 parts = 5 × 700 = Rs 3,500. (Check: 2,100 + 2,800 + 3,500 = 8,400.)",
+   "options": [
+    "Rs 2,100",
+    "Rs 2,800",
+    "Rs 3,500",
+    "Rs 4,200"
+   ],
+   "q": "Rs 8,400 is divided among three partners in the ratio 3 : 4 : 5. What is the largest share?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Subtract 2x from both sides: x − 7 = 5. Add 7: x = 12. Check: 3(12) − 7 = 29 and 2(12) + 5 = 29. ✓",
+   "options": [
+    "8",
+    "12",
+    "14",
+    "16"
+   ],
+   "q": "If 3x − 7 = 2x + 5, then x equals:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "First term a = 5, common difference d = 4. The 7th term = a + 6d = 5 + 24 = 29.",
+   "options": [
+    "25",
+    "27",
+    "33",
+    "29"
+   ],
+   "q": "What is the 7th term of the arithmetic sequence 5, 9, 13, 17, …?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 0,
+   "explain": "Sum of the first five = 5 × 12 = 60. Sum of all eight = 8 × 15 = 120. The three added numbers sum to 120 − 60 = 60, so their average is 60 ÷ 3 = 20.",
+   "options": [
+    "20",
+    "18",
+    "22",
+    "24"
+   ],
+   "q": "The average of five numbers is 12. When three more numbers are added, the average of all eight numbers becomes 15. What is the average of the three added numbers?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "There are 10 marbles, of which 6 are not red (the blue ones). P(not red) = 6/10 = 3/5. Equivalently, 1 − P(red) = 1 − 4/10 = 3/5.",
+   "options": [
+    "2/5",
+    "3/5",
+    "1/2",
+    "4/5"
+   ],
+   "q": "A bag contains 4 red and 6 blue marbles. One marble is drawn at random. What is the probability that it is NOT red?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Simple interest = P × r × t = 50,000 × 0.08 × 3 = Rs 12,000. (Rs 4,000 is the interest for one year only — the common slip.)",
+   "options": [
+    "Rs 4,000",
+    "Rs 24,000",
+    "Rs 1,200",
+    "Rs 12,000"
+   ],
+   "q": "What is the simple interest on Rs 50,000 at 8% per annum for 3 years?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Speed = distance ÷ time = 180 ÷ 2.5 = 72 km/h. Check: 72 × 2.5 = 180. ✓",
+   "options": [
+    "65 km/h",
+    "70 km/h",
+    "72 km/h",
+    "75 km/h"
+   ],
+   "q": "A train covers 180 km in 2.5 hours at a constant speed. Its speed is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Combined rate = 1/12 + 1/18 = 3/36 + 2/36 = 5/36 of the job per day. Time = 1 ÷ (5/36) = 36/5 = 7.2 days. (15 days, the average of 12 and 18, is the common error — rates add, times do not.)",
+   "options": [
+    "6 days",
+    "9 days",
+    "15 days",
+    "7.2 days"
+   ],
+   "q": "A can complete a job in 12 days and B can complete it in 18 days. Working together, in how many days will they finish the job?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Total = 40 + 55 + 65 + 40 = 200. Wednesday's share = 65/200 = 0.325 = 32.5%.",
+   "options": [
+    "25%",
+    "30%",
+    "32.5%",
+    "35%"
+   ],
+   "q": "A shop's unit sales were: Monday 40, Tuesday 55, Wednesday 65, Thursday 40. What percentage of the four days' total sales were made on Wednesday?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "The data are already in order and there are 7 values, so the median is the 4th value: 9.",
+   "options": [
+    "12",
+    "7",
+    "10",
+    "9"
+   ],
+   "q": "What is the median of the data set 3, 7, 7, 9, 12, 12, 15?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Adding a constant shifts every value and the mean by the same amount, so each deviation from the mean is unchanged — the spread, and hence the standard deviation, stays the same. (The mean increases by 5; the standard deviation does not.)",
+   "options": [
+    "It increases by 5",
+    "It decreases by 5",
+    "It remains unchanged",
+    "It is multiplied by 5"
+   ],
+   "q": "If 5 is added to every value in a data set, what happens to the standard deviation?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Factorise: x² − 5x + 6 = (x − 2)(x − 3) = 0, so the roots are 2 and 3. The larger root is 3. (5 is the sum of the roots and 6 their product — the planted traps.)",
+   "options": [
+    "5",
+    "6",
+    "2",
+    "3"
+   ],
+   "q": "What is the larger root of the equation x² − 5x + 6 = 0?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "log₂(32) = 5 because 2⁵ = 32; log₃(9) = 2 because 3² = 9. Sum = 5 + 2 = 7.",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "9"
+   ],
+   "q": "log₂(32) + log₃(9) equals:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "Students studying at least one subject = 25 + 18 − 10 = 33 (the 10 counted twice are subtracted once). Neither = 40 − 33 = 7.",
+   "options": [
+    "5",
+    "8",
+    "13",
+    "7"
+   ],
+   "q": "In a class of 40 students, 25 study Mathematics, 18 study Physics and 10 study both. How many study neither subject?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Increase = 2.0 − 1.6 = 0.4 million. Percentage increase = 0.4 ÷ 1.6 × 100 = 25%. (Dividing by the new value, 2.0, gives the wrong 20%.)",
+   "options": [
+    "20%",
+    "25%",
+    "30%",
+    "40%"
+   ],
+   "q": "A firm's annual profit rose from Rs 1.6 million to Rs 2.0 million. The percentage increase is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "The parts sum to 2 + 3 + 4 = 9, and the angles sum to 180°, so one part = 20°. The largest angle = 4 × 20° = 80°. (Check: 40° + 60° + 80° = 180°.)",
+   "options": [
+    "60°",
+    "70°",
+    "80°",
+    "90°"
+   ],
+   "q": "The angles of a triangle are in the ratio 2 : 3 : 4. The largest angle is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 1,
+   "explain": "Milk = 7/10 × 30 = 21 litres; water = 9 litres. Adding water leaves milk at 21, and for a 7 : 5 ratio the water must be 21 × 5/7 = 15 litres. Water to add = 15 − 9 = 6 litres.",
+   "options": [
+    "3 litres",
+    "6 litres",
+    "9 litres",
+    "12 litres"
+   ],
+   "q": "A 30-litre mixture contains milk and water in the ratio 7 : 3. How much water must be added so that the ratio becomes 7 : 5?",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 2,
+   "explain": "Prime factors: 12 = 2²·3, 18 = 2·3², 20 = 2²·5. LCM takes the highest power of each prime: 2² × 3² × 5 = 4 × 9 × 5 = 180. Check: 180 ÷ 12 = 15, 180 ÷ 18 = 10, 180 ÷ 20 = 9. ✓",
+   "options": [
+    "60",
+    "120",
+    "180",
+    "360"
+   ],
+   "q": "The least common multiple (LCM) of 12, 18 and 20 is:",
+   "topic": "Quantitative Reasoning"
+  },
+  {
+   "answer": 3,
+   "explain": "There are 36 equally likely outcomes. The pairs summing to 7 are (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) — 6 outcomes. Probability = 6/36 = 1/6.",
+   "options": [
+    "5/36",
+    "7/36",
+    "1/4",
+    "1/6"
+   ],
+   "q": "Two fair dice are rolled together. What is the probability that the sum of the numbers shown is 7?",
+   "topic": "Quantitative Reasoning"
+  }
+ ],
+ "slug": "hat-i-mock",
+ "title": "HAT Mock Test — HAT-I (Engineering & IT)"
+}
