@@ -31,6 +31,7 @@ def head(title, desc, path, ld_extra="", noindex=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
 <title>{title}</title>
 <meta name="description" content="{desc}">
 {robots}{canon}
@@ -185,6 +186,7 @@ def foot():
   </div>
 </footer>
 <script src="/assets/js/ads.js" defer></script>
+<script>(function(){{if(!("IntersectionObserver" in window))return;var els=document.querySelectorAll(".reveal");if(!els.length)return;var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target);}}}});}},{{threshold:.1}});els.forEach(function(el){{io.observe(el);}});}})();</script>
 </body>
 </html>
 """
@@ -356,8 +358,8 @@ CATEGORIES = [
      "mock": "css-english"},
     {"slug": "ppsc", "name": "PPSC",
      "title": "PPSC Test Pattern — One-Paper MCQ Tests, 100 Questions, 90 Minutes",
-     "desc": "How PPSC tests work: the one-paper MCQ format (100 questions, 90 minutes, 0.25 negative marking), the subject/GK split, and a free full-length general knowledge mock.",
-     "lede": "PPSC fills most Punjab government posts through one-paper MCQ tests. The format never changes — 100 questions, 90 minutes, a quarter-mark lost for every wrong answer — which makes it the most trainable test in Pakistan. The mock below runs on exactly those rules.",
+     "desc": "How PPSC tests work: the one-paper MCQ format (100 questions, 90 minutes, 0.25 negative marking), the subject/GK split, and a free 50-question general knowledge mock in the real PPSC pattern.",
+     "lede": "PPSC fills most Punjab government posts through one-paper MCQ tests. The format never changes — 100 questions, 90 minutes, a quarter-mark lost for every wrong answer — which makes it the most trainable test in Pakistan. The mock below is a 50-question timed paper in the real PPSC pattern, with the real −0.25 negative marking — half the length of the real paper, on the same rules.",
      "facts": [("Conducted by", "Punjab Public Service Commission"),
                ("One-paper pattern", "100 MCQs in 90 minutes, 100 marks"),
                ("Negative marking", "0.25 marks deducted for each wrong answer"),
@@ -434,7 +436,8 @@ def category_page(c):
         mock_block = f"""<h2>The free mock test</h2>
 <div class="cards"><a class="card" href="/mock/{m['slug']}/"><span class="badge">Live mock</span>
 <span class="card-title">{m['name']}</span><span class="card-ex">{m['blurb']}</span>
-<span class="card-go">Start the mock →</span></a></div>"""
+<span class="card-go">Start the mock →</span></a></div>
+<p class="small">Scale note: the mock below is a 50-question practice paper — shorter than the real exam whose pattern is set out above. It follows the same pattern and marking in a shorter sitting, so the numbers above describe the real test, not this mock's length.</p>"""
     else:
         live = " · ".join(f'<a href="/mock/{m["slug"]}/">{m["name"]}</a>' for m in MOCKS)
         mock_block = f"""<h2>Mock tests for this category</h2>
@@ -447,7 +450,7 @@ def category_page(c):
 </section>
 <section>
   <h2>The pattern, as published</h2>
-  <table class="data">{rows}</table>
+  <div class="table-scroll"><table class="data">{rows}</table></div>
   <p class="small">Pattern facts checked {CHECKED} against the testing body's published material. Confirm dates, fees and any change on the official site before applying.</p>
   <h2>What the test covers</h2>
   <ul class="notes">{syl}</ul>
@@ -491,6 +494,20 @@ _cat_cards = "".join(
 
 _faq_html = "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in FAQ)
 
+# Hero mini-test: 3 REAL questions drawn from the live banks (first question
+# of each), embedded as data for assets/js/mini.js — a genuinely playable
+# sample, honestly labelled, not a static panel.
+_MINI_SRC = [("ppsc-general-knowledge", 0), ("matric-maths", 0), ("mdcat-biology", 0)]
+_mini_samples = []
+for _slug, _ix in _MINI_SRC:
+    with open(os.path.join(ROOT, "assets", "data", _slug + ".json"), encoding="utf-8") as _f:
+        _bank = json.load(_f)
+    _q = _bank["questions"][_ix]
+    _mini_samples.append({"q": _q["q"], "options": _q["options"], "answer": _q["answer"],
+                          "topic": _q["topic"], "explain": _q["explain"],
+                          "mock": MOCK_BY_SLUG[_slug]["name"], "href": "/mock/" + _slug + "/"})
+_MINI_JSON = json.dumps(_mini_samples)
+
 PAGES["index.html"] = page(
     "Test Arena — Free Mock Tests for Every Exam in Pakistan: PPSC, MDCAT, Matric & More",
     "Timed, auto-marked mock tests with explanations and weak-topic reports: PPSC, MDCAT, Matric, ECAT, CSS, FPSC, NTS, armed forces, bank and teaching tests. Free, in your browser, no sign-up.",
@@ -505,33 +522,31 @@ PAGES["index.html"] = page(
     <div class="proof-stat"><span class="num">450</span><span class="lbl">questions, every one explained</span></div>
     <div class="proof-stat"><span class="num">12</span><span class="lbl">test categories covered</span></div>
   </div>
-  <div class="hero-panel">
-    <div class="hp-top"><span class="hp-timer">44:12</span><span class="hp-count">Question 1 of 50</span><span class="hp-topic">Pakistan Affairs</span></div>
-    <div class="hp-bar"><i></i></div>
-    <p class="hp-q">The Pakistan Resolution was passed on 23 March 1940 at which city?</p>
-    <div class="hp-options">
-      <span class="hp-opt"><b>A</b>Karachi</span>
-      <span class="hp-opt sel"><b>B</b>Lahore</span>
-      <span class="hp-opt"><b>C</b>Delhi</span>
-      <span class="hp-opt"><b>D</b>Dhaka</span>
-    </div>
-    <div class="hp-palette"><span class="done now">1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span class="hp-more">… 50</span></div>
-    <p class="hp-note">This is a real question from the PPSC General Knowledge mock, shown in the real test screen — timer, options and question palette included. <a href="/mock/ppsc-general-knowledge/">Start this mock →</a></p>
+  <div class="hero-panel mini-test" id="mini-test">
+    <div class="hp-top"><span class="hp-timer">Sample mini-test · untimed</span><span class="hp-count" id="mini-count">Question 1 of 3</span><span class="hp-topic" id="mini-topic"></span></div>
+    <div class="hp-bar"><i id="mini-bar"></i></div>
+    <p class="hp-q" id="mini-q">Loading the sample questions…</p>
+    <div class="hp-options" id="mini-options"></div>
+    <div class="mini-feedback" id="mini-feedback" aria-live="polite"></div>
+    <div class="mini-actions" id="mini-actions"></div>
+    <p class="hp-note">A taste of the real thing: these are 3 real questions from our live mocks, with the same instant feedback. The full mocks are 50 questions against a real clock. <span class="mini-src" id="mini-src"></span></p>
   </div>
+  <script>window.TA_MINI = {_MINI_JSON};</script>
+  <script src="/assets/js/mini.js" defer></script>
 </section>
-<section class="band band-first">
+<section class="band band-first reveal">
   <p class="eyebrow">01 · Progress</p>
   <h2>See whether you are actually improving</h2>
   <p>Pakistan's test sites hand you PDFs and wish you luck. Test Arena puts you under the real clock instead — and every mock you finish on this device is remembered by your browser, so <a href="/progress/"><strong>My Progress</strong></a> can show you, category by category: how many attempts you have made, your best and latest scores, the topics still costing you marks, and whether your scores are trending up. Free, no sign-up — and honest about its limit: the history is saved on this device only, so it lives and clears with this browser.</p>
   <p><a class="btn ghost" href="/progress/">Open My Progress →</a></p>
 </section>
-<section id="mocks" class="band band-tint band-full">
+<section id="mocks" class="band band-tint band-full reveal">
   <p class="eyebrow">02 · Mock tests</p>
   <h2>Live mock tests</h2>
   <div class="cards">{_mock_cards}</div>
   <p class="small">Every mock is a complete, working test — timer, auto-marking, topic-by-topic report. If a test is listed here, it runs.</p>
 </section>
-<section class="band">
+<section class="band reveal">
   <p class="eyebrow">03 · Why mocks</p>
   <h2>Why a mock beats a PDF</h2>
   <div class="steps">
@@ -541,17 +556,17 @@ PAGES["index.html"] = page(
     <div class="step"><strong>Explanations, not just keys</strong>Every question explains itself, so even a wrong attempt leaves you knowing the point.</div>
   </div>
 </section>
-<section id="categories" class="band band-tint band-full">
+<section id="categories" class="band band-tint band-full reveal">
   <p class="eyebrow">04 · Test types</p>
   <h2>Every type of test</h2>
   <div class="cards">{_cat_cards}</div>
 </section>
-<section class="band">
+<section class="band reveal">
   <p class="eyebrow">05 · Honest answers</p>
   <h2>Questions, answered honestly</h2>
   {_faq_html}
 </section>
-<section class="band band-full closing">
+<section class="band band-full closing reveal">
   <p class="eyebrow">Start now</p>
   <h2>Every test, every level, in one arena.</h2>
   <p>Pick a mock, sit it under the real clock, and leave knowing exactly which topics to revise next.</p>
@@ -568,6 +583,71 @@ for _c in CATEGORIES:
 _progress_cats = json.dumps([{"slug": m["slug"], "name": m["name"], "cat": m["cat"], "catname": m["catname"]}
                              for m in MOCKS])
 
+# Bookmarks section for /progress/: the page does NOT load engine.js, so
+# this page-local script reads the "ta-bookmarks" store directly
+# ({ "<bank-slug>": [authoredQuestionIndex, ...] }) and fetches each bank's
+# JSON for the question text. (Plain string — interpolated into the
+# progress f-string below so its JS braces survive.)
+_BOOKMARKS_HTML = """
+<section>
+  <h2>Bookmarked questions</h2>
+  <p class="small">Questions you saved with the ☆ button during a mock or practice session, kept in this browser only.</p>
+  <div id="ta-bookmarks-root"><p class="small">Loading your bookmarks…</p></div>
+</section>
+<script>
+(function () {
+  var root = document.getElementById("ta-bookmarks-root");
+  if (!root) return;
+  var names = {};
+  (window.TA_PROGRESS_CATS || []).forEach(function (m) { names[m.slug] = m.name; });
+  var map = {};
+  try { map = JSON.parse(localStorage.getItem("ta-bookmarks") || "{}"); } catch (e) { map = {}; }
+  if (!map || typeof map !== "object" || Array.isArray(map)) map = {};
+  var slugs = Object.keys(map).filter(function (s) { return Array.isArray(map[s]) && map[s].length; });
+  root.innerHTML = "";
+  if (!slugs.length) {
+    var empty = document.createElement("div");
+    empty.className = "note-box";
+    empty.textContent = "No bookmarks yet — tap ☆ on any question to save it here.";
+    root.appendChild(empty);
+    return;
+  }
+  slugs.forEach(function (slug) {
+    var box = document.createElement("div");
+    box.className = "practice-box bookmarks-box";
+    var h = document.createElement("h3");
+    h.textContent = names[slug] || slug;
+    box.appendChild(h);
+    var list = document.createElement("div");
+    list.className = "ta-bookmarks-list";
+    box.appendChild(list);
+    root.appendChild(box);
+    fetch("/assets/data/" + slug + ".json").then(function (r) {
+      if (!r.ok) throw new Error("bank missing");
+      return r.json();
+    }).then(function (bank) {
+      map[slug].forEach(function (ix) {
+        var q = bank.questions[ix];
+        if (!q) return;
+        var a = document.createElement("a");
+        a.className = "bookmark-item";
+        a.href = "/mock/" + slug + "/";
+        a.textContent = (ix + 1) + ". " + q.q;
+        list.appendChild(a);
+      });
+    }).catch(function () {
+      map[slug].forEach(function (ix) {
+        var d = document.createElement("div");
+        d.className = "bookmark-item";
+        d.textContent = "Question " + (ix + 1) + " — open the mock to view it";
+        list.appendChild(d);
+      });
+    });
+  });
+})();
+</script>
+"""
+
 PAGES["progress/index.html"] = page(
     "My Progress — Your Mock Scores, Weak Topics & Trend by Category | Test Arena",
     "Your Test Arena progress on this device: attempts, best and latest scores, weak topics and trend for every category — built from your own saved mock attempts. Free, no sign-up.",
@@ -582,6 +662,7 @@ PAGES["progress/index.html"] = page(
 </div>
 <script>window.TA_PROGRESS_CATS = {_progress_cats};</script>
 <script src="/assets/js/progress.js" defer></script>
+{_BOOKMARKS_HTML}
 <section>
   <h2>Turn the scores into a plan</h2>
   <p>Your weak topics are only useful if they land on a calendar. The <a href="/plan/"><strong>exam-day plan</strong></a> spreads your category's full syllabus week by week up to your exam date — with your weakest topics scheduled first and repeated — and every saved attempt above has its own printable report.</p>

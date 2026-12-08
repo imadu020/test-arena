@@ -41,8 +41,33 @@
     };
   }
 
+  /* Pure bookmark-store transform. The store is a plain object:
+     { "<bank-slug>": [originalBankIndex, ...sorted] } — indices are into
+     the AUTHORED bank's questions array (never shuffled positions). */
+  function toggleBookmarkIn(map, slug, idx) {
+    var next = {};
+    Object.keys(map || {}).forEach(function (k) { if (Array.isArray(map[k])) next[k] = map[k].slice(); });
+    var arr = next[slug] ? next[slug].slice() : [];
+    var at = arr.indexOf(idx);
+    if (at >= 0) arr.splice(at, 1); else { arr.push(idx); arr.sort(function (a, b) { return a - b; }); }
+    if (arr.length) next[slug] = arr; else delete next[slug];
+    return next;
+  }
+  /* Pure review-filter counts: wrong = answered but not right,
+     skipped = never answered, flagged = flag set (any answer state). */
+  function reviewCounts(detail, flags) {
+    var c = { all: detail.length, right: 0, wrong: 0, skipped: 0, flagged: 0 };
+    detail.forEach(function (d, i) {
+      if (d.picked === null) c.skipped++;
+      else if (d.isRight) c.right++;
+      else c.wrong++;
+      if (flags && flags[i]) c.flagged++;
+    });
+    return c;
+  }
+
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { grade: grade };
+    module.exports = { grade: grade, toggleBookmarkIn: toggleBookmarkIn, reviewCounts: reviewCounts };
     return; /* node test harness — no DOM work */
   }
 
@@ -87,6 +112,18 @@
       adaptiveEmpty: "Finish a mock first — once a full mock is marked, your weak topics (under 60%) show up here, and one tap builds a practice set from those topics alone.",
       adaptiveSummary: function (c, t) { return "You answered " + c + " of " + t + " questions from your weakest topics correctly. Re-read the explanations for the ones you missed — then take the full mock again and watch the weak list shrink."; },
       reportLink: "Printable report for this attempt",
+      flag: "Flag for review", flagged: "Flagged for review",
+      bookmark: "Bookmark this question", bookmarked: "Bookmarked",
+      clearAnswer: "Clear answer",
+      legendAnswered: "Answered", legendFlagged: "Flagged", legendAnsFlag: "Answered + flagged",
+      legendCurrent: "Current", legendUnseen: "Not seen yet",
+      filterAll: "All", filterWrong: "Wrong", filterSkipped: "Skipped", filterFlagged: "Flagged",
+      scoreMarksLabel: "Score (marks after deduction)",
+      pctCorrectLabel: "% correct",
+      practiceScoreLabel: "Practice score (questions correct)",
+      bookmarksTitle: "Your bookmarked questions (saved on this device)",
+      bookmarksNote: "Tap one to practise it. Bookmarks live in this browser only — the full list also shows on this page whenever you return.",
+      resumePractice: function (label, a, b) { return "Resume saved practice — " + label + " · question " + a + " of " + b; },
       loadFail: "This mock test could not be loaded. Check your connection and refresh the page.",
       keys: "Tip: on a keyboard, press 1–4 (or A–D) to answer, and use the arrow keys to move."
     },
@@ -129,6 +166,18 @@
       adaptiveEmpty: "پہلے ایک مکمل موک دیں — موک پر نمبر لگنے کے بعد آپ کے کمزور موضوعات (60 فیصد سے کم) یہاں نظر آئیں گے، اور ایک ٹیپ سے صرف انہی کی مشق بن جائے گی۔",
       adaptiveSummary: function (c, t) { return "آپ نے اپنے کمزور ترین موضوعات کے " + t + " سوالات میں سے " + c + " درست کیے۔ جو رہ گئے ان کی وضاحتیں دوبارہ پڑھیں — پھر پورا موک دوبارہ دیں اور دیکھیں کمزور فہرست سکڑتی ہے۔"; },
       reportLink: "اس کوشش کی پرنٹ رپورٹ",
+      flag: "جائزے کے لیے نشان لگائیں", flagged: "نشان زد — جائزے کے لیے",
+      bookmark: "یہ سوال محفوظ کریں", bookmarked: "محفوظ شدہ",
+      clearAnswer: "جواب صاف کریں",
+      legendAnswered: "حل شدہ", legendFlagged: "نشان زد", legendAnsFlag: "حل شدہ + نشان زد",
+      legendCurrent: "موجودہ", legendUnseen: "ابھی نہیں دیکھا",
+      filterAll: "تمام", filterWrong: "غلط", filterSkipped: "چھوڑے گئے", filterFlagged: "نشان زد",
+      scoreMarksLabel: "اسکور (کٹوتی کے بعد نمبر)",
+      pctCorrectLabel: "% درست",
+      practiceScoreLabel: "مشق اسکور (درست سوالات)",
+      bookmarksTitle: "آپ کے محفوظ کردہ سوالات (صرف اسی آلے پر)",
+      bookmarksNote: "کسی ایک پر ٹیپ کریں تو اس کی مشق شروع ہو جائے گی۔ محفوظ سوالات صرف اسی براؤزر میں رہتے ہیں۔",
+      resumePractice: function (label, a, b) { return "محفوظ مشق جاری رکھیں — " + label + " · سوال " + a + " از " + b; },
       loadFail: "یہ موک ٹیسٹ لوڈ نہیں ہو سکا۔ اپنا کنکشن چیک کر کے صفحہ دوبارہ لوڈ کریں۔",
       keys: "اشارہ: کی بورڈ پر 1 تا 4 (یا A تا D) دبا کر جواب دیں اور تیر والے بٹنوں سے آگے پیچھے جائیں۔"
     }
@@ -140,15 +189,81 @@
   var slug = root.getAttribute("data-test");
   var bank = null;        /* bank as authored */
   var wbank = null;       /* working bank (possibly shuffled) */
-  var answers = [], current = 0, timerId = null, leftSec = 0, finished = false;
+  var answers = [], flags = [], current = 0, timerId = null, leftSec = 0, finished = false;
   var mode = "test";      /* "test" | "practice" */
-  var pList = [], pPos = 0, pPicked = null, pCorrect = 0, pLabel = "", pStats = {};
+  var pList = [], pPos = 0, pPicked = null, pCorrect = 0, pLabel = "", pStats = {}, pPicks = [];
   var introNote = null;   /* one-shot note (e.g. adaptive asked for with no history) */
   var lang = "en";
   try { lang = localStorage.getItem("ta-lang") === "ur" ? "ur" : "en"; } catch (e) {}
   function S() { return STR[lang]; }
   function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function read(k, dflt) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : dflt; } catch (e) { return dflt; } }
+
+  /* ---------- beforeunload guard (timed attempts only) ---------- */
+  function guardHandler(e) { e.preventDefault(); e.returnValue = ""; return ""; }
+  function guardOn() { window.addEventListener("beforeunload", guardHandler); }
+  function guardOff() { window.removeEventListener("beforeunload", guardHandler); }
+
+  /* ---------- bookmarks (device-local, per bank + authored question index) ----------
+     Storage format (documented for the pages worker):
+       localStorage key "ta-bookmarks"
+       value: JSON object { "<bank-slug>": [authoredQuestionIndex, ...] }
+       Indices are positions in the authored bank JSON's questions array,
+       sorted ascending, de-duplicated; a bank key is removed when empty. */
+  var BM_KEY = "ta-bookmarks";
+  function readBookmarks() { var m = read(BM_KEY, {}); return (m && typeof m === "object" && !Array.isArray(m)) ? m : {}; }
+  function isBookmarked(origIdx) { var a = readBookmarks()[slug]; return Array.isArray(a) && a.indexOf(origIdx) >= 0; }
+  function toggleBookmark(origIdx) { store(BM_KEY, toggleBookmarkIn(readBookmarks(), slug, origIdx)); return isBookmarked(origIdx); }
+  function bookmarkButton(origIdx, onChange) {
+    var b = el("button", "btn ghost bookmark-btn");
+    b.type = "button";
+    b.setAttribute("data-bookmark-index", String(origIdx));
+    function paint() {
+      var on = isBookmarked(origIdx);
+      b.className = "btn ghost bookmark-btn" + (on ? " on" : "");
+      b.textContent = on ? "★ " + S().bookmarked : "☆ " + S().bookmark;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    paint();
+    b.addEventListener("click", function () { toggleBookmark(origIdx); paint(); if (onChange) onChange(); });
+    return b;
+  }
+  /* Render helper the pages worker can reuse on engine pages (and the
+     format above is all /progress/ needs to render its own list). */
+  window.TestArenaBookmarks = {
+    key: BM_KEY,
+    read: readBookmarks,
+    has: function (s, i) { var a = readBookmarks()[s]; return Array.isArray(a) && a.indexOf(i) >= 0; },
+    renderInto: function (container, bankSlug, bankData) {
+      if (!container || !bankData || !bankData.questions) return 0;
+      var idxs = readBookmarks()[bankSlug] || [];
+      container.innerHTML = "";
+      container.setAttribute("data-ta-bookmarks", bankSlug);
+      idxs.forEach(function (ix) {
+        var q = bankData.questions[ix]; if (!q) return;
+        var item = document.createElement("div");
+        item.className = "bookmark-item";
+        item.setAttribute("data-qindex", String(ix));
+        item.textContent = (ix + 1) + ". " + q.q;
+        container.appendChild(item);
+      });
+      return idxs.length;
+    }
+  };
+
+  /* ---------- honesty notes rendered by the engine ---------- */
+  function honestyNote() {
+    var text = null;
+    if (slug === "ecat-mathematics") {
+      text = "Scale note: this mock is scored out of 50 at +1 / −0.25 per question — exactly the same ratio as the real ECAT paper (200 questions, 400 marks, at +4 / −1). To compare with the real 400-mark scale, multiply this mock's score by 8.";
+    } else if (slug === "mdcat-biology") {
+      text = "Scope note: this mock covers Biology only. The real MDCAT also includes Chemistry, Physics, English and Logical Reasoning — there are no mocks for those subjects here yet.";
+    }
+    if (!text) return null;
+    var n = el("div", "note-box honesty-note");
+    n.appendChild(document.createTextNode(text));
+    return n;
+  }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -259,6 +374,7 @@
 
   function showIntro() {
     finished = false; mode = "test"; wbank = null;
+    guardOff();
     if (timerId) { clearInterval(timerId); timerId = null; }
     applyDir();
     root.innerHTML = "";
@@ -281,9 +397,12 @@
     box.appendChild(meta);
     box.appendChild(el("p", "small", S().timerNote));
     box.appendChild(el("p", "small", S().keys));
+    var hn = honestyNote();
+    if (hn) box.appendChild(hn);
 
     var prog = read("ta-prog-" + slug, null);
-    if (prog && prog.answers && prog.answers.some(function (a) { return a !== null; })) {
+    if (prog && prog.answers && (prog.answers.some(function (a) { return a !== null; }) ||
+        (Array.isArray(prog.flags) && prog.flags.some(function (f) { return !!f; })))) {
       var rb = el("button", "btn", S().resume);
       rb.addEventListener("click", function () { resumeTest(prog); });
       box.appendChild(rb);
@@ -314,7 +433,35 @@
     var pb = el("button", "btn ghost", S().startPractice);
     pb.addEventListener("click", function () { startPractice(sel.value); });
     prac.appendChild(pb);
+    /* saved practice (ta-prac-<slug>) — resume offered on return */
+    var savedPrac = read("ta-prac-" + slug, null);
+    if (savedPrac && Array.isArray(savedPrac.list) && savedPrac.list.length) {
+      var rpb = el("button", "btn resume-practice-btn",
+        S().resumePractice(savedPrac.label || "", (savedPrac.pos || 0) + 1, savedPrac.list.length));
+      rpb.addEventListener("click", function () { resumePractice(savedPrac); });
+      prac.appendChild(rpb);
+    }
     box.appendChild(prac);
+
+    /* bookmarked questions for this bank — tap one to practise just it */
+    var bmIdx = readBookmarks()[slug] || [];
+    if (bmIdx.length) {
+      var bmbox = el("div", "practice-box bookmarks-box");
+      bmbox.appendChild(el("h3", null, S().bookmarksTitle));
+      bmbox.appendChild(el("p", "small", S().bookmarksNote));
+      var bmlist = el("div", "ta-bookmarks-list");
+      bmlist.setAttribute("data-ta-bookmarks", slug);
+      bmIdx.forEach(function (ix) {
+        var q = bank.questions[ix]; if (!q) return;
+        var item = el("button", "bookmark-item", (ix + 1) + ". " + q.q);
+        item.type = "button";
+        item.setAttribute("data-qindex", String(ix));
+        item.addEventListener("click", function () { startPracticeSet([ix], S().bookmarksTitle); });
+        bmlist.appendChild(item);
+      });
+      bmbox.appendChild(bmlist);
+      box.appendChild(bmbox);
+    }
 
     /* adaptive re-test: a practice set built only from this visitor's
        weakest topics (<60% across their saved mock attempts on this device) */
@@ -359,14 +506,18 @@
                 questions: resume.order.map(function (ix) { return bank.questions[ix]; }),
                 order: resume.order };
       answers = resume.answers.slice();
+      flags = (Array.isArray(resume.flags) ? resume.flags : []).map(function (f) { return !!f; });
+      while (flags.length < wbank.questions.length) flags.push(false);
       current = resume.current || 0;
       leftSec = resume.leftSec;
     } else {
       wbank = buildWorking(shuffled);
       answers = new Array(wbank.questions.length).fill(null);
+      flags = new Array(wbank.questions.length).fill(false);
       current = 0;
       leftSec = bank.minutes * 60;
     }
+    guardOn();
     renderQuiz();
     var tick = 0;
     timerId = setInterval(function () {
@@ -380,7 +531,7 @@
   function resumeTest(prog) { startTest(false, prog); }
   function saveProgress() {
     if (finished || mode !== "test" || !wbank) return;
-    store("ta-prog-" + slug, { answers: answers, current: current, leftSec: leftSec, order: wbank.order });
+    store("ta-prog-" + slug, { answers: answers, flags: flags, current: current, leftSec: leftSec, order: wbank.order });
   }
 
   function renderQuiz() {
@@ -414,13 +565,29 @@
     });
     root.appendChild(opts);
 
+    /* per-question tools: flag for review, bookmark, clear answer */
+    var tools = el("div", "q-tools");
+    var flagBtn = el("button", "btn ghost flag-btn" + (flags[current] ? " on" : ""),
+      flags[current] ? "⚑ " + S().flagged : "⚑ " + S().flag);
+    flagBtn.type = "button";
+    flagBtn.setAttribute("aria-pressed", flags[current] ? "true" : "false");
+    flagBtn.addEventListener("click", function () { flags[current] = !flags[current]; saveProgress(); renderQuiz(); });
+    tools.appendChild(flagBtn);
+    tools.appendChild(bookmarkButton(wbank.order[current], null));
+    var clearBtn = el("button", "btn ghost clear-btn", S().clearAnswer);
+    clearBtn.type = "button";
+    clearBtn.disabled = answers[current] === null;
+    clearBtn.addEventListener("click", function () { answers[current] = null; saveProgress(); renderQuiz(); });
+    tools.appendChild(clearBtn);
+    root.appendChild(tools);
+
     var nav = el("div", "quiz-nav");
     var prev = el("button", "btn ghost", S().prev);
     prev.disabled = current === 0;
-    prev.addEventListener("click", function () { if (current > 0) { current--; renderQuiz(); } });
+    prev.addEventListener("click", function () { if (current > 0) { current--; saveProgress(); renderQuiz(); } });
     var next = el("button", "btn ghost", S().next);
     next.disabled = current === wbank.questions.length - 1;
-    next.addEventListener("click", function () { if (current < wbank.questions.length - 1) { current++; renderQuiz(); } });
+    next.addEventListener("click", function () { if (current < wbank.questions.length - 1) { current++; saveProgress(); renderQuiz(); } });
     var fin = el("button", "btn", S().finish);
     fin.addEventListener("click", function () {
       var left = answers.filter(function (a) { return a === null; }).length;
@@ -432,17 +599,32 @@
 
     var pal = el("div", "palette");
     wbank.questions.forEach(function (_, i) {
-      var pb = el("button", (answers[i] !== null ? "done" : "") + (i === current ? " now" : ""), String(i + 1));
+      var cls = (answers[i] !== null ? "done" : "") + (flags[i] ? " flagged" : "") + (i === current ? " now" : "");
+      var pb = el("button", cls, String(i + 1));
       pb.type = "button";
-      pb.addEventListener("click", function () { current = i; renderQuiz(); });
+      pb.setAttribute("aria-label", "Question " + (i + 1) + ": " +
+        (answers[i] !== null ? S().legendAnswered : S().legendUnseen) + (flags[i] ? " · " + S().legendFlagged : ""));
+      pb.addEventListener("click", function () { current = i; saveProgress(); renderQuiz(); });
       pal.appendChild(pb);
     });
     root.appendChild(pal);
+
+    /* palette legend — all five states */
+    var legend = el("div", "palette-legend");
+    [["done", S().legendAnswered], ["flagged", S().legendFlagged], ["done flagged", S().legendAnsFlag],
+     ["now", S().legendCurrent], ["", S().legendUnseen]].forEach(function (pair) {
+      var item = el("span", "legend-item");
+      item.appendChild(el("span", "pal-swatch " + pair[0], ""));
+      item.appendChild(document.createTextNode(" " + pair[1]));
+      legend.appendChild(item);
+    });
+    root.appendChild(legend);
   }
 
   function finishTest() {
     if (finished) return;
     finished = true;
+    guardOff();
     if (timerId) { clearInterval(timerId); timerId = null; }
     try { localStorage.removeItem("ta-prog-" + slug); } catch (e) {}
     var res = grade(wbank, answers);
@@ -461,10 +643,14 @@
     applyDir();
     root.innerHTML = "";
     var hero = el("div", "score-hero");
+    hero.appendChild(el("div", "score-label", S().scoreMarksLabel));
     hero.appendChild(el("div", "score-big", res.score + " / " + res.maxScore));
     hero.appendChild(el("div", "score-sub",
       S().scoreSub(res.correct, res.attempted - res.correct, res.total - res.attempted, res.pct)));
+    hero.appendChild(el("div", "score-accuracy", S().pctCorrectLabel + ": " + res.pct + "%"));
     root.appendChild(hero);
+    var hn2 = honestyNote();
+    if (hn2) root.appendChild(hn2);
 
     root.appendChild(el("h3", null, S().topicsTitle));
     var table = el("table", "topics");
@@ -515,17 +701,52 @@
     if (hist) root.appendChild(hist);
 
     root.appendChild(el("h3", null, S().reviewTitle));
+
+    /* review filters — counts computed from the real graded detail */
+    var counts = reviewCounts(res.detail, flags);
+    var filters = el("div", "review-filters");
+    var reviewItems = [];
+    [["all", S().filterAll, counts.all], ["wrong", S().filterWrong, counts.wrong],
+     ["skipped", S().filterSkipped, counts.skipped], ["flagged", S().filterFlagged, counts.flagged]
+    ].forEach(function (f, fi) {
+      var chip = el("button", "filter-chip" + (fi === 0 ? " active" : ""), f[1] + " (" + f[2] + ")");
+      chip.type = "button";
+      chip.setAttribute("data-filter", f[0]);
+      chip.setAttribute("aria-pressed", fi === 0 ? "true" : "false");
+      chip.addEventListener("click", function () {
+        filters.querySelectorAll(".filter-chip").forEach(function (c) {
+          c.classList.toggle("active", c === chip);
+          c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+        });
+        reviewItems.forEach(function (it) {
+          var show = f[0] === "all" ||
+            (f[0] === "wrong" && it.getAttribute("data-cat") === "wrong") ||
+            (f[0] === "skipped" && it.getAttribute("data-cat") === "skipped") ||
+            (f[0] === "flagged" && it.getAttribute("data-flagged") === "1");
+          it.style.display = show ? "" : "none";
+        });
+      });
+      filters.appendChild(chip);
+    });
+    root.appendChild(filters);
+
     res.detail.forEach(function (d) {
       var q = wbank.questions[d.index];
-      var item = el("div", "review-item " + (d.isRight ? "right" : "wrong"));
+      var cat = d.picked === null ? "skipped" : (d.isRight ? "right" : "wrong");
+      var item = el("div", "review-item " + (d.isRight ? "right" : "wrong") + (flags[d.index] ? " flagged" : ""));
+      item.setAttribute("data-cat", cat);
+      item.setAttribute("data-flagged", flags[d.index] ? "1" : "0");
       item.appendChild(el("div", "r-q", (d.index + 1) + ". " + q.q));
       var ans = el("p", "r-ans");
       ans.appendChild(el("span", d.isRight ? "tag-right" : "tag-wrong",
         d.isRight ? S().tagRight : (d.picked === null ? S().tagSkip : S().tagWrong)));
+      if (flags[d.index]) ans.appendChild(el("span", "tag-flagged", " ⚑ " + S().flagged));
       ans.appendChild(document.createTextNode(S().rightAns + "ABCD"[d.correctIndex] + ". " + q.options[d.correctIndex] +
         (d.picked !== null && !d.isRight ? S().youPicked + "ABCD"[d.picked] + ". " + q.options[d.picked] : "")));
       item.appendChild(ans);
       item.appendChild(el("div", "r-exp", q.explain));
+      item.appendChild(bookmarkButton(wbank.order[d.index], null));
+      reviewItems.push(item);
       root.appendChild(item);
     });
   }
@@ -541,18 +762,32 @@
      one topic (classic practice) or several weak topics (adaptive re-test).
      Per-topic results are tracked as it runs so the saved history entry
      carries the same breakdown shape a full mock saves. */
-  function startPracticeSet(indices, label) {
-    mode = "practice"; finished = false; pLabel = label; pPos = 0; pPicked = null; pCorrect = 0;
+  function startPracticeSet(indices, label, resumeState) {
+    mode = "practice"; finished = false; pLabel = label;
+    guardOff();
     if (timerId) { clearInterval(timerId); timerId = null; }
     pList = indices.slice();
-    pStats = {};
-    pList.forEach(function (qi) {
-      var t = bank.questions[qi].topic;
-      if (!pStats[t]) pStats[t] = { topic: t, total: 0, correct: 0 };
-      pStats[t].total++;
+    pPicks = (resumeState && Array.isArray(resumeState.picks)) ? resumeState.picks.slice(0, pList.length) : [];
+    while (pPicks.length < pList.length) pPicks.push(null);
+    pPos = (resumeState && typeof resumeState.pos === "number") ?
+      Math.min(Math.max(resumeState.pos, 0), pList.length - 1) : 0;
+    pPicked = pPicks[pPos];
+    /* correct count + per-topic stats are recomputed from the saved picks,
+       so a resumed set can never disagree with what was actually answered */
+    pCorrect = 0; pStats = {};
+    pList.forEach(function (qi, pos) {
+      var q = bank.questions[qi];
+      if (!pStats[q.topic]) pStats[q.topic] = { topic: q.topic, total: 0, correct: 0 };
+      pStats[q.topic].total++;
+      if (pPicks[pos] !== null && pPicks[pos] === q.answer) { pCorrect++; pStats[q.topic].correct++; }
     });
     renderPractice();
   }
+  function savePracticeProgress() {
+    if (finished || mode !== "practice" || !pList.length) return;
+    store("ta-prac-" + slug, { label: pLabel, list: pList, pos: pPos, picks: pPicks });
+  }
+  function resumePractice(saved) { startPracticeSet(saved.list, saved.label || "", saved); }
 
   function renderPractice() {
     applyDir();
@@ -580,19 +815,24 @@
       b.addEventListener("click", function () {
         if (pPicked !== null) return;
         pPicked = oi;
+        pPicks[pPos] = oi;
         if (oi === q.answer) { pCorrect++; pStats[q.topic].correct++; }
+        savePracticeProgress();
         renderPractice();
       });
       opts.appendChild(b);
     });
     root.appendChild(opts);
+    var ptools = el("div", "q-tools");
+    ptools.appendChild(bookmarkButton(qi, null));
+    root.appendChild(ptools);
     if (pPicked !== null) {
       var exp = el("div", "r-exp practice-exp", q.explain);
       root.appendChild(exp);
       var nav = el("div", "quiz-nav");
       if (pPos < pList.length - 1) {
         var nb = el("button", "btn", S().nextQ);
-        nb.addEventListener("click", function () { pPos++; pPicked = null; renderPractice(); });
+        nb.addEventListener("click", function () { pPos++; pPicked = pPicks[pPos]; savePracticeProgress(); renderPractice(); });
         nav.appendChild(nb);
       } else {
         var fb = el("button", "btn", S().practiceDone);
@@ -610,6 +850,7 @@
 
   function finishPractice() {
     finished = true;
+    try { localStorage.removeItem("ta-prac-" + slug); } catch (e) {}
     var total = pList.length;
     var pct = total ? Math.round((pCorrect / total) * 100) : 0;
     var rows = Object.keys(pStats).map(function (t) {
@@ -622,6 +863,7 @@
     applyDir();
     root.innerHTML = "";
     var hero = el("div", "score-hero");
+    hero.appendChild(el("div", "score-label", S().practiceScoreLabel));
     hero.appendChild(el("div", "score-big", pCorrect + " / " + total));
     hero.appendChild(el("div", "score-sub", S().practiceDone + " · " + pLabel));
     root.appendChild(hero);

@@ -76,7 +76,7 @@
    ],
    "answer": 0,
    "topic": "Electrostatics",
-   "explain": "A dielectric polarises and increases the capacitance by the factor κ (the dielectric constant), so more charge can be stored at the same voltage."
+   "explain": "A dielectric polarises and increases the capacitance by the factor κ (the dielectric constant). Because this capacitor is isolated, its charge stays the same, so the voltage across the plates falls (V = Q/C)."
   },
   {
    "q": "Ohm's law states that, at constant temperature:",
@@ -184,7 +184,7 @@
    ],
    "answer": 3,
    "topic": "Electromagnetism",
-   "explain": "The magnetic force is always perpendicular to the velocity, so it changes only the direction of motion — it does no work and the speed stays constant; the particle moves in a circle."
+   "explain": "The magnetic force is always perpendicular to the velocity, so it changes only the direction of motion — it does no work and the speed stays constant; only the direction of motion changes (the path is a circle when the velocity is perpendicular to the field)."
   },
   {
    "q": "The SI unit of magnetic induction (B) is:",

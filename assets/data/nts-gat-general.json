@@ -523,7 +523,7 @@
    "explain": "In the forced row R, Q, P, S, T, U, T (seat 5) sits next to U (seat 6). Q is not in the middle pair alone, S is not at an end, and P is not next to R."
   },
   {
-   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nWhose day off is on Thursday?",
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K. N takes a day off later in the week than K.\n\nWhose day off is on Thursday?",
    "options": [
     "J",
     "K",
@@ -532,10 +532,10 @@
    ],
    "answer": 2,
    "topic": "Analytical Reasoning",
-   "explain": "L = Monday and M = Friday. J immediately before K must fit Tuesday–Wednesday (the only adjacent pair left), leaving Thursday for N."
+   "explain": "L = Monday and M = Friday, leaving Tuesday, Wednesday and Thursday for J, K and N. J immediately before K allows Tuesday–Wednesday or Wednesday–Thursday — but N must fall later than K, which rules out Wednesday–Thursday (that would put N on Tuesday, before K). So J = Tuesday, K = Wednesday, and Thursday is left for N."
   },
   {
-   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nK's day off is on:",
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K. N takes a day off later in the week than K.\n\nK's day off is on:",
    "options": [
     "Tuesday",
     "Wednesday",
@@ -544,10 +544,10 @@
    ],
    "answer": 1,
    "topic": "Analytical Reasoning",
-   "explain": "J immediately before K in the remaining days forces J = Tuesday, K = Wednesday."
+   "explain": "The adjacent pair J–K could sit on Tuesday–Wednesday or Wednesday–Thursday, but N must fall later in the week than K; the Wednesday–Thursday pairing would leave only Tuesday for N, which is earlier than K. So J = Tuesday and K = Wednesday."
   },
   {
-   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nWho takes a day off immediately after J?",
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K. N takes a day off later in the week than K.\n\nWho takes a day off immediately after J?",
    "options": [
     "K",
     "L",
@@ -559,7 +559,7 @@
    "explain": "J is Tuesday; the next day, Wednesday, is K's day off — exactly what 'immediately before' requires."
   },
   {
-   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K.\n\nHow many employees take their day off between L and M?",
+   "q": "Five employees — J, K, L, M and N — each take their weekly day off on a different weekday, Monday to Friday. L takes Monday. M takes Friday. J takes the day immediately before K. N takes a day off later in the week than K.\n\nHow many employees take their day off between L and M?",
    "options": [
     "One",
     "Two",

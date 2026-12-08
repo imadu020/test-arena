@@ -459,6 +459,176 @@ try {
   });
   check("report is honest when the attempt is not stored on this device", !!missRoot);
   domR2.window.close();
+
+  /* ---------- NEW (Phase 2 E1): flags, bookmarks, clear answer, filters, labels, practice save, guard, honesty notes ---------- */
+  const { toggleBookmarkIn, reviewCounts } = require(ROOT + "/assets/js/engine.js");
+
+  /* pure helpers: bookmark store round-trips, review counts are true */
+  let bm = toggleBookmarkIn({}, "ppsc-general-knowledge", 3);
+  bm = toggleBookmarkIn(bm, "ppsc-general-knowledge", 1);
+  check("E1 pure: bookmark store adds indices sorted per bank",
+    JSON.stringify(bm) === JSON.stringify({ "ppsc-general-knowledge": [1, 3] }));
+  bm = toggleBookmarkIn(bm, "ppsc-general-knowledge", 3);
+  bm = toggleBookmarkIn(bm, "ppsc-general-knowledge", 1);
+  check("E1 pure: bookmark store removes indices and drops the empty bank key",
+    JSON.stringify(bm) === "{}");
+  const rc = reviewCounts(
+    [{ picked: 0, isRight: true }, { picked: 1, isRight: false }, { picked: null, isRight: false }, { picked: null, isRight: false }],
+    [true, false, true, false]);
+  check("E1 pure: reviewCounts tallies all/right/wrong/skipped/flagged exactly",
+    rc.all === 4 && rc.right === 1 && rc.wrong === 1 && rc.skipped === 2 && rc.flagged === 2);
+
+  const unloadPrevented = (w) => {
+    const ev = new w.Event("beforeunload", { cancelable: true });
+    w.dispatchEvent(ev);
+    return ev.defaultPrevented === true;
+  };
+
+  /* --- main E1 flow on a fresh PPSC attempt --- */
+  const domF = await loadPage("/mock/ppsc-general-knowledge/");
+  const docF = domF.window.document;
+  const startF = await waitFor(() =>
+    [...docF.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")));
+  check("E1: no beforeunload guard on the intro screen", !unloadPrevented(domF.window));
+  startF.click(); await sleep(80);
+  check("E1: beforeunload guard registers once a timed attempt is in progress", unloadPrevented(domF.window));
+
+  /* flag Q1, then answer it correctly: palette must show answered+flagged */
+  docF.querySelector(".flag-btn").click(); await sleep(40);
+  docF.querySelectorAll(".opt")[bank.questions[0].answer].click(); await sleep(40);
+  const pal1 = docF.querySelectorAll(".palette button")[0];
+  check("E1: palette shows the answered+flagged state together",
+    pal1.classList.contains("done") && pal1.classList.contains("flagged") && pal1.classList.contains("now"));
+  check("E1: palette legend lists all five states",
+    docF.querySelectorAll(".palette-legend .legend-item").length === 5 &&
+    docF.querySelector(".palette-legend").textContent.includes("Answered + flagged") &&
+    docF.querySelector(".palette-legend").textContent.includes("Not seen yet"));
+  const progF = JSON.parse(domF.window.localStorage.getItem("ta-prog-ppsc-general-knowledge") || "{}");
+  check("E1: flag persists into the saved attempt state (ta-prog.flags)",
+    Array.isArray(progF.flags) && progF.flags[0] === true && progF.answers[0] === bank.questions[0].answer);
+  const progFStr = domF.window.localStorage.getItem("ta-prog-ppsc-general-knowledge");
+
+  /* bookmark Q2 (authored index 1, unshuffled) — store round-trips */
+  [...docF.querySelectorAll("button")].find(b => b.textContent.includes("Next")).click(); await sleep(40);
+  docF.querySelector(".bookmark-btn").click(); await sleep(30);
+  check("E1: bookmark toggle writes ta-bookmarks keyed by bank + authored index",
+    domF.window.localStorage.getItem("ta-bookmarks") === JSON.stringify({ "ppsc-general-knowledge": [1] }) &&
+    domF.window.TestArenaBookmarks.has("ppsc-general-knowledge", 1) === true);
+  docF.querySelector(".bookmark-btn").click(); await sleep(30);
+  const bmOff = domF.window.localStorage.getItem("ta-bookmarks");
+  check("E1: bookmark toggle off removes the entry", bmOff === "{}" || bmOff === null);
+  docF.querySelector(".bookmark-btn").click(); await sleep(30);
+  /* answer Q2 deliberately wrong, then finish: 1 right, 1 wrong, 48 skipped, 1 flagged */
+  docF.querySelectorAll(".opt")[(bank.questions[1].answer + 1) % 4].click(); await sleep(40);
+  [...docF.querySelectorAll("button")].find(b => b.textContent.includes("Finish")).click();
+  await sleep(150);
+  check("E1: results label the marks number unambiguously",
+    docF.querySelector(".score-label") && docF.querySelector(".score-label").textContent.includes("Score (marks after deduction)"));
+  check("E1: results label the accuracy number as % correct",
+    docF.querySelector(".score-accuracy") && docF.querySelector(".score-accuracy").textContent.includes("% correct") &&
+    docF.querySelector(".score-accuracy").textContent.includes("2%"));
+  check("E1: beforeunload guard is removed once results render", !unloadPrevented(domF.window));
+
+  /* review filters: chip counts true, show/hide exact */
+  const chips = Object.fromEntries([...docF.querySelectorAll(".filter-chip")].map(c => [c.getAttribute("data-filter"), c]));
+  check("E1: review filter chips carry true counts (All 50 / Wrong 1 / Skipped 48 / Flagged 1)",
+    chips.all.textContent.includes("(50)") && chips.wrong.textContent.includes("(1)") &&
+    chips.skipped.textContent.includes("(48)") && chips.flagged.textContent.includes("(1)"));
+  const visibleItems = () => [...docF.querySelectorAll(".review-item")].filter(i => i.style.display !== "none");
+  chips.wrong.click(); await sleep(30);
+  check("E1: Wrong filter shows exactly the 1 wrong item",
+    visibleItems().length === 1 && visibleItems()[0].getAttribute("data-cat") === "wrong");
+  chips.skipped.click(); await sleep(30);
+  check("E1: Skipped filter shows exactly the 48 skipped items",
+    visibleItems().length === 48 && visibleItems().every(i => i.getAttribute("data-cat") === "skipped"));
+  chips.flagged.click(); await sleep(30);
+  check("E1: Flagged filter shows exactly the flagged item, marked in the review",
+    visibleItems().length === 1 && visibleItems()[0].getAttribute("data-flagged") === "1" &&
+    visibleItems()[0].textContent.includes("Flagged for review"));
+  chips.all.click(); await sleep(30);
+  check("E1: All filter restores all 50 review items", visibleItems().length === 50);
+  /* bookmark from a review item (Q1, authored index 0) joins the same store */
+  docF.querySelectorAll(".review-item")[0].querySelector(".bookmark-btn").click(); await sleep(30);
+  check("E1: bookmarking from the review writes the same ta-bookmarks store",
+    domF.window.localStorage.getItem("ta-bookmarks") === JSON.stringify({ "ppsc-general-knowledge": [0, 1] }));
+  domF.window.close();
+
+  /* flag survives a simulated reload: seed a fresh page with the saved attempt */
+  const domFR = await loadPage("/mock/ppsc-general-knowledge/", (w) => {
+    w.localStorage.setItem("ta-prog-ppsc-general-knowledge", progFStr);
+  });
+  const docFR = domFR.window.document;
+  const resumeFR = await waitFor(() =>
+    [...docFR.querySelectorAll("button")].find(b => b.textContent.includes("Resume your unfinished attempt")));
+  check("E1: resume is offered after a reload with a flagged attempt saved", !!resumeFR);
+  resumeFR.click(); await sleep(80);
+  const palFR = docFR.querySelectorAll(".palette button")[0];
+  check("E1: flag + answer survive reload/resume (palette + flag button state)",
+    palFR.classList.contains("done") && palFR.classList.contains("flagged") &&
+    docFR.querySelector(".flag-btn").getAttribute("aria-pressed") === "true");
+  domFR.window.close();
+
+  /* clear answer changes the grade exactly: a wrong pick (−0.25) cleared -> 0 / 50, not −0.25 */
+  const domC = await loadPage("/mock/ppsc-general-knowledge/");
+  const docC = domC.window.document;
+  const startC = await waitFor(() =>
+    [...docC.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")));
+  startC.click(); await sleep(80);
+  docC.querySelectorAll(".opt")[(bank.questions[0].answer + 1) % 4].click(); await sleep(40);
+  check("E1 premise: answering marks the question attempted",
+    docC.querySelector(".q-count").textContent.includes("1 answered"));
+  docC.querySelector(".clear-btn").click(); await sleep(40);
+  check("E1: Clear answer un-answers the current question (counts as skipped)",
+    docC.querySelector(".q-count").textContent.includes("0 answered") &&
+    !docC.querySelectorAll(".palette button")[0].classList.contains("done"));
+  [...docC.querySelectorAll("button")].find(b => b.textContent.includes("Finish")).click();
+  await sleep(150);
+  check("E1: cleared answer grades exactly as skipped (0 / 50, not −0.25)",
+    docC.querySelector(".score-big") && docC.querySelector(".score-big").textContent.trim() === "0 / 50");
+  domC.window.close();
+
+  /* practice-mode save + resume (ECAT Differentiation, 7 questions) */
+  const domP2 = await loadPage("/mock/ecat-mathematics/");
+  const docP2 = domP2.window.document;
+  await waitFor(() => [...docP2.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")));
+  check("E1: ECAT intro carries the 400-mark scale honesty note",
+    docP2.getElementById("mock-root").textContent.includes("200 questions, 400 marks") &&
+    docP2.getElementById("mock-root").textContent.includes("multiply this mock's score by 8"));
+  docP2.querySelector(".topic-select").value = "Differentiation";
+  [...docP2.querySelectorAll("button")].find(b => b.textContent.includes("Start practice")).click();
+  await sleep(60);
+  docP2.querySelectorAll(".opt")[diffQs[0].answer].click(); await sleep(40);
+  [...docP2.querySelectorAll("button")].find(b => b.textContent.includes("Next question")).click(); await sleep(40);
+  docP2.querySelectorAll(".opt")[0].click(); await sleep(40);
+  const pracSaved = JSON.parse(domP2.window.localStorage.getItem("ta-prac-ecat-mathematics") || "null");
+  check("E1: practice progress is saved (ta-prac-<slug> with position + picks)",
+    !!pracSaved && pracSaved.pos === 1 && Array.isArray(pracSaved.picks) &&
+    pracSaved.picks[0] === diffQs[0].answer && pracSaved.picks[1] === 0 && pracSaved.list.length === 7);
+  check("E1: no beforeunload guard in untimed practice mode", !unloadPrevented(domP2.window));
+  const pracStr = domP2.window.localStorage.getItem("ta-prac-ecat-mathematics");
+  domP2.window.close();
+  const domP3 = await loadPage("/mock/ecat-mathematics/", (w) => {
+    w.localStorage.setItem("ta-prac-ecat-mathematics", pracStr);
+  });
+  const docP3 = domP3.window.document;
+  const resumePracBtn = await waitFor(() =>
+    [...docP3.querySelectorAll("button")].find(b => b.textContent.includes("Resume saved practice")));
+  check("E1: returning to the mock offers practice resume", !!resumePracBtn);
+  resumePracBtn.click(); await sleep(60);
+  check("E1: practice resume restores position 2 of 7 with the saved pick's feedback shown",
+    docP3.querySelector(".q-count") && docP3.querySelector(".q-count").textContent.includes("question 2 of 7") &&
+    !!docP3.querySelector(".opt.right") && !!docP3.querySelector(".practice-exp"));
+  domP3.window.close();
+
+  /* MDCAT honesty note on the engine-rendered intro */
+  const domMD = await loadPage("/mock/mdcat-biology/");
+  const mdNote = await waitFor(() => {
+    const r = domMD.window.document.getElementById("mock-root");
+    return r && r.textContent.includes("covers Biology only") ? r : null;
+  });
+  check("E1: MDCAT mock intro states Biology-only scope on the mock page itself",
+    !!mdNote && mdNote.textContent.includes("Chemistry, Physics, English and Logical Reasoning"));
+  domMD.window.close();
   window.close();
 } finally {
   server.close();

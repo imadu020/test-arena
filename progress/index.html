@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
 <title>My Progress — Your Mock Scores, Weak Topics & Trend by Category | Test Arena</title>
 <meta name="description" content="Your Test Arena progress on this device: attempts, best and latest scores, weak topics and trend for every category — built from your own saved mock attempts. Free, no sign-up.">
 <link rel="canonical" href="https://test-arena-1nz.pages.dev/progress/">
@@ -50,6 +51,65 @@
 </div>
 <script>window.TA_PROGRESS_CATS = [{"slug": "ppsc-general-knowledge", "name": "PPSC General Knowledge Mock", "cat": "ppsc", "catname": "PPSC"}, {"slug": "mdcat-biology", "name": "MDCAT Biology Mock", "cat": "mdcat", "catname": "MDCAT"}, {"slug": "matric-maths", "name": "Matric Mathematics Mock (Class 10)", "cat": "matric", "catname": "Matric"}, {"slug": "ecat-mathematics", "name": "ECAT Mathematics Mock", "cat": "ecat", "catname": "ECAT"}, {"slug": "inter-physics", "name": "Inter Physics Mock (Class 12)", "cat": "inter", "catname": "Inter"}, {"slug": "css-english", "name": "CSS English Mock (Precis & Composition)", "cat": "css-pms", "catname": "CSS & PMS"}, {"slug": "fpsc-general-knowledge", "name": "FPSC General Knowledge Mock", "cat": "fpsc", "catname": "FPSC"}, {"slug": "nts-gat-general", "name": "NTS GAT General Mock", "cat": "nts", "catname": "NTS"}, {"slug": "army-initial-test", "name": "Armed Forces Initial Test Mock", "cat": "armed-forces", "catname": "Armed Forces"}];</script>
 <script src="/assets/js/progress.js" defer></script>
+
+<section>
+  <h2>Bookmarked questions</h2>
+  <p class="small">Questions you saved with the ☆ button during a mock or practice session, kept in this browser only.</p>
+  <div id="ta-bookmarks-root"><p class="small">Loading your bookmarks…</p></div>
+</section>
+<script>
+(function () {
+  var root = document.getElementById("ta-bookmarks-root");
+  if (!root) return;
+  var names = {};
+  (window.TA_PROGRESS_CATS || []).forEach(function (m) { names[m.slug] = m.name; });
+  var map = {};
+  try { map = JSON.parse(localStorage.getItem("ta-bookmarks") || "{}"); } catch (e) { map = {}; }
+  if (!map || typeof map !== "object" || Array.isArray(map)) map = {};
+  var slugs = Object.keys(map).filter(function (s) { return Array.isArray(map[s]) && map[s].length; });
+  root.innerHTML = "";
+  if (!slugs.length) {
+    var empty = document.createElement("div");
+    empty.className = "note-box";
+    empty.textContent = "No bookmarks yet — tap ☆ on any question to save it here.";
+    root.appendChild(empty);
+    return;
+  }
+  slugs.forEach(function (slug) {
+    var box = document.createElement("div");
+    box.className = "practice-box bookmarks-box";
+    var h = document.createElement("h3");
+    h.textContent = names[slug] || slug;
+    box.appendChild(h);
+    var list = document.createElement("div");
+    list.className = "ta-bookmarks-list";
+    box.appendChild(list);
+    root.appendChild(box);
+    fetch("/assets/data/" + slug + ".json").then(function (r) {
+      if (!r.ok) throw new Error("bank missing");
+      return r.json();
+    }).then(function (bank) {
+      map[slug].forEach(function (ix) {
+        var q = bank.questions[ix];
+        if (!q) return;
+        var a = document.createElement("a");
+        a.className = "bookmark-item";
+        a.href = "/mock/" + slug + "/";
+        a.textContent = (ix + 1) + ". " + q.q;
+        list.appendChild(a);
+      });
+    }).catch(function () {
+      map[slug].forEach(function (ix) {
+        var d = document.createElement("div");
+        d.className = "bookmark-item";
+        d.textContent = "Question " + (ix + 1) + " — open the mock to view it";
+        list.appendChild(d);
+      });
+    });
+  });
+})();
+</script>
+
 <section>
   <h2>Turn the scores into a plan</h2>
   <p>Your weak topics are only useful if they land on a calendar. The <a href="/plan/"><strong>exam-day plan</strong></a> spreads your category's full syllabus week by week up to your exam date — with your weakest topics scheduled first and repeated — and every saved attempt above has its own printable report.</p>
@@ -70,5 +130,6 @@
   </div>
 </footer>
 <script src="/assets/js/ads.js" defer></script>
+<script>(function(){if(!("IntersectionObserver" in window))return;var els=document.querySelectorAll(".reveal");if(!els.length)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.1});els.forEach(function(el){io.observe(el);});})();</script>
 </body>
 </html>
