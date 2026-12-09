@@ -485,5 +485,6 @@
    "explain": "Fuel use is proportional: 8 × (350/100) = 8 × 3.5 = 28 liters. (43.75 divides 350 by 8, the wrong operation.)",
    "topic": "Integrating Essential Skills"
   }
- ]
+ ],
+ "calculator": true
 }

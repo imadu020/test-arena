@@ -12,11 +12,12 @@ Past-Paper Pattern (original, modelled on the body's official free sample
 paper + past-paper patterns, credited on the exam page). Nothing here is an
 official paper unless a page explicitly says the body publishes it free and
 links it — Test Arena never reproduces official papers."""
-import json, os, re
+import json, os, re, datetime
+import html as _html
 
 BASE = "https://test-arena-1nz.pages.dev"
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CHECKED = "8 December 2026"
+CHECKED = "9 December 2026"
 DISCLAIMER = ("Test Arena is a free practice site. Its mock tests are original practice material written "
               "against published syllabi and exam patterns — they are not official papers, and taking a mock "
               "here does not register you for any real test. Always confirm dates, fees and rules on the "
@@ -30,6 +31,8 @@ NAV = [("Mock tests", "/#mocks"), ("Test types", "/#categories"), ("By country",
 
 
 def head(title, desc, path, ld_extra="", noindex=False):
+    if len(desc) > 160:  # search snippets truncate ~160; trim at a word boundary
+        desc = desc[:157].rsplit(" ", 1)[0].rstrip(",;:") + "…"
     url = BASE + path
     ld = ('{"@context":"https://schema.org","@type":"WebSite","name":"Test Arena","url":"' + BASE + '/"}')
     robots = '<meta name="robots" content="noindex, follow">' if noindex else ''
@@ -52,7 +55,9 @@ def head(title, desc, path, ld_extra="", noindex=False):
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}/assets/og.png">
+<meta property="og:image:alt" content="Test Arena — free timed mock tests with explanations and weak-topic reports">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{BASE}/assets/og.png">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
@@ -195,24 +200,90 @@ def foot():
   </div>
 </footer>
 <script src="/assets/js/ads.js" defer></script>
-<script>(function(){{if(!("IntersectionObserver" in window))return;var els=document.querySelectorAll(".reveal");if(!els.length)return;var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target);}}}});}},{{threshold:.1}});els.forEach(function(el){{io.observe(el);}});}})();</script>
+<script>(function(){{var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){{els.forEach(function(el){{el.classList.add("in");}});return;}}if(!els.length)return;var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target);}}}});}},{{threshold:.1}});els.forEach(function(el){{io.observe(el);}});}})();</script>
 </body>
 </html>
 """
 
 
-def breadcrumb_ld(title, path):
+def crumbs_for(path, title):
+    """Full trail: Home → Country → Exam → Type → page (only levels that exist)."""
     label = title.split(" — ")[0].split(" | ")[0]
+    parts = [p for p in path.split("/") if p]
+    home = ("Test Arena", "/")
+    if not parts:
+        return []
+    def country_crumb(cat):
+        cname = cat.get("country", "Pakistan")
+        for co in COUNTRIES:
+            if co["name"] == cname:
+                return (cname, "/" + co["slug"] + "/")
+        return None
+    if parts[0] == "mock" and len(parts) == 2 and parts[1] in MOCK_BY_SLUG:
+        m = MOCK_BY_SLUG[parts[1]]
+        cat = CAT_BY_SLUG[m["cat"]]
+        trail = [home]
+        cc = country_crumb(cat)
+        if cc: trail.append(cc)
+        trail.append((cat["name"], "/" + cat["slug"] + "/"))
+        if parts[1] in TYPE_BY_MOCK:
+            t = TYPE_BY_MOCK[parts[1]]
+            trail.append((t["name"], "/" + cat["slug"] + "/" + t["slug"] + "/"))
+        trail.append((m["name"], None))
+        return trail
+    if len(parts) == 2 and parts[0] in CAT_BY_SLUG:
+        cat = CAT_BY_SLUG[parts[0]]
+        for t in cat.get("types", []):
+            if t["slug"] == parts[1]:
+                trail = [home]
+                cc = country_crumb(cat)
+                if cc: trail.append(cc)
+                trail.append((cat["name"], "/" + cat["slug"] + "/"))
+                trail.append((t["name"], None))
+                return trail
+    if len(parts) == 1 and parts[0] in CAT_BY_SLUG:
+        cat = CAT_BY_SLUG[parts[0]]
+        trail = [home]
+        cc = country_crumb(cat)
+        if cc: trail.append(cc)
+        trail.append((cat["name"], None))
+        return trail
+    if len(parts) == 1:
+        for co in COUNTRIES:
+            if co["slug"] == parts[0]:
+                return [home, (co["name"], None)]
+    return [home, (label, None)]
+
+
+def breadcrumb_ld(title, path):
+    trail = crumbs_for(path, title)
+    if not trail:
+        return ""
     data = {"@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Test Arena", "item": BASE + "/"},
-                {"@type": "ListItem", "position": 2, "name": label, "item": BASE + path}]}
+                {"@type": "ListItem", "position": i + 1, "name": name,
+                 **({"item": BASE + href} if href else {})}
+                for i, (name, href) in enumerate(trail)]}
     return '<script type="application/ld+json">' + json.dumps(data) + '</script>'
+
+
+def breadcrumb_html(path, title):
+    trail = crumbs_for(path, title)
+    if not trail:
+        return ""
+    bits = []
+    for name, href in trail:
+        if href:
+            bits.append(f'<a href="{href}">{name}</a>')
+        else:
+            bits.append(f'<span aria-current="page">{name}</span>')
+    return '<nav class="crumbs" aria-label="Breadcrumb">' + '<span class="sep">›</span>'.join(bits) + '</nav>'
 
 
 def page(title, desc, path, body, ld_extra=""):
     if path != "/":
         ld_extra = ld_extra + breadcrumb_ld(title, path)
+        body = breadcrumb_html(path, title) + body
     return head(title, desc, path, ld_extra) + body + (directory() if path == "/" else "") + foot()
 
 
@@ -232,8 +303,8 @@ MOCKS = [
      "meta": "50 questions · 40 minutes · no negative marking"},
     {"slug": "ecat-mathematics", "name": "ECAT Mathematics Mock",
      "cat": "ecat", "catname": "ECAT",
-     "blurb": "50 FSc-level mathematics MCQs — algebra, trigonometry, calculus, geometry, matrices and probability — with the ECAT's +4/−1 marking ratio switched on.",
-     "meta": "50 questions · 50 minutes · −0.25 per wrong answer (the +4/−1 ratio)"},
+     "blurb": "50 FSc-level mathematics MCQs — algebra, trigonometry, calculus, geometry, matrices and probability — with ECAT's current marking: +4 per correct answer and no deduction for a wrong one.",
+     "meta": "50 questions · 50 minutes · no negative marking"},
     {"slug": "inter-physics", "name": "Inter Physics Mock (Class 12)",
      "cat": "inter", "catname": "Inter",
      "blurb": "50 objective MCQs on the Class 12 FSc physics syllabus — electrostatics, current, magnetism, induction, electronics, modern and nuclear physics — with an explanation for every answer.",
@@ -308,11 +379,11 @@ MOCKS = [
      "cat": "usat", "catname": "USAT",
      "blurb": "50 original MCQs scaled from USAT Part I for computer-science students — 13 verbal, 17 quantitative, and a 20-question subject block where Computer Science carries the largest share (9), with Physics and Mathematics — the code questions were compiled and run to check them. Part I only, like every honest USAT mock.",
      "meta": "50 questions · 65 minutes · no negative marking"},
-    {"slug": "hat-ii-mock", "name": "HAT Mock Test — HAT-II (Management Sciences & Business Education)",
+    {"slug": "hat-ii-mock", "name": "HAT-II Mock Test (Management & Business)",
      "cat": "hat", "catname": "HAT",
      "blurb": "50 original MCQs at HAT-II's official 30/40/30 weights — analytical reasoning is the biggest section for management and business graduates — at the real test's pace, every answer explained.",
      "meta": "50 questions · 60 minutes · no negative marking"},
-    {"slug": "net-business-mock", "name": "NET Business Studies & Social Sciences Mock Test (NUST pattern)",
+    {"slug": "net-business-mock", "name": "NET Business & Social Sciences Mock (NUST)",
      "cat": "net", "catname": "NET (NUST)",
      "blurb": "50 original MCQs in the NET Business paper's exact split — 25 quantitative mathematics, 25 English — for BBA, social sciences, LLB and humanities applicants to NUST.",
      "meta": "50 questions · 45 minutes · no negative marking"},
@@ -352,6 +423,22 @@ MOCKS = [
      "cat": "neet", "catname": "NEET-UG",
      "blurb": "60 original MCQs in NEET-UG's exact proportions — Biology 30 (Botany + Zoology), Physics 15, Chemistry 15 — with the real +4/−1 marking ratio. A scaled practice sitting of the 180-question paper; NTA publishes answer keys, not past papers, so every question here is original.",
      "meta": "60 questions · 60 minutes · −0.25 per wrong answer (the +4/−1 ratio)"},
+    {"slug": "ucat-verbal-reasoning", "name": "UCAT Verbal Reasoning Mock",
+     "cat": "ucat", "catname": "UCAT",
+     "blurb": "44 questions on 11 original passages at the real subtest's full length and pace — True / False / Can't Tell and inference items, every one decidable from its passage alone, with the deciding detail named in every explanation.",
+     "meta": "44 questions · 22 minutes · no negative marking"},
+    {"slug": "ucat-decision-making", "name": "UCAT Decision Making Mock",
+     "cat": "ucat", "catname": "UCAT",
+     "blurb": "30 single-answer questions — logical puzzles, syllogism conclusions, probability, Venn logic, arguments and assumptions — at the real subtest's pace. The drag-and-drop types an MCQ engine cannot mark honestly are excluded, and the set says so.",
+     "meta": "30 questions · 32 minutes · no negative marking"},
+    {"slug": "ucat-quantitative-reasoning", "name": "UCAT Quantitative Reasoning Mock",
+     "cat": "ucat", "catname": "UCAT",
+     "blurb": "36 questions across 9 original data sets at the real subtest's full length — percentages, ratios, rates, averages, currency, tax, measures and probability — with the on-screen calculator the real test allows, and full arithmetic in every explanation.",
+     "meta": "36 questions · 26 minutes · no negative marking"},
+    {"slug": "ucat-situational-judgement", "name": "UCAT Situational Judgement Mock",
+     "cat": "ucat", "catname": "UCAT",
+     "blurb": "40 original scenarios from medical school and junior-doctor life, judged on the real four-point appropriateness scale and keyed to GMC Good Medical Practice principles — patient safety, honesty, confidentiality, consent and knowing when to escalate.",
+     "meta": "40 questions · 15 minutes · no negative marking"},
 ]
 
 
@@ -368,8 +455,31 @@ def mock_kind(m):
     return m.get("kind", "Practice Bank")
 
 
+def _samples_block(m):
+    """First questions of the bank, server-rendered with answers marked —
+    crawlers and no-JS visitors see real content, and a student can judge
+    the mock's level before starting it."""
+    bank = load_bank(m["slug"])
+    items = []
+    for i, q in enumerate(bank["questions"][:8]):
+        opts = "".join(
+            f'<li class="right">{_html.escape(o)} ✓ correct</li>' if oi == q["answer"]
+            else f'<li>{_html.escape(o)}</li>'
+            for oi, o in enumerate(q["options"]))
+        items.append(
+            f'<div class="sample-q"><p class="s-q">{i + 1}. {_html.escape(q["q"])}</p>'
+            f'<ol type="A">{opts}</ol>'
+            f'<p class="s-exp"><strong>Why:</strong> {_html.escape(q["explain"])}</p></div>')
+    return ('<section class="samples"><h2>Sample questions from this mock (with answers)</h2>'
+            + "".join(items) +
+            '<p class="small">These are the first questions of the live mock above — '
+            'the full set runs under the real clock with a topic-by-topic report at the end.</p></section>')
+
+
 def mock_page(m):
     kind = mock_kind(m)
+    bank = load_bank(m["slug"])
+    n_q, n_min = len(bank["questions"]), bank["minutes"]
     if m.get("note"):
         note = m["note"]
     elif kind == "Past-Paper Pattern":
@@ -387,6 +497,7 @@ def mock_page(m):
 </section>
 <div class="mock-shell" id="mock-root" data-test="{m['slug']}">
   <p>Loading the test…</p>
+  <noscript><p>This mock test needs JavaScript to run. The sample questions below are from this same mock, and the full pattern is on <a href="/{m['cat']}/">the {m['catname']} page</a>.</p></noscript>
 </div>
 <div class="note-box"><strong>Track it in <a href="/progress/">My Progress</a>.</strong> Every attempt on this device is saved in your own browser — your progress page shows attempts, best and latest scores, weak topics and your trend for every category. Free, no sign-up, saved on this device only.</div>
 <section>
@@ -401,9 +512,16 @@ def mock_page(m):
   </div>
   <p class="small">{note} Pattern facts: <a href="/{m['cat']}/">the {m['catname']} page</a>.</p>
 </section>
+{_samples_block(m)}
 <script src="/assets/js/engine.js" defer></script>"""
-    return page(f"{m['name']} — Free Timed Mock Test | Test Arena",
-                f"Take the free {m['name']} online: {m['meta']}. Timed, auto-marked, with a per-topic weak-area report and an explanation for every answer.",
+    _t = TYPE_BY_MOCK.get(m["slug"])
+    if _t:
+        body = body.replace('<p class="lede">' + m['blurb'] + '</p>',
+            '<p class="lede">' + m['blurb'] + '</p>' + chr(10) + '  <p><a class="btn ghost" href="/'
+            + m['cat'] + '/' + _t['slug'] + '/">← All ' + m['catname'] + ' types &amp; the full pattern</a></p>', 1)
+    return page(f"{m['name']} | Free Mock Test",
+                f"Free {m['name']} online — {n_q} questions in {n_min} minutes. Timed, auto-marked, "
+                "every answer explained, with a weak-topic report. No sign-up.",
                 "/mock/" + m["slug"] + "/", body, mock_ld(m))
 
 
@@ -433,30 +551,30 @@ CATEGORIES = [
                   "FSc Pre-Engineering & ICS: Mathematics/Computer Science, Physics, Chemistry — the ECAT base"],
      "mock": "inter-physics"},
     {"slug": "mdcat", "name": "MDCAT",
-     "title": "MDCAT Pattern & Syllabus — 200 MCQs, PMDC Rules, Free Biology Mock",
-     "desc": "The MDCAT as PMDC publishes it: 200 MCQs, 3.5 hours, no negative marking, subject weights (Biology 68, Chemistry 54, Physics 54, English 18, Logic 6) — plus a free 50-question biology mock.",
+     "title": "MDCAT Pattern 2026 — 180 MCQs, PMDC Rules, Free Mock",
+     "desc": "The MDCAT as PMDC's curriculum publishes it: 180 MCQs in 3 hours, no negative marking — Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9 — plus a free 50-question Biology mock.",
      "lede": "One national test decides medical and dental admissions across Pakistan. The pattern is fixed by the Pakistan Medical & Dental Council (PMDC) — the only honest way to prepare for it is timed practice on that exact pattern.",
      "facts": [("Conducted by", "Pakistan Medical & Dental Council (PMDC) — a single national paper"),
-               ("Total MCQs", "200, in 3 hours 30 minutes"),
-               ("Subject weight", "Biology 68 · Chemistry 54 · Physics 54 · English 18 · Logical Reasoning 6"),
+               ("Total MCQs", "180, in 3 hours (PMDC MDCAT Curriculum 2025, which PMDC confirms applies to MDCAT 2026)"),
+               ("Subject weight", "Biology 81 · Chemistry 45 · Physics 36 · English 9 · Logical Reasoning 9"),
                ("Negative marking", "None — attempting every question costs nothing"),
-               ("Passing marks", "Set by PMDC for each admission cycle — most recently 55% for MBBS and 50% for BDS admissions")],
+               ("Passing marks", "55% for MBBS and 50% for BDS admissions, per the PMDC curriculum")],
      "syllabus": ["Biology: biological molecules, cell structure, microbiology, enzymes, bioenergetics, human physiology (digestion, respiration, circulation, immunity, coordination, reproduction), genetics, evolution",
                   "Plus Chemistry, Physics, English and Logical Reasoning units from the same PMDC syllabus"],
      "mock": "mdcat-biology"},
     {"slug": "ecat", "name": "ECAT",
-     "title": "ECAT Pattern — UET Entry Test, 100 MCQs, +4/−1 Marking",
-     "desc": "The UET combined engineering entry test (ECAT): 100 MCQs, 400 marks, +4 for a correct answer and −1 for a wrong one, across Mathematics, Physics, Chemistry and English.",
-     "lede": "ECAT is the gate to UET and Punjab's public engineering universities — and the only major entry test here with punishing negative marking. Blank answers are a strategy in ECAT; guessing is a cost. The mathematics mock below runs on the same +4/−1 ratio, so the strategy lesson carries over exactly.",
+     "title": "ECAT Pattern 2026 — 100 MCQs, No Negative Marking",
+     "desc": "The UET combined engineering entry test (ECAT): 100 MCQs, 400 marks, +4 for a correct answer and no deduction for a wrong one under UET's current rules, across Mathematics, Physics, Chemistry and English.",
+     "lede": "ECAT is the gate to UET and Punjab's public engineering universities. Under UET's current rules (Fall 2026 announcement) a wrong answer costs nothing — there is no negative marking — so the winning strategy is the opposite of the old one: attempt every single question. The mathematics mock below runs on the same no-deduction rule.",
      "facts": [("Conducted by", "University of Engineering & Technology (UET) Lahore — the combined entry test for public-sector engineering institutions in Punjab"),
                ("Total MCQs", "100, carrying 400 marks"),
-               ("Marking", "+4 for each correct answer, −1 for each wrong answer — negative marking applies"),
+               ("Marking", "+4 for each correct answer, no deduction for a wrong answer — UET's current rules (Fall 2026) have NO negative marking; earlier cycles deducted −1, so check the current admission announcement before test day"),
                ("Subject weight", "Mathematics 30 · Physics 30 · Chemistry 30 · English 10"),
                ("Time", "100 minutes")],
      "syllabus": ["Mathematics, Physics and Chemistry from the FSc (Pre-Engineering) syllabus, plus English comprehension"],
      "mock": "ecat-mathematics"},
     {"slug": "university-entry-tests", "name": "University Entry Tests",
-     "title": "University Entry Tests in Pakistan — NET, HAT, USAT & University Tests",
+     "title": "University Entry Tests — NET, HAT, USAT Patterns",
      "desc": "How university admission tests work in Pakistan: NUST NET, HEC's HAT and USAT, and the own-tests of universities like GIKI, PIEAS and COMSATS — patterns compared.",
      "lede": "Beyond MDCAT and ECAT, every major university runs or accepts its own admission test. Patterns differ sharply — NUST's NET is a 200-MCQ marathon, HEC's tests serve whole groups of universities — so the first preparation step is knowing which pattern you are actually facing.",
      "facts": [("NUST NET", "200 MCQs in about 3 hours, drawn mainly from the FSc syllabus, held in multiple series each year"),
@@ -478,7 +596,7 @@ CATEGORIES = [
                   "Optional subjects are chosen from FPSC's published groups — one subject from most groups, within the 600-mark ceiling"],
      "mock": "css-english"},
     {"slug": "ppsc", "name": "PPSC",
-     "title": "PPSC Test Pattern — One-Paper MCQ Tests, 100 Questions, 90 Minutes",
+     "title": "PPSC Test Pattern — One-Paper MCQs, 100 Qs, 90 Minutes",
      "desc": "How PPSC tests work: the one-paper MCQ format (100 questions, 90 minutes, 0.25 negative marking), the subject/GK split, and a free 50-question general knowledge mock in the real PPSC pattern.",
      "lede": "PPSC fills most Punjab government posts through one-paper MCQ tests. The format never changes — 100 questions, 90 minutes, a quarter-mark lost for every wrong answer — which makes it the most trainable test in Pakistan. The mock below is a 50-question timed paper in the real PPSC pattern, with the real −0.25 negative marking — half the length of the real paper, on the same rules.",
      "facts": [("Conducted by", "Punjab Public Service Commission"),
@@ -509,7 +627,7 @@ CATEGORIES = [
                   "NAT categories follow your class-12 subject group (pre-medical, pre-engineering, computer science, commerce, arts)"],
      "mock": "nts-gat-general"},
     {"slug": "armed-forces", "name": "Armed Forces Initial Tests",
-     "title": "Army, Navy & PAF Initial Tests — Intelligence + Academic Pattern",
+     "title": "Armed Forces Initial Tests — Intelligence + Academic Pattern",
      "desc": "How Pakistan's armed forces initial tests work: verbal and non-verbal intelligence tests plus academic papers at selection centres, then medical, interview and ISSB for commissioned courses.",
      "lede": "Every commissioned route — PMA Long Course, PAF GDP, PN Cadet — starts with the same filter: a computer-based initial test of intelligence and academics at a selection centre. It is a speed test above all: the intelligence sections reward fast pattern-spotting, which is exactly what the timed mock below trains.",
      "facts": [("Stages", "Online registration → initial test at an Army/Pak Navy/PAF selection centre → initial medical → interview → ISSB (for commissioned courses) → final medical and merit list"),
@@ -544,7 +662,7 @@ CATEGORIES = [
                   "General: English, Pakistan studies, basic mathematics and IQ"],
      "mock": None},
     {"slug": "usat", "name": "USAT",
-     "title": "USAT Pattern & Syllabus — HEC Undergraduate Studies Admission Test, 75 MCQs + Essays",
+     "title": "USAT Pattern & Syllabus — HEC Test, MCQs + Essays, Free Mock",
      "desc": "HEC's Undergraduate Studies Admission Test (USAT), run by the Education Testing Council: 100 marks — 75 MCQs in Part I plus two written essays in Part II — across six categories, with a 50/100 qualifying score, plus free USAT-E mocks.",
      "lede": "USAT is HEC's standardised admission test for undergraduate programmes, run by the Education Testing Council (ETC) for students with 12 years of education — and it is also the test HEC undergraduate scholarship applicants must qualify in at 50 out of 100. Unusually, it is not all multiple choice: Part II is two written essays worth a quarter of the marks, so our mocks train Part I honestly and say so.",
      "facts": [("Conducted by", "Education Testing Council (ETC), Higher Education Commission (HEC), Pakistan — registration at etc.hec.gov.pk"),
@@ -640,7 +758,7 @@ CATEGORIES = [
                        "HEC's page lists the official USAT-COM sample paper alongside the other five categories.")],
          "note": "<strong>Honest state:</strong> the USAT-COM mock is in preparation. The verbal + quantitative core (45 of 75 marks) is identical across categories — train it today with the live USAT mocks on the hub."}]},
     {"slug": "hat", "name": "HAT",
-     "title": "HAT Pattern & Syllabus — HEC Higher Education Aptitude Test, 100 MCQs",
+     "title": "HAT Pattern — HEC Aptitude Test, 100 MCQs & Free Mock",
      "desc": "HEC's Higher Education Aptitude Test (HAT) by ETC: 100 MCQs in 120 minutes for MS/MPhil/PhD admission and HEC scholarships — all five category weights, qualifying 50/100, validity 2 years, plus a free HAT-I mock and sample-style practice.",
      "lede": "HAT is the gate HEC puts in front of graduate study: MS/MPhil and PhD admissions and HEC's own postgraduate scholarships all screen through it. One paper, 100 MCQs, three reasoning sections — but the section weights change with your field, so the first preparation step is knowing your category's split. The HAT-I mock below (Engineering & IT) runs at that category's real 30/30/40 weights.",
      "facts": [("Conducted by", "Education Testing Council (ETC), Higher Education Commission (HEC), Pakistan"),
@@ -718,7 +836,7 @@ CATEGORIES = [
                        "ETC's free general sample — a 10/10/10 style sampler (the real category weights are 40/30/30).")],
          "note": "<strong>Honest state:</strong> the HAT-General mock is in preparation. The official sample above shows the question style; our hub mocks train the same skills at the same 40/30/30 weights (HAT-IV) today."}]},
     {"slug": "net", "name": "NET (NUST Entry Test)",
-     "title": "NET Pattern — NUST Entry Test, 200 MCQs, Section Weights & Free Mocks",
+     "title": "NET Pattern — NUST Entry Test, 200 MCQs & Free Mocks",
      "desc": "The NUST Entry Test (NET-Engineering): 200 MCQs in 180 minutes — Mathematics 50%, Physics 30%, English 20%, no negative marking — the same paper for Engineering and BS Computer Science, plus free pattern-true mocks.",
      "lede": "NET is NUST's own admission test, held in four series a year, and your best score counts. One paper serves every Engineering programme AND Computing — there is no separate computer-science paper — and its weights are lopsided: half the paper is mathematics. The mocks below are built in exactly those weights, at practice length.",
      "facts": [("Conducted by", "National University of Sciences & Technology (NUST), Islamabad — conducted by NUST itself"),
@@ -782,7 +900,7 @@ CATEGORIES = [
          "downloads": ["formula-sheet-net-fast", "study-plan-template"],
          "note": "<strong>Honest state:</strong> the Natural Sciences mock is in preparation. Its two sections mirror the Business paper's — train quantitative mathematics and English with the NET Business mock on the hub today."}]},
     {"slug": "fast", "name": "FAST-NUCES Admission Test",
-     "title": "FAST-NUCES Admission Test Pattern — 70% Mathematics, Sections & Free Mocks",
+     "title": "FAST-NUCES Test Pattern — 70% Maths, Sections & Free Mocks",
      "desc": "The FAST-NUCES (National University of Computer and Emerging Sciences) admission test for Computing: Advanced Mathematics 50%, Basic Mathematics 20%, Analytical Skills & IQ 20%, English 10% — plus free original mocks in the official weights.",
      "lede": "FAST-NUCES built its name on computing, and its admission test is a mathematics test in disguise: 70% of the Computing paper is maths, there is no physics or chemistry section, and calculators are banned — speed with a pen is the skill being measured. The mocks below follow the official section weights exactly.",
      "facts": [("Conducted by", "National University of Computer and Emerging Sciences (FAST-NUCES / FAST-NU), Pakistan"),
@@ -799,7 +917,7 @@ CATEGORIES = [
      "mocks": ["fast-nuces-mock", "fast-past-paper-pattern"]},
     {"slug": "sat", "name": "SAT (Digital)",
      "country": "United States",
-     "title": "SAT Pattern & Syllabus — Digital SAT Sections, Timing, Scoring & Free Full-Length Mocks",
+     "title": "Digital SAT Pattern — Sections, Timing, Scoring & Free Mocks",
      "desc": "The digital SAT on the College Board blueprint: Reading & Writing (54 questions, 64 minutes) and Math (44 questions, 70 minutes), scored 400–1600, no negative marking — plus free full-length original section mocks and the official free practice sources.",
      "lede": "The SAT is the world's most-taken university admission test, run by the College Board and sat by students everywhere for US admissions. Since 2023 it is fully digital and adaptive: each section has two modules, and the second module's difficulty depends on how you did in the first. Both sections are here at full official length — with one honesty note: a static mock cannot adapt or produce the official 200–800 section scores, and ours says so rather than inventing a conversion.",
      "facts": [("Conducted by", "College Board (United States) — taken worldwide for admission to US universities and many others"),
@@ -837,7 +955,7 @@ CATEGORIES = [
          "mocks": ["sat-math"],
          "downloads": ["sat-model-paper-math", "formula-sheet-sat-act", "study-plan-template"]}]},
     {"slug": "act", "name": "ACT", "country": "United States",
-     "title": "ACT Pattern — Enhanced ACT Sections, Composite Score & Free Practice Sets",
+     "title": "ACT Pattern — Sections, Composite Score & Free Practice",
      "desc": "The Enhanced ACT as ACT publishes it: English 50, Math 45, Reading 36 (Composite = their average, 1–36), optional Science excluded from the Composite — plus free original practice sets for all four sections and printable model papers.",
      "lede": "The ACT is America's other great admission test — and since September 2025 it is the Enhanced ACT: shorter, with Science made optional and removed from the Composite score. Most prep material online still describes the old test. This page states the current blueprint from ACT's own publications, and our practice sets follow it — four options per question (Math dropped its fifth), real per-question pacing, and an honest scaled length.",
      "facts": [("Conducted by", "ACT Education Corp. (United States) — act.org; taken at national test dates and, internationally, in computer-based windows"),
@@ -888,7 +1006,7 @@ CATEGORIES = [
          "mocks": ["act-science"],
          "downloads": ["act-model-paper-science", "study-plan-template"]}]},
     {"slug": "jee-main", "name": "JEE Main", "country": "India",
-     "title": "JEE Main Pattern — Paper 1: 75 Questions, 300 Marks, +4/−1 & Free MCQ Mock",
+     "title": "JEE Main Pattern — 75 Questions, 300 Marks, +4/−1, Free Mock",
      "desc": "India's JEE Main Paper 1 (B.E./B.Tech) as NTA publishes it: 75 questions (60 MCQ + 15 numerical), 300 marks, 3 hours, +4/−1 — plus a free 60-question mock of the full MCQ portion with complete solutions.",
      "lede": "JEE Main is India's gateway to the NITs, IIITs and CFTIs — and the first screen for JEE Advanced and the IITs. NTA runs it twice a year, and the paper is unforgiving: 75 questions in 180 minutes with a mark lost for every wrong answer. Our mock covers the complete MCQ portion (60 of 75 questions) with the real marking; the 15 numerical-value questions need typed answers, so we name that limit instead of faking them.",
      "facts": [("Conducted by", "National Testing Agency (NTA), India — official site jeemain.nta.nic.in"),
@@ -934,7 +1052,7 @@ CATEGORIES = [
          "mocks": ["jee-main-mock"],
          "downloads": ["jee-model-paper", "study-plan-template"]}]},
     {"slug": "neet", "name": "NEET-UG", "country": "India",
-     "title": "NEET-UG Pattern — 180 Questions, 720 Marks, Biology Half the Paper & Free Mock",
+     "title": "NEET-UG Pattern — 180 Questions, 720 Marks & Free Mock",
      "desc": "India's NEET-UG as NTA publishes it: 180 compulsory MCQs (Physics 45, Chemistry 45, Biology 90), 720 marks, 3 hours, +4/−1, pen-and-paper — plus a free scaled mock in the exact proportions, and the honest truth about 'past papers'.",
      "lede": "NEET-UG is the single entrance test for MBBS, BDS and AYUSH undergraduate admissions across India — one pen-and-paper sitting, 180 questions, and biology worth half the marks. One honesty note matters here: NTA publishes answer keys, not past question papers — the 'NEET past paper PDFs' sold and shared elsewhere are reconstructions, not NTA releases. Every question in our mock is original, in the exact NEET proportions.",
      "facts": [("Conducted by", "National Testing Agency (NTA), India — official site neet.nta.nic.in"),
@@ -977,7 +1095,7 @@ CATEGORIES = [
          "mocks": ["neet-mock"],
          "downloads": ["neet-model-paper", "study-plan-template"]}]},
     {"slug": "gre", "name": "GRE General Test", "country": "Worldwide",
-     "title": "GRE Pattern — Verbal & Quantitative 130–170, Sections, Timing & Free Practice",
+     "title": "GRE Pattern — Verbal & Quant Sections, Scoring, Free Practice",
      "desc": "The GRE General Test as ETS publishes it: 1 hour 58 minutes, Verbal 27 questions, Quantitative 27 questions, one Analytical Writing task, section-level adaptive — plus free original practice in the formats an MCQ engine can mark honestly.",
      "lede": "The GRE General Test is the world's graduate-school admission test, taken year-round in almost every country for MS, PhD, MBA and even law admissions. Since 2023 it is under two hours — and it is section-level adaptive, so your first section in each measure sets the difficulty of your second. Our practice sets cover the question formats a single-answer engine can mark truthfully, and say plainly which formats they leave out.",
      "facts": [("Conducted by", "ETS (United States) — taken worldwide at test centres and at home, year-round"),
@@ -1027,6 +1145,60 @@ CATEGORIES = [
                        "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
                        "ETS's structure page for Analytical Writing, with the route to the published Issue topic pool and the free POWERPREP tests.")],
          "note": "<strong>How to practise honestly:</strong> pick topics from ETS's published pool, write for exactly 30 minutes, then grade yourself against the task's demands — a clear position, developed reasoning, considered counterarguments. One essay a week beats ten the night before."}]},
+    {"slug": "ucat", "name": "UCAT", "country": "United Kingdom",
+     "title": "UCAT Pattern 2026 — Subtests, Scoring 900–2700 & Free Mocks",
+     "desc": "The UCAT on the Consortium's published 2026 pattern: four subtests (Verbal Reasoning, Decision Making, Quantitative Reasoning, Situational Judgement), 300–900 scoring per cognitive subtest, Band 1–4 for SJT — plus free original mocks for every subtest.",
+     "lede": "The UCAT is the admissions test most UK medical and dental schools use, and it is unlike any school exam: no syllabus, no science — four timed subtests of reasoning speed and professional judgement, taken on a computer at a Pearson VUE centre. In 2026 it was sat by 42,359 candidates in the UK and 17,341 in Australia and New Zealand. Every subtest has a full page and an original practice set here, with the honest limits of practice stated up front: scaled scores come from equating nobody outside the Consortium can reproduce, so our mocks report raw scores and weak topics instead of inventing a number out of 900.",
+     "facts": [("Conducted by", "The UCAT Consortium (UK universities), delivered at Pearson VUE test centres; a sister consortium runs the same test for Australia and New Zealand"),
+               ("Format (2026)", "Four subtests, 184 questions, 111 minutes at standard timing. Abstract Reasoning was removed from the test in 2025"),
+               ("Verbal Reasoning", "44 questions · 22 minutes — True / False / Can't Tell and inference items on written passages"),
+               ("Decision Making", "35 questions · 37 minutes — logical puzzles, syllogisms, interpreting information, probability and Venn logic, evaluating arguments and recognising assumptions; several types are drag-and-drop on screen"),
+               ("Quantitative Reasoning", "36 questions · 26 minutes — problem solving from data sets, with an on-screen calculator"),
+               ("Situational Judgement", "69 questions · 26 minutes — rating responses to clinical and teamwork scenarios for appropriateness"),
+               ("Scoring", "Verbal Reasoning, Decision Making and Quantitative Reasoning each score 300–900 (total 900–2700; the 2026 mean total was 1918). Situational Judgement is reported as Band 1 (best) to Band 4. No negative marking anywhere"),
+               ("Fees (2026)", "£70 for tests taken in the UK, £115 outside the UK, per ucat.ac.uk — confirm the current fee when you book; bursaries cover the UK fee for eligible candidates"),
+               ("Our mocks, honestly", "Verbal Reasoning and Quantitative Reasoning are full length. Decision Making runs 30 questions and excludes the drag-and-drop types a multiple-choice engine cannot mark honestly. Situational Judgement runs 40 scenarios marked as a raw score — the real Band and its partial credit cannot be reproduced. Every question is original, and every key was blind-verified before this page listed the sets"),
+               ("Official free practice (the real thing)", "The UCAT Consortium publishes free official practice tests and question banks on ucat.ac.uk — the only material in the real interface. Start there for official practice; use Test Arena for explained, topic-reported drilling"),
+               ("Trademark", "UCAT® is a registered trademark of the UCAT Consortium. Test Arena is not affiliated with or endorsed by the Consortium; every question here is original practice material")],
+     "syllabus": ["Verbal Reasoning: deciding truth strictly from a passage, inference, comprehension under time pressure",
+                  "Decision Making: deductive logic, syllogisms, probability, set logic, strength of arguments, hidden assumptions",
+                  "Quantitative Reasoning: percentages, ratios, rates, averages, currency, tax, measures — computed quickly and accurately",
+                  "Situational Judgement: the professional behaviours in the GMC's Good Medical Practice — safety, honesty, confidentiality, consent, escalation, teamwork"],
+     "mocks": ["ucat-verbal-reasoning", "ucat-decision-making", "ucat-quantitative-reasoning", "ucat-situational-judgement"],
+     "downloads": ["ucat-model-paper-vr", "ucat-model-paper-dm", "ucat-model-paper-qr", "ucat-model-paper-sjt"],
+     "official": [("Official UCAT practice tests & question banks — UCAT Consortium",
+                   "https://www.ucat.ac.uk/practice-tests/",
+                   "The Consortium's own free practice hub: full practice tests in the real interface and official question banks per subtest. For official material, start here — we link rather than re-host.")],
+     "roadmap": [("Start with the official interface", "Sit one free official practice test on ucat.ac.uk first so the real screens, flagging and on-screen calculator hold no surprises on test day."),
+                 ("Drill subtests separately here", "Each subtest fails differently: Verbal Reasoning is a reading-speed problem, Quantitative Reasoning an arithmetic-fluency problem, Decision Making a logic-hygiene problem, Situational Judgement a principles problem. Our sets name your weak topics per subtest so revision is targeted."),
+                 ("Train the clock, not just the content", "UCAT pace is roughly 30 seconds per Verbal Reasoning question and 43 per Quantitative Reasoning question. If a question is not yielding, flag it and move — there is no negative marking, so never leave a blank."),
+                 ("Learn the SJT principles, not scripts", "Situational Judgement keys follow Good Medical Practice: safety first, honesty always, escalate beyond your competence, protect confidentiality. Judge every scenario by the principle, never by what feels polite."),
+                 ("Final fortnight", "Alternate full official sittings with single-subtest drills on your weakest subtest; book nothing new in the last two days — consolidate and sleep.")],
+     "types": [
+        {"slug": "verbal-reasoning", "name": "UCAT Verbal Reasoning",
+         "desc": "44 questions in 22 minutes — True / False / Can't Tell and inference on 11 passages.",
+         "lede": "Verbal Reasoning gives you 11 passages and about 30 seconds per question. The discipline is strict: a statement is True only if the passage says so or it follows directly, False only if the passage contradicts it — everything else is Can't Tell, and guessing from outside knowledge is exactly how marks are lost.",
+         "pattern": "44 questions · 22 minutes · scored 300–900 in the real test · no negative marking",
+         "mocks": ["ucat-verbal-reasoning"],
+         "downloads": ["ucat-model-paper-vr"]},
+        {"slug": "decision-making", "name": "UCAT Decision Making",
+         "desc": "35 questions in 37 minutes in the real test — logic, probability, arguments and assumptions. Our set: 30 single-answer questions, drag-and-drop types honestly excluded.",
+         "lede": "Decision Making tests whether conclusions actually follow: syllogisms, logical puzzles, probability, Venn logic, the strength of arguments and the assumptions hiding inside them. Several real question types are drag-and-drop, which a multiple-choice engine cannot mark honestly — our 30-question set covers every single-answer type at the real pace and excludes the rest openly.",
+         "pattern": "Real subtest: 35 questions · 37 minutes · scored 300–900 · no negative marking. This set: 30 questions · 32 minutes (same pace), single-answer types only",
+         "mocks": ["ucat-decision-making"],
+         "downloads": ["ucat-model-paper-dm"]},
+        {"slug": "quantitative-reasoning", "name": "UCAT Quantitative Reasoning",
+         "desc": "36 questions in 26 minutes — data sets, percentages, ratios, rates and measures, with an on-screen calculator.",
+         "lede": "Quantitative Reasoning is school-level mathematics at professional speed: nine data sets, four questions each, about 43 seconds a question. The maths is never the hard part — choosing the one-step route, estimating before calculating, and not drowning in the table is. Our mock carries the on-screen calculator the real test allows.",
+         "pattern": "36 questions · 26 minutes · on-screen calculator · scored 300–900 in the real test · no negative marking",
+         "mocks": ["ucat-quantitative-reasoning"],
+         "downloads": ["ucat-model-paper-qr"]},
+        {"slug": "situational-judgement", "name": "UCAT Situational Judgement",
+         "desc": "Rating responses to clinical scenarios on the four-point appropriateness scale. Real subtest: 69 questions, Band 1–4. Our set: 40 scenarios, raw score.",
+         "lede": "Situational Judgement asks what a good future doctor does: faced with an error, a confidentiality clash, an impaired colleague or a consent problem, rate the response from Very appropriate to Very inappropriate. The keys follow the GMC's Good Medical Practice. The real subtest reports a Band with partial credit; our 40 scenarios mark the panel-correct answer and explain the deciding principle every time.",
+         "pattern": "Real subtest: 69 questions · 26 minutes · Band 1–4. This set: 40 questions · 15 minutes, single best rating per scenario",
+         "mocks": ["ucat-situational-judgement"],
+         "downloads": ["ucat-model-paper-sjt"]}]},
 ]
 
 
@@ -1063,6 +1235,14 @@ DOWNLOADS = {
         "blurb": "Our ACT Reading practice set in print form — four passage types, with the answer key and explanations at the end."},
     "act-model-paper-science": {"file": "act-science-model-paper.pdf", "title": "ACT Science — Model Paper", "kind": "Model paper", "pages": 28,
         "blurb": "Our ACT Science practice set in print form — data representation, research summaries and conflicting viewpoints, with key and explanations."},
+    "ucat-model-paper-vr": {"file": "ucat-verbal-reasoning-model-paper.pdf", "title": "UCAT Verbal Reasoning — Model Paper", "kind": "Model paper", "pages": 29,
+        "blurb": "All 44 questions of the UCAT Verbal Reasoning mock in print form — 11 passages with their questions, answer key and explanations at the end."},
+    "ucat-model-paper-dm": {"file": "ucat-decision-making-model-paper.pdf", "title": "UCAT Decision Making — Model Paper", "kind": "Model paper", "pages": 12,
+        "blurb": "All 30 questions of the UCAT Decision Making mock in print form, with the full worked reasoning for every answer at the end."},
+    "ucat-model-paper-qr": {"file": "ucat-quantitative-reasoning-model-paper.pdf", "title": "UCAT Quantitative Reasoning — Model Paper", "kind": "Model paper", "pages": 13,
+        "blurb": "All 36 questions of the UCAT Quantitative Reasoning mock in print form — 9 data sets with key and full arithmetic at the end."},
+    "ucat-model-paper-sjt": {"file": "ucat-situational-judgement-model-paper.pdf", "title": "UCAT Situational Judgement — Model Paper", "kind": "Model paper", "pages": 15,
+        "blurb": "All 40 scenarios of the UCAT Situational Judgement mock in print form, with the deciding principle explained for every answer."},
     "gre-model-paper-quant": {"file": "gre-quant-model-paper.pdf", "title": "GRE Quantitative — Model Paper", "kind": "Model paper", "pages": 11,
         "blurb": "Our GRE Quantitative Reasoning set in print form — Quantitative Comparison and Select-One questions, with key and explanations."},
     "gre-model-paper-verbal": {"file": "gre-verbal-model-paper.pdf", "title": "GRE Verbal — Model Paper", "kind": "Model paper", "pages": 15,
@@ -1106,6 +1286,16 @@ def _downloads_block(dl_keys, official, heading="Downloads &amp; study material"
 
 MOCK_BY_SLUG = {m["slug"]: m for m in MOCKS}
 CAT_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
+TYPE_BY_MOCK = {}
+for _c in CATEGORIES:
+    for _t in _c.get("types", []):
+        for _s in _t.get("mocks", []):
+            TYPE_BY_MOCK[_s] = _t
+
+
+def load_bank(slug):
+    with open(os.path.join(ROOT, "assets", "data", slug + ".json"), encoding="utf-8") as f:
+        return json.load(f)
 
 
 def mock_country(m):
@@ -1122,9 +1312,119 @@ TOTAL_QUESTIONS = sum(bank_qcount(m["slug"]) for m in MOCKS)
 
 
 def _mock_card(m):
-    return (f'<a class="card" href="/mock/{m["slug"]}/"><span class="badge">{mock_kind(m)}</span>'
+    _search = (m["name"] + " " + m["catname"] + " " + m["blurb"]).lower().replace('"', "")
+    return (f'<a class="card" href="/mock/{m["slug"]}/" data-country="{mock_country(m)}" data-search="{_search}">'
+            f'<span class="badge">{mock_kind(m)}</span>'
             f'<span class="card-title">{m["name"]}</span><span class="card-ex">{m["blurb"]}</span>'
             f'<span class="card-go">{m["meta"]} — start →</span></a>')
+
+
+# Cross-exam families a student realistically sits together — used for the
+# "Related exam families" block and related-pages picks (data-driven, not
+# dictionary order).
+CLUSTERS = {
+    "ecat": ["net", "fast", "usat"],
+    "net": ["ecat", "fast", "usat"],
+    "fast": ["net", "ecat", "usat"],
+    "usat": ["hat", "net", "ecat"],
+    "hat": ["usat", "nts", "gre"],
+    "ppsc": ["fpsc", "css-pms", "nts"],
+    "fpsc": ["ppsc", "css-pms", "bank-jobs"],
+    "css-pms": ["ppsc", "fpsc"],
+    "bank-jobs": ["fpsc", "teaching-tests", "ppsc"],
+    "teaching-tests": ["bank-jobs", "ppsc", "nts"],
+    "nts": ["hat", "ppsc", "teaching-tests"],
+    "mdcat": ["neet", "usat"],
+    "neet": ["mdcat", "jee-main"],
+    "jee-main": ["neet"],
+    "sat": ["act"],
+    "act": ["sat"],
+    "gre": ["hat", "sat"],
+    "ucat": ["sat", "gre", "act"],
+    "armed-forces": ["ppsc", "nts"],
+}
+
+
+CATEGORY_FAQS = {
+    "ucat": [
+        ("What is the UCAT pattern for 2026?",
+         "Four subtests, 184 questions, 111 minutes at standard timing: Verbal Reasoning (44 questions, 22 minutes), Decision Making (35 questions, 37 minutes), Quantitative Reasoning (36 questions, 26 minutes) and Situational Judgement (69 questions, 26 minutes). Abstract Reasoning was removed from the test in 2025. There is no negative marking."),
+        ("How is the UCAT scored?",
+         "Verbal Reasoning, Decision Making and Quantitative Reasoning each score 300–900, for a total of 900–2700; Situational Judgement is reported separately as Band 1 (best) to Band 4. The official mean total in 2026 was 1918."),
+        ("Why do Test Arena's UCAT mocks show a raw score, not a 300–900 score?",
+         "Official scaled scores come from equating across each year's cohort, and the conversion is not published — so any practice score out of 900 would be invented. Our mocks report your raw score and weak topics instead, and say so on the page."),
+        ("Are all four subtests here at full length?",
+         "Verbal Reasoning (44) and Quantitative Reasoning (36) are full length. Decision Making runs 30 of the real 35 questions and excludes the drag-and-drop types a multiple-choice engine cannot mark honestly — disclosed on the page. Situational Judgement runs 40 scenarios selected from a verified 46-item pool; the real subtest's Band and partial credit cannot be reproduced, so it is marked as a raw score."),
+    ],
+    "mdcat": [
+        ("What is the MDCAT pattern for 2026?",
+         "PMDC's MDCAT Curriculum 2025 — which PMDC confirms applies to MDCAT 2026 — sets 180 MCQs in 3 hours: Biology 81, Chemistry 45, Physics 36, English 9 and Logical Reasoning 9. There is no negative marking."),
+        ("What are the MDCAT passing marks?",
+         "55% for MBBS admissions and 50% for BDS admissions, per the PMDC curriculum."),
+        ("Does the MDCAT have negative marking?",
+         "No. A wrong answer scores zero and a blank answer scores zero, so attempting every question costs nothing."),
+        ("What does the free MDCAT mock on Test Arena cover?",
+         "Biology — the largest section at 81 of the 180 questions — as a 50-question timed set with an explanation for every answer. Mocks for the other MDCAT subjects are in preparation and are never listed until they run."),
+    ],
+    "ecat": [
+        ("Does ECAT have negative marking?",
+         "Not under UET's current rules. The Fall 2026 announcement gives +4 for a correct answer and no deduction for a wrong one. Earlier cycles deducted −1 per wrong answer, so always confirm the current cycle's announcement on UET's site before test day."),
+        ("What is the ECAT pattern?",
+         "100 MCQs carrying 400 marks in 100 minutes: Mathematics 30, Physics 30, Chemistry 30 and English 10, drawn from the FSc (Pre-Engineering) syllabus."),
+        ("Who conducts ECAT?",
+         "The University of Engineering & Technology (UET) Lahore — it is the combined entry test for public-sector engineering institutions in Punjab."),
+        ("What does the free ECAT mock cover?",
+         "Mathematics — 50 FSc-level questions in 50 minutes, marked with ECAT's current rule (+1 per correct answer here, no deduction), with an explanation for every answer."),
+    ],
+    "net": [
+        ("What is the NET pattern?",
+         "The NUST Entry Test (NET-Engineering) is 200 MCQs in 180 minutes: Mathematics 50% (100 questions), Physics 30% (60) and English 20% (40), from the SSC + HSSC textbooks. There is no negative marking."),
+        ("How often is NET held?",
+         "NUST runs NET in multiple series each year, so a weak sitting can be improved in a later series — confirm the current series calendar on NUST's admissions page."),
+        ("What do the free NET mocks cover?",
+         "Full-pattern timed sets for the engineering, medical, business and applied streams, plus a past-paper-pattern set modelled on NUST's published sample material — every question original and explained."),
+    ],
+    "usat": [
+        ("What is the USAT pattern?",
+         "HEC's Undergraduate Studies Assessment Test has two parts: Part I is 75 MCQs (verbal, quantitative and your stream's subject questions) and Part II is two essays. Streams include USAT-E (Pre-Engineering), USAT-M (Pre-Medical), USAT-CS, USAT-C (Commerce) and USAT-A (Arts)."),
+        ("Why does the free USAT mock cover Part I only?",
+         "Essays cannot be auto-marked honestly, so the mock runs the full 75-question Part I pattern scaled into timed sets and says so on the page — the essay part is guided, not faked."),
+        ("Who runs USAT?",
+         "The Education Testing Council (ETC) of the Higher Education Commission (HEC), Pakistan."),
+    ],
+    "hat": [
+        ("What is the HAT pattern?",
+         "HEC's Higher Education Aptitude Test is 100 MCQs in discipline categories (HAT-I Engineering & IT, HAT-II Management & Business, HAT-III Arts, Humanities & Social Sciences, HAT-IV Islamic Studies & Religious Studies), mixing verbal, analytical and quantitative reasoning at category-specific weights — HAT-I runs 30/30/40."),
+        ("What is HAT used for?",
+         "MS/MPhil admissions and HEC scholarship screening at universities that accept HAT scores."),
+        ("What do the free HAT mocks cover?",
+         "A full HAT-I timed set at the official 30/30/40 weights and a past-paper-pattern set modelled on ETC's official free sample — every question original and explained."),
+    ],
+    "ppsc": [
+        ("What is the PPSC one-paper pattern?",
+         "100 MCQs in 90 minutes for 100 marks, with 0.25 marks deducted for each wrong answer. For most posts roughly 80% of the paper is the post's subject and 20% is general knowledge — each advertisement states its own syllabus."),
+        ("Does PPSC have negative marking?",
+         "Yes — 0.25 marks per wrong answer on one-paper MCQ tests. Blank answers score zero, so a pure guess is only worth it when you can rule out at least one option."),
+        ("What does the free PPSC mock cover?",
+         "A 50-question general-knowledge paper in the real one-paper spread, with the real −0.25 negative marking switched on, a timer, and an explanation for every answer."),
+    ],
+    "css-pms": [
+        ("How many papers are in CSS?",
+         "Twelve written papers of 100 marks each — 1,200 marks in total: six compulsory and six optional chosen from FPSC's groups — followed by medical, psychological assessment and a 300-mark interview for those who qualify."),
+        ("Who is eligible for CSS?",
+         "A bachelor's degree at least, aged 21–30 on the cut-off date, with the relaxations FPSC publishes for specified categories."),
+        ("What does the free CSS mock cover?",
+         "The objective heart of the English (Precis & Composition) paper — vocabulary, grammar, prepositions, idioms, analogies and reading passages — 50 MCQs, every answer explained by its rule. The essay and descriptive papers cannot be auto-marked and are guided, not faked."),
+    ],
+    "sat": [
+        ("What is the digital SAT pattern?",
+         "Two sections: Reading & Writing (54 questions, 64 minutes) and Math (44 questions, 70 minutes), each scored 200–800 for a 400–1600 total. The real test is module-adaptive; a calculator is allowed throughout Math."),
+        ("Why does Test Arena show a raw score, not a 200–800 score?",
+         "Official section scores come from the real test's adaptive equating, so a static set's raw score cannot honestly be converted. The mocks here run both sections at full official length and report your raw score and weak topics instead — no invented scaled score."),
+        ("Are the SAT mocks full length?",
+         "Yes — Reading & Writing at 54 questions in 64 minutes and Math at 44 questions in 70 minutes, on the College Board blueprint, with an on-screen calculator in the Math mock."),
+    ],
+}
 
 
 def category_page(c):
@@ -1138,9 +1438,11 @@ def category_page(c):
 <div class="cards">{cards}</div>
 <p class="small">Scale note: each set above is a practice paper built to the pattern set out above. Where a set is shorter than the real exam, it follows the same sections and marking in a shorter sitting — the numbers in the pattern table describe the real test. Every set is labelled honestly: <strong>Practice Bank</strong> (original questions to the official blueprint) or <strong>Past-Paper Pattern</strong> (original questions modelled on the body's official free sample paper and past-paper patterns).</p>"""
     else:
-        live = " · ".join(f'<a href="/mock/{m["slug"]}/">{m["name"]}</a>' for m in MOCKS)
+        _cc = CAT_BY_SLUG.get((CLUSTERS.get(c["slug"]) or [None])[0]) if CLUSTERS.get(c["slug"]) else None
+        _near = [s for s in (c.get("country", "Pakistan") and [m["slug"] for m in MOCKS if mock_country(m) == c.get("country", "Pakistan")][:4])]
+        live = " · ".join(f'<a href="/mock/{MOCK_BY_SLUG[s]["slug"]}/">{MOCK_BY_SLUG[s]["name"]}</a>' for s in _near)
         mock_block = f"""<h2>Mock tests for this category</h2>
-<div class="note-box"><strong>In preparation.</strong> Timed mocks for {c['name']} are being built and checked. We only list a mock when it actually runs — no fake tests. Live today: {live}.</div>"""
+<div class="note-box"><strong>In preparation.</strong> Timed mocks for {c['name']} are being built and checked. We only list a mock when it actually runs — no fake tests. Closest live sets: {live} — or <a href="/#mocks">browse every live mock</a>.</div>"""
     types_block = ""
     if c.get("types"):
         tcards = "".join(
@@ -1159,6 +1461,27 @@ def category_page(c):
         steps = "".join(f'<div class="step"><strong>{i + 1} · {h}</strong>{b}</div>'
                         for i, (h, b) in enumerate(c["roadmap"]))
         roadmap_block = f'<h2>Preparation roadmap</h2><div class="steps">{steps}</div>'
+    faq_block, faq_ld = "", ""
+    _faq = c.get("faq") or CATEGORY_FAQS.get(c["slug"])
+    if _faq:
+        faq_block = "<h2>Common questions</h2>" + "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in _faq)
+        faq_ld = ('<script type="application/ld+json">' + json.dumps({
+            "@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q,
+                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _faq]}) + '</script>')
+    cluster_block = ""
+    if CLUSTERS.get(c["slug"]):
+        links = "".join(f'<a href="/{s}/">{CAT_BY_SLUG[s]["name"]}</a>' for s in CLUSTERS[c["slug"]] if s in CAT_BY_SLUG)
+        cluster_block = f'<h2>Related exam families</h2><div class="cluster-row">{links}</div>'
+    _items = [{"@type": "ListItem", "position": i + 1, "name": MOCK_BY_SLUG[s]["name"],
+               "url": BASE + "/mock/" + s + "/"} for i, s in enumerate(mock_slugs)]
+    _items += [{"@type": "ListItem", "position": len(_items) + i + 1, "name": t["name"],
+                "url": BASE + "/" + c["slug"] + "/" + t["slug"] + "/"} for i, t in enumerate(c.get("types", []))]
+    list_ld = ""
+    if _items:
+        list_ld = ('<script type="application/ld+json">' + json.dumps({
+            "@context": "https://schema.org", "@type": "ItemList",
+            "name": c["name"] + " — practice sets and types", "itemListElement": _items}) + '</script>')
     body = f"""
 <section class="hero">
   <p class="kicker">Test type</p>
@@ -1175,8 +1498,10 @@ def category_page(c):
   {mock_block}
   {dl_block}
   {roadmap_block}
+  {faq_block}
+  {cluster_block}
 </section>"""
-    return page(c["title"] + " | Test Arena", c["desc"], "/" + c["slug"] + "/", body)
+    return page(c["title"] + " | Test Arena", c["desc"], "/" + c["slug"] + "/", body, faq_ld + list_ld)
 
 
 def type_page(c, t):
@@ -1189,16 +1514,25 @@ def type_page(c, t):
         mock_block = f"""<h2>Free practice sets for this type</h2>
 <div class="cards">{cards}</div>"""
     else:
+        _sib = [s for _t2 in c.get("types", []) if _t2["slug"] != t["slug"] for s in _t2.get("mocks", [])]
+        _sib += [s for s in (c.get("mocks") or ([c["mock"]] if c.get("mock") else [])) if s not in _sib]
+        _sib_cards = "".join(_mock_card(MOCK_BY_SLUG[s]) for s in _sib[:3])
         mock_block = f"""<h2>Mock tests for this type</h2>
-<div class="note-box"><strong>In preparation.</strong> A timed mock for {t['name']} is being written and independently checked — we only list a mock when it actually runs. The pattern, official samples and study material on this page are live today, and the exam hub lists every type that already has mocks.</div>"""
+<div class="note-box"><strong>In preparation.</strong> A timed mock for {t['name']} is being written and independently checked — we only list a mock when it actually runs. The pattern, official samples and study material on this page are live today.</div>
+<h2>Live now in {c['name']} — start with these</h2>
+<div class="cards">{_sib_cards}</div>"""
     note_block = f'<div class="note-box">{t["note"]}</div>' if t.get("note") else ""
     dl_block = ""
     if t.get("downloads") or t.get("official"):
         dl_block = _downloads_block(t.get("downloads") or [], t.get("official") or [])
     roadmap_block = ""
     if c.get("roadmap"):
+        _first = (f'Sit the mock for your type first: <a href="/mock/{mock_slugs[0]}/">{MOCK_BY_SLUG[mock_slugs[0]]["name"]}</a> — '
+                  'timed, auto-marked, with a weak-topic report.' if mock_slugs else
+                  'Start from the pattern table above and the official sample material below — '
+                  'this type\'s own mock is in preparation, and the exam hub lists the live sets closest to it.')
         steps = "".join(f'<div class="step"><strong>{i + 1} · {h}</strong>{b}</div>'
-                        for i, (h, b) in enumerate(c["roadmap"]))
+                        for i, (h, b) in enumerate([("Your first step", _first)] + list(c["roadmap"])[1:]))
         roadmap_block = f'<h2>Preparation roadmap</h2><div class="steps">{steps}</div>'
     body = f"""
 <section class="hero">
@@ -1216,7 +1550,11 @@ def type_page(c, t):
   {dl_block}
   {roadmap_block}
 </section>"""
-    return page(f"{t['name']} — Pattern, Mocks, Model Papers & Material | Test Arena",
+    _tt = (f"{t['name']} — Free Mock Test | Test Arena" if mock_slugs
+           else f"{t['name']} | Test Arena")
+    if len(_tt) > 75:
+        _tt = f"{t['name']} | Test Arena"
+    return page(_tt,
                 t["desc"] + " Free timed mocks, printable model papers and study material — Test Arena.",
                 "/" + c["slug"] + "/" + t["slug"] + "/", body)
 
@@ -1227,22 +1565,27 @@ def type_page(c, t):
 # and official pattern, checked and dated.
 COUNTRIES = [
     {"slug": "pakistan", "name": "Pakistan",
-     "title": "Pakistan Test Prep — PPSC, MDCAT, NET, USAT, HAT, FAST, CSS & More",
+     "title": "Pakistan Test Prep — PPSC, MDCAT, NET, USAT, HAT, CSS",
      "desc": "Every major test in Pakistan with its official pattern and free timed mocks: PPSC, FPSC, MDCAT, ECAT, CSS, NTS, NET (NUST), USAT, HAT (HEC), FAST-NUCES, armed forces, Matric and Inter.",
      "lede": "Pakistan is Test Arena's home ground and its deepest catalogue: commission tests, medical and engineering entry tests, university admission tests and board patterns — each with the conducting body's real pattern stated up front, then timed mocks and practice sets built to that pattern.",
      "blurb": "Commission, entry, university and board tests — PPSC, MDCAT, NET, USAT, HAT, FAST, CSS and more, each on its real pattern."},
     {"slug": "usa", "name": "United States",
-     "title": "US Test Prep — Digital SAT & ACT Mocks on the Official Patterns",
+     "title": "US Test Prep — Digital SAT & ACT Mocks, Official Patterns",
      "desc": "United States test preparation: the digital SAT at full section length on the College Board blueprint, and the ACT in all four sections on ACT's published blueprint — timed, auto-marked, explained, with model papers to download. Free, no sign-up.",
      "lede": "America's two great admission tests live here. The digital SAT is here at full official length — Reading & Writing (54 questions, 64 minutes) and Math (44 questions, 70 minutes) on the College Board blueprint. The ACT joins it with practice sets for all four sections — English, Math, Reading and the now-optional Science — on ACT's Enhanced blueprint, each with a printable model paper. Official free practice from both bodies is credited and linked on the exam pages; our questions are original throughout.",
      "blurb": "The digital SAT at full section length, plus the ACT in all four sections — mocks and printable model papers, free."},
     {"slug": "india", "name": "India",
-     "title": "India Test Prep — JEE Main & NEET-UG Patterns, Mocks & Model Papers",
+     "title": "India Test Prep — JEE Main & NEET-UG Mocks & Model Papers",
      "desc": "India's two giant NTA entrance tests with their official patterns stated and dated: JEE Main Paper 1 (75 questions, 300 marks) and NEET-UG (180 questions, 720 marks) — free original mocks in the exact proportions, printable model papers, and the honest position on official past papers.",
      "lede": "India runs the largest entrance tests on earth, both through the National Testing Agency. JEE Main opens the NITs, IIITs and the road to the IITs; NEET-UG is the single gate to medical admissions. Both pages state NTA's published pattern, carry original mocks in the exact proportions with the real +4/−1 marking, and tell the truth about past papers: NTA publishes answer keys, and for NEET that is all it publishes — anything else labelled 'official' is not.",
      "blurb": "JEE Main and NEET-UG on NTA's real patterns — original mocks, model papers, and honest past-paper guidance."},
+    {"slug": "uk", "name": "United Kingdom",
+     "title": "UK Test Prep — UCAT for Medicine & Dentistry Admissions",
+     "desc": "United Kingdom test preparation built around the UCAT: all four subtests on the UCAT Consortium's published 2026 pattern — Verbal Reasoning, Decision Making, Quantitative Reasoning and Situational Judgement — free original mocks, timed and explained.",
+     "lede": "One test gates most UK medical and dental school admissions: the UCAT, sat by over 42,000 candidates in the UK in 2026. It tests no science at all — it tests how fast and how soundly you reason: reading under pressure, decisions from incomplete information, mental arithmetic against the clock, and professional judgement in clinical situations. All four subtests live here on the Consortium's real pattern, with the honest limits of practice stated on the page.",
+     "blurb": "The UCAT in all four subtests — verbal, decision making, quantitative and situational judgement — on the real 2026 pattern."},
     {"slug": "worldwide", "name": "Worldwide",
-     "title": "Worldwide Tests — GRE Practice for Graduate Admissions Everywhere",
+     "title": "Worldwide Tests — GRE Practice for Graduate Admissions",
      "desc": "Tests taken across borders, starting with the GRE General Test: ETS's pattern stated in full, free original Quantitative and Verbal practice in the honestly-markable formats, and guidance for the essay measure.",
      "lede": "Some tests belong to no single country. The GRE General Test is sat in almost every country on earth for graduate admissions — so it lives here, organised by measure rather than by border: Quantitative, Verbal, and Analytical Writing, each with its own page, pattern and material.",
      "blurb": "Cross-border tests, organised by the test itself — the GRE General Test, measure by measure."},
@@ -1277,7 +1620,14 @@ def country_page(co):
   <div class="cards">{mock_cards}</div>
   <p class="small">Pattern facts checked {CHECKED} against each conducting body's published material. Confirm dates, fees and any change on the official site before applying.</p>
 </section>"""
-    return page(co["title"] + " | Test Arena", co["desc"], "/" + co["slug"] + "/", body)
+    _items = [{"@type": "ListItem", "position": i + 1, "name": c["name"],
+               "url": BASE + "/" + c["slug"] + "/"} for i, c in enumerate(cats)]
+    _items += [{"@type": "ListItem", "position": len(_items) + i + 1, "name": m["name"],
+                "url": BASE + "/mock/" + m["slug"] + "/"} for i, m in enumerate(mocks)]
+    list_ld = ('<script type="application/ld+json">' + json.dumps({
+        "@context": "https://schema.org", "@type": "ItemList",
+        "name": co["name"] + " — exams and practice sets", "itemListElement": _items}) + '</script>')
+    return page(co["title"] + " | Test Arena", co["desc"], "/" + co["slug"] + "/", body, list_ld)
 
 
 FAQ = [
@@ -1304,6 +1654,18 @@ FAQ_LD = ('<script type="application/ld+json">' + json.dumps({
 PAGES = {}
 
 _mock_cards = "".join(_mock_card(m) for m in MOCKS)
+
+# Homepage mocks: grouped by country under sub-headings, filterable by the
+# find-a-test bar (search text + country select, plain inline script).
+_grouped_mocks = ""
+for _co in COUNTRIES:
+    _gm = [m for m in MOCKS if mock_country(m) == _co["name"]]
+    if _gm:
+        _grouped_mocks += (f'<h3 class="mock-group" data-group="{_co["name"]}">{_co["name"]}</h3>'
+                           + "".join(_mock_card(m) for m in _gm))
+_FIND_COUNTRIES = "".join(f'<option value="{_co["name"]}">{_co["name"]}</option>' for _co in COUNTRIES)
+_MINI_LO = min(len(load_bank(m["slug"])["questions"]) for m in MOCKS)
+_MINI_HI = max(len(load_bank(m["slug"])["questions"]) for m in MOCKS)
 
 _country_cards = "".join(
     f'<a class="card" href="/{co["slug"]}/"><span class="badge">Country</span>'
@@ -1333,8 +1695,8 @@ for _slug, _ix in _MINI_SRC:
 _MINI_JSON = json.dumps(_mini_samples)
 
 PAGES["index.html"] = page(
-    "Test Arena — Free Mock Tests for Every Exam: Pakistan & Worldwide (SAT, ACT, GRE, JEE, NEET)",
-    "Timed, auto-marked mock tests with explanations and weak-topic reports — Pakistan (PPSC, MDCAT, ECAT, CSS, FPSC, NTS, NET, USAT, HAT, FAST), the United States (digital SAT, ACT), India (JEE Main, NEET-UG) and worldwide (GRE). Free, in your browser, no sign-up.",
+    "Free Mock Tests Online — Timed Practice Tests for Every Exam | Test Arena",
+    "Free mock tests online with a real timer, instant marking, an explanation for every answer and a weak-topic report: PPSC, MDCAT, ECAT, CSS, SAT, ACT, GRE, JEE, NEET and more. No sign-up.",
     "/", f"""
 <section class="hero hero-home">
   <p class="eyebrow">Free mock tests · Timed · Auto-marked</p>
@@ -1353,7 +1715,7 @@ PAGES["index.html"] = page(
     <div class="hp-options" id="mini-options"></div>
     <div class="mini-feedback" id="mini-feedback" aria-live="polite"></div>
     <div class="mini-actions" id="mini-actions"></div>
-    <p class="hp-note">A taste of the real thing: these are 3 real questions from our live mocks, with the same instant feedback. The full mocks are 50 questions against a real clock. <span class="mini-src" id="mini-src"></span></p>
+    <p class="hp-note">A taste of the real thing: these are 3 real questions from our live mocks, with the same instant feedback. The full mocks run {_MINI_LO}–{_MINI_HI} questions against a real clock, each at its own exam's pace. <span class="mini-src" id="mini-src"></span></p>
   </div>
   <script>window.TA_MINI = {_MINI_JSON};</script>
   <script src="/assets/js/mini.js" defer></script>
@@ -1364,17 +1726,24 @@ PAGES["index.html"] = page(
   <p>Pakistan's test sites hand you PDFs and wish you luck. Test Arena puts you under the real clock instead — and every mock you finish on this device is remembered by your browser, so <a href="/progress/"><strong>My Progress</strong></a> can show you, category by category: how many attempts you have made, your best and latest scores, the topics still costing you marks, and whether your scores are trending up. Free, no sign-up — and honest about its limit: the history is saved on this device only, so it lives and clears with this browser.</p>
   <p><a class="btn ghost" href="/progress/">Open My Progress →</a></p>
 </section>
-<section id="mocks" class="band band-tint band-full reveal">
-  <p class="eyebrow">02 · Mock tests</p>
-  <h2>Live mock tests</h2>
-  <div class="cards">{_mock_cards}</div>
-  <p class="small">Every mock is a complete, working test — timer, auto-marking, topic-by-topic report. If a test is listed here, it runs.</p>
-</section>
 <section id="countries" class="band reveal">
-  <p class="eyebrow">03 · By country</p>
+  <p class="eyebrow">02 · By country</p>
   <h2>Start from your country</h2>
   <p>Every exam lives under its country: who conducts it, who it is for, and the official pattern — then the practice sets built to that pattern.</p>
   <div class="cards">{_country_cards}</div>
+</section>
+<section id="mocks" class="band band-tint band-full reveal">
+  <p class="eyebrow">03 · Mock tests</p>
+  <h2>Find your test</h2>
+  <div class="find-bar">
+    <input type="search" id="ta-find" placeholder="Search a test — try MDCAT, SAT, PPSC…" aria-label="Search mock tests">
+    <select id="ta-country" aria-label="Filter by country"><option value="">All countries</option>{_FIND_COUNTRIES}</select>
+    <span class="find-count" id="ta-find-count" aria-live="polite"></span>
+  </div>
+  <div class="cards" id="ta-mock-grid">{_grouped_mocks}</div>
+  <p class="small" id="ta-find-none" hidden>No live mock matches that search yet — try the exam's short name (MDCAT, ECAT, NET, SAT), or browse <a href="#categories">every exam type</a>.</p>
+  <p class="small">Every mock is a complete, working test — timer, auto-marking, topic-by-topic report. If a test is listed here, it runs.</p>
+  <script>(function(){{var q=document.getElementById("ta-find"),sel=document.getElementById("ta-country"),grid=document.getElementById("ta-mock-grid"),cnt=document.getElementById("ta-find-count"),none=document.getElementById("ta-find-none");if(!q||!grid)return;var cards=[].slice.call(grid.querySelectorAll(".card"));var groups=[].slice.call(grid.querySelectorAll(".mock-group"));function run(){{var t=q.value.trim().toLowerCase(),c=sel.value,shown=0;cards.forEach(function(card){{var ok=(!t||card.getAttribute("data-search").indexOf(t)>=0)&&(!c||card.getAttribute("data-country")===c);card.style.display=ok?"":"none";if(ok)shown++;}});groups.forEach(function(g){{var any=cards.some(function(card){{return card.getAttribute("data-country")===g.getAttribute("data-group")&&card.style.display!=="none";}});g.style.display=any?"":"none";}});cnt.textContent=shown+" of "+cards.length+" live mocks";none.hidden=shown>0;}}q.addEventListener("input",run);sel.addEventListener("change",run);run();}})();</script>
 </section>
 <section class="band reveal">
   <p class="eyebrow">04 · Why mocks</p>
@@ -1484,7 +1853,7 @@ _BOOKMARKS_HTML = """
 """
 
 PAGES["progress/index.html"] = page(
-    "My Progress — Your Mock Scores, Weak Topics & Trend by Category | Test Arena",
+    "My Progress — Scores, Weak Topics & Trend | Test Arena",
     "Your Test Arena progress on this device: attempts, best and latest scores, weak topics and trend for every category — built from your own saved mock attempts. Free, no sign-up.",
     "/progress/", f"""
 <section class="hero">
@@ -1587,11 +1956,51 @@ def build():
     for _rel, _h in PAGES.items():
         _m = re.search(r"<title>(.*?)</title>", _h)
         _titles[_rel] = _m.group(1) if _m else _rel
-    _order = [_r for _r in PAGES if _r not in ("index.html", "404.html")]
+    def _rel_of(path):
+        return path.strip("/") + "/index.html" if path.strip("/") else "index.html"
+    def _related(rel):
+        parts = [p for p in rel.replace("index.html", "").split("/") if p]
+        picks = []
+        def add(path):
+            r = _rel_of(path)
+            if r in PAGES and r != rel and r not in picks:
+                picks.append(r)
+        if len(parts) == 2 and parts[0] == "mock" and parts[1] in MOCK_BY_SLUG:
+            m = MOCK_BY_SLUG[parts[1]]; cat = CAT_BY_SLUG[m["cat"]]
+            t = TYPE_BY_MOCK.get(parts[1])
+            if t: add("/" + cat["slug"] + "/" + t["slug"] + "/")
+            add("/" + cat["slug"] + "/")
+            for s in (cat.get("mocks") or ([cat["mock"]] if cat.get("mock") else [])):
+                if s != parts[1]: add("/mock/" + s + "/")
+            for co in COUNTRIES:
+                if co["name"] == cat.get("country", "Pakistan"): add("/" + co["slug"] + "/")
+            add("/progress/")
+        elif len(parts) == 2 and parts[0] in CAT_BY_SLUG:
+            cat = CAT_BY_SLUG[parts[0]]
+            add("/" + cat["slug"] + "/")
+            for t2 in cat.get("types", []):
+                if t2["slug"] != parts[1]: add("/" + cat["slug"] + "/" + t2["slug"] + "/")
+            for s in (TYPE_BY_MOCK and [k for k, v in TYPE_BY_MOCK.items() if v["slug"] == parts[1]]) or []:
+                add("/mock/" + s + "/")
+            for s in CLUSTERS.get(cat["slug"], []): add("/" + s + "/")
+        elif len(parts) == 1 and parts[0] in CAT_BY_SLUG:
+            cat = CAT_BY_SLUG[parts[0]]
+            for t2 in cat.get("types", [])[:2]: add("/" + cat["slug"] + "/" + t2["slug"] + "/")
+            for s in (cat.get("mocks") or ([cat["mock"]] if cat.get("mock") else []))[:2]: add("/mock/" + s + "/")
+            for s in CLUSTERS.get(cat["slug"], [])[:1]: add("/" + s + "/")
+            for co in COUNTRIES:
+                if co["name"] == cat.get("country", "Pakistan"): add("/" + co["slug"] + "/")
+        elif len(parts) == 1 and any(co["slug"] == parts[0] for co in COUNTRIES):
+            co = [c for c in COUNTRIES if c["slug"] == parts[0]][0]
+            for c in CATEGORIES:
+                if c.get("country", "Pakistan") == co["name"]: add("/" + c["slug"] + "/")
+        else:
+            for p in ["/pakistan/", "/usa/", "/india/", "/worldwide/", "/progress/"]:
+                add(p)
+        return picks[:5]
     for rel, html in PAGES.items():
         if rel not in ("index.html", "404.html"):
-            _idx = _order.index(rel)
-            _picks = [_order[(_idx + _k) % len(_order)] for _k in range(1, len(_order))][:5]
+            _picks = _related(rel)
             _links = "".join(
                 f'<li><a href="/{_pp.replace("index.html", "")}">{_titles[_pp].split(" — ")[0].split(" | ")[0]}</a></li>'
                 for _pp in _picks)
@@ -1603,8 +2012,12 @@ def build():
         with open(path, "w", encoding="utf-8") as f:
             f.write(html)
     urls = [BASE + ("/" if rel == "index.html" else "/" + rel.replace("index.html", "")) for rel in PAGES if rel not in ("404.html", "report/index.html")]
+    _today = datetime.date.today().isoformat()
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"<url><loc>{u}</loc></url>" for u in sorted(urls)]
+    sm += [f"<url><loc>{u}</loc><lastmod>{_today}</lastmod></url>" for u in sorted(urls)]
+    _long = [(r, len(t)) for r, t in _titles.items() if len(t) > 75]
+    if _long:
+        print("WARNING titles >75 chars:", len(_long), "longest:", max(_long, key=lambda x: x[1]))
     sm.append("</urlset>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(sm) + "\n")

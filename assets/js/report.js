@@ -99,6 +99,42 @@
         "No topic breakdown was saved with this attempt — it predates per-topic saving. Finish a new mock and its report will list every topic, weakest first."));
     }
 
+    /* per-question review of this exact attempt — the engine now saves the
+       student's own picks with each finished mock, so the report can show
+       what they chose against the right answer, question by question */
+    if (entry.mode === "test" && Array.isArray(entry.picks)) {
+      var qh = el("h2", null, "Question by question — your answers");
+      rootEl.appendChild(qh);
+      var qwrap = el("div", null);
+      rootEl.appendChild(qwrap);
+      fetch("/assets/data/" + slug + ".json")
+        .then(function (r) { if (!r.ok) throw new Error("bank"); return r.json(); })
+        .then(function (bank) {
+          bank.questions.forEach(function (q, i) {
+            var pick = i < entry.picks.length ? entry.picks[i] : null;
+            var right = pick !== null && pick === q.answer;
+            var item = el("div", "review-item " + (right ? "right" : "wrong"));
+            item.appendChild(el("div", "r-q", (i + 1) + ". " + q.q));
+            var ans = el("p", "r-ans");
+            ans.appendChild(el("span", right ? "tag-right" : "tag-wrong",
+              right ? "✓ Correct" : (pick === null ? "✗ Skipped" : "✗ Wrong")));
+            ans.appendChild(document.createTextNode(
+              " — right answer: " + "ABCD"[q.answer] + ". " + q.options[q.answer] +
+              (pick !== null && !right ? " · you picked " + "ABCD"[pick] + ". " + q.options[pick] : "")));
+            item.appendChild(ans);
+            item.appendChild(el("div", "r-exp", q.explain));
+            qwrap.appendChild(item);
+          });
+        })
+        .catch(function () {
+          qwrap.appendChild(el("p", "note-box",
+            "The question bank could not be loaded, so the per-question review is unavailable right now — the score and topic breakdown above are complete."));
+        });
+    } else if (entry.mode === "test") {
+      rootEl.appendChild(el("p", "note-box",
+        "This attempt predates per-question saving, so its report shows the score and topics only. Finish a new mock and its report will include every question with your answer beside the right one."));
+    }
+
     var nav = el("p", "no-print");
     var pb = el("button", "btn", "Print this report");
     pb.type = "button";

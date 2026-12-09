@@ -5,8 +5,9 @@ type of test, every level, organised Country → Exam → sets.
 Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `robots.txt`.
 
 - **Colour:** hard crimson `#DC143C` on a pure white canvas.
-- **Live sets (19 sets = 868 questions):** the original nine Pakistan banks (PPSC GK (−0.25),
-  FPSC GK, MDCAT Biology, ECAT Mathematics (−0.25, the +4/−1 ratio), CSS English, NTS GAT
+- **Live sets:** the original nine Pakistan banks (PPSC GK (−0.25),
+  FPSC GK, MDCAT Biology, ECAT Mathematics (no negative marking — UET's Fall 2026 rules
+  dropped the old +4/−1 deduction; corrected 9 Dec 2026), CSS English, NTS GAT
   General, Armed Forces Initial Test, Inter Class 12 Physics, Matric Class 10 Mathematics —
   50 Qs each) plus the 8 Dec 2026 worldwide expansion: HEC USAT-E and HAT-I (Practice Bank +
   Past-Paper Pattern set each), NUST NET-Engineering and FAST-NUCES Computing (Practice Bank +
@@ -35,6 +36,17 @@ Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `
   suite) and `node tests/ownresult-new-banks.mjs` (160 checks: every expansion bank driven
   through the real UI in all-correct / all-wrong / half-skipped patterns with full review-truth
   and per-topic audits).
+- **Enhancement pass (9 Dec 2026, REVIEW_ENHANCE_9DEC.md):** two official-pattern P0s
+  corrected (MDCAT 200→180 MCQs per PMDC's current curriculum; ECAT negative marking
+  removed per UET Fall 2026); accessibility rebuild of the quiz (radio semantics,
+  aria-live announcer, focus restore, results focus); pre-submit check screen replacing
+  the native confirm; on-screen calculator on the banks whose real exam allows one
+  (SAT Math, ACT Math, GRE Quant); per-question review in /report/ from saved picks;
+  /plan/ grouped by category with cross-mock weak topics, a saved exam date and a
+  countdown; find-a-test filter + country-grouped mocks on the homepage; visible
+  breadcrumbs + full BreadcrumbList, ItemList and hub FAQ schema; server-rendered
+  sample questions on every mock page; sitemap lastmod; UCAT (UK) added as a new exam
+  family — TestAS (Germany) deferred with reasons in the review record.
 - **Rebuild:** `python3 build.py` after editing pages/banks.
 
 ## Launch chain still owed (owner's signed-in Chrome / consoles)

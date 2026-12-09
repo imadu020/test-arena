@@ -129,8 +129,8 @@ try {
   const startBtn3 = await waitFor(() =>
     [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")));
   check("ECAT intro loads with Start button", !!startBtn3);
-  check("ECAT intro shows the negative-marking ratio",
-    doc3.getElementById("mock-root").textContent.includes("Negative marking"));
+  check("ECAT intro shows the current no-negative-marking rule (UET Fall 2026)",
+    doc3.getElementById("mock-root").textContent.includes("No negative marking"));
 
   /* Urdu toggle: UI strings switch, questions stay */
   const urBtn = [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("اردو"));
@@ -167,7 +167,8 @@ try {
   const hist1 = JSON.parse(dom3.window.localStorage.getItem("ta-hist-ecat-mathematics") || "[]");
   check("practice attempt saved to history", hist1.length >= 1 && hist1[0].mode === "practice");
 
-  /* timed ECAT test from the practice summary screen: 20 right, 30 wrong -> 20 − 30×0.25 = 12.5 */
+  /* timed ECAT test from the practice summary screen: 20 right, 30 wrong -> 20 / 50
+     (UET's Fall 2026 rules deduct nothing for a wrong answer — no negative marking) */
   [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")).click();
   await sleep(80);
   for (let qi = 0; qi < 50; qi++) {
@@ -180,8 +181,8 @@ try {
   [...doc3.querySelectorAll("button")].find(b => b.textContent.includes("Finish")).click();
   await sleep(150);
   const score3 = doc3.querySelector(".score-big");
-  check("ECAT score is exactly 12.5 / 50 (20 right, 30 wrong × −0.25)",
-    score3 && score3.textContent.trim() === "12.5 / 50");
+  check("ECAT score is exactly 20 / 50 (20 right, 30 wrong × 0 — no negative marking)",
+    score3 && score3.textContent.trim() === "20 / 50");
   check("ECAT topic table has header + 8 topic rows", doc3.querySelectorAll("table.topics")[0].querySelectorAll("tr").length === 9);
   const hist2 = JSON.parse(dom3.window.localStorage.getItem("ta-hist-ecat-mathematics") || "[]");
   check("timed attempt saved to history as a test", hist2.length >= 2 && hist2[0].mode === "test");
@@ -232,8 +233,8 @@ try {
   });
   check("seeded dashboard renders per-category stats from stored history", !!seedRoot);
   const seedText = seedRoot ? seedRoot.textContent : "";
-  check("seeded dashboard summary counts real attempts only (4 across 2 of 18 categories)",
-    seedText.includes("4 attempts across 2 of 18 categories"));
+  check("seeded dashboard summary counts real attempts only (4 across 2 of 19 categories)",
+    seedText.includes("4 attempts across 2 of 19 categories"));
   check("seeded dashboard shows PPSC best + latest score",
     seedText.includes("Best mock score: 35 / 50 (70%)") && seedText.includes("Latest: 35 / 50 (70%)"));
   check("seeded dashboard trend is Improving (latest mock 70% vs previous 50%)",
@@ -518,9 +519,19 @@ try {
   const bmOff = domF.window.localStorage.getItem("ta-bookmarks");
   check("E1: bookmark toggle off removes the entry", bmOff === "{}" || bmOff === null);
   docF.querySelector(".bookmark-btn").click(); await sleep(30);
-  /* answer Q2 deliberately wrong, then finish: 1 right, 1 wrong, 48 skipped, 1 flagged */
+  /* answer Q2 deliberately wrong, then finish: 1 right, 1 wrong, 48 skipped, 1 flagged.
+     Since 9 Dec the Finish button opens the pre-submit check screen (the old
+     native confirm dialog is gone): it must list the 48 unanswered + 1 flagged,
+     and only "Finish now" reaches the results. */
   docF.querySelectorAll(".opt")[(bank.questions[1].answer + 1) % 4].click(); await sleep(40);
   [...docF.querySelectorAll("button")].find(b => b.textContent.includes("Finish")).click();
+  await sleep(120);
+  check("E1: Finish with unanswered/flagged questions opens the check screen, not results",
+    !!docF.querySelector(".check-title") && !docF.querySelector(".score-hero") &&
+    docF.body.textContent.includes("48 question(s) still unanswered") &&
+    docF.body.textContent.includes("1 question(s) flagged for review") &&
+    docF.querySelectorAll(".check-chip").length === 49);
+  [...docF.querySelectorAll("button")].find(b => b.textContent.includes("Finish now")).click();
   await sleep(150);
   check("E1: results label the marks number unambiguously",
     docF.querySelector(".score-label") && docF.querySelector(".score-label").textContent.includes("Score (marks after deduction)"));
@@ -582,6 +593,9 @@ try {
     docC.querySelector(".q-count").textContent.includes("0 answered") &&
     !docC.querySelectorAll(".palette button")[0].classList.contains("done"));
   [...docC.querySelectorAll("button")].find(b => b.textContent.includes("Finish")).click();
+  await sleep(120);
+  /* 49 unanswered -> the check screen opens first; finish from there */
+  [...docC.querySelectorAll("button")].find(b => b.textContent.includes("Finish now")).click();
   await sleep(150);
   check("E1: cleared answer grades exactly as skipped (0 / 50, not −0.25)",
     docC.querySelector(".score-big") && docC.querySelector(".score-big").textContent.trim() === "0 / 50");
@@ -591,9 +605,9 @@ try {
   const domP2 = await loadPage("/mock/ecat-mathematics/");
   const docP2 = domP2.window.document;
   await waitFor(() => [...docP2.querySelectorAll("button")].find(b => b.textContent.includes("Start the mock test")));
-  check("E1: ECAT intro carries the 400-mark scale honesty note",
-    docP2.getElementById("mock-root").textContent.includes("200 questions, 400 marks") &&
-    docP2.getElementById("mock-root").textContent.includes("multiply this mock's score by 8"));
+  check("E1: ECAT intro carries the current-rules marking honesty note",
+    docP2.getElementById("mock-root").textContent.includes("Fall 2026") &&
+    docP2.getElementById("mock-root").textContent.includes("no negative marking"));
   docP2.querySelector(".topic-select").value = "Differentiation";
   [...docP2.querySelectorAll("button")].find(b => b.textContent.includes("Start practice")).click();
   await sleep(60);

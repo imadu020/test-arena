@@ -1,0 +1,515 @@
+{
+ "slug": "ucat-verbal-reasoning",
+ "title": "UCAT Verbal Reasoning Mock",
+ "minutes": 22,
+ "negative": 0,
+ "intro": "Original practice set on the real UCAT Verbal Reasoning pattern - 44 questions across 11 passages in 22 minutes. You will find True/False/Can't Tell items, which must be judged strictly on the passage, alongside four-option inference and comprehension questions. No medical knowledge is required or tested. Your result is a raw score out of 44 only: UCAT's official scores run from 300 to 900 and are produced by equating across test forms, which no practice set can reproduce, so no scaled score is offered here. All passages and questions are original to Test Arena and are not official UCAT material.",
+ "questions": [
+  {
+   "q": "When a honeybee finds a rich source of nectar, it returns to the hive and performs a movement on the vertical surface of the honeycomb that other bees watch and follow. If the food is close to the hive, within about 50 metres, the bee performs a simple round dance, turning in circles. If the food is farther away, it performs a waggle dance: it runs in a figure-of-eight pattern, waggling its abdomen during the straight central run. The angle of that central run relative to vertical corresponds to the angle of the food source relative to the Sun, so the dance translates the Sun's position into a direction the watching bees can use on the comb. The duration of the waggle run indicates distance: the longer the waggle, the farther away the food. Watching bees then fly out and search in the indicated direction and at roughly the indicated distance, using smell to pinpoint the flowers when they arrive. Not every bee species performs this dance, and even honeybees do not dance for every food source; poor or scattered sources may not trigger a dance at all. The dance therefore works as a selective advertisement, recruiting nestmates mainly to worthwhile feeding sites.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nThe duration of the waggle run indicates how far away the food source is.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 0,
+   "topic": "Science: Animal Communication",
+   "explain": "True. The passage states directly: 'The duration of the waggle run indicates distance: the longer the waggle, the farther away the food.'"
+  },
+  {
+   "q": "When a honeybee finds a rich source of nectar, it returns to the hive and performs a movement on the vertical surface of the honeycomb that other bees watch and follow. If the food is close to the hive, within about 50 metres, the bee performs a simple round dance, turning in circles. If the food is farther away, it performs a waggle dance: it runs in a figure-of-eight pattern, waggling its abdomen during the straight central run. The angle of that central run relative to vertical corresponds to the angle of the food source relative to the Sun, so the dance translates the Sun's position into a direction the watching bees can use on the comb. The duration of the waggle run indicates distance: the longer the waggle, the farther away the food. Watching bees then fly out and search in the indicated direction and at roughly the indicated distance, using smell to pinpoint the flowers when they arrive. Not every bee species performs this dance, and even honeybees do not dance for every food source; poor or scattered sources may not trigger a dance at all. The dance therefore works as a selective advertisement, recruiting nestmates mainly to worthwhile feeding sites.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nHoneybees perform the waggle dance more often in the morning than in the afternoon.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 2,
+   "topic": "Science: Animal Communication",
+   "explain": "Can't Tell. The passage says nothing about the time of day at which dances are performed, so the statement can neither be confirmed nor contradicted from the passage."
+  },
+  {
+   "q": "When a honeybee finds a rich source of nectar, it returns to the hive and performs a movement on the vertical surface of the honeycomb that other bees watch and follow. If the food is close to the hive, within about 50 metres, the bee performs a simple round dance, turning in circles. If the food is farther away, it performs a waggle dance: it runs in a figure-of-eight pattern, waggling its abdomen during the straight central run. The angle of that central run relative to vertical corresponds to the angle of the food source relative to the Sun, so the dance translates the Sun's position into a direction the watching bees can use on the comb. The duration of the waggle run indicates distance: the longer the waggle, the farther away the food. Watching bees then fly out and search in the indicated direction and at roughly the indicated distance, using smell to pinpoint the flowers when they arrive. Not every bee species performs this dance, and even honeybees do not dance for every food source; poor or scattered sources may not trigger a dance at all. The dance therefore works as a selective advertisement, recruiting nestmates mainly to worthwhile feeding sites.\n\nAccording to the passage, how do watching bees locate the exact flowers once they have flown out?",
+   "options": [
+    "They rely only on the angle of the Sun",
+    "They use smell to pinpoint the flowers when they arrive",
+    "They follow the dancing bee all the way to the flowers",
+    "They repeat the round dance outside the hive"
+   ],
+   "answer": 1,
+   "topic": "Science: Animal Communication",
+   "explain": "The passage states that watching bees fly out in the indicated direction and distance, 'using smell to pinpoint the flowers when they arrive.' The dancer is not said to lead them there."
+  },
+  {
+   "q": "When a honeybee finds a rich source of nectar, it returns to the hive and performs a movement on the vertical surface of the honeycomb that other bees watch and follow. If the food is close to the hive, within about 50 metres, the bee performs a simple round dance, turning in circles. If the food is farther away, it performs a waggle dance: it runs in a figure-of-eight pattern, waggling its abdomen during the straight central run. The angle of that central run relative to vertical corresponds to the angle of the food source relative to the Sun, so the dance translates the Sun's position into a direction the watching bees can use on the comb. The duration of the waggle run indicates distance: the longer the waggle, the farther away the food. Watching bees then fly out and search in the indicated direction and at roughly the indicated distance, using smell to pinpoint the flowers when they arrive. Not every bee species performs this dance, and even honeybees do not dance for every food source; poor or scattered sources may not trigger a dance at all. The dance therefore works as a selective advertisement, recruiting nestmates mainly to worthwhile feeding sites.\n\nWhich of the following can be inferred from the passage about the round dance?",
+   "options": [
+    "It is performed only by young bees",
+    "It is used when food is close to the hive",
+    "It translates the Sun's position into a direction",
+    "It indicates distance more precisely than the waggle dance"
+   ],
+   "answer": 1,
+   "topic": "Science: Animal Communication",
+   "explain": "The passage states: 'If the food is close to the hive, within about 50 metres, the bee performs a simple round dance.' Translating the Sun's position describes the waggle dance, not the round dance."
+  },
+  {
+   "q": "Before the mid-fifteenth century, books in Europe were copied by hand, a process so slow and expensive that a single large book could cost as much as a house. Around 1450, Johannes Gutenberg, working in Mainz in Germany, brought together several existing ideas — movable metal type, oil-based ink and a screw press adapted from wine-making — into a practical printing system. Because each letter was a separate piece of type that could be rearranged and reused, pages could be set far faster than they could be copied, and hundreds of identical copies could be printed from the same setting. Printing shops spread quickly: by 1500 there were presses in more than 250 European towns, and historians estimate that more books were produced in the fifty years after 1450 than in the previous thousand years. Cheaper books did not immediately make most people literate — in 1500 the great majority of Europeans still could not read — but they lowered the cost of texts for schools, churches and merchants, and made standardised copies possible, so that readers in different cities could study exactly the same text. Gutenberg himself did not become rich from his invention; he lost his workshop to a creditor after a legal dispute over a loan.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nGutenberg became wealthy as a result of his printing system.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "History: Printing and Literacy",
+   "explain": "False. The passage states that 'Gutenberg himself did not become rich from his invention; he lost his workshop to a creditor,' which contradicts the statement."
+  },
+  {
+   "q": "Before the mid-fifteenth century, books in Europe were copied by hand, a process so slow and expensive that a single large book could cost as much as a house. Around 1450, Johannes Gutenberg, working in Mainz in Germany, brought together several existing ideas — movable metal type, oil-based ink and a screw press adapted from wine-making — into a practical printing system. Because each letter was a separate piece of type that could be rearranged and reused, pages could be set far faster than they could be copied, and hundreds of identical copies could be printed from the same setting. Printing shops spread quickly: by 1500 there were presses in more than 250 European towns, and historians estimate that more books were produced in the fifty years after 1450 than in the previous thousand years. Cheaper books did not immediately make most people literate — in 1500 the great majority of Europeans still could not read — but they lowered the cost of texts for schools, churches and merchants, and made standardised copies possible, so that readers in different cities could study exactly the same text. Gutenberg himself did not become rich from his invention; he lost his workshop to a creditor after a legal dispute over a loan.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nBy 1500, presses had been established in more than 250 European towns.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 0,
+   "topic": "History: Printing and Literacy",
+   "explain": "True. The passage states directly: 'by 1500 there were presses in more than 250 European towns.'"
+  },
+  {
+   "q": "Before the mid-fifteenth century, books in Europe were copied by hand, a process so slow and expensive that a single large book could cost as much as a house. Around 1450, Johannes Gutenberg, working in Mainz in Germany, brought together several existing ideas — movable metal type, oil-based ink and a screw press adapted from wine-making — into a practical printing system. Because each letter was a separate piece of type that could be rearranged and reused, pages could be set far faster than they could be copied, and hundreds of identical copies could be printed from the same setting. Printing shops spread quickly: by 1500 there were presses in more than 250 European towns, and historians estimate that more books were produced in the fifty years after 1450 than in the previous thousand years. Cheaper books did not immediately make most people literate — in 1500 the great majority of Europeans still could not read — but they lowered the cost of texts for schools, churches and merchants, and made standardised copies possible, so that readers in different cities could study exactly the same text. Gutenberg himself did not become rich from his invention; he lost his workshop to a creditor after a legal dispute over a loan.\n\nAccording to the passage, why could pages be set faster with Gutenberg's system than by hand-copying?",
+   "options": [
+    "Because the screw press was operated by machine power",
+    "Because books were printed in a smaller size",
+    "Because each letter was a reusable piece of type that could be rearranged",
+    "Because oil-based ink dried instantly"
+   ],
+   "answer": 2,
+   "topic": "History: Printing and Literacy",
+   "explain": "The passage explains: 'Because each letter was a separate piece of type that could be rearranged and reused, pages could be set far faster than they could be copied.' No claim is made about ink drying instantly or machine power."
+  },
+  {
+   "q": "Before the mid-fifteenth century, books in Europe were copied by hand, a process so slow and expensive that a single large book could cost as much as a house. Around 1450, Johannes Gutenberg, working in Mainz in Germany, brought together several existing ideas — movable metal type, oil-based ink and a screw press adapted from wine-making — into a practical printing system. Because each letter was a separate piece of type that could be rearranged and reused, pages could be set far faster than they could be copied, and hundreds of identical copies could be printed from the same setting. Printing shops spread quickly: by 1500 there were presses in more than 250 European towns, and historians estimate that more books were produced in the fifty years after 1450 than in the previous thousand years. Cheaper books did not immediately make most people literate — in 1500 the great majority of Europeans still could not read — but they lowered the cost of texts for schools, churches and merchants, and made standardised copies possible, so that readers in different cities could study exactly the same text. Gutenberg himself did not become rich from his invention; he lost his workshop to a creditor after a legal dispute over a loan.\n\nWhich statement best reflects the passage's view of printing and literacy by 1500?",
+   "options": [
+    "Printing made most Europeans literate within fifty years",
+    "Printing had no effect on schools or churches",
+    "Printing reduced the number of books available",
+    "Printing lowered the cost of texts even though most Europeans still could not read"
+   ],
+   "answer": 3,
+   "topic": "History: Printing and Literacy",
+   "explain": "The passage says cheaper books 'did not immediately make most people literate — in 1500 the great majority of Europeans still could not read — but they lowered the cost of texts for schools, churches and merchants.'"
+  },
+  {
+   "q": "Coral reefs are built by colonies of tiny animals called polyps, which secrete limestone skeletons. Reef-building corals live in partnership with microscopic algae that dwell inside their tissues. The algae photosynthesise and pass some of the food they make to the coral, while the coral provides the algae with shelter and compounds they need. This partnership works only within a narrow range of conditions: the water must be warm but not too warm, shallow enough for sunlight to reach the algae, and clear of heavy sediment. When sea temperatures rise well above the usual summer maximum for a week or more, the partnership breaks down and the corals expel the algae. Without the algae, the coral tissue becomes transparent and the white skeleton shows through — an effect known as bleaching. Bleached corals are not necessarily dead; if temperatures fall back quickly, algae can return and the coral can recover. If the heat persists, however, the coral, deprived of its main food supply, may starve and die. Bleaching does not affect all species equally, and a reef can contain a mixture of bleached and unbleached colonies side by side. Scientists monitor bleaching by recording sea temperatures and by surveying reefs from boats and aircraft.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nBleached corals are always dead.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "Environment: Coral Reefs",
+   "explain": "False. The passage states: 'Bleached corals are not necessarily dead; if temperatures fall back quickly, algae can return and the coral can recover.'"
+  },
+  {
+   "q": "Coral reefs are built by colonies of tiny animals called polyps, which secrete limestone skeletons. Reef-building corals live in partnership with microscopic algae that dwell inside their tissues. The algae photosynthesise and pass some of the food they make to the coral, while the coral provides the algae with shelter and compounds they need. This partnership works only within a narrow range of conditions: the water must be warm but not too warm, shallow enough for sunlight to reach the algae, and clear of heavy sediment. When sea temperatures rise well above the usual summer maximum for a week or more, the partnership breaks down and the corals expel the algae. Without the algae, the coral tissue becomes transparent and the white skeleton shows through — an effect known as bleaching. Bleached corals are not necessarily dead; if temperatures fall back quickly, algae can return and the coral can recover. If the heat persists, however, the coral, deprived of its main food supply, may starve and die. Bleaching does not affect all species equally, and a reef can contain a mixture of bleached and unbleached colonies side by side. Scientists monitor bleaching by recording sea temperatures and by surveying reefs from boats and aircraft.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nCoral bleaching events have become more frequent since 1980.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 2,
+   "topic": "Environment: Coral Reefs",
+   "explain": "Can't Tell. The passage explains what bleaching is and how scientists monitor it, but it gives no information about how often bleaching occurred in 1980 or how its frequency has changed since, so the statement cannot be settled from the passage."
+  },
+  {
+   "q": "Coral reefs are built by colonies of tiny animals called polyps, which secrete limestone skeletons. Reef-building corals live in partnership with microscopic algae that dwell inside their tissues. The algae photosynthesise and pass some of the food they make to the coral, while the coral provides the algae with shelter and compounds they need. This partnership works only within a narrow range of conditions: the water must be warm but not too warm, shallow enough for sunlight to reach the algae, and clear of heavy sediment. When sea temperatures rise well above the usual summer maximum for a week or more, the partnership breaks down and the corals expel the algae. Without the algae, the coral tissue becomes transparent and the white skeleton shows through — an effect known as bleaching. Bleached corals are not necessarily dead; if temperatures fall back quickly, algae can return and the coral can recover. If the heat persists, however, the coral, deprived of its main food supply, may starve and die. Bleaching does not affect all species equally, and a reef can contain a mixture of bleached and unbleached colonies side by side. Scientists monitor bleaching by recording sea temperatures and by surveying reefs from boats and aircraft.\n\nAccording to the passage, why does a bleached coral look white?",
+   "options": [
+    "It secretes a white protective layer",
+    "Its tissue becomes transparent and the white skeleton shows through",
+    "Sediment settles on the colony",
+    "White algae cover its surface"
+   ],
+   "answer": 1,
+   "topic": "Environment: Coral Reefs",
+   "explain": "The passage states: 'the coral tissue becomes transparent and the white skeleton shows through — an effect known as bleaching.'"
+  },
+  {
+   "q": "Coral reefs are built by colonies of tiny animals called polyps, which secrete limestone skeletons. Reef-building corals live in partnership with microscopic algae that dwell inside their tissues. The algae photosynthesise and pass some of the food they make to the coral, while the coral provides the algae with shelter and compounds they need. This partnership works only within a narrow range of conditions: the water must be warm but not too warm, shallow enough for sunlight to reach the algae, and clear of heavy sediment. When sea temperatures rise well above the usual summer maximum for a week or more, the partnership breaks down and the corals expel the algae. Without the algae, the coral tissue becomes transparent and the white skeleton shows through — an effect known as bleaching. Bleached corals are not necessarily dead; if temperatures fall back quickly, algae can return and the coral can recover. If the heat persists, however, the coral, deprived of its main food supply, may starve and die. Bleaching does not affect all species equally, and a reef can contain a mixture of bleached and unbleached colonies side by side. Scientists monitor bleaching by recording sea temperatures and by surveying reefs from boats and aircraft.\n\nWhich of the following is most likely to happen if high sea temperatures persist after bleaching?",
+   "options": [
+    "The coral may starve and die, deprived of its main food supply",
+    "The reef will become deeper and darker",
+    "The coral will immediately grow a new skeleton",
+    "The algae will photosynthesise faster"
+   ],
+   "answer": 0,
+   "topic": "Environment: Coral Reefs",
+   "explain": "The passage states: 'If the heat persists, however, the coral, deprived of its main food supply, may starve and die.'"
+  },
+  {
+   "q": "Public libraries in Britain changed greatly during the nineteenth century. Before 1850, most libraries charged a subscription, which excluded many working people. The Public Libraries Act of 1850 allowed towns in England and Wales to fund free public libraries from local taxes, although it limited how much could be spent and did not compel any town to open one. Adoption was slow at first: some ratepayers objected to paying for a service they did not use, and some commentators feared that free libraries would encourage the reading of cheap fiction rather than improving books. Supporters argued that libraries would help workers educate themselves and would give people a warm, sober place to spend their evenings. By the end of the century, hundreds of towns had opened libraries, many in purpose-built buildings funded partly by wealthy donors. Lending was not the only service offered. Many libraries added reading rooms where newspapers could be read free of charge, and some ran lectures and classes. Women were admitted to most public libraries from the start, though in some towns they were given separate reading rooms. Borrowing records from the period show that fiction was by far the most borrowed category, despite the founders' hopes for serious self-improvement.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nThe Public Libraries Act of 1850 required every town in England and Wales to open a free library.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "Society: Public Libraries",
+   "explain": "False. The passage states the Act 'allowed towns... to fund free public libraries' but 'did not compel any town to open one,' which contradicts 'required every town.'"
+  },
+  {
+   "q": "Public libraries in Britain changed greatly during the nineteenth century. Before 1850, most libraries charged a subscription, which excluded many working people. The Public Libraries Act of 1850 allowed towns in England and Wales to fund free public libraries from local taxes, although it limited how much could be spent and did not compel any town to open one. Adoption was slow at first: some ratepayers objected to paying for a service they did not use, and some commentators feared that free libraries would encourage the reading of cheap fiction rather than improving books. Supporters argued that libraries would help workers educate themselves and would give people a warm, sober place to spend their evenings. By the end of the century, hundreds of towns had opened libraries, many in purpose-built buildings funded partly by wealthy donors. Lending was not the only service offered. Many libraries added reading rooms where newspapers could be read free of charge, and some ran lectures and classes. Women were admitted to most public libraries from the start, though in some towns they were given separate reading rooms. Borrowing records from the period show that fiction was by far the most borrowed category, despite the founders' hopes for serious self-improvement.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nFiction was the most borrowed category in nineteenth-century public libraries.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 0,
+   "topic": "Society: Public Libraries",
+   "explain": "True. The passage states: 'Borrowing records from the period show that fiction was by far the most borrowed category.'"
+  },
+  {
+   "q": "Public libraries in Britain changed greatly during the nineteenth century. Before 1850, most libraries charged a subscription, which excluded many working people. The Public Libraries Act of 1850 allowed towns in England and Wales to fund free public libraries from local taxes, although it limited how much could be spent and did not compel any town to open one. Adoption was slow at first: some ratepayers objected to paying for a service they did not use, and some commentators feared that free libraries would encourage the reading of cheap fiction rather than improving books. Supporters argued that libraries would help workers educate themselves and would give people a warm, sober place to spend their evenings. By the end of the century, hundreds of towns had opened libraries, many in purpose-built buildings funded partly by wealthy donors. Lending was not the only service offered. Many libraries added reading rooms where newspapers could be read free of charge, and some ran lectures and classes. Women were admitted to most public libraries from the start, though in some towns they were given separate reading rooms. Borrowing records from the period show that fiction was by far the most borrowed category, despite the founders' hopes for serious self-improvement.\n\nAccording to the passage, which of the following was an argument used by supporters of free libraries?",
+   "options": [
+    "Libraries would help workers educate themselves",
+    "Libraries would be funded entirely by wealthy donors",
+    "Libraries would stop people reading fiction",
+    "Libraries would reduce the cost of newspapers"
+   ],
+   "answer": 0,
+   "topic": "Society: Public Libraries",
+   "explain": "The passage states: 'Supporters argued that libraries would help workers educate themselves and would give people a warm, sober place to spend their evenings.'"
+  },
+  {
+   "q": "Public libraries in Britain changed greatly during the nineteenth century. Before 1850, most libraries charged a subscription, which excluded many working people. The Public Libraries Act of 1850 allowed towns in England and Wales to fund free public libraries from local taxes, although it limited how much could be spent and did not compel any town to open one. Adoption was slow at first: some ratepayers objected to paying for a service they did not use, and some commentators feared that free libraries would encourage the reading of cheap fiction rather than improving books. Supporters argued that libraries would help workers educate themselves and would give people a warm, sober place to spend their evenings. By the end of the century, hundreds of towns had opened libraries, many in purpose-built buildings funded partly by wealthy donors. Lending was not the only service offered. Many libraries added reading rooms where newspapers could be read free of charge, and some ran lectures and classes. Women were admitted to most public libraries from the start, though in some towns they were given separate reading rooms. Borrowing records from the period show that fiction was by far the most borrowed category, despite the founders' hopes for serious self-improvement.\n\nWhich statement about women and early public libraries is supported by the passage?",
+   "options": [
+    "Women could borrow books but could not use reading rooms",
+    "Women founded most public libraries",
+    "Women were excluded from all public libraries until 1900",
+    "Women were admitted to most libraries, though some towns provided separate reading rooms"
+   ],
+   "answer": 3,
+   "topic": "Society: Public Libraries",
+   "explain": "The passage states: 'Women were admitted to most public libraries from the start, though in some towns they were given separate reading rooms.'"
+  },
+  {
+   "q": "Most coastal places experience two high tides and two low tides in roughly every 24 hours, but the exact pattern varies. The main cause of the tides is the Moon's gravity. The Moon pulls most strongly on the ocean water nearest to it, creating a bulge of water on the side of the Earth facing the Moon. A second bulge forms on the opposite side of the Earth, where the Moon's pull is weakest and the water is effectively left behind. As the Earth rotates, a coastal location passes through these bulges and the water between them, producing the familiar rise and fall. The Sun also exerts a gravitational pull on the oceans, but because it is much farther away, its effect on the tides is smaller than the Moon's, even though the Sun is far more massive. When the Sun, Moon and Earth are in line, at new moon and full moon, the Sun's pull reinforces the Moon's, producing especially high and low tides called spring tides. When the Sun and Moon are at right angles as seen from Earth, their pulls partly cancel, producing weaker neap tides. Local geography matters too: a funnel-shaped estuary can amplify the tidal range, while enclosed seas may have barely noticeable tides at all.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nSpring tides occur when the Sun and Moon are at right angles as seen from Earth.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "Science: Tides and the Moon",
+   "explain": "False. The passage states spring tides occur 'when the Sun, Moon and Earth are in line'; right angles produce neap tides, so the statement contradicts the passage."
+  },
+  {
+   "q": "Most coastal places experience two high tides and two low tides in roughly every 24 hours, but the exact pattern varies. The main cause of the tides is the Moon's gravity. The Moon pulls most strongly on the ocean water nearest to it, creating a bulge of water on the side of the Earth facing the Moon. A second bulge forms on the opposite side of the Earth, where the Moon's pull is weakest and the water is effectively left behind. As the Earth rotates, a coastal location passes through these bulges and the water between them, producing the familiar rise and fall. The Sun also exerts a gravitational pull on the oceans, but because it is much farther away, its effect on the tides is smaller than the Moon's, even though the Sun is far more massive. When the Sun, Moon and Earth are in line, at new moon and full moon, the Sun's pull reinforces the Moon's, producing especially high and low tides called spring tides. When the Sun and Moon are at right angles as seen from Earth, their pulls partly cancel, producing weaker neap tides. Local geography matters too: a funnel-shaped estuary can amplify the tidal range, while enclosed seas may have barely noticeable tides at all.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nTides are higher at the equator than at any other latitude.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 2,
+   "topic": "Science: Tides and the Moon",
+   "explain": "Can't Tell. The passage explains the causes of tides and how local geography affects them, but it says nothing about how tides vary with latitude, so the statement cannot be settled from the passage."
+  },
+  {
+   "q": "Most coastal places experience two high tides and two low tides in roughly every 24 hours, but the exact pattern varies. The main cause of the tides is the Moon's gravity. The Moon pulls most strongly on the ocean water nearest to it, creating a bulge of water on the side of the Earth facing the Moon. A second bulge forms on the opposite side of the Earth, where the Moon's pull is weakest and the water is effectively left behind. As the Earth rotates, a coastal location passes through these bulges and the water between them, producing the familiar rise and fall. The Sun also exerts a gravitational pull on the oceans, but because it is much farther away, its effect on the tides is smaller than the Moon's, even though the Sun is far more massive. When the Sun, Moon and Earth are in line, at new moon and full moon, the Sun's pull reinforces the Moon's, producing especially high and low tides called spring tides. When the Sun and Moon are at right angles as seen from Earth, their pulls partly cancel, producing weaker neap tides. Local geography matters too: a funnel-shaped estuary can amplify the tidal range, while enclosed seas may have barely noticeable tides at all.\n\nAccording to the passage, why are there two bulges of ocean water rather than one?",
+   "options": [
+    "The Earth's rotation pushes water to both poles",
+    "The Sun creates one bulge and the Moon creates the other",
+    "The Moon's pull is strongest on the near side and weakest on the far side of the Earth",
+    "Estuaries funnel water into two separate basins"
+   ],
+   "answer": 2,
+   "topic": "Science: Tides and the Moon",
+   "explain": "The passage explains that the Moon 'pulls most strongly on the ocean water nearest to it' and 'a second bulge forms on the opposite side... where the Moon's pull is weakest.'"
+  },
+  {
+   "q": "Most coastal places experience two high tides and two low tides in roughly every 24 hours, but the exact pattern varies. The main cause of the tides is the Moon's gravity. The Moon pulls most strongly on the ocean water nearest to it, creating a bulge of water on the side of the Earth facing the Moon. A second bulge forms on the opposite side of the Earth, where the Moon's pull is weakest and the water is effectively left behind. As the Earth rotates, a coastal location passes through these bulges and the water between them, producing the familiar rise and fall. The Sun also exerts a gravitational pull on the oceans, but because it is much farther away, its effect on the tides is smaller than the Moon's, even though the Sun is far more massive. When the Sun, Moon and Earth are in line, at new moon and full moon, the Sun's pull reinforces the Moon's, producing especially high and low tides called spring tides. When the Sun and Moon are at right angles as seen from Earth, their pulls partly cancel, producing weaker neap tides. Local geography matters too: a funnel-shaped estuary can amplify the tidal range, while enclosed seas may have barely noticeable tides at all.\n\nWhich place would be expected, from the passage, to have a particularly large tidal range?",
+   "options": [
+    "An enclosed sea",
+    "A funnel-shaped estuary",
+    "A coastline at the equator",
+    "A deep ocean island"
+   ],
+   "answer": 1,
+   "topic": "Science: Tides and the Moon",
+   "explain": "The passage states: 'a funnel-shaped estuary can amplify the tidal range, while enclosed seas may have barely noticeable tides at all.'"
+  },
+  {
+   "q": "The Roman Empire built one of the most extensive road networks of the ancient world. At its height, the network included roughly 80,000 kilometres of paved roads, linking provinces from Britain to Mesopotamia. The roads were built primarily for the army: they allowed legions, messengers and supplies to move quickly, especially in newly conquered territory. Civilian trade benefited as well, but military needs determined where the first major roads were laid. A typical major road was built in layers. Workers dug a trench, laid large stones as a foundation, added smaller stones and gravel, and finished with a surface of tightly fitted slabs, slightly cambered so that rainwater ran off to drainage ditches at the sides. Milestones along the roads recorded the distance to the nearest important town and often the name of the emperor under whom the road was built or repaired. Contrary to a popular image, not all Roman roads were dead straight; engineers followed straight lines where the terrain allowed, but they curved roads around hills and marshes when necessary. Many routes remained in use long after the Empire fell, and some modern roads still follow the lines first laid out by Roman surveyors. Roads were maintained under imperial direction, and repairs were a recurring expense recorded in provincial accounts across the Empire.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nRoman roads were built mainly to encourage civilian trade.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "History: Roman Engineering",
+   "explain": "False. The passage states the roads 'were built primarily for the army' and that 'military needs determined where the first major roads were laid'; trade benefited only secondarily."
+  },
+  {
+   "q": "The Roman Empire built one of the most extensive road networks of the ancient world. At its height, the network included roughly 80,000 kilometres of paved roads, linking provinces from Britain to Mesopotamia. The roads were built primarily for the army: they allowed legions, messengers and supplies to move quickly, especially in newly conquered territory. Civilian trade benefited as well, but military needs determined where the first major roads were laid. A typical major road was built in layers. Workers dug a trench, laid large stones as a foundation, added smaller stones and gravel, and finished with a surface of tightly fitted slabs, slightly cambered so that rainwater ran off to drainage ditches at the sides. Milestones along the roads recorded the distance to the nearest important town and often the name of the emperor under whom the road was built or repaired. Contrary to a popular image, not all Roman roads were dead straight; engineers followed straight lines where the terrain allowed, but they curved roads around hills and marshes when necessary. Many routes remained in use long after the Empire fell, and some modern roads still follow the lines first laid out by Roman surveyors. Roads were maintained under imperial direction, and repairs were a recurring expense recorded in provincial accounts across the Empire.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nRoman milestones often recorded the name of the emperor under whom a road was built or repaired.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 0,
+   "topic": "History: Roman Engineering",
+   "explain": "True. The passage states milestones 'often' recorded 'the name of the emperor under whom the road was built or repaired,' and the statement preserves that 'often.'"
+  },
+  {
+   "q": "The Roman Empire built one of the most extensive road networks of the ancient world. At its height, the network included roughly 80,000 kilometres of paved roads, linking provinces from Britain to Mesopotamia. The roads were built primarily for the army: they allowed legions, messengers and supplies to move quickly, especially in newly conquered territory. Civilian trade benefited as well, but military needs determined where the first major roads were laid. A typical major road was built in layers. Workers dug a trench, laid large stones as a foundation, added smaller stones and gravel, and finished with a surface of tightly fitted slabs, slightly cambered so that rainwater ran off to drainage ditches at the sides. Milestones along the roads recorded the distance to the nearest important town and often the name of the emperor under whom the road was built or repaired. Contrary to a popular image, not all Roman roads were dead straight; engineers followed straight lines where the terrain allowed, but they curved roads around hills and marshes when necessary. Many routes remained in use long after the Empire fell, and some modern roads still follow the lines first laid out by Roman surveyors. Roads were maintained under imperial direction, and repairs were a recurring expense recorded in provincial accounts across the Empire.\n\nAccording to the passage, why was the surface of a major Roman road slightly cambered?",
+   "options": [
+    "To allow milestones to be seen more easily",
+    "To prevent carts from travelling too fast",
+    "So that rainwater ran off to drainage ditches at the sides",
+    "To make marching easier for soldiers"
+   ],
+   "answer": 2,
+   "topic": "History: Roman Engineering",
+   "explain": "The passage states the surface was 'slightly cambered so that rainwater ran off to drainage ditches at the sides.'"
+  },
+  {
+   "q": "The Roman Empire built one of the most extensive road networks of the ancient world. At its height, the network included roughly 80,000 kilometres of paved roads, linking provinces from Britain to Mesopotamia. The roads were built primarily for the army: they allowed legions, messengers and supplies to move quickly, especially in newly conquered territory. Civilian trade benefited as well, but military needs determined where the first major roads were laid. A typical major road was built in layers. Workers dug a trench, laid large stones as a foundation, added smaller stones and gravel, and finished with a surface of tightly fitted slabs, slightly cambered so that rainwater ran off to drainage ditches at the sides. Milestones along the roads recorded the distance to the nearest important town and often the name of the emperor under whom the road was built or repaired. Contrary to a popular image, not all Roman roads were dead straight; engineers followed straight lines where the terrain allowed, but they curved roads around hills and marshes when necessary. Many routes remained in use long after the Empire fell, and some modern roads still follow the lines first laid out by Roman surveyors. Roads were maintained under imperial direction, and repairs were a recurring expense recorded in provincial accounts across the Empire.\n\nWhich statement about the straightness of Roman roads is supported by the passage?",
+   "options": [
+    "Roman engineers avoided straight lines wherever possible",
+    "All Roman roads were built in dead straight lines",
+    "Roads were straight where terrain allowed but curved around obstacles when necessary",
+    "Only roads in Britain were straight"
+   ],
+   "answer": 2,
+   "topic": "History: Roman Engineering",
+   "explain": "The passage states: 'not all Roman roads were dead straight; engineers followed straight lines where the terrain allowed, but they curved roads around hills and marshes when necessary.'"
+  },
+  {
+   "q": "City trees do more than decorate streets. Their leaves absorb carbon dioxide and trap some airborne particles, and their shade can cool the surrounding air and pavements, in some studies by several degrees on a hot day. This cooling matters for health: heatwaves are more dangerous in dense districts with little greenery, where buildings and tarmac store heat during the day and release it at night. Trees also slow heavy rain, because their canopies intercept rainfall and their roots help water soak into the soil, reducing the burden on drains during storms. Yet urban trees live in difficult conditions. Their roots are often confined to small pits surrounded by compacted soil, road salt and leaking pipes can damage them, and pruning for traffic and signs can weaken their structure. As a result, street trees in many cities survive on average for only a few decades, far less than the same species might live in a forest. City foresters therefore argue that planting a tree is the easy part; budgets for watering, soil improvement and inspection in the first years matter more to long-term survival than the planting ceremony itself. Species choice matters as well, since a tree that grows very large will not suit a narrow street, however healthy it is.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nStreet trees typically live longer in cities than the same species would in a forest.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "Environment: Urban Greening",
+   "explain": "False. The passage states street trees 'survive on average for only a few decades, far less than the same species might live in a forest,' which contradicts the statement."
+  },
+  {
+   "q": "City trees do more than decorate streets. Their leaves absorb carbon dioxide and trap some airborne particles, and their shade can cool the surrounding air and pavements, in some studies by several degrees on a hot day. This cooling matters for health: heatwaves are more dangerous in dense districts with little greenery, where buildings and tarmac store heat during the day and release it at night. Trees also slow heavy rain, because their canopies intercept rainfall and their roots help water soak into the soil, reducing the burden on drains during storms. Yet urban trees live in difficult conditions. Their roots are often confined to small pits surrounded by compacted soil, road salt and leaking pipes can damage them, and pruning for traffic and signs can weaken their structure. As a result, street trees in many cities survive on average for only a few decades, far less than the same species might live in a forest. City foresters therefore argue that planting a tree is the easy part; budgets for watering, soil improvement and inspection in the first years matter more to long-term survival than the planting ceremony itself. Species choice matters as well, since a tree that grows very large will not suit a narrow street, however healthy it is.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nHouses on tree-lined streets sell for higher prices than identical houses on streets without trees.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 2,
+   "topic": "Environment: Urban Greening",
+   "explain": "Can't Tell. The passage discusses cooling, health, rain and tree survival, but says nothing about house prices, so the statement can neither be confirmed nor contradicted from the passage."
+  },
+  {
+   "q": "City trees do more than decorate streets. Their leaves absorb carbon dioxide and trap some airborne particles, and their shade can cool the surrounding air and pavements, in some studies by several degrees on a hot day. This cooling matters for health: heatwaves are more dangerous in dense districts with little greenery, where buildings and tarmac store heat during the day and release it at night. Trees also slow heavy rain, because their canopies intercept rainfall and their roots help water soak into the soil, reducing the burden on drains during storms. Yet urban trees live in difficult conditions. Their roots are often confined to small pits surrounded by compacted soil, road salt and leaking pipes can damage them, and pruning for traffic and signs can weaken their structure. As a result, street trees in many cities survive on average for only a few decades, far less than the same species might live in a forest. City foresters therefore argue that planting a tree is the easy part; budgets for watering, soil improvement and inspection in the first years matter more to long-term survival than the planting ceremony itself. Species choice matters as well, since a tree that grows very large will not suit a narrow street, however healthy it is.\n\nAccording to city foresters quoted in the passage, what matters most to a street tree's long-term survival?",
+   "options": [
+    "A large public planting ceremony",
+    "Pruning the tree frequently for traffic",
+    "Care and funding in the first years, including watering and soil improvement",
+    "Planting the largest available species"
+   ],
+   "answer": 2,
+   "topic": "Environment: Urban Greening",
+   "explain": "The passage states foresters argue 'budgets for watering, soil improvement and inspection in the first years matter more to long-term survival than the planting ceremony itself.'"
+  },
+  {
+   "q": "City trees do more than decorate streets. Their leaves absorb carbon dioxide and trap some airborne particles, and their shade can cool the surrounding air and pavements, in some studies by several degrees on a hot day. This cooling matters for health: heatwaves are more dangerous in dense districts with little greenery, where buildings and tarmac store heat during the day and release it at night. Trees also slow heavy rain, because their canopies intercept rainfall and their roots help water soak into the soil, reducing the burden on drains during storms. Yet urban trees live in difficult conditions. Their roots are often confined to small pits surrounded by compacted soil, road salt and leaking pipes can damage them, and pruning for traffic and signs can weaken their structure. As a result, street trees in many cities survive on average for only a few decades, far less than the same species might live in a forest. City foresters therefore argue that planting a tree is the easy part; budgets for watering, soil improvement and inspection in the first years matter more to long-term survival than the planting ceremony itself. Species choice matters as well, since a tree that grows very large will not suit a narrow street, however healthy it is.\n\nWhich effect of city trees on heavy rain is described in the passage?",
+   "options": [
+    "Trees prevent rain from falling on pavements",
+    "Canopies intercept rainfall and roots help water soak into the soil",
+    "Trees divert rainwater into rivers",
+    "Trees increase the speed at which rain reaches drains"
+   ],
+   "answer": 1,
+   "topic": "Environment: Urban Greening",
+   "explain": "The passage states trees 'slow heavy rain, because their canopies intercept rainfall and their roots help water soak into the soil, reducing the burden on drains.'"
+  },
+  {
+   "q": "The bicycle took decades to reach its modern form. An early wooden machine of 1817, the draisine, had two wheels and a seat but no pedals; riders pushed themselves along with their feet. Pedals driving the front wheel were added in the 1860s, producing the machine nicknamed the 'boneshaker' for its uncomfortable ride on iron tyres. In the 1870s and 1880s the penny-farthing, with its huge front wheel, allowed higher speeds because each turn of the pedals drove the wheel through a greater distance, but it was difficult to mount and dangerous to fall from. The decisive change came in 1885 with the 'safety bicycle': two wheels of roughly equal size, pedals driving the rear wheel by means of a chain, and a diamond-shaped frame. Pneumatic tyres, introduced a few years later, made the ride far more comfortable. The safety bicycle was cheaper to produce than the penny-farthing and far easier to ride, and in the 1890s cycling boomed. For many women in particular, the bicycle offered independent travel for the first time, and campaigners for women's rights praised it as a tool of emancipation. The basic design of 1885, with later additions such as gears and better brakes, remains the pattern for most bicycles sold today.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nThe draisine of 1817 was driven by pedals attached to the front wheel.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "Society: Transport History",
+   "explain": "False. The passage states the draisine 'had two wheels and a seat but no pedals'; pedals driving the front wheel were added only in the 1860s."
+  },
+  {
+   "q": "The bicycle took decades to reach its modern form. An early wooden machine of 1817, the draisine, had two wheels and a seat but no pedals; riders pushed themselves along with their feet. Pedals driving the front wheel were added in the 1860s, producing the machine nicknamed the 'boneshaker' for its uncomfortable ride on iron tyres. In the 1870s and 1880s the penny-farthing, with its huge front wheel, allowed higher speeds because each turn of the pedals drove the wheel through a greater distance, but it was difficult to mount and dangerous to fall from. The decisive change came in 1885 with the 'safety bicycle': two wheels of roughly equal size, pedals driving the rear wheel by means of a chain, and a diamond-shaped frame. Pneumatic tyres, introduced a few years later, made the ride far more comfortable. The safety bicycle was cheaper to produce than the penny-farthing and far easier to ride, and in the 1890s cycling boomed. For many women in particular, the bicycle offered independent travel for the first time, and campaigners for women's rights praised it as a tool of emancipation. The basic design of 1885, with later additions such as gears and better brakes, remains the pattern for most bicycles sold today.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nMore bicycles were sold in 1895 than in any other year of the nineteenth century.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 2,
+   "topic": "Society: Transport History",
+   "explain": "Can't Tell. The passage says cycling 'boomed' in the 1890s but gives no sales figures for 1895 or any comparison between individual years, so the statement cannot be settled from the passage."
+  },
+  {
+   "q": "The bicycle took decades to reach its modern form. An early wooden machine of 1817, the draisine, had two wheels and a seat but no pedals; riders pushed themselves along with their feet. Pedals driving the front wheel were added in the 1860s, producing the machine nicknamed the 'boneshaker' for its uncomfortable ride on iron tyres. In the 1870s and 1880s the penny-farthing, with its huge front wheel, allowed higher speeds because each turn of the pedals drove the wheel through a greater distance, but it was difficult to mount and dangerous to fall from. The decisive change came in 1885 with the 'safety bicycle': two wheels of roughly equal size, pedals driving the rear wheel by means of a chain, and a diamond-shaped frame. Pneumatic tyres, introduced a few years later, made the ride far more comfortable. The safety bicycle was cheaper to produce than the penny-farthing and far easier to ride, and in the 1890s cycling boomed. For many women in particular, the bicycle offered independent travel for the first time, and campaigners for women's rights praised it as a tool of emancipation. The basic design of 1885, with later additions such as gears and better brakes, remains the pattern for most bicycles sold today.\n\nAccording to the passage, why could the penny-farthing reach higher speeds than earlier machines?",
+   "options": [
+    "It had a diamond-shaped frame",
+    "It had pneumatic tyres",
+    "Its rear wheel was driven by a chain",
+    "Its huge front wheel travelled a greater distance with each turn of the pedals"
+   ],
+   "answer": 3,
+   "topic": "Society: Transport History",
+   "explain": "The passage states the penny-farthing 'allowed higher speeds because each turn of the pedals drove the wheel through a greater distance.'"
+  },
+  {
+   "q": "The bicycle took decades to reach its modern form. An early wooden machine of 1817, the draisine, had two wheels and a seat but no pedals; riders pushed themselves along with their feet. Pedals driving the front wheel were added in the 1860s, producing the machine nicknamed the 'boneshaker' for its uncomfortable ride on iron tyres. In the 1870s and 1880s the penny-farthing, with its huge front wheel, allowed higher speeds because each turn of the pedals drove the wheel through a greater distance, but it was difficult to mount and dangerous to fall from. The decisive change came in 1885 with the 'safety bicycle': two wheels of roughly equal size, pedals driving the rear wheel by means of a chain, and a diamond-shaped frame. Pneumatic tyres, introduced a few years later, made the ride far more comfortable. The safety bicycle was cheaper to produce than the penny-farthing and far easier to ride, and in the 1890s cycling boomed. For many women in particular, the bicycle offered independent travel for the first time, and campaigners for women's rights praised it as a tool of emancipation. The basic design of 1885, with later additions such as gears and better brakes, remains the pattern for most bicycles sold today.\n\nWhich feature was NOT part of the safety bicycle of 1885 as described in the passage?",
+   "options": [
+    "Pneumatic tyres",
+    "A chain driving the rear wheel",
+    "A diamond-shaped frame",
+    "Two wheels of roughly equal size"
+   ],
+   "answer": 0,
+   "topic": "Society: Transport History",
+   "explain": "The passage lists equal-sized wheels, chain drive to the rear wheel and a diamond frame for the 1885 safety bicycle; pneumatic tyres were 'introduced a few years later,' so they were not part of the 1885 design."
+  },
+  {
+   "q": "A glacier is a large mass of ice that moves slowly under its own weight. Glaciers form where more snow falls in winter than melts in summer, so that snow accumulates year after year. As the layers build up, the weight of the upper snow compresses the lower layers, first into a granular material called firn and eventually into solid ice. Once the ice is thick enough — typically several tens of metres — it begins to flow downhill, usually at a rate of only a few centimetres to a few metres per day. Glaciers shape the land they pass over. Rocks frozen into the base of the ice scrape against the bedrock like sandpaper, and valleys that were originally V-shaped, cut by rivers, can be widened and deepened by glaciers into the U-shaped valleys seen in many mountain regions today. At the front of a glacier, ice melts or breaks off. If melting at the front exactly balances the flow of ice from behind, the front stays in the same place even though the ice itself keeps moving. Many glaciers around the world have retreated in recent decades, meaning that melting at the front has exceeded the forward flow, although a minority of glaciers have remained stable or advanced during the same period.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nA glacier's front can remain in the same place even though its ice is still moving.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 0,
+   "topic": "Science: Glaciers and Landscapes",
+   "explain": "True. The passage states: 'If melting at the front exactly balances the flow of ice from behind, the front stays in the same place even though the ice itself keeps moving.'"
+  },
+  {
+   "q": "A glacier is a large mass of ice that moves slowly under its own weight. Glaciers form where more snow falls in winter than melts in summer, so that snow accumulates year after year. As the layers build up, the weight of the upper snow compresses the lower layers, first into a granular material called firn and eventually into solid ice. Once the ice is thick enough — typically several tens of metres — it begins to flow downhill, usually at a rate of only a few centimetres to a few metres per day. Glaciers shape the land they pass over. Rocks frozen into the base of the ice scrape against the bedrock like sandpaper, and valleys that were originally V-shaped, cut by rivers, can be widened and deepened by glaciers into the U-shaped valleys seen in many mountain regions today. At the front of a glacier, ice melts or breaks off. If melting at the front exactly balances the flow of ice from behind, the front stays in the same place even though the ice itself keeps moving. Many glaciers around the world have retreated in recent decades, meaning that melting at the front has exceeded the forward flow, although a minority of glaciers have remained stable or advanced during the same period.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nGlacier ice is usually blue in colour.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 2,
+   "topic": "Science: Glaciers and Landscapes",
+   "explain": "Can't Tell. The passage describes how glaciers form, flow and shape the land, but it never mentions the colour of glacier ice, so the statement cannot be settled from the passage."
+  },
+  {
+   "q": "A glacier is a large mass of ice that moves slowly under its own weight. Glaciers form where more snow falls in winter than melts in summer, so that snow accumulates year after year. As the layers build up, the weight of the upper snow compresses the lower layers, first into a granular material called firn and eventually into solid ice. Once the ice is thick enough — typically several tens of metres — it begins to flow downhill, usually at a rate of only a few centimetres to a few metres per day. Glaciers shape the land they pass over. Rocks frozen into the base of the ice scrape against the bedrock like sandpaper, and valleys that were originally V-shaped, cut by rivers, can be widened and deepened by glaciers into the U-shaped valleys seen in many mountain regions today. At the front of a glacier, ice melts or breaks off. If melting at the front exactly balances the flow of ice from behind, the front stays in the same place even though the ice itself keeps moving. Many glaciers around the world have retreated in recent decades, meaning that melting at the front has exceeded the forward flow, although a minority of glaciers have remained stable or advanced during the same period.\n\nAccording to the passage, how does glacier ice form from snow?",
+   "options": [
+    "Snow is compressed instantly into ice by winter cold alone",
+    "Accumulating snow is compressed by the weight of layers above, passing through a firn stage into solid ice",
+    "Ice forms only when rain falls on snow",
+    "Snow melts completely and refreezes as ice in lakes"
+   ],
+   "answer": 1,
+   "topic": "Science: Glaciers and Landscapes",
+   "explain": "The passage explains that accumulating snow is compressed: 'the weight of the upper snow compresses the lower layers, first into a granular material called firn and eventually into solid ice.'"
+  },
+  {
+   "q": "A glacier is a large mass of ice that moves slowly under its own weight. Glaciers form where more snow falls in winter than melts in summer, so that snow accumulates year after year. As the layers build up, the weight of the upper snow compresses the lower layers, first into a granular material called firn and eventually into solid ice. Once the ice is thick enough — typically several tens of metres — it begins to flow downhill, usually at a rate of only a few centimetres to a few metres per day. Glaciers shape the land they pass over. Rocks frozen into the base of the ice scrape against the bedrock like sandpaper, and valleys that were originally V-shaped, cut by rivers, can be widened and deepened by glaciers into the U-shaped valleys seen in many mountain regions today. At the front of a glacier, ice melts or breaks off. If melting at the front exactly balances the flow of ice from behind, the front stays in the same place even though the ice itself keeps moving. Many glaciers around the world have retreated in recent decades, meaning that melting at the front has exceeded the forward flow, although a minority of glaciers have remained stable or advanced during the same period.\n\nWhich landscape change is attributed to glaciers in the passage?",
+   "options": [
+    "Flat plains are raised into plateaus",
+    "Coastlines are straightened",
+    "Deserts are formed behind retreating ice",
+    "V-shaped river valleys are widened and deepened into U-shaped valleys"
+   ],
+   "answer": 3,
+   "topic": "Science: Glaciers and Landscapes",
+   "explain": "The passage states valleys 'originally V-shaped, cut by rivers, can be widened and deepened by glaciers into the U-shaped valleys seen in many mountain regions today.'"
+  },
+  {
+   "q": "Coffee drinking began in Ethiopia, where, according to tradition, people first noticed the stimulating effect of the coffee plant. From Ethiopia, coffee spread to Yemen, where it was cultivated and traded through the port of Mocha, and by the sixteenth century coffee houses had opened in cities across the Ottoman Empire. European travellers brought accounts of the drink home, and the first coffee houses in Europe opened in the seventeenth century — in Venice, then in Oxford and London. London's coffee houses became meeting places for merchants, writers and politicians; some specialised in particular trades, and one coffee house frequented by shipowners and merchants involved in shipping grew into the Lloyd's insurance market. Coffee houses charged a small entry fee that included coffee, which made them more open than private clubs, though in England they were almost exclusively male spaces. Not everyone welcomed the new drink. Some rulers feared that coffee houses encouraged political discussion, and there were attempts in several countries to close them, though none succeeded for long. Coffee itself was expensive at first because supplies came only from Yemen; prices fell after European colonial powers established coffee plantations in Asia and the Americas in the late seventeenth and eighteenth centuries, using enslaved and coerced labour on many of those plantations.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nCoffee prices fell after coffee plantations were established in Asia and the Americas.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 0,
+   "topic": "History: Global Trade",
+   "explain": "True. The passage states: 'prices fell after European colonial powers established coffee plantations in Asia and the Americas.'"
+  },
+  {
+   "q": "Coffee drinking began in Ethiopia, where, according to tradition, people first noticed the stimulating effect of the coffee plant. From Ethiopia, coffee spread to Yemen, where it was cultivated and traded through the port of Mocha, and by the sixteenth century coffee houses had opened in cities across the Ottoman Empire. European travellers brought accounts of the drink home, and the first coffee houses in Europe opened in the seventeenth century — in Venice, then in Oxford and London. London's coffee houses became meeting places for merchants, writers and politicians; some specialised in particular trades, and one coffee house frequented by shipowners and merchants involved in shipping grew into the Lloyd's insurance market. Coffee houses charged a small entry fee that included coffee, which made them more open than private clubs, though in England they were almost exclusively male spaces. Not everyone welcomed the new drink. Some rulers feared that coffee houses encouraged political discussion, and there were attempts in several countries to close them, though none succeeded for long. Coffee itself was expensive at first because supplies came only from Yemen; prices fell after European colonial powers established coffee plantations in Asia and the Americas in the late seventeenth and eighteenth centuries, using enslaved and coerced labour on many of those plantations.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nAttempts to close coffee houses permanently succeeded in several countries.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 1,
+   "topic": "History: Global Trade",
+   "explain": "False. The passage states there were attempts to close coffee houses 'though none succeeded for long,' which contradicts permanent success."
+  },
+  {
+   "q": "Coffee drinking began in Ethiopia, where, according to tradition, people first noticed the stimulating effect of the coffee plant. From Ethiopia, coffee spread to Yemen, where it was cultivated and traded through the port of Mocha, and by the sixteenth century coffee houses had opened in cities across the Ottoman Empire. European travellers brought accounts of the drink home, and the first coffee houses in Europe opened in the seventeenth century — in Venice, then in Oxford and London. London's coffee houses became meeting places for merchants, writers and politicians; some specialised in particular trades, and one coffee house frequented by shipowners and merchants involved in shipping grew into the Lloyd's insurance market. Coffee houses charged a small entry fee that included coffee, which made them more open than private clubs, though in England they were almost exclusively male spaces. Not everyone welcomed the new drink. Some rulers feared that coffee houses encouraged political discussion, and there were attempts in several countries to close them, though none succeeded for long. Coffee itself was expensive at first because supplies came only from Yemen; prices fell after European colonial powers established coffee plantations in Asia and the Americas in the late seventeenth and eighteenth centuries, using enslaved and coerced labour on many of those plantations.\n\nAccording to the passage, how did the Lloyd's insurance market originate?",
+   "options": [
+    "It grew out of a London coffee house frequented by shipowners and shipping merchants",
+    "It began as a coffee plantation company in Yemen",
+    "It was established by Venetian travellers",
+    "It was founded by the Ottoman government"
+   ],
+   "answer": 0,
+   "topic": "History: Global Trade",
+   "explain": "The passage states that 'one coffee house frequented by shipowners and merchants involved in shipping grew into the Lloyd's insurance market.'"
+  },
+  {
+   "q": "Coffee drinking began in Ethiopia, where, according to tradition, people first noticed the stimulating effect of the coffee plant. From Ethiopia, coffee spread to Yemen, where it was cultivated and traded through the port of Mocha, and by the sixteenth century coffee houses had opened in cities across the Ottoman Empire. European travellers brought accounts of the drink home, and the first coffee houses in Europe opened in the seventeenth century — in Venice, then in Oxford and London. London's coffee houses became meeting places for merchants, writers and politicians; some specialised in particular trades, and one coffee house frequented by shipowners and merchants involved in shipping grew into the Lloyd's insurance market. Coffee houses charged a small entry fee that included coffee, which made them more open than private clubs, though in England they were almost exclusively male spaces. Not everyone welcomed the new drink. Some rulers feared that coffee houses encouraged political discussion, and there were attempts in several countries to close them, though none succeeded for long. Coffee itself was expensive at first because supplies came only from Yemen; prices fell after European colonial powers established coffee plantations in Asia and the Americas in the late seventeenth and eighteenth centuries, using enslaved and coerced labour on many of those plantations.\n\nWhich statement about early English coffee houses is supported by the passage?",
+   "options": [
+    "They charged a small entry fee including coffee but were almost exclusively male spaces",
+    "They were open only to members of private clubs",
+    "They were free to enter",
+    "They admitted women and men equally"
+   ],
+   "answer": 0,
+   "topic": "History: Global Trade",
+   "explain": "The passage states coffee houses 'charged a small entry fee that included coffee' and 'in England they were almost exclusively male spaces.'"
+  },
+  {
+   "q": "Sleep is not a single uniform state. During a typical night, a sleeper cycles repeatedly through lighter and deeper stages of sleep, each full cycle lasting roughly ninety minutes. One stage, known as rapid eye movement or REM sleep, is when most vivid dreaming occurs; during REM sleep the brain is highly active, but the body's major muscles are temporarily paralysed, which normally prevents the sleeper from acting out dreams. Deep non-REM sleep, by contrast, is the stage from which it is hardest to wake someone, and it is during the first part of the night that deep sleep predominates, while REM periods become longer towards morning. Experiments on memory have found that people who sleep after learning a task often perform it better the next day than people who stay awake for the same interval, even when the waking group practises no less. Researchers disagree, however, about which sleep stage matters most for which kind of memory, and some studies suggest that a short daytime nap can improve performance on certain tasks while others find no such effect. What is clear from deprivation studies is that losing sleep impairs attention the following day: reaction times slow and lapses of concentration become more frequent, effects that people themselves often underestimate.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nDuring REM sleep, the body's major muscles are temporarily paralysed.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 0,
+   "topic": "Science: Sleep and Memory",
+   "explain": "True. The passage states directly that during REM sleep 'the body's major muscles are temporarily paralysed.'"
+  },
+  {
+   "q": "Sleep is not a single uniform state. During a typical night, a sleeper cycles repeatedly through lighter and deeper stages of sleep, each full cycle lasting roughly ninety minutes. One stage, known as rapid eye movement or REM sleep, is when most vivid dreaming occurs; during REM sleep the brain is highly active, but the body's major muscles are temporarily paralysed, which normally prevents the sleeper from acting out dreams. Deep non-REM sleep, by contrast, is the stage from which it is hardest to wake someone, and it is during the first part of the night that deep sleep predominates, while REM periods become longer towards morning. Experiments on memory have found that people who sleep after learning a task often perform it better the next day than people who stay awake for the same interval, even when the waking group practises no less. Researchers disagree, however, about which sleep stage matters most for which kind of memory, and some studies suggest that a short daytime nap can improve performance on certain tasks while others find no such effect. What is clear from deprivation studies is that losing sleep impairs attention the following day: reaction times slow and lapses of concentration become more frequent, effects that people themselves often underestimate.\n\nBased on the passage, is the following statement True, False, or Can't Tell?\n\nREM sleep evolved earlier than deep non-REM sleep.",
+   "options": [
+    "True",
+    "False",
+    "Can't Tell"
+   ],
+   "answer": 2,
+   "topic": "Science: Sleep and Memory",
+   "explain": "Can't Tell. The passage describes the stages of sleep and research on memory, but says nothing about the evolutionary history of any sleep stage, so the statement cannot be settled from the passage."
+  },
+  {
+   "q": "Sleep is not a single uniform state. During a typical night, a sleeper cycles repeatedly through lighter and deeper stages of sleep, each full cycle lasting roughly ninety minutes. One stage, known as rapid eye movement or REM sleep, is when most vivid dreaming occurs; during REM sleep the brain is highly active, but the body's major muscles are temporarily paralysed, which normally prevents the sleeper from acting out dreams. Deep non-REM sleep, by contrast, is the stage from which it is hardest to wake someone, and it is during the first part of the night that deep sleep predominates, while REM periods become longer towards morning. Experiments on memory have found that people who sleep after learning a task often perform it better the next day than people who stay awake for the same interval, even when the waking group practises no less. Researchers disagree, however, about which sleep stage matters most for which kind of memory, and some studies suggest that a short daytime nap can improve performance on certain tasks while others find no such effect. What is clear from deprivation studies is that losing sleep impairs attention the following day: reaction times slow and lapses of concentration become more frequent, effects that people themselves often underestimate.\n\nAccording to the passage, how does the pattern of sleep stages change across the night?",
+   "options": [
+    "REM sleep predominates early and deep sleep increases towards morning",
+    "All stages occur for equal lengths throughout the night",
+    "Dreaming occurs only in the first ninety minutes",
+    "Deep sleep predominates early in the night and REM periods become longer towards morning"
+   ],
+   "answer": 3,
+   "topic": "Science: Sleep and Memory",
+   "explain": "The passage states 'it is during the first part of the night that deep sleep predominates, while REM periods become longer towards morning.'"
+  },
+  {
+   "q": "Sleep is not a single uniform state. During a typical night, a sleeper cycles repeatedly through lighter and deeper stages of sleep, each full cycle lasting roughly ninety minutes. One stage, known as rapid eye movement or REM sleep, is when most vivid dreaming occurs; during REM sleep the brain is highly active, but the body's major muscles are temporarily paralysed, which normally prevents the sleeper from acting out dreams. Deep non-REM sleep, by contrast, is the stage from which it is hardest to wake someone, and it is during the first part of the night that deep sleep predominates, while REM periods become longer towards morning. Experiments on memory have found that people who sleep after learning a task often perform it better the next day than people who stay awake for the same interval, even when the waking group practises no less. Researchers disagree, however, about which sleep stage matters most for which kind of memory, and some studies suggest that a short daytime nap can improve performance on certain tasks while others find no such effect. What is clear from deprivation studies is that losing sleep impairs attention the following day: reaction times slow and lapses of concentration become more frequent, effects that people themselves often underestimate.\n\nWhich finding from sleep-deprivation studies is reported in the passage?",
+   "options": [
+    "Losing sleep impairs attention, and people often underestimate the effect",
+    "People accurately judge how impaired they are after losing sleep",
+    "Daytime naps always improve performance",
+    "Losing sleep improves reaction times"
+   ],
+   "answer": 0,
+   "topic": "Science: Sleep and Memory",
+   "explain": "The passage states that 'losing sleep impairs attention the following day: reaction times slow and lapses of concentration become more frequent, effects that people themselves often underestimate.'"
+  }
+ ]
+}

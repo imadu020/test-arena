@@ -385,5 +385,6 @@
    "topic": "Data Interpretation",
    "explain": "New enrollment: 100 × 1.20 = 120. At an 80% pass rate: 0.80 × 120 = 96 students."
   }
- ]
+ ],
+ "calculator": true
 }

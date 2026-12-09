@@ -6,7 +6,7 @@ Generates print-quality A4 PDFs with a consistent Test Arena brand treatment:
   * crimson #DC143C header band on every page (exam name + document title,
     "Test Arena — free practice material")
   * footer on every page: page numbers, the honest label of the document
-    type, and "Checked 8 December 2026"
+    type, and "Checked 9 December 2026"
 
 Tooling: ReportLab (Platypus) with embedded DejaVu fonts (broad Unicode
 coverage — the question banks use maths symbols, Greek letters and
@@ -76,7 +76,7 @@ INK = colors.HexColor("#1A1A2E")
 GREY = colors.HexColor("#555560")
 LIGHT = colors.HexColor("#FDF0F2")   # pale crimson tint for boxes / zebra rows
 RULE = colors.HexColor("#D9D9DE")
-CHECKED = "Checked 8 December 2026"
+CHECKED = "Checked 9 December 2026"
 BRAND_LINE = "Test Arena — free practice material"
 MODEL_LABEL = "Test Arena model/study material — not an official paper"
 

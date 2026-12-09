@@ -2,9 +2,9 @@
  "slug": "ecat-mathematics",
  "title": "ECAT Mathematics Mock Test",
  "minutes": 50,
- "negative": 0.25,
- "intro": "Fifty mathematics MCQs at the FSc (Pre-Engineering) level the UET ECAT draws on — algebra, trigonometry, calculus, analytic geometry, matrices, vectors, probability and logarithms. The real ECAT marks +4 for a correct answer and −1 for a wrong one; this mock applies exactly the same ratio (−0.25 against +1), so the strategy lesson is identical: a blind guess is a cost, not a free chance. Every question is original to Test Arena, with an explanation for study after you finish.",
- "intro_ur": "یہ موک ٹیسٹ ECAT کے ریاضی کے حصے کی طرز پر ہے۔ اصل ECAT میں درست جواب پر +4 اور غلط پر −1 ملتا ہے؛ یہاں بھی یہی تناسب رکھا گیا ہے (درست +1، غلط −0.25)۔ اندازے سے جواب دینا نقصان دے سکتا ہے۔ وقت ختم ہونے پر ٹیسٹ خود جمع ہو جائے گا۔",
+ "negative": 0,
+ "intro": "Fifty mathematics MCQs at the FSc (Pre-Engineering) level the UET ECAT draws on — algebra, trigonometry, calculus, analytic geometry, matrices, vectors, probability and logarithms. The real ECAT marks +4 for a correct answer and, under UET's current rules (Fall 2026), deducts nothing for a wrong one — there is no negative marking, so attempt every question. This mock follows the same rule at +1 per question. Every question is original to Test Arena, with an explanation for study after you finish.",
+ "intro_ur": "یہ موک ٹیسٹ ECAT کے ریاضی کے حصے کی طرز پر ہے۔ اصل ECAT میں درست جواب پر +4 نمبر ملتے ہیں اور موجودہ قواعد (Fall 2026) کے تحت غلط جواب پر کوئی نمبر نہیں کٹتا — منفی مارکنگ نہیں ہے، اس لیے ہر سوال کا جواب دیں۔ اس موک میں بھی یہی اصول ہے (درست +1، غلط 0)۔ وقت ختم ہونے پر ٹیسٹ خود جمع ہو جائے گا۔",
  "questions": [
   {
    "q": "If f(x) = 2x + 3, then the inverse function f⁻¹(x) is:",

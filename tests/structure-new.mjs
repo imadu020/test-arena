@@ -36,7 +36,8 @@ const urlOf = f => relOf(f).replace(/index\.html$/, "").replace(/^\//, "/");
 
 // ---- 1. expected architecture -------------------------------------------
 const EXPECTED = [
-  "/india/", "/worldwide/",
+  "/india/", "/worldwide/", "/uk/", "/ucat/",
+  "/ucat/verbal-reasoning/", "/ucat/decision-making/", "/ucat/quantitative-reasoning/", "/ucat/situational-judgement/",
   "/act/", "/gre/", "/jee-main/", "/neet/",
   "/usat/e/", "/usat/m/", "/usat/cs/", "/usat/a/", "/usat/gs/", "/usat/com/",
   "/hat/i/", "/hat/ii/", "/hat/iii/", "/hat/iv/", "/hat/general/",
@@ -51,7 +52,8 @@ const EXPECTED = [
 const NEW_MOCKS = ["usat-medical-mock", "usat-medical-pattern", "usat-cs-mock",
   "hat-ii-mock", "net-business-mock", "net-applied-mock",
   "act-english", "act-math", "act-reading", "act-science",
-  "gre-quant", "gre-verbal", "jee-main-mock", "neet-mock"];
+  "gre-quant", "gre-verbal", "jee-main-mock", "neet-mock",
+  "ucat-verbal-reasoning", "ucat-decision-making", "ucat-quantitative-reasoning", "ucat-situational-judgement"];
 for (const m of NEW_MOCKS) EXPECTED.push(`/mock/${m}/`);
 
 const builtUrls = new Set(htmlFiles.map(urlOf));

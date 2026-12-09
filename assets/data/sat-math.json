@@ -533,5 +533,6 @@
    "topic": "Geometry & Trigonometry",
    "explain": "The angles of a triangle sum to 180°, so the third angle is 180° − 50° − 60° = 70°."
   }
- ]
+ ],
+ "calculator": true
 }

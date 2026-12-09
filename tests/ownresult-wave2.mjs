@@ -90,6 +90,12 @@ async function runPattern(doc, bank, answers) {
   }
   btn(doc, "Finish").click();
   await sleep(150);
+  /* 9 Dec: Finish with unanswered questions opens the pre-submit check
+     screen (replaces the old confirm dialog) — finish from there */
+  if (doc.querySelector(".check-title")) {
+    btn(doc, "Finish now").click();
+    await sleep(150);
+  }
   const big = doc.querySelector(".score-big");
   const tbl = doc.querySelector("table.topics");
   const topicRows = [];

@@ -125,6 +125,14 @@
       bookmarksNote: "Tap one to practise it. Bookmarks live in this browser only — the full list also shows on this page whenever you return.",
       resumePractice: function (label, a, b) { return "Resume saved practice — " + label + " · question " + a + " of " + b; },
       loadFail: "This mock test could not be loaded. Check your connection and refresh the page.",
+      retry: "Try loading again",
+      checkTitle: "Before you finish — check these",
+      checkUnanswered: function (n) { return n + " question(s) still unanswered:"; },
+      checkFlagged: function (n) { return n + " question(s) flagged for review:"; },
+      checkAll: "Every question is answered. The timer keeps running while you check.",
+      checkKeep: "Keep answering", checkFinish: "Finish now & see results",
+      calc: "Calculator", calcClose: "Close calculator",
+      urduNote: "Note: the questions on this mock are in English. The اردو button changes the instructions and buttons only.",
       keys: "Tip: on a keyboard, press 1–4 (or A–D) to answer, and use the arrow keys to move."
     },
     ur: {
@@ -179,6 +187,14 @@
       bookmarksNote: "کسی ایک پر ٹیپ کریں تو اس کی مشق شروع ہو جائے گی۔ محفوظ سوالات صرف اسی براؤزر میں رہتے ہیں۔",
       resumePractice: function (label, a, b) { return "محفوظ مشق جاری رکھیں — " + label + " · سوال " + a + " از " + b; },
       loadFail: "یہ موک ٹیسٹ لوڈ نہیں ہو سکا۔ اپنا کنکشن چیک کر کے صفحہ دوبارہ لوڈ کریں۔",
+      retry: "دوبارہ لوڈ کریں",
+      checkTitle: "ختم کرنے سے پہلے — یہ چیک کریں",
+      checkUnanswered: function (n) { return n + " سوالات ابھی بلا جواب ہیں:"; },
+      checkFlagged: function (n) { return n + " سوالات جائزے کے لیے نشان زد ہیں:"; },
+      checkAll: "ہر سوال کا جواب دیا جا چکا ہے۔ چیک کے دوران ٹائمر چلتا رہتا ہے۔",
+      checkKeep: "جواب جاری رکھیں", checkFinish: "ابھی ختم کریں اور نتیجہ دیکھیں",
+      calc: "کیلکولیٹر", calcClose: "کیلکولیٹر بند کریں",
+      urduNote: "نوٹ: اس موک کے سوالات انگریزی میں ہیں۔ اردو بٹن صرف ہدایات اور بٹنوں کی زبان بدلتا ہے۔",
       keys: "اشارہ: کی بورڈ پر 1 تا 4 (یا A تا D) دبا کر جواب دیں اور تیر والے بٹنوں سے آگے پیچھے جائیں۔"
     }
   };
@@ -193,6 +209,9 @@
   var mode = "test";      /* "test" | "practice" */
   var pList = [], pPos = 0, pPicked = null, pCorrect = 0, pLabel = "", pStats = {}, pPicks = [];
   var introNote = null;   /* one-shot note (e.g. adaptive asked for with no history) */
+  var lastRes = null;     /* last graded result, so the results screen survives a language toggle */
+  var pendingFocus = null; /* selector to refocus after a re-render (a11y: never strand keyboard/SR users) */
+  var calcOpen = false, calcVal = "";
   var lang = "en";
   try { lang = localStorage.getItem("ta-lang") === "ur" ? "ur" : "en"; } catch (e) {}
   function S() { return STR[lang]; }
@@ -255,7 +274,7 @@
   function honestyNote() {
     var text = null;
     if (slug === "ecat-mathematics") {
-      text = "Scale note: this mock is scored out of 50 at +1 / −0.25 per question — exactly the same ratio as the real ECAT paper (200 questions, 400 marks, at +4 / −1). To compare with the real 400-mark scale, multiply this mock's score by 8.";
+      text = "Marking note: UET's current ECAT rules (Fall 2026 announcement) give +4 for a correct answer and deduct nothing for a wrong one — there is no negative marking, so attempt every question. This mock follows the same rule at +1 per question, scored out of 50.";
     } else if (slug === "mdcat-biology") {
       text = "Scope note: this mock covers Biology only. The real MDCAT also includes Chemistry, Physics, English and Logical Reasoning — there are no mocks for those subjects here yet.";
     }
@@ -287,6 +306,7 @@
       try { localStorage.setItem("ta-lang", lang); } catch (e) {}
       if (mode === "practice" && pList.length && !finished) { renderPractice(); }
       else if (!finished && wbank && timerId) { renderQuiz(); }
+      else if (finished && lastRes) { renderResults(lastRes); }
       else showIntro();
     });
     return b;
@@ -388,6 +408,8 @@
     }
     var introText = (lang === "ur" && bank.intro_ur) ? bank.intro_ur : bank.intro;
     box.appendChild(el("p", null, introText));
+    if (lang === "ur" && !bank.intro_ur) box.appendChild(el("p", "small", S().urduNote));
+    if (lang === "en" && !bank.intro_ur) box.appendChild(el("p", "small", S().urduNote));
     var meta = el("div", "mock-meta");
     [bank.questions.length + " " + S().questions,
      bank.minutes + " " + S().minutes,
@@ -401,8 +423,9 @@
     if (hn) box.appendChild(hn);
 
     var prog = read("ta-prog-" + slug, null);
-    if (prog && prog.answers && (prog.answers.some(function (a) { return a !== null; }) ||
-        (Array.isArray(prog.flags) && prog.flags.some(function (f) { return !!f; })))) {
+    var hasResume = !!(prog && prog.answers && (prog.answers.some(function (a) { return a !== null; }) ||
+        (Array.isArray(prog.flags) && prog.flags.some(function (f) { return !!f; }))));
+    if (hasResume) {
       var rb = el("button", "btn", S().resume);
       rb.addEventListener("click", function () { resumeTest(prog); });
       box.appendChild(rb);
@@ -414,7 +437,8 @@
     shufWrap.appendChild(shuf);
     shufWrap.appendChild(document.createTextNode(" " + S().shuffle));
     box.appendChild(shufWrap);
-    var btn = el("button", "btn", S().start);
+    /* one primary door: when a resume exists it is primary and Start steps back */
+    var btn = el("button", hasResume ? "btn ghost" : "btn", S().start);
     btn.addEventListener("click", function () { startTest(shuf.checked, null); });
     box.appendChild(btn);
 
@@ -473,7 +497,7 @@
       abox.appendChild(el("p", "small", weakHist.map(function (w) {
         return w.topic + " (" + w.pct + "%)";
       }).join(" · ")));
-      var abtn = el("button", "btn", S().adaptiveBtn(countQuestions(weakHist)));
+      var abtn = el("button", "btn ghost", S().adaptiveBtn(countQuestions(weakHist)));
       abtn.addEventListener("click", function () { startAdaptive(weakHist); });
       abox.appendChild(abtn);
       box.appendChild(abox);
@@ -494,7 +518,7 @@
       }
     }
     return { slug: bank.slug, title: bank.title, minutes: bank.minutes,
-             negative: bank.negative, intro: bank.intro, questions: qs,
+             negative: bank.negative, intro: bank.intro, calculator: !!bank.calculator, questions: qs,
              order: qs.map(function (q) { return bank.questions.indexOf(q); }) };
   }
 
@@ -502,7 +526,7 @@
     mode = "test"; finished = false;
     if (resume) {
       wbank = { slug: bank.slug, title: bank.title, minutes: bank.minutes, negative: bank.negative,
-                intro: bank.intro,
+                intro: bank.intro, calculator: !!bank.calculator,
                 questions: resume.order.map(function (ix) { return bank.questions[ix]; }),
                 order: resume.order };
       answers = resume.answers.slice();
@@ -534,10 +558,24 @@
     store("ta-prog-" + slug, { answers: answers, flags: flags, current: current, leftSec: leftSec, order: wbank.order });
   }
 
+  /* after a re-render, put keyboard/screen-reader focus back on the
+     equivalent control instead of stranding it on <body> */
+  function refocus() {
+    if (!pendingFocus) return;
+    var t = root.querySelector(pendingFocus);
+    pendingFocus = null;
+    if (t && t.focus) t.focus();
+  }
+
   function renderQuiz() {
     var q = wbank.questions[current];
     applyDir();
     root.innerHTML = "";
+    var live = el("div", "sr-only");
+    live.setAttribute("aria-live", "polite");
+    live.textContent = S().qOf(current + 1, wbank.questions.length,
+      answers.filter(function (a) { return a !== null; }).length);
+    root.appendChild(live);
     var top = el("div", "quiz-top");
     var timer = el("div", "timer"); timer.id = "ta-timer"; timer.setAttribute("role", "timer"); timer.textContent = fmtTime(Math.max(leftSec, 0));
     if (leftSec <= 60) timer.classList.add("low");
@@ -549,18 +587,35 @@
     bar.appendChild(fill); prog.appendChild(bar);
     prog.appendChild(el("div", "q-count", S().qOf(current + 1, wbank.questions.length, answered)));
     top.appendChild(prog);
+    if (wbank.calculator) {
+      var calcBtn = el("button", "btn ghost calc-btn", "🧮 " + S().calc);
+      calcBtn.type = "button";
+      calcBtn.setAttribute("aria-expanded", calcOpen ? "true" : "false");
+      calcBtn.addEventListener("click", function () {
+        calcOpen = !calcOpen; pendingFocus = ".calc-btn"; renderQuiz();
+      });
+      top.appendChild(calcBtn);
+    }
     top.appendChild(langToggle());
     root.appendChild(top);
+    if (calcOpen && wbank.calculator) root.appendChild(calcPanel());
 
     root.appendChild(el("span", "q-topic", q.topic));
     root.appendChild(el("p", "q-text", q.q));
     var opts = el("div", "options");
+    opts.setAttribute("role", "radiogroup");
+    opts.setAttribute("aria-label", q.q);
     q.options.forEach(function (optText, oi) {
       var b = el("button", "opt" + (answers[current] === oi ? " sel" : ""));
       b.type = "button";
+      b.setAttribute("role", "radio");
+      b.setAttribute("aria-checked", answers[current] === oi ? "true" : "false");
+      b.setAttribute("data-opt", String(oi));
       b.appendChild(el("span", "opt-key", "ABCD"[oi]));
       b.appendChild(el("span", null, optText));
-      b.addEventListener("click", function () { answers[current] = oi; saveProgress(); renderQuiz(); });
+      b.addEventListener("click", function () {
+        answers[current] = oi; pendingFocus = '[data-opt="' + oi + '"]'; saveProgress(); renderQuiz();
+      });
       opts.appendChild(b);
     });
     root.appendChild(opts);
@@ -571,28 +626,31 @@
       flags[current] ? "⚑ " + S().flagged : "⚑ " + S().flag);
     flagBtn.type = "button";
     flagBtn.setAttribute("aria-pressed", flags[current] ? "true" : "false");
-    flagBtn.addEventListener("click", function () { flags[current] = !flags[current]; saveProgress(); renderQuiz(); });
+    flagBtn.addEventListener("click", function () { flags[current] = !flags[current]; pendingFocus = ".flag-btn"; saveProgress(); renderQuiz(); });
     tools.appendChild(flagBtn);
     tools.appendChild(bookmarkButton(wbank.order[current], null));
     var clearBtn = el("button", "btn ghost clear-btn", S().clearAnswer);
     clearBtn.type = "button";
     clearBtn.disabled = answers[current] === null;
-    clearBtn.addEventListener("click", function () { answers[current] = null; saveProgress(); renderQuiz(); });
+    clearBtn.addEventListener("click", function () { answers[current] = null; pendingFocus = ".clear-btn"; saveProgress(); renderQuiz(); });
     tools.appendChild(clearBtn);
     root.appendChild(tools);
 
     var nav = el("div", "quiz-nav");
     var prev = el("button", "btn ghost", S().prev);
     prev.disabled = current === 0;
-    prev.addEventListener("click", function () { if (current > 0) { current--; saveProgress(); renderQuiz(); } });
+    prev.setAttribute("data-nav", "prev");
+    prev.addEventListener("click", function () { if (current > 0) { current--; pendingFocus = '[data-nav="prev"]'; saveProgress(); renderQuiz(); } });
     var next = el("button", "btn ghost", S().next);
     next.disabled = current === wbank.questions.length - 1;
-    next.addEventListener("click", function () { if (current < wbank.questions.length - 1) { current++; saveProgress(); renderQuiz(); } });
+    next.setAttribute("data-nav", "next");
+    next.addEventListener("click", function () { if (current < wbank.questions.length - 1) { current++; pendingFocus = '[data-nav="next"]'; saveProgress(); renderQuiz(); } });
     var fin = el("button", "btn", S().finish);
     fin.addEventListener("click", function () {
       var left = answers.filter(function (a) { return a === null; }).length;
-      if (left > 0 && !window.confirm(S().confirm(left))) return;
-      finishTest();
+      var flaggedN = flags.filter(function (f) { return !!f; }).length;
+      if (left === 0 && flaggedN === 0) { finishTest(); return; }
+      renderCheck();
     });
     nav.appendChild(prev); nav.appendChild(next); nav.appendChild(fin);
     root.appendChild(nav);
@@ -602,9 +660,10 @@
       var cls = (answers[i] !== null ? "done" : "") + (flags[i] ? " flagged" : "") + (i === current ? " now" : "");
       var pb = el("button", cls, String(i + 1));
       pb.type = "button";
+      pb.setAttribute("data-pal", String(i));
       pb.setAttribute("aria-label", "Question " + (i + 1) + ": " +
         (answers[i] !== null ? S().legendAnswered : S().legendUnseen) + (flags[i] ? " · " + S().legendFlagged : ""));
-      pb.addEventListener("click", function () { current = i; saveProgress(); renderQuiz(); });
+      pb.addEventListener("click", function () { current = i; pendingFocus = '[data-pal="' + i + '"]'; saveProgress(); renderQuiz(); });
       pal.appendChild(pb);
     });
     root.appendChild(pal);
@@ -619,6 +678,91 @@
       legend.appendChild(item);
     });
     root.appendChild(legend);
+    refocus();
+  }
+
+  /* on-screen calculator — only on banks whose real exam allows one
+     (SAT Math, ACT Math, GRE Quant carry calculator:true in their JSON).
+     The expression is evaluated from a strict digit/operator whitelist. */
+  function calcPanel() {
+    var panel = el("div", "calc-panel");
+    var disp = el("div", "calc-disp", calcVal === "" ? "0" : calcVal);
+    disp.setAttribute("aria-live", "polite");
+    panel.appendChild(disp);
+    var keys = ["7", "8", "9", "/", "4", "5", "6", "*", "1", "2", "3", "-", "0", ".", "%", "+", "C", "⌫", "=", "×"];
+    var grid = el("div", "calc-grid");
+    keys.forEach(function (k) {
+      if (k === "×") return; /* display alias only */
+      var label = k === "*" ? "×" : (k === "/" ? "÷" : k);
+      var b = el("button", "calc-key" + (k === "=" ? " eq" : ""), label);
+      b.type = "button";
+      b.addEventListener("click", function () {
+        if (k === "C") calcVal = "";
+        else if (k === "⌫") calcVal = calcVal.slice(0, -1);
+        else if (k === "=") {
+          if (/^[0-9+\-*/. %()]+$/.test(calcVal) && calcVal) {
+            try {
+              var v = Function('"use strict";return(' + calcVal.replace(/%/g, "/100") + ")")();
+              calcVal = (typeof v === "number" && isFinite(v)) ? String(Math.round(v * 1e10) / 1e10) : "";
+            } catch (e) { calcVal = ""; }
+          }
+        } else calcVal += k;
+        pendingFocus = ".calc-btn";
+        renderQuiz();
+      });
+      grid.appendChild(b);
+    });
+    panel.appendChild(grid);
+    var close = el("button", "btn ghost calc-close", S().calcClose);
+    close.type = "button";
+    close.addEventListener("click", function () { calcOpen = false; pendingFocus = ".calc-btn"; renderQuiz(); });
+    panel.appendChild(close);
+    return panel;
+  }
+
+  /* pre-submit check screen (replaces the old native confirm dialog):
+     lists every unanswered and flagged question as a jump-to chip; the
+     timer keeps running while the student checks. */
+  function renderCheck() {
+    applyDir();
+    root.innerHTML = "";
+    var top = el("div", "quiz-top");
+    var timer = el("div", "timer"); timer.id = "ta-timer"; timer.setAttribute("role", "timer");
+    timer.textContent = fmtTime(Math.max(leftSec, 0));
+    if (leftSec <= 60) timer.classList.add("low");
+    top.appendChild(timer);
+    top.appendChild(langToggle());
+    root.appendChild(top);
+    var h = el("h2", "check-title", S().checkTitle);
+    h.setAttribute("tabindex", "-1");
+    root.appendChild(h);
+    function chipRow(indices, label) {
+      if (!indices.length) return;
+      root.appendChild(el("p", "small", label));
+      var row = el("div", "check-chips");
+      indices.forEach(function (i) {
+        var c = el("button", "btn ghost check-chip", "Q" + (i + 1));
+        c.type = "button";
+        c.addEventListener("click", function () { current = i; renderQuiz(); });
+        row.appendChild(c);
+      });
+      root.appendChild(row);
+    }
+    var un = [], fl = [];
+    answers.forEach(function (a, i) { if (a === null) un.push(i); if (flags[i]) fl.push(i); });
+    if (!un.length && !fl.length) root.appendChild(el("p", null, S().checkAll));
+    chipRow(un, S().checkUnanswered(un.length));
+    chipRow(fl, S().checkFlagged(fl.length));
+    var nav = el("div", "quiz-nav");
+    var keep = el("button", "btn ghost", S().checkKeep);
+    keep.type = "button";
+    keep.addEventListener("click", function () { renderQuiz(); });
+    var fin = el("button", "btn", S().checkFinish);
+    fin.type = "button";
+    fin.addEventListener("click", function () { finishTest(); });
+    nav.appendChild(keep); nav.appendChild(fin);
+    root.appendChild(nav);
+    h.focus();
   }
 
   function finishTest() {
@@ -628,10 +772,13 @@
     if (timerId) { clearInterval(timerId); timerId = null; }
     try { localStorage.removeItem("ta-prog-" + slug); } catch (e) {}
     var res = grade(wbank, answers);
-    /* topics are saved with the attempt (same ta-hist-<slug> store) so the
-       /progress/ dashboard can name weak topics from real past attempts.
-       Older entries without topics stay valid — the dashboard says so. */
+    lastRes = res;
+    /* topics AND the student's own picks are saved with the attempt (same
+       ta-hist-<slug> store) so the /progress/ dashboard can name weak topics
+       and /report/ can show a per-question review of this exact attempt.
+       Older entries without picks stay valid — the report says so. */
     saveHistory({ when: new Date().toISOString(), mode: "test", score: res.score, max: res.maxScore, pct: res.pct,
+                  picks: answers.slice(),
                   topics: res.topics.map(function (r) {
                     return { topic: r.topic, total: r.total, correct: r.correct, pct: r.pct };
                   }) });
@@ -642,7 +789,9 @@
   function renderResults(res) {
     applyDir();
     root.innerHTML = "";
+    root.appendChild(langToggle());
     var hero = el("div", "score-hero");
+    hero.setAttribute("tabindex", "-1");
     hero.appendChild(el("div", "score-label", S().scoreMarksLabel));
     hero.appendChild(el("div", "score-big", res.score + " / " + res.maxScore));
     hero.appendChild(el("div", "score-sub",
@@ -749,6 +898,7 @@
       reviewItems.push(item);
       root.appendChild(item);
     });
+    if (hero.focus) hero.focus();
   }
 
   /* ---------- practice mode ---------- */
@@ -801,6 +951,8 @@
     root.appendChild(el("span", "q-topic", q.topic));
     root.appendChild(el("p", "q-text", q.q));
     var opts = el("div", "options");
+    opts.setAttribute("role", "radiogroup");
+    opts.setAttribute("aria-label", q.q);
     q.options.forEach(function (optText, oi) {
       var cls = "opt";
       if (pPicked !== null) {
@@ -809,6 +961,8 @@
       } else if (oi === pPicked) cls += " sel";
       var b = el("button", cls);
       b.type = "button";
+      b.setAttribute("role", "radio");
+      b.setAttribute("aria-checked", oi === pPicked ? "true" : "false");
       if (pPicked !== null) b.disabled = true;
       b.appendChild(el("span", "opt-key", "ABCD"[oi]));
       b.appendChild(el("span", null, optText));
@@ -842,6 +996,14 @@
       root.appendChild(nav);
     }
     var quit = el("div", "quiz-nav");
+    if (pPos > 0) {
+      var backB = el("button", "btn ghost", S().prev);
+      backB.type = "button";
+      backB.addEventListener("click", function () {
+        pPos--; pPicked = pPicks[pPos]; savePracticeProgress(); renderPractice();
+      });
+      quit.appendChild(backB);
+    }
     var qb = el("button", "btn ghost", S().backIntro);
     qb.addEventListener("click", showIntro);
     quit.appendChild(qb);
@@ -885,15 +1047,16 @@
   /* ---------- keyboard ---------- */
   document.addEventListener("keydown", function (ev) {
     if (finished || !wbank || mode !== "test" || !timerId) return;
+    if (calcOpen) return; /* number keys belong to the calculator while it is open */
     if (ev.target && (ev.target.tagName === "SELECT" || ev.target.tagName === "INPUT" || ev.target.tagName === "TEXTAREA")) return;
     var k = ev.key;
     var idx = -1;
     if (k >= "1" && k <= "4") idx = Number(k) - 1;
     else if ("abcdABCD".indexOf(k) >= 0) idx = "abcdABCD".indexOf(k.toLowerCase()) % 4;
     if (idx >= 0 && idx < wbank.questions[current].options.length) {
-      answers[current] = idx; saveProgress(); renderQuiz();
-    } else if (k === "ArrowRight" && current < wbank.questions.length - 1) { current++; renderQuiz(); }
-    else if (k === "ArrowLeft" && current > 0) { current--; renderQuiz(); }
+      answers[current] = idx; pendingFocus = '[data-opt="' + idx + '"]'; saveProgress(); renderQuiz();
+    } else if (k === "ArrowRight" && current < wbank.questions.length - 1) { current++; pendingFocus = '[data-pal="' + current + '"]'; renderQuiz(); }
+    else if (k === "ArrowLeft" && current > 0) { current--; pendingFocus = '[data-pal="' + current + '"]'; renderQuiz(); }
   });
 
   fetch("/assets/data/" + slug + ".json")
@@ -917,6 +1080,10 @@
     })
     .catch(function () {
       root.innerHTML = "";
-      root.appendChild(el("p", null, STR.en.loadFail));
+      root.appendChild(el("p", null, S().loadFail));
+      var rb = el("button", "btn", S().retry);
+      rb.type = "button";
+      rb.addEventListener("click", function () { window.location.reload(); });
+      root.appendChild(rb);
     });
 })();

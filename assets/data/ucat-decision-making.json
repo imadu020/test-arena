@@ -1,0 +1,369 @@
+{
+ "slug": "ucat-decision-making",
+ "title": "UCAT Decision Making Mock",
+ "minutes": 32,
+ "negative": 0,
+ "intro": "Decision Making pattern practice: 30 single-best-answer questions in 32 minutes, in the style of UCAT Decision Making. This bank covers the types that work honestly as single-answer MCQs: logical puzzles, syllogisms (each presented as a single item asking which conclusion necessarily follows), probability, Venn-diagram logic described in text, evaluating arguments, and recognising assumptions. Excluded honestly: the real UCAT Decision Making section also includes drag-and-drop types — multi-statement syllogism items and interpreting-information drag items — which cannot be reproduced in this single-answer format, so they are not in this bank and this mock is not a complete replica of the live section. Scoring is raw-score only: your result is the number of correct answers out of 30. This bank does not convert your score to the official UCAT scaled score (which ranges per section and depends on the live test's equating), and no scaled score is claimed. All questions are original practice material, not official UCAT questions.",
+ "questions": [
+  {
+   "q": "Five runners — Amara, Ben, Chloe, Dev and Elif — finished a race in positions 1st to 5th, with no ties. Ben finished immediately ahead of Chloe. Dev finished ahead of Amara. Elif finished last. Amara finished ahead of Ben. Who finished 2nd?",
+   "options": [
+    "Dev",
+    "Amara",
+    "Chloe",
+    "Ben"
+   ],
+   "answer": 1,
+   "topic": "Logical Puzzle",
+   "explain": "Working: Elif is 5th. The clues give a chain in finishing order: Dev ahead of Amara, Amara ahead of Ben, and Ben immediately ahead of Chloe, so Dev > Amara > Ben > Chloe. Four runners in a fixed chain plus Elif last must fill 1st to 5th exactly: Dev 1st, Amara 2nd, Ben 3rd, Chloe 4th, Elif 5th. Therefore 2nd is Amara."
+  },
+  {
+   "q": "Four colleagues — Priya, Quinn, Rosa and Sam — each work on a different floor: 1, 2, 3 and 4. Priya works on a higher floor than Quinn. Rosa works on floor 2. Sam works on a lower floor than Quinn. Which floor does Priya work on?",
+   "options": [
+    "1",
+    "4",
+    "Cannot be determined from the information given",
+    "3"
+   ],
+   "answer": 1,
+   "topic": "Logical Puzzle",
+   "explain": "Working: Rosa is on 2. Sam is below Quinn, and Quinn is below Priya, so Sam < Quinn < Priya in floor number. The three remaining floors are 1, 3 and 4 for Sam, Quinn and Priya. The only way to fit Sam < Quinn < Priya into {1,3,4} is Sam=1, Quinn=3, Priya=4. Therefore Priya is necessarily on floor 4."
+  },
+  {
+   "q": "Six books A, B, C, D, E and F are placed in a row, left to right. A is at the far left end. F is immediately to the right of C. D is somewhere to the left of F. E is at the far right end. B is immediately to the left of E. What is the order from left to right?",
+   "options": [
+    "A, C, F, D, B, E",
+    "A, C, D, F, B, E",
+    "A, D, F, C, B, E",
+    "A, D, C, F, B, E"
+   ],
+   "answer": 3,
+   "topic": "Logical Puzzle",
+   "explain": "Working: Positions 1-6. A=1 and E=6. B is immediately left of E, so B=5. The remaining positions 2,3,4 are for C, D, F. F is immediately right of C, so C and F are consecutive with F after C. D is left of F. If C=2, F=3, D would need to be left of 3 but position 1 is A and 2 is C — impossible. If C=3, F=4, then D=2, which is left of F. This works and is the only fit. Order: A, D, C, F, B, E."
+  },
+  {
+   "q": "Four friends each own a different pet: cat, dog, fish or rabbit. Maya does not own the cat or the fish. Tom owns the dog. Aisha does not own the cat. Leo does not own the fish or the rabbit. Who owns the cat?",
+   "options": [
+    "Tom",
+    "Leo",
+    "Aisha",
+    "Maya"
+   ],
+   "answer": 1,
+   "topic": "Logical Puzzle",
+   "explain": "Working: Tom = dog. Leo does not own fish or rabbit, and dog is taken, so Leo must own the only remaining pet he is not excluded from: the cat. Check consistency: Maya (not cat/fish) can take rabbit, Aisha (not cat) can take fish — a full consistent assignment exists. Therefore Leo necessarily owns the cat."
+  },
+  {
+   "q": "In a code, each person is either a Knight (always tells the truth) or a Knave (always lies). Zara says: 'Yusuf is a Knave.' Yusuf says: 'Zara and I are the same type.' What is Yusuf?",
+   "options": [
+    "Knight",
+    "Neither — the statements are impossible",
+    "Could be either — not enough information",
+    "Knave"
+   ],
+   "answer": 3,
+   "topic": "Logical Puzzle",
+   "explain": "Working: Try Zara = Knight. Then her statement is true, so Yusuf is a Knave. A Knave's statement must be false: Yusuf says they are the same type, but Knight and Knave are different, so his statement is indeed false — consistent. Try Zara = Knave. Then her statement is false, so Yusuf is a Knight. A Knight's statement must be true, but they would be different types (Knave vs Knight), so his statement would be false — contradiction. Only the first case works, so Yusuf is necessarily a Knave."
+  },
+  {
+   "q": "Five meetings — J, K, L, M and N — are scheduled on Monday to Friday, one per day. L is on Friday. K is immediately before L. J is on Monday. M is before N. On which day is N?",
+   "options": [
+    "Wednesday",
+    "Friday",
+    "Thursday",
+    "Tuesday"
+   ],
+   "answer": 0,
+   "topic": "Logical Puzzle",
+   "explain": "Working: L=Friday (day 5). K is immediately before L, so K=Thursday (day 4). J=Monday (day 1). Remaining days Tuesday and Wednesday go to M and N, with M before N, so M=Tuesday and N=Wednesday. Therefore N is necessarily on Wednesday."
+  },
+  {
+   "q": "Statements: All surgeons are doctors. Some doctors are researchers. No researcher is a surgeon. Which conclusion necessarily follows?",
+   "options": [
+    "Some doctors are not researchers",
+    "No surgeon is a researcher",
+    "Some surgeons are researchers",
+    "All doctors are surgeons"
+   ],
+   "answer": 1,
+   "topic": "Syllogism",
+   "explain": "Working: The third statement directly says no researcher is a surgeon, which is the same as no surgeon is a researcher — so that conclusion follows necessarily (it is a restatement with terms swapped, valid for 'No X is Y'). 'Some surgeons are researchers' contradicts it. 'All doctors are surgeons' reverses 'All surgeons are doctors' — invalid. 'Some doctors are not researchers' does not follow: 'some doctors are researchers' is compatible with all doctors being researchers. Only 'No surgeon is a researcher' is necessary."
+  },
+  {
+   "q": "Statements: All sparrows are birds. All birds have feathers. Some pets are sparrows. Which conclusion necessarily follows?",
+   "options": [
+    "Some pets have feathers",
+    "All pets have feathers",
+    "All feathers belong to birds",
+    "All pets are birds"
+   ],
+   "answer": 0,
+   "topic": "Syllogism",
+   "explain": "Working: Some pets are sparrows, and every sparrow is a bird and every bird has feathers, so those particular pets (the sparrow ones) have feathers. Hence 'Some pets have feathers' necessarily follows. 'All pets have feathers' and 'All pets are birds' overgeneralise from 'some pets'. 'All feathers belong to birds' does not follow either: the premises say every bird has feathers, but never that only birds have feathers."
+  },
+  {
+   "q": "Statements: No reptiles are mammals. Some pets are reptiles. All mammals are warm-blooded. Which conclusion necessarily follows?",
+   "options": [
+    "No pets are mammals",
+    "Some pets are not mammals",
+    "Some pets are warm-blooded",
+    "All reptiles are warm-blooded"
+   ],
+   "answer": 1,
+   "topic": "Syllogism",
+   "explain": "Working: Some pets are reptiles, and no reptile is a mammal, so those reptile-pets are pets that are not mammals. Hence 'Some pets are not mammals' necessarily follows. 'No pets are mammals' overstates 'some'. Nothing connects the reptile-pets to warm-blooded status (warm-blooded applies to mammals, which they are not), so the other options do not follow."
+  },
+  {
+   "q": "Statements: All contracts signed on Monday were reviewed. Some reviewed documents were contracts. Which conclusion necessarily follows?",
+   "options": [
+    "Some contracts were reviewed",
+    "No conclusion about contracts being reviewed can be drawn",
+    "All reviewed documents were signed on Monday",
+    "All contracts were signed on Monday"
+   ],
+   "answer": 0,
+   "topic": "Syllogism",
+   "explain": "Working: Take the second statement: some reviewed documents were contracts. Call one such document X — X is a contract and X was reviewed. That alone proves 'Some contracts were reviewed'. The first statement is not even needed. 'All reviewed documents were signed on Monday' and 'All contracts were signed on Monday' both convert 'all' statements invalidly. So the necessary conclusion is 'Some contracts were reviewed'."
+  },
+  {
+   "q": "Statements: If a sample is contaminated, the test is repeated. The test was not repeated. Which conclusion necessarily follows?",
+   "options": [
+    "The sample was tested twice",
+    "The sample was contaminated",
+    "The test was accurate",
+    "The sample was not contaminated"
+   ],
+   "answer": 3,
+   "topic": "Syllogism",
+   "explain": "Working: This is modus tollens. Form: If P then Q. Not Q, therefore Not P. P = sample contaminated, Q = test repeated. The test was not repeated (Not Q), so the sample was not contaminated (Not P) necessarily follows — assuming the rule is applied without exception, as syllogism questions require. The other options contradict or go beyond the statements."
+  },
+  {
+   "q": "A bag contains 4 red balls and 6 blue balls, and nothing else. One ball is drawn at random and not replaced. A second ball is then drawn at random. What is the probability that both balls are red?",
+   "options": [
+    "6/25",
+    "4/25",
+    "2/15",
+    "1/5"
+   ],
+   "answer": 2,
+   "topic": "Probability",
+   "explain": "Working: P(first red) = 4/10 = 2/5. After removing one red ball, 3 red balls remain out of 9, so P(second red | first red) = 3/9 = 1/3. Multiply for both events: (4/10) x (3/9) = 12/90 = 2/15."
+  },
+  {
+   "q": "A fair coin is tossed three times. What is the probability of getting exactly two heads?",
+   "options": [
+    "1/2",
+    "5/8",
+    "3/8",
+    "1/4"
+   ],
+   "answer": 2,
+   "topic": "Probability",
+   "explain": "Working: There are 2^3 = 8 equally likely outcomes. Exactly two heads occurs in HHT, HTH and THH — 3 outcomes. Probability = 3/8."
+  },
+  {
+   "q": "In a class, the probability that a randomly chosen student studies Biology is 0.5, the probability the student studies Chemistry is 0.4, and the probability the student studies both is 0.2. What is the probability that a randomly chosen student studies Biology or Chemistry (or both)?",
+   "options": [
+    "0.2",
+    "0.1",
+    "0.7",
+    "0.9"
+   ],
+   "answer": 2,
+   "topic": "Probability",
+   "explain": "Working: Use the addition rule: P(A or B) = P(A) + P(B) - P(both) = 0.5 + 0.4 - 0.2 = 0.7. The overlap (both) must be subtracted once because it was counted twice."
+  },
+  {
+   "q": "A fair six-sided die is rolled once. What is the probability of rolling a prime number?",
+   "options": [
+    "2/3",
+    "1/3",
+    "1/6",
+    "1/2"
+   ],
+   "answer": 3,
+   "topic": "Probability",
+   "explain": "Working: Faces are 1,2,3,4,5,6. Primes among these are 2, 3 and 5 — note 1 is not prime. That is 3 favourable outcomes out of 6, so probability = 3/6 = 1/2."
+  },
+  {
+   "q": "Two events A and B are independent. P(A) = 0.3 and P(B) = 0.4. What is P(A and B)?",
+   "options": [
+    "0.12",
+    "0.1",
+    "0.34",
+    "0.7"
+   ],
+   "answer": 0,
+   "topic": "Probability",
+   "explain": "Working: For independent events, P(A and B) = P(A) x P(B) = 0.3 x 0.4 = 0.12. Adding (0.7) would be wrong; independence means multiplication, not addition."
+  },
+  {
+   "q": "In a survey of 100 people: 60 drink tea, 45 drink coffee, and 25 drink both tea and coffee. How many drink neither tea nor coffee?",
+   "options": [
+    "15",
+    "30",
+    "25",
+    "20"
+   ],
+   "answer": 3,
+   "topic": "Venn Logic",
+   "explain": "Working: Tea only = 60-25 = 35. Coffee only = 45-25 = 20. Both = 25. Total drinking at least one = 35+20+25 = 80. Neither = 100 - 80 = 20."
+  },
+  {
+   "q": "In a Venn diagram of students, the circle for 'plays football' contains 38 students in total, the circle for 'plays hockey' contains 29 in total, and the overlap of the two circles contains 11 students. How many students play football only?",
+   "options": [
+    "38",
+    "18",
+    "27",
+    "49"
+   ],
+   "answer": 2,
+   "topic": "Venn Logic",
+   "explain": "Working: 'Football in total' (38) includes the overlap. Football only = total in football circle minus overlap = 38 - 11 = 27."
+  },
+  {
+   "q": "Of 50 patients, 30 have symptom X, 20 have symptom Y, and 40 have symptom X or symptom Y (or both). How many patients have both symptoms?",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "20"
+   ],
+   "answer": 0,
+   "topic": "Venn Logic",
+   "explain": "Working: Use |X or Y| = |X| + |Y| - |both|. So 40 = 30 + 20 - both, giving both = 50 - 40 = 10."
+  },
+  {
+   "q": "All members of a chess club who entered the tournament are shown inside the 'Tournament' circle. Every person inside the 'Tournament' circle is also inside the larger 'Club members' circle. Sara is inside the 'Tournament' circle. Which statement must be true?",
+   "options": [
+    "All club members entered the tournament",
+    "Sara is a club member",
+    "Sara won the tournament",
+    "Sara is not a club member"
+   ],
+   "answer": 1,
+   "topic": "Venn Logic",
+   "explain": "Working: The Tournament circle lies entirely inside the Club members circle, so anyone in Tournament is necessarily in Club members. Sara is in Tournament, therefore Sara is a club member. Nothing is said about winning, and containment does not reverse: not all club members need be in the smaller circle."
+  },
+  {
+   "q": "In a group, 18 people speak French, 22 speak German, 8 speak both, and 12 speak neither. How many people are in the group in total?",
+   "options": [
+    "40",
+    "48",
+    "44",
+    "50"
+   ],
+   "answer": 2,
+   "topic": "Venn Logic",
+   "explain": "Working: French only = 18-8 = 10. German only = 22-8 = 14. Both = 8. Neither = 12. Total = 10+14+8+12 = 44. Equivalently, at least one language = 18+22-8 = 32, plus 12 neither = 44."
+  },
+  {
+   "q": "Proposal: The hospital should replace all paper patient notes with an electronic records system. Which is the strongest argument IN FAVOUR of this proposal?",
+   "options": [
+    "Paper notes have been used for decades and staff are used to them",
+    "Electronic systems are used by many modern hospitals",
+    "The company selling the system says it is the best on the market",
+    "A trial on two wards found electronic records cut time spent locating notes by 40% and reduced transcription errors, with no increase in data breaches"
+   ],
+   "answer": 3,
+   "topic": "Argument",
+   "explain": "Working: A strong argument is relevant, specific and evidence-based, and addresses the proposal's actual benefits. The ward trial gives measured outcomes (time saved, fewer errors, security checked) directly tied to the change — that is evidence, not popularity ('many hospitals'), habit (which argues against), or a seller's claim (vested interest, no data). So the trial argument is strongest."
+  },
+  {
+   "q": "Proposal: A university should make attendance at all lectures compulsory. Which is the strongest argument AGAINST this proposal?",
+   "options": [
+    "Some students dislike getting up early for lectures",
+    "Lectures have existed for centuries",
+    "Other universities do not make attendance compulsory",
+    "Recorded lectures and set readings already let students who miss a session reach the same learning outcomes, so compulsion adds penalties without adding learning"
+   ],
+   "answer": 3,
+   "topic": "Argument",
+   "explain": "Working: The strongest counter-argument attacks the proposal's purpose: if the same learning outcomes are achievable without attendance, compulsion brings costs (penalties) with no educational gain. Dislike of early starts is a weak preference, tradition is irrelevant, and what other universities do is appeal to popularity rather than a reason. So the learning-outcomes argument is strongest against."
+  },
+  {
+   "q": "Proposal: A city should ban private cars from its centre. Which is the strongest argument IN FAVOUR of this proposal?",
+   "options": [
+    "Cars are noisy and many residents find them annoying",
+    "Modelling for this city predicts the ban would cut centre air pollution, which currently exceeds legal limits, by about a third, while bus capacity can absorb the displaced journeys",
+    "Banning things is generally a good way to change behaviour",
+    "A celebrity has publicly supported the ban"
+   ],
+   "answer": 1,
+   "topic": "Argument",
+   "explain": "Working: Strength requires relevance, evidence and that the proposal is workable. The modelling option gives a quantified benefit on a real harm (illegal pollution levels) and answers the obvious feasibility objection (bus capacity). Annoyance is weak and unquantified, the general claim about bans is not specific to this proposal, and celebrity support is irrelevant authority. So the modelling argument is strongest."
+  },
+  {
+   "q": "A manager argues: 'We should not hire this candidate because she was late to the interview.' Which response most strengthens the opposing view that she should still be considered?",
+   "options": [
+    "The interviewer was also late once last year",
+    "She is a very friendly person",
+    "Her train was cancelled that morning — a verified one-off disruption — and her references and test scores are the strongest of all candidates",
+    "Lateness never matters in any job"
+   ],
+   "answer": 2,
+   "topic": "Argument",
+   "explain": "Working: The lateness objection assumes lateness reflects the candidate's reliability. Showing a verified external one-off cause removes that inference, and adding strongest references/scores gives positive evidence for hiring — together they most strengthen her case. 'The interviewer was late too' is a tu quoque deflection, friendliness is weak/irrelevant, and 'lateness never matters' is an overbroad false absolute."
+  },
+  {
+   "q": "Proposal: Schools should teach first aid to all pupils aged 14-16. Which is the strongest argument IN FAVOUR?",
+   "options": [
+    "A first-aid charity is willing to provide free posters for classrooms",
+    "In countries where school first-aid training is standard, bystanders are more likely to attempt CPR, and survival after cardiac arrest is higher",
+    "First aid is an interesting topic that many pupils say they would enjoy",
+    "Pupils aged 14-16 have space in their timetables"
+   ],
+   "answer": 1,
+   "topic": "Argument",
+   "explain": "Working: The strongest support links the proposal to its intended real-world outcome with comparative evidence: where such training is standard, bystander CPR and survival are higher. Enjoyment is a weak benefit, free posters do not teach the skill, and timetable space shows feasibility only, not a reason in favour. So the outcome-evidence argument is strongest."
+  },
+  {
+   "q": "Argument: 'This new painkiller must be safe, because it is made entirely from natural ingredients.' What assumption underlies this argument?",
+   "options": [
+    "Things that are natural are safe",
+    "Synthetic ingredients are always dangerous",
+    "Natural ingredients are cheaper than synthetic ones",
+    "The painkiller relieves pain effectively"
+   ],
+   "answer": 0,
+   "topic": "Assumption",
+   "explain": "Working: The argument moves from 'natural' to 'safe' with no stated link. For that move to work, the speaker must assume natural things are safe. Negation test: if natural things are not necessarily safe, the argument collapses. Cost and effectiveness are not assumed (safety is the conclusion, effectiveness is a separate claim), and 'synthetic always dangerous' is stronger than needed and not required."
+  },
+  {
+   "q": "Argument: 'Since the new motorway opened, traffic on the old road has fallen by half, so building the motorway was the right decision.' What assumption underlies this argument?",
+   "options": [
+    "Reducing traffic on the old road is, on balance, a good outcome that justifies the decision",
+    "Traffic on the motorway itself is light",
+    "Nobody uses the old road any more",
+    "The motorway was expensive to build"
+   ],
+   "answer": 0,
+   "topic": "Assumption",
+   "explain": "Working: The evidence is only that old-road traffic halved. Calling the decision 'right' assumes that this reduction is a benefit that, on balance, justifies the decision — ignoring, for example, cost or traffic simply moving elsewhere. Negate it (the reduction is not on balance good/justifying) and the conclusion no longer follows. The other options are either contradicted ('fallen by half' means some use remains) or not required."
+  },
+  {
+   "q": "Argument: 'Our clinic's leaflet campaign worked — after the leaflets were distributed, vaccination rates in the area rose by 10%.' What assumption underlies this argument?",
+   "options": [
+    "The rise in vaccination rates was caused by the leaflets rather than by other factors",
+    "Vaccination is beneficial for the community",
+    "Patients enjoy reading leaflets",
+    "Leaflets are the cheapest way to communicate with patients"
+   ],
+   "answer": 0,
+   "topic": "Assumption",
+   "explain": "Working: The argument infers cause from sequence: leaflets first, rise second. That inference assumes the leaflets caused the rise rather than something else (a news story, a school programme, seasonal effects). Negation test: if another factor caused the rise, 'the campaign worked' fails. Cost, general benefit of vaccination and enjoyment are not the assumed causal link."
+  },
+  {
+   "q": "Argument: 'He scored the highest mark in the entrance exam, so he will be the best doctor in his year.' What assumption underlies this argument?",
+   "options": [
+    "All other students scored poorly",
+    "He enjoyed taking the entrance exam",
+    "Performance in the entrance exam predicts who will be the best doctor",
+    "The entrance exam was very difficult"
+   ],
+   "answer": 2,
+   "topic": "Assumption",
+   "explain": "Working: The conclusion jumps from exam rank to future clinical excellence. That jump requires assuming entrance-exam performance predicts being the best doctor — a link between test scores and later clinical quality. Negate it (exam scores do not predict clinical excellence) and the conclusion is unsupported. Difficulty, enjoyment and others' scores are irrelevant to the required link."
+  }
+ ]
+}

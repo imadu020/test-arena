@@ -1,0 +1,478 @@
+{
+  "slug": "ucat-quantitative-reasoning",
+  "title": "UCAT Quantitative Reasoning Mock",
+  "minutes": 26,
+  "negative": 0,
+  "calculator": true,
+  "intro": "Practice in the real UCAT Quantitative Reasoning pattern: 36 questions in 9 sets of 4, to be attempted in 26 minutes. As in the real test, an on-screen calculator is allowed. This is an original practice set, not official UCAT material. Your result is a raw score out of 36 only — no scaled UCAT score is given or implied.",
+  "questions": [
+    {
+      "q": "Data: A school has 1,200 students. 45% are girls and 55% are boys. Of the girls, 30% travel by bus. Of the boys, 20% travel by bus. How many girls are there at the school?",
+      "options": [
+        "480",
+        "600",
+        "540",
+        "660",
+        "720"
+      ],
+      "answer": 2,
+      "topic": "Percentages",
+      "explain": "1,200 x 45/100 = 540 girls."
+    },
+    {
+      "q": "Data: A school has 1,200 students. 45% are girls and 55% are boys. Of the girls, 30% travel by bus. Of the boys, 20% travel by bus. How many students in total travel by bus?",
+      "options": [
+        "294",
+        "132",
+        "162",
+        "270",
+        "360"
+      ],
+      "answer": 0,
+      "topic": "Percentages",
+      "explain": "Girls by bus: 540 x 30% = 162. Boys: 660 x 20% = 132. Total = 162 + 132 = 294."
+    },
+    {
+      "q": "Data: A school has 1,200 students. 45% are girls and 55% are boys. Of the girls, 30% travel by bus. Of the boys, 20% travel by bus. What percentage of all students do NOT travel by bus?",
+      "options": [
+        "24.5%",
+        "70.5%",
+        "76.5%",
+        "80.0%",
+        "75.5%"
+      ],
+      "answer": 4,
+      "topic": "Percentages",
+      "explain": "Not by bus: 1,200 - 294 = 906. 906 / 1,200 x 100 = 75.5%."
+    },
+    {
+      "q": "Data: A school has 1,200 students. 45% are girls and 55% are boys. Of the girls, 30% travel by bus. Of the boys, 20% travel by bus. If the number of girls increased by 10%, how many more girls would there be?",
+      "options": [
+        "45",
+        "54",
+        "60",
+        "108",
+        "120"
+      ],
+      "answer": 1,
+      "topic": "Percentages",
+      "explain": "10% of 540 = 54 more girls."
+    },
+    {
+      "q": "Data: An alloy is made by mixing copper, zinc and tin in the ratio 5 : 3 : 2 by weight. A standard batch weighs 800 g in total. How much copper is in a standard batch?",
+      "options": [
+        "160 g",
+        "240 g",
+        "320 g",
+        "400 g",
+        "480 g"
+      ],
+      "answer": 3,
+      "topic": "Ratios",
+      "explain": "Total parts = 5+3+2 = 10. One part = 800/10 = 80 g. Copper = 5 x 80 = 400 g."
+    },
+    {
+      "q": "Data: An alloy is made by mixing copper, zinc and tin in the ratio 5 : 3 : 2 by weight. A standard batch weighs 800 g in total. How much heavier is the copper than the zinc in a standard batch?",
+      "options": [
+        "80 g",
+        "160 g",
+        "120 g",
+        "200 g",
+        "240 g"
+      ],
+      "answer": 1,
+      "topic": "Ratios",
+      "explain": "Copper 400 g minus zinc (3 x 80 = 240 g) = 160 g."
+    },
+    {
+      "q": "Data: An alloy is made by mixing copper, zinc and tin in the ratio 5 : 3 : 2 by weight. A standard batch weighs 800 g in total. A larger batch weighs 1,000 g and uses the same ratio. How much tin does it contain?",
+      "options": [
+        "100 g",
+        "150 g",
+        "250 g",
+        "300 g",
+        "200 g"
+      ],
+      "answer": 4,
+      "topic": "Ratios",
+      "explain": "One part = 1,000/10 = 100 g. Tin = 2 x 100 = 200 g."
+    },
+    {
+      "q": "Data: An alloy is made by mixing copper, zinc and tin in the ratio 5 : 3 : 2 by weight. A standard batch weighs 800 g in total. What percentage of a standard batch is copper?",
+      "options": [
+        "50%",
+        "20%",
+        "30%",
+        "40%",
+        "60%"
+      ],
+      "answer": 0,
+      "topic": "Ratios",
+      "explain": "Copper is 5 of 10 parts = 5/10 x 100 = 50%."
+    },
+    {
+      "q": "Data: Car A travels 240 km in 4 hours at a steady speed. Car B travels 315 km in 5 hours at a steady speed. What is Car A's speed?",
+      "options": [
+        "50 km/h",
+        "55 km/h",
+        "65 km/h",
+        "60 km/h",
+        "70 km/h"
+      ],
+      "answer": 3,
+      "topic": "Rates and speed",
+      "explain": "Speed = distance / time = 240 / 4 = 60 km/h."
+    },
+    {
+      "q": "Data: Car A travels 240 km in 4 hours at a steady speed. Car B travels 315 km in 5 hours at a steady speed. What is Car B's speed?",
+      "options": [
+        "58 km/h",
+        "60 km/h",
+        "63 km/h",
+        "61 km/h",
+        "65 km/h"
+      ],
+      "answer": 2,
+      "topic": "Rates and speed",
+      "explain": "Speed = 315 / 5 = 63 km/h."
+    },
+    {
+      "q": "Data: Car A travels 240 km in 4 hours at a steady speed. Car B travels 315 km in 5 hours at a steady speed. At its steady speed, how long does Car A take to travel 150 km?",
+      "options": [
+        "2 hours",
+        "2 hours 15 minutes",
+        "2 hours 30 minutes",
+        "2 hours 45 minutes",
+        "3 hours"
+      ],
+      "answer": 2,
+      "topic": "Rates and speed",
+      "explain": "Time = distance / speed = 150 / 60 = 2.5 hours = 2 hours 30 minutes."
+    },
+    {
+      "q": "Data: Car A travels 240 km in 4 hours at a steady speed. Car B travels 315 km in 5 hours at a steady speed. At its steady speed, how far does Car B travel in 3.5 hours?",
+      "options": [
+        "220.5 km",
+        "189 km",
+        "210 km",
+        "231 km",
+        "315 km"
+      ],
+      "answer": 0,
+      "topic": "Rates and speed",
+      "explain": "Distance = speed x time = 63 x 3.5 = 220.5 km."
+    },
+    {
+      "q": "Data: Five students scored 72, 84, 68, 90 and 76 in a test (marks out of 100). What is the mean score?",
+      "options": [
+        "74",
+        "76",
+        "80",
+        "82",
+        "78"
+      ],
+      "answer": 4,
+      "topic": "Averages",
+      "explain": "Sum = 72+84+68+90+76 = 390. Mean = 390 / 5 = 78."
+    },
+    {
+      "q": "Data: Five students scored 72, 84, 68, 90 and 76 in a test (marks out of 100). What is the median score?",
+      "options": [
+        "68",
+        "76",
+        "72",
+        "78",
+        "84"
+      ],
+      "answer": 1,
+      "topic": "Averages",
+      "explain": "Ordered scores: 68, 72, 76, 84, 90. The middle (3rd) value is 76."
+    },
+    {
+      "q": "Data: Five students scored 72, 84, 68, 90 and 76 in a test (marks out of 100). A sixth student then scores 84. What is the new mean score?",
+      "options": [
+        "78",
+        "80",
+        "81",
+        "79",
+        "84"
+      ],
+      "answer": 3,
+      "topic": "Averages",
+      "explain": "New sum = 390 + 84 = 474. New mean = 474 / 6 = 79."
+    },
+    {
+      "q": "Data: Five students scored 72, 84, 68, 90 and 76 in a test (marks out of 100). What is the range of the original five scores?",
+      "options": [
+        "18",
+        "22",
+        "20",
+        "24",
+        "28"
+      ],
+      "answer": 1,
+      "topic": "Averages",
+      "explain": "Range = highest - lowest = 90 - 68 = 22."
+    },
+    {
+      "q": "Data: Exchange rates: £1 = €1.16 and £1 = $1.28. There is no commission. How many euros do you get for £250?",
+      "options": [
+        "€215.52",
+        "€250",
+        "€270",
+        "€320",
+        "€290"
+      ],
+      "answer": 4,
+      "topic": "Currency conversion",
+      "explain": "250 x 1.16 = €290."
+    },
+    {
+      "q": "Data: Exchange rates: £1 = €1.16 and £1 = $1.28. There is no commission. How many pounds do you get for $640?",
+      "options": [
+        "£500",
+        "£450",
+        "£480",
+        "£512",
+        "£819.20"
+      ],
+      "answer": 0,
+      "topic": "Currency conversion",
+      "explain": "640 / 1.28 = £500."
+    },
+    {
+      "q": "Data: Exchange rates: £1 = €1.16 and £1 = $1.28. There is no commission. An item costs €232. What is its price in pounds at this rate?",
+      "options": [
+        "£180",
+        "£190",
+        "£210",
+        "£200",
+        "£269.12"
+      ],
+      "answer": 3,
+      "topic": "Currency conversion",
+      "explain": "232 / 1.16 = £200."
+    },
+    {
+      "q": "Data: Exchange rates: £1 = €1.16 and £1 = $1.28. There is no commission. A traveller buys one item for $128 and another for €116. What is the total cost in pounds?",
+      "options": [
+        "£180",
+        "£190",
+        "£200",
+        "£210",
+        "£244"
+      ],
+      "answer": 2,
+      "topic": "Currency conversion",
+      "explain": "$128 / 1.28 = £100. €116 / 1.16 = £100. Total = 100 + 100 = £200."
+    },
+    {
+      "q": "Data: A shop applies any stated discount first. Where VAT is charged, it is 20% and is added after the discount. A jacket costs £80 and is reduced by 25% in a sale (no VAT is added). What is the sale price?",
+      "options": [
+        "£20",
+        "£55",
+        "£60",
+        "£64",
+        "£75"
+      ],
+      "answer": 2,
+      "topic": "Tax and discount",
+      "explain": "Discount = 25% of 80 = £20. Sale price = 80 - 20 = £60."
+    },
+    {
+      "q": "Data: A shop applies any stated discount first. Where VAT is charged, it is 20% and is added after the discount. A shirt costs £50 before VAT. It is discounted by 10%, then 20% VAT is added. What is the final price?",
+      "options": [
+        "£54",
+        "£45",
+        "£50",
+        "£55",
+        "£60"
+      ],
+      "answer": 0,
+      "topic": "Tax and discount",
+      "explain": "After discount: 50 x 0.90 = £45. VAT: 45 x 1.20 = £54."
+    },
+    {
+      "q": "Data: A shop applies any stated discount first. Where VAT is charged, it is 20% and is added after the discount. A coat costs £200 and is reduced by 30% (no VAT is added). How much money is saved?",
+      "options": [
+        "£30",
+        "£50",
+        "£70",
+        "£140",
+        "£60"
+      ],
+      "answer": 4,
+      "topic": "Tax and discount",
+      "explain": "Saving = 30% of 200 = £60. (The price paid would be £140, which is a distractor.)"
+    },
+    {
+      "q": "Data: A shop applies any stated discount first. Where VAT is charged, it is 20% and is added after the discount. Two items cost £40 and £60 before any discount. Both are reduced by 15% (no VAT is added). What is the total paid?",
+      "options": [
+        "£75",
+        "£85",
+        "£80",
+        "£90",
+        "£100"
+      ],
+      "answer": 1,
+      "topic": "Tax and discount",
+      "explain": "Total before discount = 40 + 60 = £100. After 15% off: 100 x 0.85 = £85."
+    },
+    {
+      "q": "Data: A rectangular garden is 12 m long and 8 m wide. A rectangular water tank is 5 m long, 3 m wide and 2 m high. 1 cubic metre = 1,000 litres. What is the area of the garden?",
+      "options": [
+        "40 m²",
+        "80 m²",
+        "108 m²",
+        "96 m²",
+        "192 m²"
+      ],
+      "answer": 3,
+      "topic": "Area and volume",
+      "explain": "Area = length x width = 12 x 8 = 96 m²."
+    },
+    {
+      "q": "Data: A rectangular garden is 12 m long and 8 m wide. A rectangular water tank is 5 m long, 3 m wide and 2 m high. 1 cubic metre = 1,000 litres. What is the perimeter of the garden?",
+      "options": [
+        "20 m",
+        "40 m",
+        "32 m",
+        "48 m",
+        "96 m"
+      ],
+      "answer": 1,
+      "topic": "Area and volume",
+      "explain": "Perimeter = 2 x (12 + 8) = 2 x 20 = 40 m."
+    },
+    {
+      "q": "Data: A rectangular garden is 12 m long and 8 m wide. A rectangular water tank is 5 m long, 3 m wide and 2 m high. 1 cubic metre = 1,000 litres. How many litres of water does the tank hold when full?",
+      "options": [
+        "3,000 litres",
+        "10,000 litres",
+        "15,000 litres",
+        "60,000 litres",
+        "30,000 litres"
+      ],
+      "answer": 4,
+      "topic": "Area and volume",
+      "explain": "Volume = 5 x 3 x 2 = 30 m³. 30 x 1,000 = 30,000 litres."
+    },
+    {
+      "q": "Data: A rectangular garden is 12 m long and 8 m wide. A rectangular water tank is 5 m long, 3 m wide and 2 m high. 1 cubic metre = 1,000 litres. A room floor is 6 m by 4 m. Square tiles measure 0.5 m by 0.5 m. How many tiles are needed to cover the floor exactly?",
+      "options": [
+        "96",
+        "24",
+        "48",
+        "72",
+        "120"
+      ],
+      "answer": 0,
+      "topic": "Area and volume",
+      "explain": "Floor area = 6 x 4 = 24 m². Tile area = 0.5 x 0.5 = 0.25 m². Tiles = 24 / 0.25 = 96."
+    },
+    {
+      "q": "Data: A bag contains 5 red, 3 blue and 2 green marbles — 10 marbles in total. One marble is drawn at random unless a question says otherwise. What is the probability of drawing a red marble?",
+      "options": [
+        "1/5",
+        "3/10",
+        "2/5",
+        "1/2",
+        "3/5"
+      ],
+      "answer": 3,
+      "topic": "Probability",
+      "explain": "P(red) = 5 / 10 = 1/2."
+    },
+    {
+      "q": "Data: A bag contains 5 red, 3 blue and 2 green marbles — 10 marbles in total. One marble is drawn at random unless a question says otherwise. What is the probability of NOT drawing a blue marble?",
+      "options": [
+        "3/10",
+        "1/2",
+        "7/10",
+        "3/5",
+        "4/5"
+      ],
+      "answer": 2,
+      "topic": "Probability",
+      "explain": "Not blue = 5 + 2 = 7 marbles. P = 7/10."
+    },
+    {
+      "q": "Data: A bag contains 5 red, 3 blue and 2 green marbles — 10 marbles in total. One marble is drawn at random unless a question says otherwise. What is the probability of drawing a red or a green marble?",
+      "options": [
+        "1/5",
+        "1/2",
+        "7/10",
+        "3/5",
+        "4/5"
+      ],
+      "answer": 2,
+      "topic": "Probability",
+      "explain": "Red or green = 5 + 2 = 7 marbles. P = 7/10."
+    },
+    {
+      "q": "Data: A bag contains 5 red, 3 blue and 2 green marbles — 10 marbles in total. One marble is drawn at random unless a question says otherwise. Two marbles are drawn one after the other without replacement. What is the probability that both are red?",
+      "options": [
+        "2/9",
+        "1/4",
+        "1/5",
+        "4/9",
+        "1/2"
+      ],
+      "answer": 0,
+      "topic": "Probability",
+      "explain": "P = (5/10) x (4/9) = 20/90 = 2/9."
+    },
+    {
+      "q": "Data: A shop's daily sales (in units) were: Monday 200, Tuesday 250, Wednesday 200, Thursday 300, Friday 350. By what percentage did sales increase from Monday to Tuesday?",
+      "options": [
+        "20%",
+        "30%",
+        "40%",
+        "50%",
+        "25%"
+      ],
+      "answer": 4,
+      "topic": "Interpreting change",
+      "explain": "Increase = 250 - 200 = 50. 50 / 200 x 100 = 25%."
+    },
+    {
+      "q": "Data: A shop's daily sales (in units) were: Monday 200, Tuesday 250, Wednesday 200, Thursday 300, Friday 350. By what percentage did sales decrease from Tuesday to Wednesday?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%",
+        "50%"
+      ],
+      "answer": 1,
+      "topic": "Interpreting change",
+      "explain": "Decrease = 250 - 200 = 50. 50 / 250 x 100 = 20% (the base is Tuesday's 250, not Monday's 200)."
+    },
+    {
+      "q": "Data: A shop's daily sales (in units) were: Monday 200, Tuesday 250, Wednesday 200, Thursday 300, Friday 350. What were the total sales for the five days?",
+      "options": [
+        "1,200",
+        "1,250",
+        "1,350",
+        "1,300",
+        "1,500"
+      ],
+      "answer": 3,
+      "topic": "Interpreting change",
+      "explain": "Total = 200 + 250 + 200 + 300 + 350 = 1,300 units."
+    },
+    {
+      "q": "Data: A shop's daily sales (in units) were: Monday 200, Tuesday 250, Wednesday 200, Thursday 300, Friday 350. By what percentage did sales increase from Monday to Friday?",
+      "options": [
+        "43%",
+        "75%",
+        "50%",
+        "60%",
+        "175%"
+      ],
+      "answer": 1,
+      "topic": "Interpreting change",
+      "explain": "Increase = 350 - 200 = 150. 150 / 200 x 100 = 75%. (350 is 175% of 200, which is a distractor.)"
+    }
+  ]
+}

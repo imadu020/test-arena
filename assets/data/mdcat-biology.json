@@ -1,59 +1,609 @@
 {
-  "slug": "mdcat-biology",
-  "title": "MDCAT Biology Mock Test",
-  "minutes": 60,
-  "negative": 0,
-  "intro": "A 50-question biology mock built on the PMDC MDCAT syllabus units — biological molecules, cell biology, microbiology, enzymes, bioenergetics, digestion, gaseous exchange, circulation, immunity, coordination, reproduction, genetics and evolution. In the real MDCAT, biology carries the largest share of the 200 MCQs and there is no negative marking; this session keeps the same no-negative rule so you can practise attempting everything. Every question is original to Test Arena, with an explanation for study after you finish.",
-  "questions": [
-    {"q": "Which bond joins two amino acids in a protein chain?", "options": ["Glycosidic bond", "Peptide bond", "Hydrogen bond", "Ester bond"], "answer": 1, "topic": "Biological Molecules", "explain": "Amino acids link by peptide bonds, formed by a condensation reaction between the amino group of one amino acid and the carboxyl group of the next, releasing water."},
-    {"q": "The storage polysaccharide found in animal cells is:", "options": ["Cellulose", "Starch", "Glycogen", "Chitin"], "answer": 2, "topic": "Biological Molecules", "explain": "Animals store glucose as glycogen in liver and muscle. Starch is the plant storage form; cellulose is a structural plant polymer."},
-    {"q": "Which of the following is a reducing sugar?", "options": ["Sucrose", "Glucose", "Starch", "Cellulose"], "answer": 1, "topic": "Biological Molecules", "explain": "Glucose has a free aldehyde group and reduces Benedict's solution. Sucrose is non-reducing, and starch/cellulose are polysaccharides."},
-    {"q": "A triglyceride is formed from glycerol and:", "options": ["Three amino acids", "Three fatty acids", "Three glucose molecules", "Three nucleotides"], "answer": 1, "topic": "Biological Molecules", "explain": "One glycerol molecule condenses with three fatty acids, releasing three water molecules and forming three ester bonds."},
-    {"q": "Which organelle is the main site of ATP production in aerobic respiration?", "options": ["Ribosome", "Golgi apparatus", "Mitochondrion", "Lysosome"], "answer": 2, "topic": "Cell Structure & Function", "explain": "The mitochondrion runs the Krebs cycle in its matrix and oxidative phosphorylation on its inner membrane (cristae), producing most of the cell's ATP."},
-    {"q": "The part of the cell that controls movement of substances in and out, being selectively permeable, is the:", "options": ["Cell wall", "Cell membrane", "Cytoplasm", "Nucleus"], "answer": 1, "topic": "Cell Structure & Function", "explain": "The phospholipid bilayer of the cell (plasma) membrane is selectively permeable. The plant cell wall is fully permeable."},
-    {"q": "Ribosomes are the sites of:", "options": ["Lipid synthesis", "Protein synthesis", "DNA replication", "Photosynthesis"], "answer": 1, "topic": "Cell Structure & Function", "explain": "Ribosomes translate mRNA into polypeptide chains. Rough endoplasmic reticulum carries ribosomes for exported proteins."},
-    {"q": "Which structure is present in a bacterial cell but absent from a typical animal cell?", "options": ["Ribosome", "Cell membrane", "Cell wall", "Cytoplasm"], "answer": 2, "topic": "Cell Structure & Function", "explain": "Bacteria have a peptidoglycan cell wall; animal cells never have a wall. Both have ribosomes, membranes and cytoplasm."},
-    {"q": "Bacteria reproduce asexually mainly by:", "options": ["Budding", "Binary fission", "Conjugation", "Spore germination"], "answer": 1, "topic": "Microbiology", "explain": "A bacterium copies its DNA and splits into two — binary fission. Conjugation transfers DNA but is not reproduction."},
-    {"q": "Which of the following diseases is caused by a virus?", "options": ["Tuberculosis", "Cholera", "Hepatitis B", "Typhoid"], "answer": 2, "topic": "Microbiology", "explain": "Hepatitis B is viral. TB, cholera and typhoid are all bacterial diseases."},
-    {"q": "The protein coat surrounding a virus's genetic material is called the:", "options": ["Capsule", "Capsid", "Cell wall", "Envelope wall"], "answer": 1, "topic": "Microbiology", "explain": "A virus consists of nucleic acid (DNA or RNA) inside a protein capsid; some viruses also carry a lipid envelope."},
-    {"q": "Antibiotics are ineffective against viral infections because viruses:", "options": ["Are too small to reach", "Lack their own metabolic machinery and ribosomes", "Have thick cell walls", "Live only in water"], "answer": 1, "topic": "Microbiology", "explain": "Antibiotics target bacterial structures and metabolism (walls, ribosomes, enzymes). Viruses use the host cell's machinery, so those targets do not exist."},
-    {"q": "Enzymes speed up reactions by:", "options": ["Raising the activation energy", "Lowering the activation energy", "Raising the temperature of the cell", "Changing the final products"], "answer": 1, "topic": "Enzymes", "explain": "An enzyme provides an alternative reaction pathway with lower activation energy; the products and overall energy change stay the same."},
-    {"q": "When an enzyme is heated far above its optimum temperature, it loses activity because it:", "options": ["Freezes", "Denatures — its active site changes shape", "Becomes a substrate", "Runs out of energy"], "answer": 1, "topic": "Enzymes", "explain": "High temperature breaks the bonds holding the enzyme's tertiary structure; the active site no longer fits the substrate. This denaturation is usually permanent."},
-    {"q": "In competitive inhibition, the inhibitor:", "options": ["Binds at a site away from the active site", "Binds to the active site, blocking the substrate", "Destroys the enzyme", "Changes the pH"], "answer": 1, "topic": "Enzymes", "explain": "A competitive inhibitor resembles the substrate and occupies the active site. Its effect can be overcome by adding more substrate."},
-    {"q": "Amylase breaks down starch into:", "options": ["Glucose only", "Maltose", "Sucrose", "Fatty acids"], "answer": 1, "topic": "Enzymes", "explain": "Amylase (in saliva and pancreatic juice) hydrolyses starch to the disaccharide maltose, which maltase then splits into glucose."},
-    {"q": "The light-dependent reactions of photosynthesis take place in the:", "options": ["Stroma", "Thylakoid membranes of the chloroplast", "Mitochondrial matrix", "Cell vacuole"], "answer": 1, "topic": "Bioenergetics", "explain": "Light reactions occur on thylakoid membranes, producing ATP and NADPH; the Calvin cycle then uses them in the stroma."},
-    {"q": "The first stable product of the Calvin cycle is formed by fixing CO2 onto:", "options": ["Glucose", "RuBP, giving PGA", "Pyruvate", "Acetyl CoA"], "answer": 1, "topic": "Bioenergetics", "explain": "The enzyme RuBisCO fixes CO2 onto the 5-carbon RuBP; the 6-carbon product splits into two 3-carbon PGA molecules."},
-    {"q": "In anaerobic respiration in muscle cells, glucose is converted to:", "options": ["Ethanol and CO2", "Lactic acid", "Acetic acid", "Water only"], "answer": 1, "topic": "Bioenergetics", "explain": "Animal cells ferment glucose to lactic acid when oxygen is short; yeast produces ethanol and CO2 instead. Both yield only 2 ATP per glucose."},
-    {"q": "The stage of aerobic respiration that produces the most ATP is:", "options": ["Glycolysis", "Link reaction", "Krebs cycle", "Oxidative phosphorylation"], "answer": 3, "topic": "Bioenergetics", "explain": "The electron transport chain and chemiosmosis (oxidative phosphorylation) generate the bulk of the ~30–32 ATP from one glucose."},
-    {"q": "Bile helps digestion of fats by:", "options": ["Chemically breaking fat into fatty acids", "Emulsifying fat into small droplets", "Providing lipase enzyme", "Making the medium acidic"], "answer": 1, "topic": "Digestion", "explain": "Bile salts emulsify large fat globules into tiny droplets, increasing surface area for lipase. Bile itself contains no enzyme."},
-    {"q": "Most absorption of digested food in humans takes place in the:", "options": ["Stomach", "Large intestine", "Small intestine", "Liver"], "answer": 2, "topic": "Digestion", "explain": "The small intestine, lined with villi and microvilli for a huge surface area, absorbs most nutrients into the blood."},
-    {"q": "Pepsin in the stomach works best in:", "options": ["Alkaline medium", "Neutral medium", "Acidic medium", "Any medium"], "answer": 2, "topic": "Digestion", "explain": "Pepsinogen is activated by HCl and pepsin digests protein best at about pH 2. The mucus layer protects the stomach wall."},
-    {"q": "The enzyme that digests proteins in the small intestine, secreted by the pancreas, is:", "options": ["Pepsin", "Trypsin", "Amylase", "Lipase"], "answer": 1, "topic": "Digestion", "explain": "The pancreas releases trypsinogen, activated to trypsin in the duodenum, where it continues protein digestion in alkaline conditions."},
-    {"q": "In the lungs, gaseous exchange happens across the walls of the:", "options": ["Bronchi", "Trachea", "Alveoli", "Pleura"], "answer": 2, "topic": "Gaseous Exchange", "explain": "Alveoli have one-cell-thick walls wrapped in capillaries, giving a short diffusion path for oxygen and carbon dioxide."},
-    {"q": "Most carbon dioxide is transported in the blood as:", "options": ["Dissolved CO2 gas", "Carboxyhaemoglobin", "Bicarbonate ions in plasma", "Carbonic acid in red cells only"], "answer": 2, "topic": "Gaseous Exchange", "explain": "About 70% of CO2 travels as bicarbonate (hydrogencarbonate) ions formed in red blood cells and carried in plasma; most of the remainder is carried as carbamino compounds on haemoglobin, and a small fraction stays dissolved."},
-    {"q": "Breathing rate in humans is mainly controlled by the level of ___ in the blood.", "options": ["Oxygen", "Carbon dioxide", "Glucose", "Urea"], "answer": 1, "topic": "Gaseous Exchange", "explain": "The respiratory centre in the medulla responds chiefly to CO2 (via pH of cerebrospinal fluid); rising CO2 speeds breathing."},
-    {"q": "The diaphragm contracts and flattens during:", "options": ["Inhalation", "Exhalation", "Swallowing", "Coughing only"], "answer": 0, "topic": "Gaseous Exchange", "explain": "During inhalation the diaphragm contracts and flattens while external intercostal muscles lift the ribs, expanding the chest volume."},
-    {"q": "The natural pacemaker of the heart is the:", "options": ["AV node", "SA node (sinoatrial node)", "Bundle of His", "Purkinje fibres"], "answer": 1, "topic": "Circulation", "explain": "The sinoatrial node in the right atrium wall initiates each heartbeat; the AV node delays the signal so ventricles fill before contracting."},
-    {"q": "Blood group O negative is called the universal donor because its red cells:", "options": ["Have A and B antigens", "Have no A, B or Rh antigens", "Have Rh antigen only", "Contain no plasma"], "answer": 1, "topic": "Circulation", "explain": "O− red cells carry no A, B or Rh(D) antigens, so a recipient's antibodies have nothing to attack; it can be given in emergencies to any group."},
-    {"q": "The blood vessel that carries oxygenated blood from the lungs to the heart is the:", "options": ["Pulmonary artery", "Pulmonary vein", "Aorta", "Vena cava"], "answer": 1, "topic": "Circulation", "explain": "The pulmonary vein is the exception among veins — it carries oxygenated blood. The pulmonary artery carries deoxygenated blood to the lungs."},
-    {"q": "Which blood cells are responsible for clotting?", "options": ["Red blood cells", "White blood cells", "Platelets", "Plasma cells"], "answer": 2, "topic": "Circulation", "explain": "Platelets trigger the clotting cascade that converts fibrinogen to a fibrin mesh, sealing the wound."},
-    {"q": "Antibodies are produced by:", "options": ["Red blood cells", "B lymphocytes (plasma cells)", "Platelets", "Macrophages only"], "answer": 1, "topic": "Immunity", "explain": "Activated B lymphocytes become plasma cells that secrete antibodies specific to an antigen. T lymphocytes manage cell-mediated responses."},
-    {"q": "Vaccination protects against disease by producing:", "options": ["Antibiotics in the blood", "Memory lymphocytes for a faster secondary response", "Extra red blood cells", "Fever"], "answer": 1, "topic": "Immunity", "explain": "A vaccine presents a harmless antigen; the primary response leaves memory B and T cells, so a real infection meets a rapid, strong secondary response."},
-    {"q": "Which of these is a non-specific defence of the body?", "options": ["Antibody production", "Memory cells", "Inflammation and phagocytosis", "T-cell activation"], "answer": 2, "topic": "Immunity", "explain": "Inflammation and phagocytes act against any pathogen — they are innate, non-specific defences, unlike the specific antibody response."},
-    {"q": "The part of the brain that controls balance and coordination of movement is the:", "options": ["Cerebrum", "Cerebellum", "Medulla", "Hypothalamus"], "answer": 1, "topic": "Coordination & Control", "explain": "The cerebellum fine-tunes movement and balance. The medulla controls breathing and heart rate; the cerebrum handles thought and voluntary action."},
-    {"q": "The gap between two neurons across which a signal passes chemically is the:", "options": ["Axon", "Node of Ranvier", "Synapse", "Myelin sheath"], "answer": 2, "topic": "Coordination & Control", "explain": "At a synapse, neurotransmitter released from the presynaptic knob diffuses across the synaptic cleft to receptors on the next cell."},
-    {"q": "Insulin is secreted by which cells of the pancreas?", "options": ["Alpha cells", "Beta cells of the islets of Langerhans", "Acinar cells", "Delta cells"], "answer": 1, "topic": "Coordination & Control", "explain": "Beta cells secrete insulin, which lowers blood glucose; alpha cells secrete glucagon, which raises it."},
-    {"q": "In a reflex arc, the correct order is:", "options": ["Effector → receptor → CNS", "Receptor → sensory neuron → CNS → motor neuron → effector", "Motor neuron → receptor → effector", "CNS → receptor → effector"], "answer": 1, "topic": "Coordination & Control", "explain": "A stimulus is detected by a receptor, carried by a sensory neuron to the CNS, relayed to a motor neuron, and the effector (muscle/gland) responds."},
-    {"q": "Fertilisation in humans normally takes place in the:", "options": ["Uterus", "Ovary", "Fallopian tube (oviduct)", "Cervix"], "answer": 2, "topic": "Reproduction", "explain": "The sperm meets the egg in the fallopian tube; the resulting zygote travels to the uterus and implants in its lining."},
-    {"q": "The hormone that maintains the uterus lining during early pregnancy is:", "options": ["Oestrogen only", "Progesterone", "FSH", "Testosterone"], "answer": 1, "topic": "Reproduction", "explain": "Progesterone from the corpus luteum (later the placenta) keeps the endometrium thick and prevents its breakdown."},
-    {"q": "Twins formed from a single fertilised egg are called:", "options": ["Fraternal twins", "Identical (monozygotic) twins", "Siamese twins", "Dizygotic twins"], "answer": 1, "topic": "Reproduction", "explain": "One zygote splitting gives monozygotic (identical) twins with the same DNA. Fraternal/dizygotic twins come from two separate eggs."},
-    {"q": "A cross between two heterozygous tall pea plants (Tt × Tt) gives dwarf offspring in the ratio:", "options": ["All tall", "1 in 4", "1 in 2", "3 in 4"], "answer": 1, "topic": "Genetics", "explain": "Tt × Tt gives 1 TT : 2 Tt : 1 tt. Only tt is dwarf, so 1/4 of offspring are dwarf — the classic 3:1 Mendelian ratio."},
-    {"q": "During transcription, the base in the new RNA strand that pairs with adenine in the DNA template is:", "options": ["Thymine", "Uracil", "Cytosine", "Guanine"], "answer": 1, "topic": "Genetics", "explain": "RNA contains uracil instead of thymine, so adenine in DNA pairs with uracil in the new mRNA strand."},
-    {"q": "Haemophilia is more common in males because it is:", "options": ["Caused by poor diet", "A recessive gene on the X chromosome", "A dominant gene on the Y chromosome", "Linked to blood group"], "answer": 1, "topic": "Genetics", "explain": "The gene sits on the X chromosome and is recessive. A male has only one X, so one copy of the allele is enough to cause the disease."},
-    {"q": "In DNA replication, the enzyme that joins new nucleotides to build the new strand is:", "options": ["Helicase", "DNA polymerase", "Ligase only", "Amylase"], "answer": 1, "topic": "Genetics", "explain": "DNA polymerase adds nucleotides to the growing strand; helicase unwinds the helix and ligase seals gaps between fragments."},
-    {"q": "According to Darwin, the main driving force of evolution is:", "options": ["Use and disuse of organs", "Natural selection of favourable variations", "Sudden mutations only", "Inheritance of acquired characters"], "answer": 1, "topic": "Evolution", "explain": "Darwin proposed that organisms with favourable variations survive and reproduce more — natural selection. Use-and-disuse was Lamarck's idea."},
-    {"q": "Structures such as the wing of a bird and the arm of a human, built on the same bone pattern, are called:", "options": ["Analogous structures", "Homologous structures", "Vestigial structures", "Fossil structures"], "answer": 1, "topic": "Evolution", "explain": "Same basic structure, different function = homologous, evidence of common ancestry. Analogous structures (bird wing, insect wing) share function only."},
-    {"q": "The ultimate source of new genetic variation in a population is:", "options": ["Crossing over", "Mutation", "Natural selection", "Migration"], "answer": 1, "topic": "Evolution", "explain": "Mutation creates new alleles; crossing over, selection and migration only reshuffle or filter existing variation."},
-    {"q": "Which of the following is a vestigial structure in humans?", "options": ["Appendix", "Heart", "Eye", "Liver"], "answer": 0, "topic": "Evolution", "explain": "The human appendix is a reduced remnant of a larger caecum in herbivore ancestors — a vestigial structure."}
-  ]
+ "slug": "mdcat-biology",
+ "title": "MDCAT Biology Mock Test",
+ "minutes": 60,
+ "negative": 0,
+ "intro": "A 50-question biology mock built on the PMDC MDCAT syllabus units — biological molecules, cell biology, microbiology, enzymes, bioenergetics, digestion, gaseous exchange, circulation, immunity, coordination, reproduction, genetics and evolution. In the real MDCAT, biology carries the largest share of the 200 MCQs and there is no negative marking; this session keeps the same no-negative rule so you can practise attempting everything. Every question is original to Test Arena, with an explanation for study after you finish.",
+ "questions": [
+  {
+   "q": "Which bond joins two amino acids in a protein chain?",
+   "options": [
+    "Glycosidic bond",
+    "Peptide bond",
+    "Hydrogen bond",
+    "Ester bond"
+   ],
+   "answer": 1,
+   "topic": "Biological Molecules",
+   "explain": "Amino acids link by peptide bonds, formed by a condensation reaction between the amino group of one amino acid and the carboxyl group of the next, releasing water."
+  },
+  {
+   "q": "The storage polysaccharide found in animal cells is:",
+   "options": [
+    "Cellulose",
+    "Starch",
+    "Glycogen",
+    "Chitin"
+   ],
+   "answer": 2,
+   "topic": "Biological Molecules",
+   "explain": "Animals store glucose as glycogen in liver and muscle. Starch is the plant storage form; cellulose is a structural plant polymer."
+  },
+  {
+   "q": "Which of the following is a reducing sugar?",
+   "options": [
+    "Sucrose",
+    "Glucose",
+    "Starch",
+    "Cellulose"
+   ],
+   "answer": 1,
+   "topic": "Biological Molecules",
+   "explain": "Glucose has a free aldehyde group and reduces Benedict's solution. Sucrose is non-reducing, and starch/cellulose are polysaccharides."
+  },
+  {
+   "q": "A triglyceride is formed from glycerol and:",
+   "options": [
+    "Three amino acids",
+    "Three fatty acids",
+    "Three glucose molecules",
+    "Three nucleotides"
+   ],
+   "answer": 1,
+   "topic": "Biological Molecules",
+   "explain": "One glycerol molecule condenses with three fatty acids, releasing three water molecules and forming three ester bonds."
+  },
+  {
+   "q": "Which organelle is the main site of ATP production in aerobic respiration?",
+   "options": [
+    "Ribosome",
+    "Golgi apparatus",
+    "Mitochondrion",
+    "Lysosome"
+   ],
+   "answer": 2,
+   "topic": "Cell Structure & Function",
+   "explain": "The mitochondrion runs the Krebs cycle in its matrix and oxidative phosphorylation on its inner membrane (cristae), producing most of the cell's ATP."
+  },
+  {
+   "q": "The part of the cell that controls movement of substances in and out, being selectively permeable, is the:",
+   "options": [
+    "Cell wall",
+    "Cell membrane",
+    "Cytoplasm",
+    "Nucleus"
+   ],
+   "answer": 1,
+   "topic": "Cell Structure & Function",
+   "explain": "The phospholipid bilayer of the cell (plasma) membrane is selectively permeable. The plant cell wall is fully permeable."
+  },
+  {
+   "q": "Ribosomes are the sites of:",
+   "options": [
+    "Lipid synthesis",
+    "Protein synthesis",
+    "DNA replication",
+    "Photosynthesis"
+   ],
+   "answer": 1,
+   "topic": "Cell Structure & Function",
+   "explain": "Ribosomes translate mRNA into polypeptide chains. Rough endoplasmic reticulum carries ribosomes for exported proteins."
+  },
+  {
+   "q": "Which structure is present in a bacterial cell but absent from a typical animal cell?",
+   "options": [
+    "Ribosome",
+    "Cell membrane",
+    "Cell wall",
+    "Cytoplasm"
+   ],
+   "answer": 2,
+   "topic": "Cell Structure & Function",
+   "explain": "Bacteria have a peptidoglycan cell wall; animal cells never have a wall. Both have ribosomes, membranes and cytoplasm."
+  },
+  {
+   "q": "Bacteria reproduce asexually mainly by:",
+   "options": [
+    "Budding",
+    "Binary fission",
+    "Conjugation",
+    "Spore germination"
+   ],
+   "answer": 1,
+   "topic": "Microbiology",
+   "explain": "A bacterium copies its DNA and splits into two — binary fission. Conjugation transfers DNA but is not reproduction."
+  },
+  {
+   "q": "Which of the following diseases is caused by a virus?",
+   "options": [
+    "Tuberculosis",
+    "Cholera",
+    "Hepatitis B",
+    "Typhoid"
+   ],
+   "answer": 2,
+   "topic": "Microbiology",
+   "explain": "Hepatitis B is viral. TB, cholera and typhoid are all bacterial diseases."
+  },
+  {
+   "q": "The protein coat surrounding a virus's genetic material is called the:",
+   "options": [
+    "Capsule",
+    "Capsid",
+    "Cell wall",
+    "Envelope wall"
+   ],
+   "answer": 1,
+   "topic": "Microbiology",
+   "explain": "A virus consists of nucleic acid (DNA or RNA) inside a protein capsid; some viruses also carry a lipid envelope."
+  },
+  {
+   "q": "Antibiotics are ineffective against viral infections because viruses:",
+   "options": [
+    "Are too small to reach",
+    "Lack their own metabolic machinery and ribosomes",
+    "Have thick cell walls",
+    "Live only in water"
+   ],
+   "answer": 1,
+   "topic": "Microbiology",
+   "explain": "Antibiotics target bacterial structures and metabolism (walls, ribosomes, enzymes). Viruses use the host cell's machinery, so those targets do not exist."
+  },
+  {
+   "q": "Enzymes speed up reactions by:",
+   "options": [
+    "Raising the activation energy",
+    "Lowering the activation energy",
+    "Raising the temperature of the cell",
+    "Changing the final products"
+   ],
+   "answer": 1,
+   "topic": "Enzymes",
+   "explain": "An enzyme provides an alternative reaction pathway with lower activation energy; the products and overall energy change stay the same."
+  },
+  {
+   "q": "When an enzyme is heated far above its optimum temperature, it loses activity because it:",
+   "options": [
+    "Freezes",
+    "Denatures — its active site changes shape",
+    "Becomes a substrate",
+    "Runs out of energy"
+   ],
+   "answer": 1,
+   "topic": "Enzymes",
+   "explain": "High temperature breaks the bonds holding the enzyme's tertiary structure; the active site no longer fits the substrate. This denaturation is usually permanent."
+  },
+  {
+   "q": "In competitive inhibition, the inhibitor:",
+   "options": [
+    "Binds at a site away from the active site",
+    "Binds to the active site, blocking the substrate",
+    "Destroys the enzyme",
+    "Changes the pH"
+   ],
+   "answer": 1,
+   "topic": "Enzymes",
+   "explain": "A competitive inhibitor resembles the substrate and occupies the active site. Its effect can be overcome by adding more substrate."
+  },
+  {
+   "q": "Amylase breaks down starch into:",
+   "options": [
+    "Glucose only",
+    "Maltose",
+    "Sucrose",
+    "Fatty acids"
+   ],
+   "answer": 1,
+   "topic": "Enzymes",
+   "explain": "Amylase (in saliva and pancreatic juice) hydrolyses starch to the disaccharide maltose, which maltase then splits into glucose."
+  },
+  {
+   "q": "The light-dependent reactions of photosynthesis take place in the:",
+   "options": [
+    "Stroma",
+    "Thylakoid membranes of the chloroplast",
+    "Mitochondrial matrix",
+    "Cell vacuole"
+   ],
+   "answer": 1,
+   "topic": "Bioenergetics",
+   "explain": "Light reactions occur on thylakoid membranes, producing ATP and NADPH; the Calvin cycle then uses them in the stroma."
+  },
+  {
+   "q": "The first stable product of the Calvin cycle is formed by fixing CO2 onto:",
+   "options": [
+    "Glucose",
+    "RuBP, giving PGA",
+    "Pyruvate",
+    "Acetyl CoA"
+   ],
+   "answer": 1,
+   "topic": "Bioenergetics",
+   "explain": "The enzyme RuBisCO fixes CO2 onto the 5-carbon RuBP; the 6-carbon product splits into two 3-carbon PGA molecules."
+  },
+  {
+   "q": "In anaerobic respiration in muscle cells, glucose is converted to:",
+   "options": [
+    "Ethanol and CO2",
+    "Lactic acid",
+    "Acetic acid",
+    "Water only"
+   ],
+   "answer": 1,
+   "topic": "Bioenergetics",
+   "explain": "Animal cells ferment glucose to lactic acid when oxygen is short; yeast produces ethanol and CO2 instead. Both yield only 2 ATP per glucose."
+  },
+  {
+   "q": "The stage of aerobic respiration that produces the most ATP is:",
+   "options": [
+    "Glycolysis",
+    "Link reaction",
+    "Krebs cycle",
+    "Oxidative phosphorylation"
+   ],
+   "answer": 3,
+   "topic": "Bioenergetics",
+   "explain": "The electron transport chain and chemiosmosis (oxidative phosphorylation) generate the bulk of the ~30–32 ATP from one glucose."
+  },
+  {
+   "q": "Bile helps digestion of fats by:",
+   "options": [
+    "Chemically breaking fat into fatty acids",
+    "Emulsifying fat into small droplets",
+    "Providing lipase enzyme",
+    "Making the medium acidic"
+   ],
+   "answer": 1,
+   "topic": "Digestion",
+   "explain": "Bile salts emulsify large fat globules into tiny droplets, increasing surface area for lipase. Bile itself contains no enzyme."
+  },
+  {
+   "q": "Most absorption of digested food in humans takes place in the:",
+   "options": [
+    "Stomach",
+    "Large intestine",
+    "Small intestine",
+    "Liver"
+   ],
+   "answer": 2,
+   "topic": "Digestion",
+   "explain": "The small intestine, lined with villi and microvilli for a huge surface area, absorbs most nutrients into the blood."
+  },
+  {
+   "q": "Pepsin in the stomach works best in:",
+   "options": [
+    "Alkaline medium",
+    "Neutral medium",
+    "Acidic medium",
+    "Any medium"
+   ],
+   "answer": 2,
+   "topic": "Digestion",
+   "explain": "Pepsinogen is activated by HCl and pepsin digests protein best at about pH 2. The mucus layer protects the stomach wall."
+  },
+  {
+   "q": "The enzyme that digests proteins in the small intestine, secreted by the pancreas, is:",
+   "options": [
+    "Pepsin",
+    "Trypsin",
+    "Amylase",
+    "Lipase"
+   ],
+   "answer": 1,
+   "topic": "Digestion",
+   "explain": "The pancreas releases trypsinogen, activated to trypsin in the duodenum, where it continues protein digestion in alkaline conditions."
+  },
+  {
+   "q": "In the lungs, gaseous exchange happens across the walls of the:",
+   "options": [
+    "Bronchi",
+    "Trachea",
+    "Alveoli",
+    "Pleura"
+   ],
+   "answer": 2,
+   "topic": "Gaseous Exchange",
+   "explain": "Alveoli have one-cell-thick walls wrapped in capillaries, giving a short diffusion path for oxygen and carbon dioxide."
+  },
+  {
+   "q": "Most carbon dioxide is transported in the blood as:",
+   "options": [
+    "Dissolved CO2 gas",
+    "Carboxyhaemoglobin",
+    "Bicarbonate ions in plasma",
+    "Carbonic acid in red cells only"
+   ],
+   "answer": 2,
+   "topic": "Gaseous Exchange",
+   "explain": "About 70% of CO2 travels as bicarbonate (hydrogencarbonate) ions formed in red blood cells and carried in plasma; most of the remainder is carried as carbamino compounds on haemoglobin, and a small fraction stays dissolved."
+  },
+  {
+   "q": "Breathing rate in humans is mainly controlled by the level of ___ in the blood.",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Glucose",
+    "Urea"
+   ],
+   "answer": 1,
+   "topic": "Gaseous Exchange",
+   "explain": "The respiratory centre in the medulla responds chiefly to CO2 (via pH of cerebrospinal fluid); rising CO2 speeds breathing."
+  },
+  {
+   "q": "The diaphragm contracts and flattens during:",
+   "options": [
+    "Inhalation",
+    "Exhalation",
+    "Swallowing",
+    "Coughing only"
+   ],
+   "answer": 0,
+   "topic": "Gaseous Exchange",
+   "explain": "During inhalation the diaphragm contracts and flattens while external intercostal muscles lift the ribs, expanding the chest volume."
+  },
+  {
+   "q": "The natural pacemaker of the heart is the:",
+   "options": [
+    "AV node",
+    "SA node (sinoatrial node)",
+    "Bundle of His",
+    "Purkinje fibres"
+   ],
+   "answer": 1,
+   "topic": "Circulation",
+   "explain": "The sinoatrial node in the right atrium wall initiates each heartbeat; the AV node delays the signal so ventricles fill before contracting."
+  },
+  {
+   "q": "Blood group O negative is called the universal donor because its red cells:",
+   "options": [
+    "Have A and B antigens",
+    "Have no A, B or Rh antigens",
+    "Have Rh antigen only",
+    "Contain no plasma"
+   ],
+   "answer": 1,
+   "topic": "Circulation",
+   "explain": "O− red cells carry no A, B or Rh(D) antigens, so a recipient's antibodies have nothing to attack; it can be given in emergencies to any group."
+  },
+  {
+   "q": "The blood vessel that carries oxygenated blood from the lungs to the heart is the:",
+   "options": [
+    "Pulmonary artery",
+    "Pulmonary vein",
+    "Aorta",
+    "Vena cava"
+   ],
+   "answer": 1,
+   "topic": "Circulation",
+   "explain": "The pulmonary vein is the exception among veins — it carries oxygenated blood. The pulmonary artery carries deoxygenated blood to the lungs."
+  },
+  {
+   "q": "Which blood cells are responsible for clotting?",
+   "options": [
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Plasma cells"
+   ],
+   "answer": 2,
+   "topic": "Circulation",
+   "explain": "Platelets trigger the clotting cascade that converts fibrinogen to a fibrin mesh, sealing the wound."
+  },
+  {
+   "q": "Antibodies are produced by:",
+   "options": [
+    "Red blood cells",
+    "B lymphocytes (plasma cells)",
+    "Platelets",
+    "Macrophages only"
+   ],
+   "answer": 1,
+   "topic": "Immunity",
+   "explain": "Activated B lymphocytes become plasma cells that secrete antibodies specific to an antigen. T lymphocytes manage cell-mediated responses."
+  },
+  {
+   "q": "Vaccination protects against disease by producing:",
+   "options": [
+    "Antibiotics in the blood",
+    "Memory lymphocytes for a faster secondary response",
+    "Extra red blood cells",
+    "Fever"
+   ],
+   "answer": 1,
+   "topic": "Immunity",
+   "explain": "A vaccine presents a harmless antigen; the primary response leaves memory B and T cells, so a real infection meets a rapid, strong secondary response."
+  },
+  {
+   "q": "Which of these is a non-specific defence of the body?",
+   "options": [
+    "Antibody production",
+    "Memory cells",
+    "Inflammation and phagocytosis",
+    "T-cell activation"
+   ],
+   "answer": 2,
+   "topic": "Immunity",
+   "explain": "Inflammation and phagocytes act against any pathogen — they are innate, non-specific defences, unlike the specific antibody response."
+  },
+  {
+   "q": "The part of the brain that controls balance and coordination of movement is the:",
+   "options": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla",
+    "Hypothalamus"
+   ],
+   "answer": 1,
+   "topic": "Coordination & Control",
+   "explain": "The cerebellum fine-tunes movement and balance. The medulla controls breathing and heart rate; the cerebrum handles thought and voluntary action."
+  },
+  {
+   "q": "The gap between two neurons across which a signal passes chemically is the:",
+   "options": [
+    "Axon",
+    "Node of Ranvier",
+    "Synapse",
+    "Myelin sheath"
+   ],
+   "answer": 2,
+   "topic": "Coordination & Control",
+   "explain": "At a synapse, neurotransmitter released from the presynaptic knob diffuses across the synaptic cleft to receptors on the next cell."
+  },
+  {
+   "q": "Insulin is secreted by which cells of the pancreas?",
+   "options": [
+    "Alpha cells",
+    "Beta cells of the islets of Langerhans",
+    "Acinar cells",
+    "Delta cells"
+   ],
+   "answer": 1,
+   "topic": "Coordination & Control",
+   "explain": "Beta cells secrete insulin, which lowers blood glucose; alpha cells secrete glucagon, which raises it."
+  },
+  {
+   "q": "In a reflex arc, the correct order is:",
+   "options": [
+    "Effector → receptor → CNS",
+    "Receptor → sensory neuron → CNS → motor neuron → effector",
+    "Motor neuron → receptor → effector",
+    "CNS → receptor → effector"
+   ],
+   "answer": 1,
+   "topic": "Coordination & Control",
+   "explain": "A stimulus is detected by a receptor, carried by a sensory neuron to the CNS, relayed to a motor neuron, and the effector (muscle/gland) responds."
+  },
+  {
+   "q": "Fertilisation in humans normally takes place in the:",
+   "options": [
+    "Uterus",
+    "Ovary",
+    "Fallopian tube (oviduct)",
+    "Cervix"
+   ],
+   "answer": 2,
+   "topic": "Reproduction",
+   "explain": "The sperm meets the egg in the fallopian tube; the resulting zygote travels to the uterus and implants in its lining."
+  },
+  {
+   "q": "The hormone that maintains the uterus lining during early pregnancy is:",
+   "options": [
+    "Oestrogen only",
+    "Progesterone",
+    "FSH",
+    "Testosterone"
+   ],
+   "answer": 1,
+   "topic": "Reproduction",
+   "explain": "Progesterone from the corpus luteum (later the placenta) keeps the endometrium thick and prevents its breakdown."
+  },
+  {
+   "q": "Twins formed from a single fertilised egg are called:",
+   "options": [
+    "Fraternal twins",
+    "Identical (monozygotic) twins",
+    "Siamese twins",
+    "Dizygotic twins"
+   ],
+   "answer": 1,
+   "topic": "Reproduction",
+   "explain": "One zygote splitting gives monozygotic (identical) twins with the same DNA. Fraternal/dizygotic twins come from two separate eggs."
+  },
+  {
+   "q": "A cross between two heterozygous tall pea plants (Tt × Tt) gives dwarf offspring in the ratio:",
+   "options": [
+    "All tall",
+    "1 in 4",
+    "1 in 2",
+    "3 in 4"
+   ],
+   "answer": 1,
+   "topic": "Genetics",
+   "explain": "Tt × Tt gives 1 TT : 2 Tt : 1 tt. Only tt is dwarf, so 1/4 of offspring are dwarf — the classic 3:1 Mendelian ratio."
+  },
+  {
+   "q": "During transcription, the base in the new RNA strand that pairs with adenine in the DNA template is:",
+   "options": [
+    "Thymine",
+    "Uracil",
+    "Cytosine",
+    "Guanine"
+   ],
+   "answer": 1,
+   "topic": "Genetics",
+   "explain": "RNA contains uracil instead of thymine, so adenine in DNA pairs with uracil in the new mRNA strand."
+  },
+  {
+   "q": "Haemophilia is more common in males because it is:",
+   "options": [
+    "Caused by poor diet",
+    "A recessive gene on the X chromosome",
+    "A dominant gene on the Y chromosome",
+    "Linked to blood group"
+   ],
+   "answer": 1,
+   "topic": "Genetics",
+   "explain": "The gene sits on the X chromosome and is recessive. A male has only one X, so one copy of the allele is enough to cause the disease."
+  },
+  {
+   "q": "In DNA replication, the enzyme that joins new nucleotides to build the new strand is:",
+   "options": [
+    "Helicase",
+    "DNA polymerase",
+    "Ligase only",
+    "Amylase"
+   ],
+   "answer": 1,
+   "topic": "Genetics",
+   "explain": "DNA polymerase adds nucleotides to the growing strand; helicase unwinds the helix and ligase seals gaps between fragments."
+  },
+  {
+   "q": "According to Darwin, the main driving force of evolution is:",
+   "options": [
+    "Use and disuse of organs",
+    "Natural selection of favourable variations",
+    "Sudden mutations only",
+    "Inheritance of acquired characters"
+   ],
+   "answer": 1,
+   "topic": "Evolution",
+   "explain": "Darwin proposed that organisms with favourable variations survive and reproduce more — natural selection. Use-and-disuse was Lamarck's idea."
+  },
+  {
+   "q": "Structures such as the wing of a bird and the arm of a human, built on the same bone pattern, are called:",
+   "options": [
+    "Analogous structures",
+    "Homologous structures",
+    "Vestigial structures",
+    "Fossil structures"
+   ],
+   "answer": 1,
+   "topic": "Evolution",
+   "explain": "Same basic structure, different function = homologous, evidence of common ancestry. Analogous structures (bird wing, insect wing) share function only."
+  },
+  {
+   "q": "The ultimate source of new genetic variation in a population is:",
+   "options": [
+    "Crossing over",
+    "Mutation",
+    "Natural selection",
+    "Migration"
+   ],
+   "answer": 1,
+   "topic": "Evolution",
+   "explain": "Mutation creates new alleles; crossing over, selection and migration only reshuffle or filter existing variation."
+  },
+  {
+   "q": "Which of the following is a vestigial structure in humans?",
+   "options": [
+    "Appendix",
+    "Heart",
+    "Eye",
+    "Liver"
+   ],
+   "answer": 0,
+   "topic": "Evolution",
+   "explain": "The human appendix is a reduced remnant of a larger caecum in herbivore ancestors — a vestigial structure."
+  }
+ ]
 }

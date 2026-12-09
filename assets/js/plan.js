@@ -71,10 +71,14 @@
       return Array.isArray(arr) ? arr : [];
     } catch (e) { return []; }
   }
-  /* weakest topics for one mock, same aggregation rule as /progress/ */
-  function weakFor(slug) {
+  /* weakest topics across EVERY mock in the chosen category (not just one
+     mock), same aggregation rule as /progress/ — topic names repeat across
+     a category's sets, so the plan personalises from all of them */
+  function weakForCat(catname) {
+    var slugs = data.filter(function (c) { return c.catname === catname; })
+      .map(function (c) { return c.slug; });
     var map = {}, order = [];
-    readHist(slug).forEach(function (e) {
+    slugs.forEach(function (slug) { readHist(slug).forEach(function (e) {
       if (!e || e.mode !== "test" || !Array.isArray(e.topics)) return;
       e.topics.forEach(function (r) {
         if (!r || typeof r.total !== "number" || !r.total) return;
@@ -82,7 +86,7 @@
         map[r.topic].total += r.total;
         map[r.topic].correct += (typeof r.correct === "number" ? r.correct : 0);
       });
-    });
+    }); });
     return order.map(function (t) {
       var s = map[t];
       return { topic: s.topic, pct: s.total ? Math.round((s.correct / s.total) * 100) : 0 };
@@ -104,11 +108,21 @@
     var sel = document.createElement("select");
     sel.className = "topic-select"; sel.id = "plan-cat";
     sel.setAttribute("aria-label", "Choose a category");
+    var groups = {}, gorder = [];
     data.forEach(function (c) {
-      var o = document.createElement("option");
-      o.value = c.slug;
-      o.textContent = c.name + " (" + c.catname + ")";
-      sel.appendChild(o);
+      if (!groups[c.catname]) { groups[c.catname] = []; gorder.push(c.catname); }
+      groups[c.catname].push(c);
+    });
+    gorder.forEach(function (g) {
+      var og = document.createElement("optgroup");
+      og.label = g;
+      groups[g].forEach(function (c) {
+        var o = document.createElement("option");
+        o.value = c.slug;
+        o.textContent = c.name;
+        og.appendChild(o);
+      });
+      sel.appendChild(og);
     });
     form.appendChild(sel);
     var date = document.createElement("input");
@@ -116,6 +130,16 @@
     date.setAttribute("aria-label", "Exam date");
     var def = new Date(Date.now() + 28 * DAY_MS);
     date.value = isoDay(def);
+    /* the exam date is remembered per category on this device, so the
+       countdown is waiting when the student comes back */
+    function loadDate() {
+      try {
+        var v = localStorage.getItem("ta-plan-date-" + sel.value);
+        if (v && Date.parse(v) >= Date.parse(isoDay(new Date()))) date.value = v;
+      } catch (e) {}
+    }
+    sel.addEventListener("change", loadDate);
+    loadDate();
     form.appendChild(date);
     var btn = el("button", "btn", "Build my plan");
     btn.type = "button"; btn.id = "plan-build";
@@ -130,7 +154,8 @@
     btn.addEventListener("click", function () {
       var cat = data.filter(function (c) { return c.slug === sel.value; })[0];
       if (!cat) return;
-      var weak = weakFor(cat.slug);
+      try { localStorage.setItem("ta-plan-date-" + cat.slug, date.value); } catch (e) {}
+      var weak = weakForCat(cat.catname);
       var plan = buildPlan(cat.topics, weak, isoDay(new Date()), date.value);
       out.innerHTML = "";
       if (plan.error === "past") {
@@ -146,6 +171,7 @@
         new Date(Date.parse(date.value)).toLocaleDateString(undefined,
           { day: "numeric", month: "long", year: "numeric" })));
       out.appendChild(el("p", null,
+        plan.days + " day" + (plan.days === 1 ? "" : "s") + " to go · " +
         plan.weekCount + " week" + (plan.weekCount === 1 ? "" : "s") + " · " +
         cat.topics.length + " syllabus topics" +
         (plan.weakTopics.length

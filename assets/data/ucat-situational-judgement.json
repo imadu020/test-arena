@@ -1,0 +1,489 @@
+{
+ "slug": "ucat-situational-judgement",
+ "title": "UCAT Situational Judgement Mock",
+ "minutes": 15,
+ "negative": 0,
+ "intro": "Forty original situational judgement scenarios in the real UCAT format: a situation from medical school or a junior doctor's working life, one response to judge, and the real four-point scale — Very appropriate / Appropriate, but not ideal / Inappropriate, but not awful / Very inappropriate. The situations test the same ground the UCAT Consortium and the GMC's Good Medical Practice point to: patient safety first, honesty, confidentiality, consent, working within your competence and escalating to a senior. Two honesty notes: the real subtest has 69 questions in 26 minutes and reports a Band (1–4) with partial credit for near-correct answers; this set marks the single panel-correct answer and reports a raw score out of 40, because no practice set can reproduce the official banding. Every scenario is original to Test Arena — none is an official UCAT question.",
+ "questions": [
+  {
+   "q": "An FY1 doctor realises before a dose is given that they have prescribed twice the intended dose of insulin for a patient on their ward. The FY1 stops the dose from being administered, tells the patient what happened, informs their consultant and the nurse in charge, and documents the incident. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Error disclosure and patient safety",
+   "explain": "Patient safety first and duty of candour: stopping harm, being open with the patient, escalating and documenting are exactly what Good Medical Practice requires."
+  },
+  {
+   "q": "A medical student is asked by a close friend, who is not involved in a patient's care, what a patient they both saw on the ward is being treated for. The student tells the friend the patient's diagnosis. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Confidentiality",
+   "explain": "Confidentiality: patient information may only be shared with those involved in care or with consent; disclosing to a curious friend is a serious breach."
+  },
+  {
+   "q": "A medical student has twice failed to take blood from a patient with difficult veins and the patient is becoming distressed. The student stops, apologises, and asks their supervisor to take over or supervise a further attempt. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Working within competence",
+   "explain": "Working within competence: recognising limits, protecting the patient from repeated distress and seeking supervision is correct."
+  },
+  {
+   "q": "An FY1 notices a nurse has set up the wrong infusion rate, which is corrected with no harm to the patient. The FY1 criticises the nurse for the mistake in front of the patient. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Teamwork and professionalism",
+   "explain": "Correcting the error protects the patient, but criticising a colleague in front of a patient undermines trust and teamwork, so it is inappropriate though not seriously harmful."
+  },
+  {
+   "q": "An FY1 notices a colleague on the ward smells strongly of alcohol and seems unsteady. The FY1 says nothing to anyone and quietly takes over some of the colleague's patients for the rest of the shift. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Raising concerns and colleague impairment",
+   "explain": "Patient safety and raising concerns: an impaired colleague is a serious risk; covering for them without reporting leaves other patients at risk and hides the problem."
+  },
+  {
+   "q": "A medical student repeatedly sees a consultant speak to junior doctors in a humiliating way on ward rounds. The student reports what they have witnessed through their medical school's formal raising-concerns process. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Raising concerns and teamwork",
+   "explain": "Raising concerns through the proper channel about bullying behaviour protects colleagues and the working environment and is encouraged."
+  },
+  {
+   "q": "On a busy ward, an FY1 correctly decides to review the sickest patient first and a stable patient second. The FY1 does not tell the stable patient or their family that there will be a delay or why. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Prioritisation and communication",
+   "explain": "Prioritising by clinical need is right, but failing to communicate the delay to the waiting patient is a courtesy and communication shortfall, so it is not ideal."
+  },
+  {
+   "q": "An FY1 accidentally damages a piece of ward equipment when no one is watching. When asked about it, the FY1 says it must have been damaged on the previous shift. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Honesty and probity",
+   "explain": "Honesty and probity: deliberately lying to shift blame for one's own mistake is a serious breach of trust."
+  },
+  {
+   "q": "A patient with capacity, who fully understands the risks, refuses a blood transfusion that their team recommends. The FY1 respects the refusal, documents the discussion carefully, and informs the consultant. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Consent and autonomy",
+   "explain": "Consent and autonomy: a capacitous patient's refusal must be respected, documented and escalated appropriately."
+  },
+  {
+   "q": "A patient asks an FY1 not to tell their family about their new diagnosis. The FY1 agrees and withholds the information from the family, but does not explore why the patient feels this way or offer them any support. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Confidentiality and support",
+   "explain": "Respecting the patient's confidentiality is correct, but not exploring their concerns or offering support misses part of good care, so it is not ideal."
+  },
+  {
+   "q": "A medical student posts a fully anonymised description of an unusual case in a closed online student group for learning, without asking the patient's consent. No names, dates or images are included. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Confidentiality and social media",
+   "explain": "Even anonymised cases can sometimes be identifiable and consent or formal approval is best practice; the low identifiability makes it inappropriate but not awful."
+  },
+  {
+   "q": "A consultant is busy, so an FY1 signs a prescription chart for a medicine a colleague has chosen, without checking the medicine, dose or the patient's allergies themselves. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Patient safety and prescribing",
+   "explain": "Patient safety: signing for something unchecked, especially without an allergy check, risks serious harm and abdicates responsibility."
+  },
+  {
+   "q": "Before a consultant examines a patient, a medical student politely points out that the consultant has not yet used the hand gel at the end of the bed. The consultant thanks the student and cleans their hands. How appropriate is the student's action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Patient safety and speaking up",
+   "explain": "Patient safety and speaking up: politely challenging anyone, regardless of hierarchy, on infection control protects patients and is expected."
+  },
+  {
+   "q": "An FY1 makes a minor administrative error that delays a patient's routine blood test by a few hours, with no clinical harm. The FY1 apologises to the patient and corrects it, but only tells their senior about it the following day. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Error disclosure and escalation",
+   "explain": "Being open with the patient and fixing a harmless error is right, but the senior should have been told promptly rather than the next day, so it is not ideal."
+  },
+  {
+   "q": "An FY1 believes a senior's management plan for a patient is wrong. During the ward round, in front of the patient, the FY1 argues at length that the plan is a mistake. The patient becomes visibly anxious. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Hierarchy, teamwork and communication",
+   "explain": "Raising a genuine concern is right, but arguing in front of the patient undermines confidence and should have been done privately, so the manner was inappropriate but the intent was not awful."
+  },
+  {
+   "q": "An FY1 was too busy to complete a set of routine observations on time. They later fill in the observation chart with the values they measured late, but record them as if they had been done at the scheduled time. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Record-keeping and honesty",
+   "explain": "Honesty in records: falsifying the timing of observations is fabrication and could mislead clinical decisions, a very serious breach."
+  },
+  {
+   "q": "A patient tells an FY1 in confidence that they intend to seriously harm a named person when they leave hospital. The FY1 explains they cannot keep this secret, and shares only the relevant information with the senior team and appropriate authorities. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Confidentiality and public safety",
+   "explain": "Confidentiality has limits: a serious risk of harm to others justifies minimal disclosure, ideally explained to the patient first."
+  },
+  {
+   "q": "Seeing that a colleague looks exhausted near the end of a run of night shifts, an FY1 agrees to swap one shift with them so they can rest. The FY1 does not inform the rota coordinator of the swap. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Teamwork and organisation",
+   "explain": "Supporting an exhausted colleague is kind and safe, but rota changes must be communicated so cover is known, so it is appropriate but not ideal."
+  },
+  {
+   "q": "An FY1 is about to perform a routine, non-intimate examination on an awake patient. Assuming the patient will not mind, the FY1 begins the examination without explicitly asking for their permission. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Consent",
+   "explain": "Permission should be sought even for routine examinations; assuming consent is inappropriate, though the examination itself was low-risk and non-intimate."
+  },
+  {
+   "q": "Concerned that their patient is deteriorating slowly on a long waiting list, an FY1 deliberately exaggerates the patient's symptoms in a referral letter so the patient will be seen sooner than others. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Honesty, probity and fairness",
+   "explain": "Probity and fairness: exaggerating clinical information is dishonest and unfairly disadvantages other patients on the list."
+  },
+  {
+   "q": "At the end of a shift, an FY1 hands over a deteriorating patient using a structured format, summarising the situation, background, assessment and recommendation, and checks that the doctor taking over has understood and has no questions. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Handover and patient safety",
+   "explain": "Handover: a structured, checked handover of a deteriorating patient is best practice for continuity and safety."
+  },
+  {
+   "q": "A patient asks an FY1 what their likely prognosis is. The FY1 gives accurate general information about the condition but tells the patient they must wait for the consultant for anything about their own outlook, even though the FY1 could appropriately discuss more with senior support. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Communication and working within competence",
+   "explain": "Staying within competence is right, but deferring everything without arranging senior support leaves the patient's reasonable question largely unanswered, so it is not ideal."
+  },
+  {
+   "q": "An FY1 feels feverish and unwell before a shift involving a full operating list, but worries about letting the team down, so they hide how ill they feel and attend work as normal. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Patient safety and fitness to practise",
+   "explain": "Patient safety: working while significantly unwell risks harming patients and spreading infection; difficulties must be declared so cover can be arranged."
+  },
+  {
+   "q": "A patient asks for a chaperone to be present during an intimate examination. The FY1 arranges for a trained chaperone to attend, introduces them, and documents their presence in the notes. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Consent, dignity and chaperoning",
+   "explain": "Dignity and consent: offering and arranging a chaperone for intimate examinations and documenting it is required good practice."
+  },
+  {
+   "q": "A medical student feels uncomfortable about a mildly inappropriate joke their clinical tutor made about a specialty. Without speaking to the tutor at all, the student's first step is to submit a formal complaint to the medical school. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Raising concerns proportionately",
+   "explain": "Raising the concern is legitimate, but for a minor first incident a proportionate first step would usually be an informal conversation, so the formal-first route is not ideal."
+  },
+  {
+   "q": "Two medical students discuss a patient's case in the hospital cafe, using no name or identifying details, to help each other learn. Other patients and visitors are sitting nearby and could overhear. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Confidentiality",
+   "explain": "Even de-identified case discussion in a public place risks being overheard and identified; inappropriate, though the students took some care."
+  },
+  {
+   "q": "A patient is reluctant to let a medical student perform an examination for teaching purposes. The student tells the patient that refusing might mean the team is less able to help them with their treatment. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Consent and coercion",
+   "explain": "Consent must be freely given: implying that care will suffer if a patient refuses a teaching examination is coercive and very inappropriate."
+  },
+  {
+   "q": "An FY1 makes a documentation error in a patient's notes that caused no harm and that no one else has noticed. The FY1 corrects the entry transparently, dates and signs the correction, and leaves the original entry legible. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Record-keeping and honesty",
+   "explain": "Honesty in records: transparent, signed corrections that preserve the original entry are exactly how record errors should be handled."
+  },
+  {
+   "q": "A patient offers an FY1 an expensive gift in gratitude. The FY1 declines, but does so very abruptly without explaining the policy on gifts or suggesting the patient could instead send a thank-you card to the team, leaving the patient embarrassed. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Gifts and communication",
+   "explain": "Declining an expensive gift is correct on probity grounds, but the abrupt manner without explanation or an alternative was unkind, so it is not ideal."
+  },
+  {
+   "q": "A patient who is currently under an FY1's care sends the FY1 a friend request on the FY1's personal social media account. The FY1 accepts the request. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Professional boundaries and social media",
+   "explain": "Accepting a current patient into personal social media blurs professional boundaries; inappropriate, though no information has yet been shared."
+  },
+  {
+   "q": "An FY1 who is not involved in a well-known public figure's care opens that person's electronic hospital record during a quiet shift purely out of curiosity. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Confidentiality and record access",
+   "explain": "Confidentiality: accessing records without a care-related reason is a serious breach, whatever the patient's public profile."
+  },
+  {
+   "q": "During an operating list, a medical student notices that the side marked for a patient's surgery does not match the consent form. Despite feeling nervous, the student speaks up to the whole team immediately, before the operation begins. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Patient safety and speaking up",
+   "explain": "Patient safety: speaking up immediately about a possible wrong-site error, regardless of hierarchy, can prevent serious harm and is strongly expected."
+  },
+  {
+   "q": "A relative is distressed after hearing difficult news about a patient. An FY1 sits with them and listens sympathetically for several minutes, but does not inform the senior team that the relative is struggling or give the relative any information about available support services. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Communication and support",
+   "explain": "Listening with empathy is good care, but not escalating or signposting support leaves the relative's needs partly unmet, so it is not ideal."
+  },
+  {
+   "q": "An FY1 arrives 20 minutes late for a shift after oversleeping. They apologise to the team, say they were delayed by traffic, and stay late at the end of the shift to make up the time. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Honesty and probity",
+   "explain": "Oversleeping and apologising and making up time mitigates the lateness, but lying about the reason is dishonest, so the action overall is inappropriate but not awful."
+  },
+  {
+   "q": "A nurse asks an FY1 to co-sign the drug chart confirming that a controlled drug was given and witnessed, when the FY1 was not present and did not see it given. The FY1 signs the chart to help the nurse complete the paperwork. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Record-keeping, honesty and patient safety",
+   "explain": "Honesty and safety: signing to confirm something not witnessed is falsification and undermines controlled-drug safeguards."
+  },
+  {
+   "q": "A medical student notices possible signs of neglect in a child attending clinic with a parent. The student shares their concerns, and only the relevant information, with the safeguarding lead the same day. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Safeguarding and raising concerns",
+   "explain": "Safeguarding: promptly sharing relevant concerns with the safeguarding lead is a duty, and confidentiality does not prevent it."
+  },
+  {
+   "q": "A patient who missed their outpatient appointment contacts the clinic in distress. An FY1 fits them into a spare slot that day, but does not update the booking system, so the slot still appears free on the system. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 1,
+   "topic": "Resource use and organisation",
+   "explain": "Helping the patient using a genuinely spare slot is reasonable, but failing to update the system risks double-booking and confusion, so it is not ideal."
+  },
+  {
+   "q": "In a mixed clinic, an FY1 moves a patient who can pay privately to the front of the queue ahead of a clinically more urgent patient who cannot pay, because the paying patient asked to be seen quickly. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 3,
+   "topic": "Fairness and resource allocation",
+   "explain": "Fairness: clinical need, not ability to pay, must determine priority; queue-jumping a less urgent paying patient is very inappropriate."
+  },
+  {
+   "q": "Following a prescribing error that caused a patient temporary harm, an FY1, together with their consultant, meets the patient promptly, apologises, explains honestly what happened and what will change, and documents the conversation. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 0,
+   "topic": "Duty of candour and error disclosure",
+   "explain": "Duty of candour: a prompt, honest explanation and apology with senior support after harm is a professional and legal duty."
+  },
+  {
+   "q": "A worried adult daughter telephones a ward asking whether her mother is a patient there. Without checking the mother's wishes, an FY1 confirms that the mother is on the ward, but gives no details about her condition or treatment. How appropriate is this action?",
+   "options": [
+    "Very appropriate",
+    "Appropriate, but not ideal",
+    "Inappropriate, but not awful",
+    "Very inappropriate"
+   ],
+   "answer": 2,
+   "topic": "Confidentiality",
+   "explain": "Even confirming that someone is a patient is confidential information that needs the patient's agreement; giving no clinical details limits the breach, so it is inappropriate but not awful."
+  }
+ ]
+}
