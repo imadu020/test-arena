@@ -187,8 +187,8 @@ def directory():
 
 
 def foot():
-    # Smartlink: when this site's Adsterra Smartlink key exists, add the labelled
-    # "Sponsored" footer link here (fleet pattern — see assets/js/ads.js config).
+    # Smartlink (Adsterra website 6268031, placement 32774400): the labelled
+    # "Sponsored" footer link (fleet pattern — see assets/js/ads.js config).
     return f"""<div class="ad-slot" data-slot="page-bottom"></div>
 </main>
 {sisters()}
@@ -196,7 +196,7 @@ def foot():
   <div class="site-foot-in">
   <p><strong>Test Arena</strong> — every type of test, every level, practised under a real clock. Facts checked {CHECKED}.</p>
   <p class="foot-note">{DISCLAIMER}</p>
-  <p class="small"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a></p>
+  <p class="small"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/8589030b5087f9c7161e938c5d2bf663" target="_blank" rel="sponsored noopener">Sponsored</a></p>
   </div>
 </footer>
 <script src="/assets/js/ads.js" defer></script>
