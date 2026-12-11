@@ -47,6 +47,13 @@ Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `
   breadcrumbs + full BreadcrumbList, ItemList and hub FAQ schema; server-rendered
   sample questions on every mock page; sitemap lastmod; UCAT (UK) added as a new exam
   family — TestAS (Germany) deferred with reasons in the review record.
+- **SEO/query pass (11 Dec 2026, SEO_11DEC.md):** MDCAT Chemistry mock added
+  (50 Qs, blind-verified 50/50 — VERIFY_mdcat-chemistry.md; 38 sets / 1,678
+  questions), /downloads/ hub (26 PDFs) and honest /past-papers/ guide built,
+  two MDCAT model-paper PDFs generated, stale "200 MCQs" in the Biology bank
+  intro corrected to PMDC's 180, query-led mock/hub titles, downloads +
+  past-papers internal linking sitewide. Suites: structure 4,630/0, engine
+  e2e all-pass, ownresult-11dec 48/48.
 - **Rebuild:** `python3 build.py` after editing pages/banks.
 
 ## Launch chain still owed (owner's signed-in Chrome / consoles)

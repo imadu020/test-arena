@@ -17,7 +17,7 @@ import html as _html
 
 BASE = "https://test-arena-1nz.pages.dev"
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CHECKED = "9 December 2026"
+CHECKED = "11 December 2026"
 DISCLAIMER = ("Test Arena is a free practice site. Its mock tests are original practice material written "
               "against published syllabi and exam patterns — they are not official papers, and taking a mock "
               "here does not register you for any real test. Always confirm dates, fees and rules on the "
@@ -27,7 +27,8 @@ NAV = [("Mock tests", "/#mocks"), ("Test types", "/#categories"), ("By country",
        ("My Progress", "/progress/"),
        ("Exam-day plan", "/plan/"),
        ("PPSC mock", "/mock/ppsc-general-knowledge/"),
-       ("MDCAT mock", "/mock/mdcat-biology/"), ("Matric mock", "/mock/matric-maths/"), ("About", "/about/")]
+       ("MDCAT mock", "/mock/mdcat-biology/"), ("Downloads", "/downloads/"),
+       ("Past papers", "/past-papers/"), ("About", "/about/")]
 
 
 def head(title, desc, path, ld_extra="", noindex=False):
@@ -196,7 +197,7 @@ def foot():
   <div class="site-foot-in">
   <p><strong>Test Arena</strong> — every type of test, every level, practised under a real clock. Facts checked {CHECKED}.</p>
   <p class="foot-note">{DISCLAIMER}</p>
-  <p class="small"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/8589030b5087f9c7161e938c5d2bf663" target="_blank" rel="sponsored noopener">Sponsored</a></p>
+  <p class="small"><a href="/about/">About</a> · <a href="/downloads/">Downloads</a> · <a href="/past-papers/">Past papers</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/8589030b5087f9c7161e938c5d2bf663" target="_blank" rel="sponsored noopener">Sponsored</a></p>
   </div>
 </footer>
 <script src="/assets/js/ads.js" defer></script>
@@ -297,6 +298,10 @@ MOCKS = [
      "cat": "mdcat", "catname": "MDCAT",
      "blurb": "50 MCQs across all PMDC biology units, from biological molecules to genetics — no negative marking, exactly like the real MDCAT.",
      "meta": "50 questions · 60 minutes · no negative marking"},
+    {"slug": "mdcat-chemistry", "name": "MDCAT Chemistry Mock",
+     "cat": "mdcat", "catname": "MDCAT",
+     "blurb": "50 MCQs across the PMDC chemistry units — stoichiometry, atomic structure, bonding, equilibrium, electrochemistry and organic chemistry — no negative marking, exactly like the real MDCAT.",
+     "meta": "50 questions · 50 minutes · no negative marking"},
     {"slug": "matric-maths", "name": "Matric Mathematics Mock (Class 10)",
      "cat": "matric", "catname": "Matric",
      "blurb": "50 objective MCQs on the Class 10 BISE syllabus — quadratics, variations, sets, statistics, circles and trigonometry — with full working for every answer.",
@@ -510,7 +515,7 @@ def mock_page(m):
     <div class="step"><strong>5 · Practise by topic</strong>Untimed practice mode drills one topic at a time with instant feedback — the way to fix a weak topic the report names.</div>
     <div class="step"><strong>6 · Resume &amp; history</strong>Leave mid-test and resume on the same device; every attempt is kept in your own browser so you can watch the score climb.</div>
   </div>
-  <p class="small">{note} Pattern facts: <a href="/{m['cat']}/">the {m['catname']} page</a>.</p>
+  <p class="small">{note} Pattern facts: <a href="/{m['cat']}/">the {m['catname']} page</a> · <a href="/downloads/">Printable model papers (free PDF)</a> · <a href="/past-papers/">Past papers — the honest guide</a>.</p>
 </section>
 {_samples_block(m)}
 <script src="/assets/js/engine.js" defer></script>"""
@@ -519,7 +524,10 @@ def mock_page(m):
         body = body.replace('<p class="lede">' + m['blurb'] + '</p>',
             '<p class="lede">' + m['blurb'] + '</p>' + chr(10) + '  <p><a class="btn ghost" href="/'
             + m['cat'] + '/' + _t['slug'] + '/">← All ' + m['catname'] + ' types &amp; the full pattern</a></p>', 1)
-    return page(f"{m['name']} | Free Mock Test",
+    _mt = f"{m['name']} Online | Free Mock Test"
+    if len(_mt) > 75:
+        _mt = f"{m['name']} | Free Mock Test"
+    return page(_mt,
                 f"Free {m['name']} online — {n_q} questions in {n_min} minutes. Timed, auto-marked, "
                 "every answer explained, with a weak-topic report. No sign-up.",
                 "/mock/" + m["slug"] + "/", body, mock_ld(m))
@@ -551,17 +559,19 @@ CATEGORIES = [
                   "FSc Pre-Engineering & ICS: Mathematics/Computer Science, Physics, Chemistry — the ECAT base"],
      "mock": "inter-physics"},
     {"slug": "mdcat", "name": "MDCAT",
-     "title": "MDCAT Pattern 2026 — 180 MCQs, PMDC Rules, Free Mock",
-     "desc": "The MDCAT as PMDC's curriculum publishes it: 180 MCQs in 3 hours, no negative marking — Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9 — plus a free 50-question Biology mock.",
+     "title": "MDCAT Mock Test Online — Pattern 2026, 180 MCQs, Free",
+     "desc": "The MDCAT as PMDC's curriculum publishes it: 180 MCQs in 3 hours, no negative marking — Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9 — plus free 50-question Biology and Chemistry mocks online.",
      "lede": "One national test decides medical and dental admissions across Pakistan. The pattern is fixed by the Pakistan Medical & Dental Council (PMDC) — the only honest way to prepare for it is timed practice on that exact pattern.",
      "facts": [("Conducted by", "Pakistan Medical & Dental Council (PMDC) — a single national paper"),
                ("Total MCQs", "180, in 3 hours (PMDC MDCAT Curriculum 2025, which PMDC confirms applies to MDCAT 2026)"),
                ("Subject weight", "Biology 81 · Chemistry 45 · Physics 36 · English 9 · Logical Reasoning 9"),
                ("Negative marking", "None — attempting every question costs nothing"),
                ("Passing marks", "55% for MBBS and 50% for BDS admissions, per the PMDC curriculum")],
-     "syllabus": ["Biology: biological molecules, cell structure, microbiology, enzymes, bioenergetics, human physiology (digestion, respiration, circulation, immunity, coordination, reproduction), genetics, evolution",
-                  "Plus Chemistry, Physics, English and Logical Reasoning units from the same PMDC syllabus"],
-     "mock": "mdcat-biology"},
+     "syllabus": ["Biology (81 MCQs): biological molecules, cell structure, microbiology, enzymes, bioenergetics, human physiology (digestion, respiration, circulation, immunity, coordination, reproduction), genetics, evolution",
+                  "Chemistry (45 MCQs): stoichiometry, atomic structure, chemical bonding, states of matter, thermochemistry, equilibrium, acids and bases, electrochemistry, kinetics, periodic trends, organic chemistry",
+                  "Physics (36), English (9) and Logical Reasoning (9) units from the same PMDC syllabus — mocks for these subjects are in preparation"],
+     "mocks": ["mdcat-biology", "mdcat-chemistry"],
+     "downloads": ["mdcat-model-paper-biology", "mdcat-model-paper-chemistry", "study-plan-template"]},
     {"slug": "ecat", "name": "ECAT",
      "title": "ECAT Pattern 2026 — 100 MCQs, No Negative Marking",
      "desc": "The UET combined engineering entry test (ECAT): 100 MCQs, 400 marks, +4 for a correct answer and no deduction for a wrong one under UET's current rules, across Mathematics, Physics, Chemistry and English.",
@@ -1251,6 +1261,10 @@ DOWNLOADS = {
         "blurb": "The 60 MCQ-section questions of our JEE Main mock in print form — Physics, Chemistry, Mathematics — with key and full solutions."},
     "neet-model-paper": {"file": "neet-mock-model-paper.pdf", "title": "NEET-UG — Model Paper", "kind": "Model paper", "pages": 19,
         "blurb": "Our 60-question NEET-UG practice set in print form — Biology half the paper, as in the real test — with key and explanations."},
+    "mdcat-model-paper-biology": {"file": "mdcat-biology-model-paper.pdf", "title": "MDCAT Biology — Model Paper", "kind": "Model paper", "pages": 14,
+        "blurb": "All 50 questions of the MDCAT Biology mock in print form — sit it on paper, then check the answer key and explanations at the end."},
+    "mdcat-model-paper-chemistry": {"file": "mdcat-chemistry-model-paper.pdf", "title": "MDCAT Chemistry — Model Paper", "kind": "Model paper", "pages": 14,
+        "blurb": "All 50 questions of the MDCAT Chemistry mock in print form, with the answer key and explanations at the end."},
     "formula-sheet-net-fast": {"file": "formula-sheet-net-fast.pdf", "title": "NET & FAST — Formula Sheet", "kind": "Formula sheet", "pages": 4,
         "blurb": "The formulas the NET and FAST papers actually use — algebra, trigonometry, calculus, mechanics, electricity — on four printable pages."},
     "formula-sheet-sat-act": {"file": "formula-sheet-sat-act.pdf", "title": "SAT & ACT — Formula & Facts Sheet", "kind": "Formula sheet", "pages": 2,
@@ -1364,7 +1378,7 @@ CATEGORY_FAQS = {
         ("Does the MDCAT have negative marking?",
          "No. A wrong answer scores zero and a blank answer scores zero, so attempting every question costs nothing."),
         ("What does the free MDCAT mock on Test Arena cover?",
-         "Biology — the largest section at 81 of the 180 questions — as a 50-question timed set with an explanation for every answer. Mocks for the other MDCAT subjects are in preparation and are never listed until they run."),
+         "The two largest sections: Biology (81 of the 180 questions) and Chemistry (45), each as a 50-question timed set with an explanation for every answer, plus printable model papers. Physics, English and Logical Reasoning mocks are in preparation and are never listed until they run."),
     ],
     "ecat": [
         ("Does ECAT have negative marking?",
@@ -1496,6 +1510,7 @@ def category_page(c):
   <ul class="notes">{syl}</ul>
   {types_block}
   {mock_block}
+  <p class="small">Prefer paper? Every printable model paper, formula sheet and study plan is collected on the <a href="/downloads/">free downloads page</a>. Looking for official past papers? Read <a href="/past-papers/">where they really live — and what we publish instead</a>.</p>
   {dl_block}
   {roadmap_block}
   {faq_block}
@@ -1551,7 +1566,7 @@ def type_page(c, t):
   {roadmap_block}
 </section>"""
     _tt = (f"{t['name']} — Free Mock Test | Test Arena" if mock_slugs
-           else f"{t['name']} | Test Arena")
+           else f"{t['name']} — Pattern & Syllabus | Test Arena")
     if len(_tt) > 75:
         _tt = f"{t['name']} | Test Arena"
     return page(_tt,
@@ -1755,6 +1770,12 @@ PAGES["index.html"] = page(
     <div class="step"><strong>Explanations, not just keys</strong>Every question explains itself, so even a wrong attempt leaves you knowing the point.</div>
   </div>
 </section>
+<section class="band reveal">
+  <p class="eyebrow">Downloads &amp; past papers</p>
+  <h2>Prefer paper? Take the arena with you</h2>
+  <p>Every mock family also exists in print: printable model papers with answer keys and explanations, formula sheets and a 12-week study-plan template — all free PDFs, no sign-up, on the <a href="/downloads/"><strong>downloads page</strong></a>. And if you came looking for official past papers, our <a href="/past-papers/"><strong>honest past-papers guide</strong></a> shows where each conducting body publishes its own material — we link to the source instead of copying it.</p>
+  <p><a class="btn ghost" href="/downloads/">Free model papers (PDF) →</a> <a class="btn ghost" href="/past-papers/">Past-papers guide →</a></p>
+</section>
 <section id="categories" class="band band-tint band-full reveal">
   <p class="eyebrow">05 · Test types</p>
   <h2>Every type of test</h2>
@@ -1851,6 +1872,96 @@ _BOOKMARKS_HTML = """
 })();
 </script>
 """
+
+
+# ---- Downloads hub + Past-papers guide (11 Dec 2026 SEO/query pass) ----
+# Both pages are generated from the same DOWNLOADS / CATEGORIES data the exam
+# pages use, so counts and links can never drift from what actually exists.
+_dl_models = [k for k, d in DOWNLOADS.items() if d["kind"] == "Model paper"]
+_dl_sheets = [k for k, d in DOWNLOADS.items() if d["kind"] != "Model paper"]
+_dl_items = [{"@type": "ListItem", "position": i + 1, "name": DOWNLOADS[k]["title"],
+              "url": BASE + "/downloads/" + DOWNLOADS[k]["file"]}
+             for i, k in enumerate(_dl_models + _dl_sheets)]
+_dl_ld = ('<script type="application/ld+json">' + json.dumps({
+    "@context": "https://schema.org", "@type": "ItemList",
+    "name": "Test Arena free model papers and study material (PDF)",
+    "itemListElement": _dl_items}) + '</script>')
+PAGES["downloads/index.html"] = page(
+    "Free Model Papers PDF Download — Mock Tests in Print | Test Arena",
+    f"Download {len(DOWNLOADS)} free PDFs: printable model papers for MDCAT, SAT, ACT, UCAT, NET, USAT, GRE, JEE and NEET mocks, formula sheets and a study-plan template. Original material, answer keys included, no sign-up.",
+    "/downloads/", f"""
+<section class="hero">
+  <p class="kicker">Downloads · Free PDF · No sign-up</p>
+  <h1>Model papers &amp; study material, <span>free to download</span></h1>
+  <p class="lede">Every PDF here is Test Arena's own material, generated from the same question banks as the online mocks and labelled as ours on every page — never an official paper. Sit a model paper on paper under exam timing, then check the answer key and explanations at the end; or take the online mock and get marked in one second. Downloads start immediately — nothing is gated, delayed or emailed.</p>
+  <div class="proof-row">
+    <div class="proof-stat"><span class="num">{len(DOWNLOADS)}</span><span class="lbl">free PDFs</span></div>
+    <div class="proof-stat"><span class="num">{len(_dl_models)}</span><span class="lbl">printable model papers</span></div>
+    <div class="proof-stat"><span class="num">{sum(d.get("pages", 0) for d in DOWNLOADS.values())}</span><span class="lbl">pages, keys included</span></div>
+  </div>
+</section>
+<section>
+  <h2>Model papers — the mocks, in print</h2>
+  <p>Each model paper carries the full question set of its online mock, in bank order, with the answer key and an explanation for every question on separate pages at the end. The online version adds the timer, auto-marking and weak-topic report: <a href="/#mocks">browse every live mock</a>.</p>
+  <div class="dl-list">{''.join(_dl_card(k) for k in _dl_models)}</div>
+  <h2>Formula sheets &amp; study plans</h2>
+  <div class="dl-list">{''.join(_dl_card(k) for k in _dl_sheets)}</div>
+  <h2>Looking for official past papers instead?</h2>
+  <p>Official papers belong to the bodies that publish them, and most bodies' terms do not allow re-hosting — so we never copy them. Our <a href="/past-papers/">past-papers guide</a> shows, exam by exam, where the official material really lives and which of our pattern sets and model papers to sit meanwhile.</p>
+</section>""", _dl_ld)
+
+_pp_rows = ""
+for _c in CATEGORIES:
+    _slugs = _c.get("mocks") or ([_c["mock"]] if _c.get("mock") else [])
+    _official = list(_c.get("official") or [])
+    for _t in _c.get("types", []):
+        _official += list(_t.get("official") or [])
+    _seen, _off = set(), []
+    for _label, _u, _note in _official:
+        if _u not in _seen:
+            _seen.add(_u); _off.append((_label, _u))
+    _sets = " · ".join(
+        f'<a href="/mock/{_s}/">{MOCK_BY_SLUG[_s]["name"]}</a>'
+        + (" (past-paper pattern)" if mock_kind(MOCK_BY_SLUG[_s]) == "Past-Paper Pattern" else "")
+        for _s in _slugs) or "Mocks in preparation"
+    _off_html = " · ".join(f'<a href="{_u}" target="_blank" rel="noopener">{_label}</a>' for _label, _u in _off[:3]) or "See the exam page"
+    _pp_rows += (f'<tr><th><a href="/{_c["slug"]}/">{_c["name"]}</a></th>'
+                 f'<td>{_sets}</td><td>{_off_html}</td></tr>')
+_pp_faq = [
+    ("Does Test Arena host official past papers?",
+     "No. Official papers belong to the conducting bodies, and their terms generally do not allow re-hosting. Where a body publishes official samples or past material free, we link to the body's own page from the exam page instead of copying the file."),
+    ("What is a Past-Paper Pattern set?",
+     "Original questions written by Test Arena in the style, mix and difficulty of the body's official free sample paper and past-paper patterns — credited on the exam page, never recalled or copied questions. Practice Bank sets are original questions written to the official blueprint."),
+    ("How should I use past papers and mocks together?",
+     "Use official material to learn exactly how the body asks questions, then use timed mocks and printable model papers to train pace and find weak topics. A past paper read with its key teaches content; a mock sat against the clock teaches exam performance."),
+]
+_pp_ld = ('<script type="application/ld+json">' + json.dumps({
+    "@context": "https://schema.org", "@type": "FAQPage",
+    "mainEntity": [{"@type": "Question", "name": q,
+                    "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _pp_faq]}) + '</script>')
+PAGES["past-papers/index.html"] = page(
+    "Past Papers — Where Official Papers Live, Honestly | Test Arena",
+    "Looking for MDCAT, ECAT, PPSC, SAT or UCAT past papers? Where each conducting body publishes its official material, what Test Arena publishes instead (pattern sets and model papers), and how to use both. No copied papers, ever.",
+    "/past-papers/", f"""
+<section class="hero">
+  <p class="kicker">Past papers · The honest guide</p>
+  <h1>Past papers: <span>where they really live</span></h1>
+  <p class="lede">Almost every student searches for past papers first — and almost every site that promises them is either copying a conducting body's files or selling recalled questions of unknown accuracy. Test Arena does neither. Official papers belong to the bodies that publish them; where a body publishes samples or past material free, we link to the body's own page. What we publish instead is built to be sat, not just read: timed mocks, past-paper-pattern sets modelled on the official samples, and printable model papers with keys and explanations.</p>
+</section>
+<section>
+  <h2>Exam by exam: our sets and the official source</h2>
+  <div class="table-scroll"><table class="data"><tr><th>Exam</th><th>Free practice sets here</th><th>Official material (body's own site)</th></tr>{_pp_rows}</table></div>
+  <p class="small">Pattern facts and official links checked {CHECKED}. Bodies move pages and change rules between cycles — always confirm on the official site before you apply or sit a test.</p>
+  <h2>How to use past papers properly</h2>
+  <div class="steps">
+    <div class="step"><strong>1 · Read the official pattern first</strong>Every exam page here states the conducting body's published pattern — questions, timing, marking — so a past paper never surprises you.</div>
+    <div class="step"><strong>2 · Sit, don't skim</strong>A past paper or model paper only trains you under a clock. Print one from <a href="/downloads/">downloads</a> or take the online mock with its real timer.</div>
+    <div class="step"><strong>3 · Mark by topic</strong>The score matters less than the split: our mocks report weak topics first, so the next study hour goes where the marks are.</div>
+    <div class="step"><strong>4 · Re-sit after fixing</strong>Revise the weak topics, then sit a fresh set. Improvement you can measure in <a href="/progress/">My Progress</a> beats a folder of solved PDFs.</div>
+  </div>
+  <h2>Common questions</h2>
+  {''.join(f"<h3>{q}</h3><p>{a}</p>" for q, a in _pp_faq)}
+</section>""", _pp_ld)
 
 PAGES["progress/index.html"] = page(
     "My Progress — Scores, Weak Topics & Trend | Test Arena",
@@ -1974,7 +2085,7 @@ def build():
                 if s != parts[1]: add("/mock/" + s + "/")
             for co in COUNTRIES:
                 if co["name"] == cat.get("country", "Pakistan"): add("/" + co["slug"] + "/")
-            add("/progress/")
+            add("/progress/"); add("/downloads/"); add("/past-papers/")
         elif len(parts) == 2 and parts[0] in CAT_BY_SLUG:
             cat = CAT_BY_SLUG[parts[0]]
             add("/" + cat["slug"] + "/")
@@ -1995,7 +2106,7 @@ def build():
             for c in CATEGORIES:
                 if c.get("country", "Pakistan") == co["name"]: add("/" + c["slug"] + "/")
         else:
-            for p in ["/pakistan/", "/usa/", "/india/", "/worldwide/", "/progress/"]:
+            for p in ["/downloads/", "/past-papers/", "/pakistan/", "/usa/", "/india/", "/worldwide/", "/progress/"]:
                 add(p)
         return picks[:5]
     for rel, html in PAGES.items():

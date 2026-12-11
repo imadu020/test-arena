@@ -3,7 +3,7 @@
  "title": "MDCAT Biology Mock Test",
  "minutes": 60,
  "negative": 0,
- "intro": "A 50-question biology mock built on the PMDC MDCAT syllabus units — biological molecules, cell biology, microbiology, enzymes, bioenergetics, digestion, gaseous exchange, circulation, immunity, coordination, reproduction, genetics and evolution. In the real MDCAT, biology carries the largest share of the 200 MCQs and there is no negative marking; this session keeps the same no-negative rule so you can practise attempting everything. Every question is original to Test Arena, with an explanation for study after you finish.",
+ "intro": "A 50-question biology mock built on the PMDC MDCAT syllabus units — biological molecules, cell biology, microbiology, enzymes, bioenergetics, digestion, gaseous exchange, circulation, immunity, coordination, reproduction, genetics and evolution. In the real MDCAT, biology carries the largest share of the 180 MCQs (81 questions) and there is no negative marking; this session keeps the same no-negative rule so you can practise attempting everything. Every question is original to Test Arena, with an explanation for study after you finish.",
  "questions": [
   {
    "q": "Which bond joins two amino acids in a protein chain?",
@@ -605,5 +605,6 @@
    "topic": "Evolution",
    "explain": "The human appendix is a reduced remnant of a larger caecum in herbivore ancestors — a vestigial structure."
   }
- ]
+ ],
+ "intro_ur": "یہ موک ٹیسٹ MDCAT کے بائیولوجی حصے کی طرز پر ہے۔ اصل MDCAT میں بائیولوجی کے 180 میں سے 81 سوالات ہوتے ہیں اور منفی مارکنگ نہیں ہے، اس لیے ہر سوال کا جواب دیں۔ اس موک میں بھی یہی اصول ہے (درست +1، غلط 0)۔ وقت ختم ہونے پر ٹیسٹ خود جمع ہو جائے گا۔"
 }

@@ -1,0 +1,610 @@
+{
+ "slug": "mdcat-chemistry",
+ "title": "MDCAT Chemistry Mock Test",
+ "minutes": 50,
+ "negative": 0,
+ "intro": "A 50-question chemistry mock built on the PMDC MDCAT syllabus — stoichiometry, atomic structure, chemical bonding, states of matter, thermochemistry, equilibrium, acids and bases, electrochemistry, kinetics, periodic trends and organic chemistry. In the real MDCAT, chemistry carries 45 of the 180 MCQs and there is no negative marking; this session keeps the same no-negative rule so you can practise attempting everything. Every question is original to Test Arena, with an explanation for study after you finish.",
+ "intro_ur": "یہ موک ٹیسٹ MDCAT کے کیمسٹری حصے کی طرز پر ہے۔ اصل MDCAT میں کیمسٹری کے 180 میں سے 45 سوالات ہوتے ہیں اور منفی مارکنگ نہیں ہے، اس لیے ہر سوال کا جواب دیں۔ اس موک میں بھی یہی اصول ہے (درست +1، غلط 0)۔ وقت ختم ہونے پر ٹیسٹ خود جمع ہو جائے گا۔",
+ "questions": [
+  {
+   "q": "How many moles are in 8.8 g of carbon dioxide (CO₂, molar mass 44 g/mol)?",
+   "options": [
+    "0.1 mol",
+    "0.5 mol",
+    "0.2 mol",
+    "2.0 mol"
+   ],
+   "answer": 2,
+   "topic": "Stoichiometry",
+   "explain": "8.8 ÷ 44 = 0.2 mol."
+  },
+  {
+   "q": "The number of molecules in 0.5 mol of a substance is approximately:",
+   "options": [
+    "3.01 × 10²³",
+    "6.02 × 10²³",
+    "1.20 × 10²⁴",
+    "3.01 × 10²²"
+   ],
+   "answer": 0,
+   "topic": "Stoichiometry",
+   "explain": "0.5 × 6.02 × 10²³ = 3.01 × 10²³ molecules."
+  },
+  {
+   "q": "What mass of water is formed when 2 mol of hydrogen burns completely in excess oxygen? (2H₂ + O₂ → 2H₂O; H₂O = 18 g/mol)",
+   "options": [
+    "18 g",
+    "72 g",
+    "9 g",
+    "36 g"
+   ],
+   "answer": 3,
+   "topic": "Stoichiometry",
+   "explain": "2 mol H₂ gives 2 mol H₂O, and 2 × 18 = 36 g."
+  },
+  {
+   "q": "A compound contains 40% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its empirical formula is:",
+   "options": [
+    "CHO",
+    "CH₂O",
+    "C₂H₄O₂",
+    "CH₄O"
+   ],
+   "answer": 1,
+   "topic": "Stoichiometry",
+   "explain": "Mole ratio C:H:O = 40/12 : 6.7/1 : 53.3/16 ≈ 3.33 : 6.7 : 3.33 = 1 : 2 : 1, so CH₂O."
+  },
+  {
+   "q": "The molarity of a solution containing 0.25 mol of solute in 500 cm³ of solution is:",
+   "options": [
+    "0.125 mol/dm³",
+    "0.25 mol/dm³",
+    "0.5 mol/dm³",
+    "1.0 mol/dm³"
+   ],
+   "answer": 2,
+   "topic": "Stoichiometry",
+   "explain": "0.25 mol in 0.5 dm³ gives 0.25 ÷ 0.5 = 0.5 mol/dm³."
+  },
+  {
+   "q": "In the reaction N₂ + 3H₂ → 2NH₃, the limiting reactant when 1 mol N₂ reacts with 2 mol H₂ is:",
+   "options": [
+    "N₂",
+    "NH₃",
+    "Neither — both finish together",
+    "H₂"
+   ],
+   "answer": 3,
+   "topic": "Stoichiometry",
+   "explain": "1 mol N₂ needs 3 mol H₂; only 2 mol H₂ is present, so hydrogen runs out first."
+  },
+  {
+   "q": "The maximum number of electrons in the third shell (n = 3) is:",
+   "options": [
+    "18",
+    "8",
+    "32",
+    "2"
+   ],
+   "answer": 0,
+   "topic": "Atomic Structure",
+   "explain": "Maximum electrons = 2n² = 2 × 9 = 18."
+  },
+  {
+   "q": "Which orbital is filled immediately after 4s in the Aufbau order?",
+   "options": [
+    "4p",
+    "3d",
+    "5s",
+    "3p"
+   ],
+   "answer": 1,
+   "topic": "Atomic Structure",
+   "explain": "The Aufbau sequence runs …4s, 3d, 4p…, because 4s is lower in energy than 3d for filling."
+  },
+  {
+   "q": "An atom of ²³₁₁Na has how many neutrons?",
+   "options": [
+    "11",
+    "23",
+    "34",
+    "12"
+   ],
+   "answer": 3,
+   "topic": "Atomic Structure",
+   "explain": "Neutrons = mass number − atomic number = 23 − 11 = 12."
+  },
+  {
+   "q": "The shape of a p orbital is best described as:",
+   "options": [
+    "Spherical",
+    "Cloverleaf",
+    "Dumbbell",
+    "Ring"
+   ],
+   "answer": 2,
+   "topic": "Atomic Structure",
+   "explain": "p orbitals have two lobes on opposite sides of the nucleus — a dumbbell shape."
+  },
+  {
+   "q": "Which quantum number describes the shape of an orbital?",
+   "options": [
+    "Principal (n)",
+    "Azimuthal (l)",
+    "Magnetic (m)",
+    "Spin (s)"
+   ],
+   "answer": 1,
+   "topic": "Atomic Structure",
+   "explain": "The azimuthal quantum number l fixes the subshell and therefore the orbital's shape."
+  },
+  {
+   "q": "The electronic configuration of Mg²⁺ (atomic number of Mg = 12) is:",
+   "options": [
+    "1s² 2s² 2p⁶",
+    "1s² 2s² 2p⁶ 3s²",
+    "1s² 2s² 2p⁴",
+    "1s² 2s² 2p⁶ 3p²"
+   ],
+   "answer": 0,
+   "topic": "Atomic Structure",
+   "explain": "Mg loses its two 3s electrons, leaving the neon configuration 1s² 2s² 2p⁶."
+  },
+  {
+   "q": "Which molecule has a trigonal planar shape?",
+   "options": [
+    "NH₃",
+    "CH₄",
+    "BF₃",
+    "H₂O"
+   ],
+   "answer": 2,
+   "topic": "Chemical Bonding",
+   "explain": "Boron in BF₃ has three bonding pairs and no lone pair, giving a trigonal planar shape."
+  },
+  {
+   "q": "The bond angle in a water molecule is approximately:",
+   "options": [
+    "109.5°",
+    "104.5°",
+    "107°",
+    "90°"
+   ],
+   "answer": 1,
+   "topic": "Chemical Bonding",
+   "explain": "Two lone pairs compress the H–O–H angle from tetrahedral 109.5° to about 104.5°."
+  },
+  {
+   "q": "Which of the following has the strongest intermolecular forces?",
+   "options": [
+    "CH₄",
+    "CO₂",
+    "O₂",
+    "H₂O"
+   ],
+   "answer": 3,
+   "topic": "Chemical Bonding",
+   "explain": "Water forms hydrogen bonds, which are far stronger than the London forces in the other three."
+  },
+  {
+   "q": "In diamond, each carbon atom is bonded to how many other carbon atoms?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "topic": "Chemical Bonding",
+   "explain": "Each carbon in diamond forms four covalent bonds in a tetrahedral network."
+  },
+  {
+   "q": "The hybridisation of carbon in ethene (C₂H₄) is:",
+   "options": [
+    "sp³",
+    "sp²",
+    "sp",
+    "sp³d"
+   ],
+   "answer": 1,
+   "topic": "Chemical Bonding",
+   "explain": "Each carbon in ethene forms three sigma bonds, so it is sp² hybridised."
+  },
+  {
+   "q": "Which compound is ionic?",
+   "options": [
+    "HCl",
+    "CO₂",
+    "CH₄",
+    "NaCl"
+   ],
+   "answer": 3,
+   "topic": "Chemical Bonding",
+   "explain": "NaCl is formed by electron transfer from sodium to chlorine, giving Na⁺ and Cl⁻ ions."
+  },
+  {
+   "q": "At constant temperature, doubling the pressure on a fixed mass of gas will:",
+   "options": [
+    "Double its volume",
+    "Leave volume unchanged",
+    "Halve its volume",
+    "Quadruple its volume"
+   ],
+   "answer": 2,
+   "topic": "States of Matter",
+   "explain": "Boyle's law: pressure × volume is constant at fixed temperature, so doubling pressure halves volume."
+  },
+  {
+   "q": "Which gas diffuses fastest at the same temperature?",
+   "options": [
+    "CH₄ (16)",
+    "O₂ (32)",
+    "CO₂ (44)",
+    "SO₂ (64)"
+   ],
+   "answer": 0,
+   "topic": "States of Matter",
+   "explain": "By Graham's law the lightest gas diffuses fastest; methane has the smallest molar mass here."
+  },
+  {
+   "q": "The vapour pressure of a liquid increases when:",
+   "options": [
+    "Surface area falls",
+    "The container is sealed",
+    "Intermolecular forces strengthen",
+    "Temperature rises"
+   ],
+   "answer": 3,
+   "topic": "States of Matter",
+   "explain": "Higher temperature gives more molecules enough energy to escape into the vapour."
+  },
+  {
+   "q": "Which solid conducts electricity in the solid state?",
+   "options": [
+    "NaCl",
+    "Graphite",
+    "Diamond",
+    "Ice"
+   ],
+   "answer": 1,
+   "topic": "States of Matter",
+   "explain": "Graphite's delocalised electrons move within its layers, so it conducts as a solid."
+  },
+  {
+   "q": "A reaction with ΔH = −120 kJ/mol is:",
+   "options": [
+    "Exothermic",
+    "Endothermic",
+    "At equilibrium",
+    "Non-spontaneous at all temperatures"
+   ],
+   "answer": 0,
+   "topic": "Thermochemistry",
+   "explain": "A negative enthalpy change means heat is released to the surroundings — exothermic."
+  },
+  {
+   "q": "Hess's law states that the enthalpy change of a reaction:",
+   "options": [
+    "Depends on the route taken",
+    "Is always negative",
+    "Is independent of the route taken",
+    "Equals the activation energy"
+   ],
+   "answer": 2,
+   "topic": "Thermochemistry",
+   "explain": "Enthalpy is a state function, so ΔH depends only on start and finish, not the path."
+  },
+  {
+   "q": "The standard enthalpy of formation of an element in its standard state is:",
+   "options": [
+    "Always positive",
+    "Zero",
+    "Always negative",
+    "Equal to its bond energy"
+   ],
+   "answer": 1,
+   "topic": "Thermochemistry",
+   "explain": "By definition, ΔH°f of an element in its standard state is zero."
+  },
+  {
+   "q": "When ammonium nitrate dissolves in water the mixture gets cold. The dissolving is:",
+   "options": [
+    "Endothermic",
+    "Exothermic",
+    "Neutralisation",
+    "Combustion"
+   ],
+   "answer": 0,
+   "topic": "Thermochemistry",
+   "explain": "The solution absorbs heat from its surroundings, so the process is endothermic."
+  },
+  {
+   "q": "For N₂ + 3H₂ ⇌ 2NH₃ (ΔH negative), increasing the temperature will:",
+   "options": [
+    "Shift equilibrium towards NH₃",
+    "Not affect the position",
+    "Shift equilibrium towards N₂ and H₂",
+    "Increase Kc"
+   ],
+   "answer": 2,
+   "topic": "Chemical Equilibrium",
+   "explain": "Raising temperature favours the endothermic direction — here the reverse reaction, towards N₂ and H₂."
+  },
+  {
+   "q": "A solution with pH 3 has a hydrogen-ion concentration of:",
+   "options": [
+    "3 mol/dm³",
+    "10³ mol/dm³",
+    "0.3 mol/dm³",
+    "10⁻³ mol/dm³"
+   ],
+   "answer": 3,
+   "topic": "Acids & Bases",
+   "explain": "pH = −log[H⁺], so pH 3 means [H⁺] = 10⁻³ mol/dm³."
+  },
+  {
+   "q": "Which is the conjugate base of H₂SO₄?",
+   "options": [
+    "HSO₄⁻",
+    "SO₄²⁻",
+    "H₃SO₄⁺",
+    "OH⁻"
+   ],
+   "answer": 0,
+   "topic": "Acids & Bases",
+   "explain": "Removing one proton from H₂SO₄ gives the hydrogen sulfate ion, HSO₄⁻."
+  },
+  {
+   "q": "Adding a catalyst to a reaction at equilibrium:",
+   "options": [
+    "Shifts equilibrium to products",
+    "Shifts equilibrium to reactants",
+    "Speeds up reaching equilibrium without shifting it",
+    "Changes Kc"
+   ],
+   "answer": 2,
+   "topic": "Chemical Equilibrium",
+   "explain": "A catalyst lowers activation energy for both directions equally; position and Kc are unchanged."
+  },
+  {
+   "q": "Which salt gives an alkaline solution in water?",
+   "options": [
+    "NH₄Cl",
+    "Na₂CO₃",
+    "NaCl",
+    "KNO₃"
+   ],
+   "answer": 1,
+   "topic": "Acids & Bases",
+   "explain": "Carbonate hydrolyses to produce OH⁻, so sodium carbonate solution is alkaline."
+  },
+  {
+   "q": "The pH of 0.01 mol/dm³ HCl (fully dissociated) is:",
+   "options": [
+    "1",
+    "12",
+    "0.01",
+    "2"
+   ],
+   "answer": 3,
+   "topic": "Acids & Bases",
+   "explain": "[H⁺] = 10⁻² mol/dm³, so pH = 2."
+  },
+  {
+   "q": "In a galvanic cell, oxidation occurs at the:",
+   "options": [
+    "Cathode",
+    "Salt bridge",
+    "Anode",
+    "External wire"
+   ],
+   "answer": 2,
+   "topic": "Electrochemistry",
+   "explain": "Oxidation is loss of electrons and always occurs at the anode (in both cell types)."
+  },
+  {
+   "q": "The oxidation number of sulfur in H₂SO₄ is:",
+   "options": [
+    "+2",
+    "+4",
+    "−2",
+    "+6"
+   ],
+   "answer": 3,
+   "topic": "Electrochemistry",
+   "explain": "2(+1) + S + 4(−2) = 0, so S = +6."
+  },
+  {
+   "q": "During electrolysis of molten NaCl, the product at the cathode is:",
+   "options": [
+    "Chlorine",
+    "Sodium",
+    "Hydrogen",
+    "Oxygen"
+   ],
+   "answer": 1,
+   "topic": "Electrochemistry",
+   "explain": "Na⁺ ions gain electrons at the cathode and form sodium metal."
+  },
+  {
+   "q": "Increasing the temperature of a reaction mainly increases the rate because:",
+   "options": [
+    "A larger fraction of collisions exceed the activation energy",
+    "More collisions occur",
+    "The catalyst works better",
+    "The equilibrium shifts"
+   ],
+   "answer": 0,
+   "topic": "Reaction Kinetics",
+   "explain": "Higher temperature shifts the energy distribution so far more molecules can clear the activation-energy barrier."
+  },
+  {
+   "q": "A reaction whose rate doubles when one reactant's concentration doubles is, in that reactant:",
+   "options": [
+    "Zero order",
+    "Second order",
+    "Third order",
+    "First order"
+   ],
+   "answer": 3,
+   "topic": "Reaction Kinetics",
+   "explain": "Rate ∝ [A]¹ — doubling concentration doubles rate, which is first order."
+  },
+  {
+   "q": "Across Period 3 from Na to Cl, atomic radius generally:",
+   "options": [
+    "Increases",
+    "Stays the same",
+    "Decreases",
+    "First increases then decreases"
+   ],
+   "answer": 2,
+   "topic": "Periodic Table",
+   "explain": "Nuclear charge rises while electrons enter the same shell, pulling the atom smaller."
+  },
+  {
+   "q": "Which element has the highest electronegativity?",
+   "options": [
+    "Fluorine",
+    "Oxygen",
+    "Chlorine",
+    "Nitrogen"
+   ],
+   "answer": 0,
+   "topic": "Periodic Table",
+   "explain": "Fluorine is the most electronegative element on the Pauling scale."
+  },
+  {
+   "q": "The first ionisation energy generally decreases down Group 1 because:",
+   "options": [
+    "Nuclear charge decreases",
+    "The outer electron is further from the nucleus and more shielded",
+    "Atoms get smaller",
+    "Electronegativity rises"
+   ],
+   "answer": 1,
+   "topic": "Periodic Table",
+   "explain": "Down the group the outer electron is in a higher shell, further away and better shielded, so it is removed more easily."
+  },
+  {
+   "q": "Which oxide is amphoteric?",
+   "options": [
+    "Na₂O",
+    "Al₂O₃",
+    "SO₂",
+    "CO₂"
+   ],
+   "answer": 1,
+   "topic": "Periodic Table",
+   "explain": "Aluminium oxide reacts with both acids and alkalis, so it is amphoteric."
+  },
+  {
+   "q": "The general formula of alkanes is:",
+   "options": [
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ₊₂"
+   ],
+   "answer": 3,
+   "topic": "Organic Chemistry",
+   "explain": "Alkanes are saturated acyclic hydrocarbons: CₙH₂ₙ₊₂."
+  },
+  {
+   "q": "Bromine water is decolourised by:",
+   "options": [
+    "Ethane",
+    "Methane",
+    "Ethene",
+    "Benzene (without catalyst)"
+   ],
+   "answer": 2,
+   "topic": "Organic Chemistry",
+   "explain": "Ethene's C=C double bond undergoes addition with bromine, removing its colour."
+  },
+  {
+   "q": "The functional group of a carboxylic acid is:",
+   "options": [
+    "–COOH",
+    "–OH",
+    "–CHO",
+    "–NH₂"
+   ],
+   "answer": 0,
+   "topic": "Organic Chemistry",
+   "explain": "Carboxylic acids contain the –COOH (carboxyl) group."
+  },
+  {
+   "q": "Ethanol can be oxidised first to:",
+   "options": [
+    "Ethanal",
+    "Ethanoic acid directly",
+    "Ethene",
+    "Ethane"
+   ],
+   "answer": 0,
+   "topic": "Organic Chemistry",
+   "explain": "Mild oxidation of a primary alcohol gives the aldehyde ethanal, then ethanoic acid on further oxidation."
+  },
+  {
+   "q": "Which compound gives a silver mirror with Tollens' reagent?",
+   "options": [
+    "Propanone",
+    "Propanal",
+    "Propanol",
+    "Propane"
+   ],
+   "answer": 1,
+   "topic": "Organic Chemistry",
+   "explain": "Aldehydes such as propanal reduce Tollens' reagent to metallic silver; ketones do not."
+  },
+  {
+   "q": "The IUPAC name of CH₃–CH(OH)–CH₃ is:",
+   "options": [
+    "Propan-1-ol",
+    "Propanal",
+    "Propanone",
+    "Propan-2-ol"
+   ],
+   "answer": 3,
+   "topic": "Organic Chemistry",
+   "explain": "The –OH is on carbon 2 of a three-carbon chain: propan-2-ol."
+  },
+  {
+   "q": "Hydrolysis of an ester with aqueous NaOH gives:",
+   "options": [
+    "Two alcohols",
+    "An aldehyde and water",
+    "An alcohol and a carboxylate salt",
+    "A ketone and hydrogen"
+   ],
+   "answer": 2,
+   "topic": "Organic Chemistry",
+   "explain": "Alkaline hydrolysis (saponification) splits an ester into an alcohol and the sodium salt of the acid."
+  },
+  {
+   "q": "Which monomer polymerises to form PVC?",
+   "options": [
+    "Ethene",
+    "Propene",
+    "Chloroethene (vinyl chloride)",
+    "Styrene"
+   ],
+   "answer": 2,
+   "topic": "Organic Chemistry",
+   "explain": "PVC is poly(chloroethene), made from chloroethene monomers."
+  },
+  {
+   "q": "Amino acids are linked in proteins by:",
+   "options": [
+    "Peptide links",
+    "Ester links",
+    "Glycosidic links",
+    "Hydrogen bonds only"
+   ],
+   "answer": 0,
+   "topic": "Organic Chemistry",
+   "explain": "Condensation between –NH₂ and –COOH groups forms a peptide (amide) link."
+  }
+ ]
+}
