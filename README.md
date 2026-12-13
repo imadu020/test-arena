@@ -1,5 +1,8 @@
 # Test Arena
 
+Live: https://test-arena-1nz.pages.dev — free timed mock tests, no sign-up.
+Guides: [MDCAT paper pattern](https://test-arena-1nz.pages.dev/mdcat-paper-pattern/) · [How to prepare for MDCAT](https://test-arena-1nz.pages.dev/how-to-prepare-for-mdcat/) · [Past papers, honestly](https://test-arena-1nz.pages.dev/past-papers/)
+
 Free timed mock tests for Pakistan's exams and the world's big admission tests — every
 type of test, every level, organised Country → Exam → sets.
 Static site (fleet pattern): `build.py` generates all pages, `sitemap.xml` and `robots.txt`.
