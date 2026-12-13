@@ -561,7 +561,7 @@ CATEGORIES = [
     {"slug": "mdcat", "name": "MDCAT",
      "title": "MDCAT Mock Test Online — Pattern 2026, 180 MCQs, Free",
      "desc": "The MDCAT as PMDC's curriculum publishes it: 180 MCQs in 3 hours, no negative marking — Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9 — plus free 50-question Biology and Chemistry mocks online.",
-     "lede": "One national test decides medical and dental admissions across Pakistan. The pattern is fixed by the Pakistan Medical & Dental Council (PMDC) — the only honest way to prepare for it is timed practice on that exact pattern.",
+     "lede": "One national test decides medical and dental admissions across Pakistan. The pattern is fixed by the Pakistan Medical & Dental Council (PMDC) — the only honest way to prepare for it is timed practice on that exact pattern. The full breakdown — subject split, marking, passing marks — is on our <a href=\"/mdcat-paper-pattern/\">MDCAT paper pattern page</a>.",
      "facts": [("Conducted by", "Pakistan Medical & Dental Council (PMDC) — a single national paper"),
                ("Total MCQs", "180, in 3 hours (PMDC MDCAT Curriculum 2025, which PMDC confirms applies to MDCAT 2026)"),
                ("Subject weight", "Biology 81 · Chemistry 45 · Physics 36 · English 9 · Logical Reasoning 9"),
@@ -1515,6 +1515,7 @@ def category_page(c):
   {roadmap_block}
   {faq_block}
   {cluster_block}
+  {'<p><a href="/mdcat-paper-pattern/">MDCAT paper pattern — 180 MCQs, subject split, passing marks</a> · <a href="/how-to-prepare-for-mdcat/">How to prepare for MDCAT with timed mocks — the routine</a></p>' if c['slug'] == 'mdcat' else ''}
 </section>"""
     return page(c["title"] + " | Test Arena", c["desc"], "/" + c["slug"] + "/", body, faq_ld + list_ld)
 
@@ -1786,6 +1787,11 @@ PAGES["index.html"] = page(
   <h2>Questions, answered honestly</h2>
   {_faq_html}
 </section>
+<section class="band reveal">
+  <p class="eyebrow">Preparing for MDCAT?</p>
+  <h2>The 180-MCQ pattern, plus a routine that targets weak topics</h2>
+  <p>Subject split, marking and passing marks on the <a href="/mdcat-paper-pattern/">MDCAT paper pattern page</a>, then the <a href="/how-to-prepare-for-mdcat/">timed-mock preparation routine</a> — free, no sign-up.</p>
+</section>
 <section class="band band-full closing reveal">
   <p class="eyebrow">Start now</p>
   <h2>Every test, every level, in one arena.</h2>
@@ -1963,6 +1969,78 @@ PAGES["past-papers/index.html"] = page(
   {''.join(f"<h3>{q}</h3><p>{a}</p>" for q, a in _pp_faq)}
 </section>""", _pp_ld)
 
+
+# ---- MDCAT paper pattern (13 Dec 2026 slot: strongest mined question, dedicated page) ----
+_mp_faq = [
+    ("What is the MDCAT paper pattern?",
+     "180 multiple-choice questions in 3 hours, paper-based, in English: Biology 81, Chemistry 45, Physics 36, English 9 and Logical Reasoning 9. Each correct answer earns 1 mark (180 marks total) and there is no negative marking. This is the pattern in PMDC's MDCAT Curriculum 2025, which PMDC confirmed applies to MDCAT 2026."),
+    ("Is there negative marking in MDCAT?",
+     "No. A wrong answer and a blank answer both score zero, so attempt every question — a guess can only gain marks, never lose them."),
+    ("What are the MDCAT passing marks?",
+     "55% for MBBS admission (99 of 180) and 50% for BDS admission (90 of 180), per the PMDC curriculum. Passing is only the floor — admission merit is competitive and counts your FSc marks too."),
+    ("Are calculators allowed in MDCAT?",
+     "No. Calculators and smart watches are prohibited in the examination centre, so practise Physics and Chemistry calculations by hand, at one minute per question."),
+    ("Where can I take a free MDCAT mock test online with no sign-up?",
+     "Here: Test Arena's MDCAT Biology mock (50 questions, 60 minutes) and MDCAT Chemistry mock (50 questions, 50 minutes) are free, timed, auto-marked with explanations, and need no account. They are subject sittings scaled from the real paper, stated honestly — not a full 180-question paper."),
+]
+_mp_ld = ('<script type="application/ld+json">' + json.dumps({
+    "@context": "https://schema.org", "@type": "FAQPage",
+    "mainEntity": [{"@type": "Question", "name": q,
+                    "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _mp_faq]}) + '</script>')
+PAGES["mdcat-paper-pattern/index.html"] = page(
+    "MDCAT Paper Pattern 2026 — 180 MCQs, No Negative Marking",
+    "The MDCAT paper pattern as PMDC publishes it: 180 MCQs in 3 hours, Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9, no negative marking, passing marks 99/180 MBBS and 90/180 BDS. Free mocks linked.",
+    "/mdcat-paper-pattern/", f"""
+<section class="hero">
+  <p class="kicker">MDCAT · Paper pattern · Checked {CHECKED}</p>
+  <h1>MDCAT paper pattern: <span>180 MCQs, 3 hours, no negative marking</span></h1>
+  <p class="lede">Every MDCAT candidate in Pakistan sits the same national pattern, fixed by the Pakistan Medical &amp; Dental Council (PMDC). Below is that pattern exactly as PMDC publishes it — subject split, marking, passing marks — and how our free mocks scale from it, stated honestly.</p>
+  <div class="proof-row">
+    <div class="proof-stat"><span class="num">180</span><span class="lbl">MCQs · 180 marks</span></div>
+    <div class="proof-stat"><span class="num">3 hrs</span><span class="lbl">1 minute per question</span></div>
+    <div class="proof-stat"><span class="num">0</span><span class="lbl">negative marking</span></div>
+  </div>
+  <p class="small">✓ Free · ✓ No sign-up · ✓ Runs on your device — nothing uploaded · ✓ No watermark</p>
+</section>
+<section>
+  <h2>Answer in 10 seconds</h2>
+  <h3>What is the MDCAT paper pattern?</h3>
+  <p>180 MCQs in 3 hours, paper-based: <strong>Biology 81 · Chemistry 45 · Physics 36 · English 9 · Logical Reasoning 9</strong>. One mark per correct answer.</p>
+  <h3>Is there negative marking in MDCAT?</h3>
+  <p><strong>No.</strong> Wrong and blank both score zero — never leave a circle empty.</p>
+  <h3>What are the passing marks?</h3>
+  <p><strong>99 of 180 (55%) for MBBS, 90 of 180 (50%) for BDS</strong> — the floor, not the merit cut-off.</p>
+  <div lang="ur" dir="rtl">
+    <h3>اردو میں خلاصہ</h3>
+    <p>ایم ڈی کیٹ میں کل 180 سوالات ہوتے ہیں اور وقت 3 گھنٹے ہے: حیاتیات 81، کیمسٹری 45، فزکس 36، انگریزی 9 اور منطقی استدلال 9۔ منفی مارکنگ نہیں ہے، اس لیے ہر سوال ضرور حل کریں۔ ایم بی بی ایس کے لیے کم از کم 99 اور بی ڈی ایس کے لیے 90 نمبر درکار ہیں۔</p>
+  </div>
+  <h2>Subject-wise split</h2>
+  <div class="table-scroll"><table class="data">
+    <tr><th>Subject</th><th>MCQs</th><th>Share of paper</th><th>Free practice here</th></tr>
+    <tr><td>Biology</td><td>81</td><td>45%</td><td><a href="/mock/mdcat-biology/">MDCAT Biology mock — 50 Qs, 60 min</a></td></tr>
+    <tr><td>Chemistry</td><td>45</td><td>25%</td><td><a href="/mock/mdcat-chemistry/">MDCAT Chemistry mock — 50 Qs, 50 min</a></td></tr>
+    <tr><td>Physics</td><td>36</td><td>20%</td><td>Mock in preparation — see <a href="/mdcat/">MDCAT hub</a></td></tr>
+    <tr><td>English</td><td>9</td><td>5%</td><td>Mock in preparation</td></tr>
+    <tr><td>Logical Reasoning</td><td>9</td><td>5%</td><td>Mock in preparation</td></tr>
+    <tr><th>Total</th><th>180</th><th>100%</th><th>180 marks · 3 hours</th></tr>
+  </table></div>
+  <p class="small">Source: PMDC MDCAT Curriculum 2025, which PMDC confirmed applies to MDCAT 2026; checked {CHECKED}. PMDC also sets the difficulty mix at 15% easy, 70% moderate, 15% difficult. If a later PMDC notice changes any figure, that notice overrules this page — always confirm on PMDC's own site.</p>
+  <h2>Marking, passing and test-day rules</h2>
+  <ul class="notes">
+    <li><strong>Marking:</strong> +1 per correct answer; wrong or blank = 0. No negative marking, so attempt all 180.</li>
+    <li><strong>Passing:</strong> 55% (99/180) for MBBS, 50% (90/180) for BDS. Merit then combines MDCAT with your FSc marks — passing alone does not win a seat.</li>
+    <li><strong>Format:</strong> paper-based, in English, answers marked on an answer sheet. Fill every bubble properly; an improperly filled bubble counts as incorrect.</li>
+    <li><strong>Not allowed:</strong> calculators and smart watches in the centre — train hand calculation at one minute per question.</li>
+    <li><strong>Pace:</strong> 180 questions in 180 minutes is exactly one minute each, including bubbling. Biology is 45% of the paper, so it deserves the largest share of your revision — and your mock time.</li>
+  </ul>
+  <h2>Real exam vs our mocks — honestly</h2>
+  <p>We make this site, so here is the limit plainly: Test Arena does not yet offer a full 180-question, 3-hour MDCAT paper. What runs free today, with no sign-up, is the <a href="/mock/mdcat-biology/">Biology mock</a> (50 questions, 60 minutes) and the <a href="/mock/mdcat-chemistry/">Chemistry mock</a> (50 questions, 50 minutes) — original questions to the PMDC blueprint, timed, auto-marked, every answer explained, with the same no-negative-marking rule as the real test. Sit them back to back for a 100-question, 110-minute sitting, track weak topics in <a href="/progress/">My Progress</a>, and follow the <a href="/how-to-prepare-for-mdcat/">timed-mock preparation routine</a>. Printable model papers are in <a href="/downloads/">downloads</a>.</p>
+  <p><button type="button" onclick="window.print()">Print / save this pattern sheet</button></p>
+  <h2>Common questions</h2>
+  {''.join(f"<h3>{q}</h3><p>{a}</p>" for q, a in _mp_faq)}
+  <p class="small">Related: <a href="/mdcat/">MDCAT hub</a> · <a href="/how-to-prepare-for-mdcat/">How to prepare for MDCAT</a> · <a href="/ecat/">ECAT pattern</a> · <a href="/past-papers/">Past papers, honestly</a></p>
+</section>""", _mp_ld)
+
 PAGES["progress/index.html"] = page(
     "My Progress — Scores, Weak Topics & Trend | Test Arena",
     "Your Test Arena progress on this device: attempts, best and latest scores, weak topics and trend for every category — built from your own saved mock attempts. Free, no sign-up.",
@@ -2123,6 +2201,7 @@ def build():
         with open(path, "w", encoding="utf-8") as f:
             f.write(html)
     urls = [BASE + ("/" if rel == "index.html" else "/" + rel.replace("index.html", "")) for rel in PAGES if rel not in ("404.html", "report/index.html")]
+    urls.append(BASE + "/how-to-prepare-for-mdcat/")  # standalone page, kept in sitemap across rebuilds
     _today = datetime.date.today().isoformat()
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{u}</loc><lastmod>{_today}</lastmod></url>" for u in sorted(urls)]
