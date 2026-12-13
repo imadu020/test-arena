@@ -1,0 +1,24 @@
+# Test Arena
+
+> Free timed mock tests and practice questions for entrance and aptitude exams, with instant results and explanations. No sign-up. https://test-arena-1nz.pages.dev/
+
+## Exams
+- ACT practice: https://test-arena-1nz.pages.dev/act/
+- GRE practice: https://test-arena-1nz.pages.dev/gre/
+- MDCAT (Pakistan medical entrance): https://test-arena-1nz.pages.dev/mdcat/
+- ECAT (Pakistan engineering entrance): https://test-arena-1nz.pages.dev/ecat/
+- JEE Main (India): https://test-arena-1nz.pages.dev/jee-main/
+- HAT (HEC aptitude test): https://test-arena-1nz.pages.dev/hat/
+- CSS/PMS: https://test-arena-1nz.pages.dev/css-pms/
+- FPSC: https://test-arena-1nz.pages.dev/fpsc/
+- Armed forces initial tests: https://test-arena-1nz.pages.dev/armed-forces/
+- Matric practice: https://test-arena-1nz.pages.dev/matric/
+- Intermediate practice: https://test-arena-1nz.pages.dev/inter/
+
+## Guides
+- How to prepare for MDCAT: https://test-arena-1nz.pages.dev/how-to-prepare-for-mdcat/
+- MDCAT paper pattern: https://test-arena-1nz.pages.dev/mdcat-paper-pattern/
+
+## Notes
+- Full page list: https://test-arena-1nz.pages.dev/sitemap.xml
+- Timed mocks with instant scoring; check your exam board's official pattern for the current syllabus.
