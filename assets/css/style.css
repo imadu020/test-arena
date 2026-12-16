@@ -460,3 +460,26 @@ button.bookmark-item:hover,a.bookmark-item:hover{border-color:var(--brand);backg
 .ad-slot .ad-body{display:flex;justify-content:center;overflow:hidden;max-width:100%}
 @media (max-width:760px){.ad-slot.leader-slot,.ad-slot.leader,.ad-slot[data-slot="page-top"],.ad-slot[data-ad-slot="page-top"],.ad-slot[data-slot="home-top"],.ad-slot[data-slot="leader"]{display:none!important}}
 @media print{.ad-slot{display:none!important}}
+
+/* === Design rebuild 16 Dec 2026 (batch 5) — subject-first, tool in first screen === */
+.hero-home{padding-top:26px;padding-bottom:26px}
+.eyebrow{letter-spacing:0;text-transform:none;font-size:15px;font-weight:750}
+.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.04}
+.hero .lede{font-size:18px;line-height:1.5;max-width:38em}
+.hero .btn{min-height:54px;font-size:17px;font-weight:800}
+.proof-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.proof-stat{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.45);border-radius:14px;padding:12px}
+.proof-stat .num{font-size:30px;font-weight:850;display:block}
+.hero-panel{border-radius:14px}
+.hp-q{font-size:20px;font-weight:750;line-height:1.35}
+.hp-opt{min-height:52px;font-size:16px;text-align:left}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+@media(max-width:760px){
+  .head-in{flex-wrap:nowrap;gap:10px;padding-top:8px;padding-bottom:8px}
+  .head-in nav{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:auto}
+  .head-in nav::-webkit-scrollbar{display:none}
+  .head-in nav a{white-space:nowrap;padding:8px 9px}
+}
+@media(max-width:760px){.hero-home>p .btn{display:inline-flex;width:48%;justify-content:center;padding:12px 6px;font-size:15px}.proof-stat .num{font-size:24px}}
+@media(max-width:760px){.hero-home>p{display:flex;gap:10px}.hero-home>p .btn{flex:1;text-align:center;padding:12px 4px;font-size:15px}}

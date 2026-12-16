@@ -1718,7 +1718,7 @@ PAGES["index.html"] = page(
 <section class="hero hero-home">
   <p class="eyebrow">Free mock tests · Timed · Auto-marked</p>
   <h1>Every test, every level, in one <span>arena.</span></h1>
-  <p class="lede">Timed mock tests that mark themselves the second you finish, explain every answer, and show you exactly which topics are costing you marks — from PPSC and MDCAT in Pakistan to the SAT and ACT, India's JEE Main and NEET-UG, and the GRE sat around the world — every exam organised by country, then by exam, then by type, with model papers and study material to download.</p>
+  <p class="lede">Timed mock tests that mark themselves, explain every answer, and show which topics cost you marks — PPSC and MDCAT to SAT, JEE, NEET and GRE. Try 3 real questions now:</p>
   <p><a class="btn" href="#mocks">Start a free mock test</a> <a class="btn ghost" href="/progress/">My Progress</a></p>
   <div class="proof-row">
     <div class="proof-stat"><span class="num">{len(MOCKS)}</span><span class="lbl">live practice sets</span></div>
