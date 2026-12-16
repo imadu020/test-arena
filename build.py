@@ -201,7 +201,7 @@ def foot():
   <p class="small"><a href="/about/">About</a> · <a href="/downloads/">Downloads</a> · <a href="/past-papers/">Past papers</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/8589030b5087f9c7161e938c5d2bf663" target="_blank" rel="sponsored noopener">Sponsored</a></p>
   </div>
 </footer>
-<script src="/assets/js/ads.js" defer></script>
+<script src="/assets/js/ads.js?v=2" defer></script>
 <script>(function(){{var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){{els.forEach(function(el){{el.classList.add("in");}});return;}}if(!els.length)return;var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target);}}}});}},{{threshold:.1}});els.forEach(function(el){{io.observe(el);}});}})();</script>
 </body>
 </html>
@@ -2141,6 +2141,37 @@ PAGES["404.html"] = head("Page not found — Test Arena", "That page is not here
 <p><a class="btn" href="/#mocks">Open the mock tests</a></p></section>""" + foot()
 
 
+def _relocate_ads(html):
+    """Ads placement 16 Dec 2026: leader below hero / mid-page, Native near
+    tool/result, 300 at page end; never stacked. Mirrors the live HTML."""
+    def take(t, name):
+        m = re.search(r'<div class="ad-slot[^"]*" data-slot="%s"></div>\n?' % name, t)
+        return (t[:m.start()] + t[m.end():], m.group(0).strip()) if m else (t, None)
+    def hero_close(t):
+        m = re.search(r'<section class="hero[^"]*"[^>]*>', t)
+        if not m: return None
+        c = t.find("</section>", m.end())
+        return c + len("</section>") if c >= 0 else None
+    def before_h2_near(t, elem, frac):
+        slots = [m.start() for m in re.finditer(r'data-slot=', t)]
+        cands = [m.start() for m in re.finditer(r'<h2[^>]*>', t)
+                 if all(abs(m.start() - x) > 1500 for x in slots)]
+        if not cands: return t
+        pos = min(cands, key=lambda s: abs(s - len(t) * frac))
+        return t[:pos] + elem + "\n" + t[pos:]
+        html, leader = take(html, "page-top")
+    if leader:
+        hc = hero_close(html)
+        if hc and not re.search(r'data-slot=', html[hc:hc+700]):
+            html = html[:hc] + "\n" + leader + "\n" + html[hc:]
+        native = '<div class="ad-slot" data-slot="in-content"></div>'
+        html = before_h2_near(html, native, 0.62)
+        pos = [(m.group(1), m.start()) for m in re.finditer(r'data-slot="([^"]+)"', html)]
+        if any(y - x < 800 for (a, x), (b, y) in zip(pos, pos[1:])):
+            html, _ = take(html, "in-content")
+    return html
+
+
 def build():
     _titles = {}
     for _rel, _h in PAGES.items():
@@ -2199,6 +2230,7 @@ def build():
                                 _block + '<div class="ad-slot" data-slot="page-bottom"></div>', 1)
         path = os.path.join(ROOT, rel)
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        html = _relocate_ads(html)
         with open(path, "w", encoding="utf-8") as f:
             f.write(html)
     urls = [BASE + ("/" if rel == "index.html" else "/" + rel.replace("index.html", "")) for rel in PAGES if rel not in ("404.html", "report/index.html")]

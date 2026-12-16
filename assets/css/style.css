@@ -452,3 +452,11 @@ button.bookmark-item:hover,a.bookmark-item:hover{border-color:var(--brand);backg
 .cluster-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s1)}
 .cluster-row a{border:1px solid var(--line);border-radius:var(--r-pill);padding:8px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;color:var(--brand-ink);background:#fff}
 .cluster-row a:hover{background:var(--tint-1)}
+
+/* Ads fix 16 Dec 2026: label only on actual fill; 728 leader never loads
+   on phones (loader viewport-gates display:none slots). */
+.ad-slot .ad-label{display:none}
+.ad-slot.filled .ad-label{display:block}
+.ad-slot .ad-body{display:flex;justify-content:center;overflow:hidden;max-width:100%}
+@media (max-width:760px){.ad-slot.leader-slot,.ad-slot.leader,.ad-slot[data-slot="page-top"],.ad-slot[data-ad-slot="page-top"],.ad-slot[data-slot="home-top"],.ad-slot[data-slot="leader"]{display:none!important}}
+@media print{.ad-slot{display:none!important}}

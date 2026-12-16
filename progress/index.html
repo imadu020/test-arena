@@ -40,13 +40,14 @@
   </div>
 </header>
 <main>
-<div class="ad-slot leader-slot" data-slot="page-top"></div>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Test Arena</a><span class="sep">›</span><span aria-current="page">My Progress</span></nav>
 <section class="hero">
   <p class="kicker">My Progress · Saved on this device only</p>
   <h1>See your scores climb, <span>category by category</span></h1>
   <p class="lede">This page is built entirely from the mock attempts saved in this browser: how many you have taken, your best and latest score in each category, the weak topics still costing you marks, and whether you are improving. Free, no sign-up — nothing is uploaded, so the honest limit is that this history lives on this device only.</p>
 </section>
+<div class="ad-slot leader-slot" data-slot="page-top"></div>
+
 <div id="progress-root">
   <p>Loading your progress…</p>
 </div>
@@ -54,7 +55,8 @@
 <script src="/assets/js/progress.js" defer></script>
 
 <section>
-  <h2>Bookmarked questions</h2>
+  <div class="ad-slot" data-slot="in-content"></div>
+<h2>Bookmarked questions</h2>
   <p class="small">Questions you saved with the ☆ button during a mock or practice session, kept in this browser only.</p>
   <div id="ta-bookmarks-root"><p class="small">Loading your bookmarks…</p></div>
 </section>
@@ -130,7 +132,7 @@
   <p class="small"><a href="/about/">About</a> · <a href="/downloads/">Downloads</a> · <a href="/past-papers/">Past papers</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/8589030b5087f9c7161e938c5d2bf663" target="_blank" rel="sponsored noopener">Sponsored</a></p>
   </div>
 </footer>
-<script src="/assets/js/ads.js" defer></script>
+<script src="/assets/js/ads.js?v=2" defer></script>
 <script>(function(){var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){els.forEach(function(el){el.classList.add("in");});return;}if(!els.length)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.1});els.forEach(function(el){io.observe(el);});})();</script>
 </body>
 </html>
