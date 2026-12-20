@@ -1,16 +1,13 @@
-/* Test Arena — ad loader (fleet pattern, fixed 16 Dec 2026).
-   Existing Adsterra units only: page-top = 728x90 leader (below hero,
-   desktop only), in-content = Native banner (mid-page after the main
-   content; split out of the old combined page-bottom code),
-   page-bottom = 300x250 banner (page end). One Native per page.
-   No popunder, no social bar. */
+/* Test Arena — ad loader (ads standard 20 Dec 2026, Imad order).
+   Exactly ONE Native ad per page, near the tool/content first screen;
+   on mock pages the slot sits after the test shell, outside the test
+   area, so nothing interrupts a timed test in progress. Existing
+   Native key preserved. No banners, no smartlink, no popunder, no
+   social bar. Privacy + 404 carry no slot and no ads.js. */
 window.ADS_CONFIG = {
   slots: {
-    "page-top": "<script>atOptions={'key':'63e560422c8fe4ba9b2b63fa071953e2','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/63e560422c8fe4ba9b2b63fa071953e2/invoke.js\"></script>",
-    "in-content": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/e95df6799e7ef68b46445c20d794fd69/invoke.js\"></script><div id=\"container-e95df6799e7ef68b46445c20d794fd69\"></div>",
-    "page-bottom": "<script>atOptions={'key':'86f315f6792e83f218e168c2303c422d','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/86f315f6792e83f218e168c2303c422d/invoke.js\"></script>",
-  },
-  smartlink: "https://araplhn.org/4/8589030b5087f9c7161e938c5d2bf663"
+    "in-content": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/e95df6799e7ef68b46445c20d794fd69/invoke.js\"></script><div id=\"container-e95df6799e7ef68b46445c20d794fd69\"></div>"
+  }
 };
 
 /* Loader (16 Dec 2026 fix, fleet pattern from image-tools):

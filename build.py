@@ -55,34 +55,33 @@ def head(title, desc, path, ld_extra="", noindex=False):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/assets/og.png">
+<meta property="og:image" content="{BASE}/og-image.png">
 <meta property="og:image:alt" content="Test Arena — free timed mock tests with explanations and weak-topic reports">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{BASE}/assets/og.png">
+<meta name="twitter:image" content="{BASE}/og-image.png">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#DC143C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Source+Sans+3:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=rounded18b">
+<link rel="stylesheet" href="/assets/css/style.css?v=ads20dec">
 <script type="application/ld+json">{ld}</script>
 {ld_extra}
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="head-in">
     <a class="brand" href="/"><img class="logo-mark" src="/assets/img/logo.svg" alt="" width="38" height="38">Test<span>Arena</span></a>
     <nav>{''.join(f'<a href="{h}">{t}</a>' for t, h in NAV)}</nav>
   </div>
 </header>
-<main>
-<div class="ad-slot leader-slot" data-slot="page-top"></div>
+<main id="main" tabindex="-1">
 """
 
 
@@ -189,19 +188,18 @@ def directory():
 
 
 def foot():
-    # Smartlink (Adsterra website 6268031, placement 32774400): the labelled
-    # "Sponsored" footer link (fleet pattern — see assets/js/ads.js config).
-    return f"""<div class="ad-slot" data-slot="page-bottom"></div>
-</main>
+    # Ads standard 20 Dec 2026: exactly one Native slot per page (placed by
+    # _place_native), no banners, no smartlink, no popunder/social bar.
+    return f"""</main>
 {sisters()}
 <footer class="site-foot">
   <div class="site-foot-in">
   <p><strong>Test Arena</strong> — every type of test, every level, practised under a real clock. Facts checked {CHECKED}.</p>
   <p class="foot-note">{DISCLAIMER}</p>
-  <p class="small"><a href="/about/">About</a> · <a href="/downloads/">Downloads</a> · <a href="/past-papers/">Past papers</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/8589030b5087f9c7161e938c5d2bf663" target="_blank" rel="sponsored noopener">Sponsored</a></p>
+  <p class="small"><a href="/about/">About</a> · <a href="/downloads/">Downloads</a> · <a href="/past-papers/">Past papers</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a></p>
   </div>
 </footer>
-<script src="/assets/js/ads.js?v=2" defer></script>
+<script src="/assets/js/ads.js?v=3" defer></script>
 <script>(function(){{var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){{els.forEach(function(el){{el.classList.add("in");}});return;}}if(!els.length)return;var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target);}}}});}},{{threshold:.1}});els.forEach(function(el){{io.observe(el);}});}})();</script>
 </body>
 </html>
@@ -2141,36 +2139,30 @@ PAGES["404.html"] = head("Page not found — Test Arena", "That page is not here
 <p><a class="btn" href="/#mocks">Open the mock tests</a></p></section>""" + foot()
 
 
-def _relocate_ads(html):
-    """Ads placement 16 Dec 2026: leader below hero / mid-page, Native near
-    tool/result, 300 at page end; never stacked. Mirrors the live HTML."""
-    def take(t, name):
-        m = re.search(r'<div class="ad-slot[^"]*" data-slot="%s"></div>\n?' % name, t)
-        return (t[:m.start()] + t[m.end():], m.group(0).strip()) if m else (t, None)
-    def hero_close(t):
-        m = re.search(r'<section class="hero[^"]*"[^>]*>', t)
-        if not m: return None
-        c = t.find("</section>", m.end())
-        return c + len("</section>") if c >= 0 else None
-    def before_h2_near(t, elem, frac):
-        slots = [m.start() for m in re.finditer(r'data-slot=', t)]
-        cands = [m.start() for m in re.finditer(r'<h2[^>]*>', t)
-                 if all(abs(m.start() - x) > 1500 for x in slots)]
-        if not cands: return t
-        pos = min(cands, key=lambda s: abs(s - len(t) * frac))
-        return t[:pos] + elem + "\n" + t[pos:]
-        html, leader = take(html, "page-top")
-    if leader:
-        hc = hero_close(html)
-        if hc and not re.search(r'data-slot=', html[hc:hc+700]):
-            html = html[:hc] + "\n" + leader + "\n" + html[hc:]
-        native = '<div class="ad-slot" data-slot="in-content"></div>'
-        html = before_h2_near(html, native, 0.62)
-        pos = [(m.group(1), m.start()) for m in re.finditer(r'data-slot="([^"]+)"', html)]
-        if any(y - x < 800 for (a, x), (b, y) in zip(pos, pos[1:])):
-            html, _ = take(html, "in-content")
-    return html
-
+def _place_native(html, rel):
+    """Ads standard 20 Dec 2026 (Imad order): exactly ONE Native slot per
+    page, near the tool/content first screen; privacy + 404 ad-free (no
+    slot, no ads.js). Mock pages: slot sits AFTER the test shell, outside
+    the test area — never overlaying or interrupting a timed test in
+    progress; it is beside the result once marked. Other pages: directly
+    after the hero, above the main content. Label shows only on fill and
+    an unfilled slot collapses (assets/js/ads.js loader)."""
+    html = re.sub(r'<div class="ad-slot[^"]*" data-slot="[^"]+"></div>\n?', '', html)
+    if rel in ("privacy/index.html", "404.html"):
+        html = re.sub(r'<script src="/assets/js/ads\.js[^"]*" defer></script>\n?', '', html)
+        return html
+    native = '<div class="ad-slot" data-slot="in-content"></div>\n'
+    if rel.startswith("mock/"):
+        anchor = '<div class="note-box"><strong>Track it in'
+        if anchor in html:
+            return html.replace(anchor, native + anchor, 1)
+    m = re.search(r'<section class="hero[^"]*"[^>]*>', html)
+    if m:
+        c = html.find("</section>", m.end())
+        if c >= 0:
+            pos = c + len("</section>")
+            return html[:pos] + "\n" + native + html[pos:]
+    return html.replace("</main>", native + "</main>", 1)
 
 def build():
     _titles = {}
@@ -2226,11 +2218,10 @@ def build():
                 f'<li><a href="/{_pp.replace("index.html", "")}">{_titles[_pp].split(" — ")[0].split(" | ")[0]}</a></li>'
                 for _pp in _picks)
             _block = f'<section><h2>Related pages</h2><ul class="notes">{_links}</ul></section>\n'
-            html = html.replace('<div class="ad-slot" data-slot="page-bottom"></div>',
-                                _block + '<div class="ad-slot" data-slot="page-bottom"></div>', 1)
+            html = html.replace('</main>', _block + '</main>', 1)
         path = os.path.join(ROOT, rel)
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        html = _relocate_ads(html)
+        html = _place_native(html, rel)
         with open(path, "w", encoding="utf-8") as f:
             f.write(html)
     urls = [BASE + ("/" if rel == "index.html" else "/" + rel.replace("index.html", "")) for rel in PAGES if rel not in ("404.html", "report/index.html")]
